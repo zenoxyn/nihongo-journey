@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-015",
+  "unitId": "UNIT-035",
+  "area": "grammar",
+  "title": "Ajakan dan keinginan: 〜ましょう, 〜たい",
+  "description": "Mempelajari pola: Ajakan: 〜ましょう dan 〜ませんか; V たいです (ingin melakukan).",
+  "sequence": 15,
+  "levelCode": "L2",
+  "pathPosition": 77,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Ajakan dan keinginan: 〜ましょう / 〜たいです»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-017",
+          "name": "Ajakan dan keinginan: 〜ましょう / 〜たいです",
+          "structure": "V-ましょう / V-たいです",
+          "function": "Mengajak bersama atau menyatakan keinginan pembicara"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Ajakan dan keinginan: 〜ましょう / 〜たいです: Akar ます + ましょう berarti mari; akar ます + たい berarti ingin (untuk keinginan pembicara sendiri). Gunakan 〜ませんか untuk ajakan yang lebih halus."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "日本へ行きたいです。",
+          "reading": "にほん へ いきたい です。",
+          "romaji": "Nihon e ikitai desu.",
+          "meaning_id": "Saya ingin pergi ke Jepang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai 〜たい untuk keinginan orang ketiga tanpa tambahan"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Ajakan dan keinginan: 〜ましょう, 〜たい sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-017"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-014"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "98fa274b0e6ea49649c2f12f8c7e0e7102e647b619fab78a39b36a352ee04f97"
+}

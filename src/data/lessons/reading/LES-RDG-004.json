@@ -1,0 +1,126 @@
+{
+  "contentKey": "LES-RDG-004",
+  "unitId": "UNIT-061",
+  "area": "reading",
+  "title": "Reading: Paragraf pendek",
+  "description": "Latihan reading bertema paragraf pendek dengan 3 materi.",
+  "sequence": 4,
+  "levelCode": "L2",
+  "pathPosition": 101,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami isi bacaan bahasa Jepang pada topik Reading: Paragraf pendek."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-010",
+          "title": "Akhir pekan di taman",
+          "type": "paragraph",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
+              "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
+              "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
+              "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "公園",
+              "reading": "こうえん",
+              "meaningId": "taman"
+            }
+          ]
+        },
+        {
+          "id": "RDG-011",
+          "title": "Akhir pekan di taman (2)",
+          "type": "paragraph",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
+              "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
+              "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
+              "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "公園",
+              "reading": "こうえん",
+              "meaningId": "taman"
+            }
+          ]
+        },
+        {
+          "id": "RDG-012",
+          "title": "Akhir pekan di taman (3)",
+          "type": "paragraph",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
+              "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
+              "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
+              "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "公園",
+              "reading": "こうえん",
+              "meaningId": "taman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Baca teks secara menyeluruh terlebih dahulu, identifikasi partikel penanda topik/objek/tempat, lalu gunakan daftar kosakata penting bila diperlukan."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Gunakan pengaturan baris reading untuk membantu membaca kanji yang belum dikuasai."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menerjemahkan kata demi kata tanpa memperhatikan predikat di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-RDG-003"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "769d572e5e07c828cc6862b24d47cff489c8a9d53b8d08088c0b28254b6199fc"
+}

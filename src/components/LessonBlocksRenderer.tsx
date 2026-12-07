@@ -1,0 +1,386 @@
+import { ArrowRight, BookOpen } from 'lucide-react';
+import { Link, useLocation } from 'react-router';
+import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
+import { ListeningAudioPlayer, SpeechButton } from '@/src/components/SpeechPlayer';
+import { parseListeningSegments } from '@/src/services';
+import type { LessonBlock } from '@/src/types/content';
+
+export function LessonBlocksRenderer({ blocks }: { blocks: LessonBlock[] }) {
+  return (
+    <div className="space-y-3.5 sm:space-y-6">
+      {blocks.map((block, idx) => (
+        <section
+          key={`${block.blockType}-${idx}`}
+          className="theme-card p-3.5 sm:p-6 space-y-2.5 sm:space-y-4"
+        >
+          <h2 className="text-sm sm:text-base font-semibold text-[var(--color-primary)] tracking-tight theme-display">
+            {block.title}
+          </h2>
+          <BlockBody block={block} />
+        </section>
+      ))}
+    </div>
+  );
+}
+
+function BlockBody({ block }: { block: LessonBlock }) {
+  const location = useLocation();
+  const payload = block.payload;
+
+  if (
+    block.blockType === 'objectives' ||
+    block.blockType === 'important_notes' ||
+    block.blockType === 'common_mistakes'
+  ) {
+    const items = Array.isArray(payload) ? payload : [];
+    if (items.length === 0) {
+      return (
+        <p className="text-sm text-[var(--color-muted)]">
+          Tidak ada catatan tambahan pada bagian ini.
+        </p>
+      );
+    }
+    return (
+      <ul className="space-y-1.5 sm:space-y-2 text-[13px] sm:text-sm text-[var(--color-text)] list-disc pl-4 sm:pl-5 leading-relaxed">
+        {items.map((item, i) => (
+          <li key={i}>{String(item)}</li>
+        ))}
+      </ul>
+    );
+  }
+
+  if (block.blockType === 'explanation' || block.blockType === 'summary') {
+    const text = typeof payload === 'string' ? payload : JSON.stringify(payload);
+    return (
+      <div className="text-[13px] sm:text-base text-[var(--color-text)] leading-relaxed whitespace-pre-line">
+        {text}
+      </div>
+    );
+  }
+
+  if (block.blockType === 'examples') {
+    const rows = Array.isArray(payload) ? (payload as Array<Record<string, unknown>>) : [];
+    return (
+      <div className="theme-divide">
+        {rows.map((ex, i) => {
+          if (typeof ex.word === 'string' && typeof ex.char === 'string') {
+            return (
+              <div
+                key={i}
+                className="py-3 first:pt-0 last:pb-0 flex items-baseline justify-between gap-3"
+              >
+                <div className="flex flex-wrap items-baseline gap-x-2.5 sm:gap-x-3 gap-y-1 min-w-0">
+                  <span lang="ja" className="text-2xl font-medium text-[var(--color-primary)]">
+                    {ex.char}
+                  </span>
+                  <RomajiText romaji={String(ex.romaji ?? '')} isContent />
+                  <span className="text-[var(--color-muted)]">→</span>
+                  <JapaneseText
+                    text={String(ex.word)}
+                    reading={ex.reading ? String(ex.reading) : null}
+                    romaji={ex.word_romaji ? String(ex.word_romaji) : null}
+                  />
+                </div>
+                <span className="text-sm text-[var(--color-text-secondary)] text-right shrink-0 max-w-[45%]">
+                  {String(ex.meaning_id ?? '')}
+                </span>
+              </div>
+            );
+          }
+          return (
+            <div key={i} className="py-3 first:pt-0 last:pb-0 flex items-start justify-between gap-3">
+              <div className="space-y-1 min-w-0">
+                <JapaneseText
+                  text={String(ex.japanese ?? ex.word ?? '')}
+                  reading={ex.reading ? String(ex.reading) : null}
+                  romaji={ex.romaji ? String(ex.romaji) : null}
+                />
+                <p className="text-sm text-[var(--color-text-secondary)]">
+                  {String(ex.meaning_id ?? ex.translation_id ?? '')}
+                </p>
+              </div>
+              <SpeechButton
+                speechId={`example-${i}-${String(ex.japanese ?? ex.word ?? '')}`}
+                text={String(ex.japanese ?? ex.word ?? '')}
+                size="xs"
+              />
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
+
+  if (block.blockType === 'conjugation_table') {
+    const rows = Array.isArray(payload) ? (payload as Array<Record<string, string>>) : [];
+    return (
+      <div className="overflow-x-auto -mx-1 px-1">
+        <table className="w-full min-w-[540px] text-sm text-left border-collapse">
+          <thead>
+            <tr className="border-b theme-divider text-xs text-[var(--color-muted)] uppercase">
+              <th className="py-2 pr-3 font-medium whitespace-nowrap">Kamus</th>
+              <th className="py-2 pr-3 font-medium whitespace-nowrap">Grup</th>
+              <th className="py-2 pr-3 font-medium whitespace-nowrap">Bentuk ます</th>
+              <th className="py-2 pr-3 font-medium whitespace-nowrap">Bentuk て</th>
+              <th className="py-2 pr-3 font-medium whitespace-nowrap">Bentuk ない</th>
+              <th className="py-2 font-medium whitespace-nowrap">Arti</th>
+            </tr>
+          </thead>
+          <tbody className="theme-divide">
+            {rows.map((r, i) => (
+              <tr key={i}>
+                <td lang="ja" className="py-2.5 pr-3 text-base font-medium text-[var(--color-text)] whitespace-nowrap">
+                  {r.dict}
+                </td>
+                <td className="py-2.5 pr-3 text-[var(--color-text-secondary)] whitespace-nowrap">{r.group}</td>
+                <td lang="ja" className="py-2.5 pr-3 text-base whitespace-nowrap">{r.masu}</td>
+                <td lang="ja" className="py-2.5 pr-3 text-base text-[var(--color-primary)] font-medium whitespace-nowrap">
+                  {r.te}
+                </td>
+                <td lang="ja" className="py-2.5 pr-3 text-base whitespace-nowrap">{r.nai}</td>
+                <td className="py-2.5 text-[var(--color-text-secondary)]">{r.meaning_id}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    );
+  }
+
+  if (block.blockType === 'practice_set_links') {
+    const links = Array.isArray(payload) ? (payload as Array<Record<string, string>>) : [];
+    return (
+      <div className="grid sm:grid-cols-2 gap-3">
+        {links.map((lnk, i) => (
+          <Link
+            key={i}
+            to={lnk.kind === 'simulation' ? `/simulator/${lnk.assessmentId}` : `/assessments/${lnk.assessmentId}/attempt`}
+            state={{ from: location.pathname }}
+            className="flex items-center justify-between p-4 theme-card-interactive"
+          >
+            <span className="text-sm font-medium text-[var(--color-text)]">
+              {lnk.label}
+            </span>
+            <ArrowRight className="w-4 h-4 text-[var(--color-primary)]" />
+          </Link>
+        ))}
+      </div>
+    );
+  }
+
+  // main_material
+  const items = Array.isArray(payload) ? (payload as Array<Record<string, any>>) : [];
+  if (items.length === 0) {
+    return (
+      <p className="text-sm text-[var(--color-muted)]">
+        Materi pokok lihat bagian penjelasan.
+      </p>
+    );
+  }
+
+  // Kana chars grid
+  if ('char' in items[0] && 'script' in items[0]) {
+    return (
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+        {items.map((ch, i) => (
+          <div
+            key={i}
+            className="theme-card-subtle p-3 text-center"
+          >
+            <div lang="ja" className="text-3xl font-medium text-[var(--color-primary)]">
+              {String(ch.char)}
+            </div>
+            <div className="mt-1 text-sm font-medium text-[var(--color-text)]">
+              {String(ch.romaji)}
+            </div>
+            {ch.strokeCount && (
+              <div className="text-[11px] text-[var(--color-muted)] tabular-nums">
+                {ch.strokeCount} goresan
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  // Kanji cards
+  if ('kanji_id' in items[0]) {
+    return (
+      <div className="grid sm:grid-cols-2 gap-3">
+        {items.map((k, i) => (
+          <Link
+            key={i}
+            to={`/kanji/${k.kanji_id}`}
+            className="flex items-start gap-4 p-4 theme-card-interactive"
+          >
+            <span lang="ja" className="text-4xl font-medium text-[var(--color-primary)] shrink-0">
+              {String(k.char)}
+            </span>
+            <div className="min-w-0 space-y-1">
+              <div className="font-medium text-[var(--color-text)]">
+                {String(k.meaning_id)}
+              </div>
+              <div className="text-xs text-[var(--color-text-secondary)]">
+                On: {Array.isArray(k.onyomi) && k.onyomi.length ? k.onyomi.join(', ') : '-'} · Kun:{' '}
+                {Array.isArray(k.kunyomi) && k.kunyomi.length ? k.kunyomi.join(', ') : '-'}
+              </div>
+              <div className="text-xs text-[var(--color-muted)] tabular-nums">
+                {k.stroke_count} goresan
+              </div>
+            </div>
+          </Link>
+        ))}
+      </div>
+    );
+  }
+
+  // Vocabulary items
+  if ('vocab_id' in items[0] || ('word' in items[0] && 'meaning_id' in items[0])) {
+    return (
+      <div className="theme-divide">
+        {items.map((v, i) => (
+          <div key={i} className="py-3 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-3">
+            <div className="min-w-0 flex items-start gap-2.5">
+              <SpeechButton
+                speechId={`vocab-block-${i}-${String(v.word)}`}
+                text={String(v.word)}
+                size="xs"
+                className="mt-0.5"
+              />
+              <JapaneseText
+                text={String(v.word)}
+                reading={v.reading ? String(v.reading) : null}
+                romaji={v.romaji ? String(v.romaji) : null}
+              />
+            </div>
+            <div className="text-left sm:text-right min-w-0">
+              <div className="text-sm font-medium text-[var(--color-text)]">
+                {String(v.meaning_id)}
+              </div>
+              {v.pos && <div className="text-xs text-[var(--color-muted)]">{String(v.pos)}</div>}
+              {v.vocab_id && (
+                <Link
+                  to={`/vocabulary/${v.vocab_id}`}
+                  className="text-xs font-medium text-[var(--color-primary)] hover:underline inline-block mt-0.5"
+                >
+                  Lihat detail →
+                </Link>
+              )}
+            </div>
+          </div>
+        ))}
+      </div>
+    );
+  }
+
+  // Grammar items
+  if ('grammar_id' in items[0]) {
+    return (
+      <div className="space-y-3">
+        {items.map((g, i) => (
+          <Link
+            key={i}
+            to={`/grammar/${g.grammar_id}`}
+            className="block p-4 theme-card-interactive"
+          >
+            <div className="font-semibold text-[var(--color-primary)]">
+              {String(g.name)}
+            </div>
+            <div lang="ja" className="text-base font-medium text-[var(--color-text)] mt-1">
+              {String(g.structure)}
+            </div>
+            <div className="text-sm text-[var(--color-text-secondary)] mt-1">
+              {String(g.function)}
+            </div>
+          </Link>
+        ))}
+      </div>
+    );
+  }
+
+  // Passages / Listening scripts
+  if ('lines' in items[0]) {
+    return (
+      <div className="space-y-4">
+        {items.map((p, i) => {
+          const passageLines = (p.lines as Array<Record<string, string | null>>) ?? [];
+          const segments = parseListeningSegments({
+            ttsScript: p.tts_script,
+            lines: passageLines,
+          });
+          const passageKey = `lesson-passage-${String(p.id ?? i)}`;
+
+          return (
+            <div
+              key={i}
+              className="theme-card-subtle p-4 space-y-3"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-sm font-semibold text-[var(--color-text)] flex items-center gap-2">
+                  <BookOpen className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
+                  <span>{String(p.title)}</span>
+                </h3>
+                {p.audio_status !== 'script_only' && segments.length > 0 && (
+                  <SpeechButton
+                    speechId={passageKey}
+                    text={passageLines.map((l) => String(l.japanese ?? '')).join('。')}
+                    size="xs"
+                    label="Dengarkan Teks"
+                  />
+                )}
+              </div>
+
+              {p.audio_status === 'script_only' && segments.length > 0 && (
+                <ListeningAudioPlayer
+                  speechId={passageKey}
+                  segments={segments}
+                  compact
+                />
+              )}
+
+              <div className="space-y-2.5">
+                {passageLines.map((line, li) => (
+                  <div key={li} className="space-y-1">
+                    {line.speaker && (
+                      <span className="text-xs font-semibold text-[var(--color-primary)] mr-2">
+                        {line.speaker}:
+                      </span>
+                    )}
+                    <JapaneseText
+                      text={String(line.japanese ?? '')}
+                      reading={line.reading}
+                      romaji={line.romaji}
+                    />
+                    <p className="text-sm text-[var(--color-text-secondary)]">
+                      {String(line.translationId ?? '')}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
+
+  // Fallback structured items
+  return (
+    <div className="space-y-2">
+      {items.map((it, i) => (
+        <div
+          key={i}
+          className="p-3 theme-card-subtle text-sm"
+        >
+          <div className="font-medium text-[var(--color-text)]">
+            {String(it.item ?? it.topic ?? it.word ?? JSON.stringify(it))}
+          </div>
+          {it.desc && (
+            <div className="text-[var(--color-text-secondary)] mt-0.5">{String(it.desc)}</div>
+          )}
+        </div>
+      ))}
+    </div>
+  );
+}

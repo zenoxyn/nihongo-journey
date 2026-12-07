@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-022",
+  "unitId": "UNIT-018",
+  "area": "vocabulary",
+  "title": "Kosakata: Cuaca dan musim",
+  "description": "Mempelajari 11 kosakata bertema cuaca dan musim.",
+  "sequence": 22,
+  "levelCode": "L2",
+  "pathPosition": 58,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Cuaca dan musim."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-029",
+          "word": "天気",
+          "reading": "てんき",
+          "romaji": "tenki",
+          "meaning_id": "cuaca",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 11 kosakata bertema cuaca dan musim. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "今日はいい天気ですね。",
+          "reading": "きょう は いい てんき です ね。",
+          "romaji": "Kyō wa ii tenki desu ne.",
+          "meaning_id": "Hari ini cuacanya bagus ya."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-029"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-021"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "7af84b061b75c77f4c9721622914a879fde612b22e894e8b94d3e0b24af16539"
+}

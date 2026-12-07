@@ -1,0 +1,126 @@
+{
+  "contentKey": "LES-WS-013",
+  "unitId": "UNIT-003",
+  "area": "writing_system",
+  "title": "Sokuon (っ) dan Chōon (vokal panjang)",
+  "description": "Mempelajari konsonan ganda (っ) dan vokal panjang pada hiragana, serta pengaruhnya pada arti kata.",
+  "sequence": 13,
+  "levelCode": "L0",
+  "pathPosition": 13,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membaca dan menulis kata dengan っ.",
+        "Membedakan vokal pendek dan panjang.",
+        "Mengetahui bahwa perbedaan panjang bunyi mengubah arti."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Materi Utama",
+      "payload": [
+        {
+          "item": "っ (sokuon)",
+          "desc": "Karakter tsu kecil; menahan bunyi sehingga konsonan berikutnya menjadi ganda (kitte, zasshi, gakkō)."
+        },
+        {
+          "item": "Vokal panjang",
+          "desc": "a→aa (あ), i→ii (い), u→uu (う), e→ei (い) atau ee (え), o→ou (う) atau oo (お)."
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Dalam bahasa Jepang, durasi bunyi penting. っ membuat jeda sangat singkat sebelum konsonan. Vokal panjang dilafalkan dua ketukan. Dalam romaji Hepburn, vokal panjang ditulis dengan makron: ā, ī, ū, ē, ō. Contoh: おかあさん (okāsan, ibu), おにいさん (onīsan, kakak laki-laki), くうき (kūki, udara), せんせい (sensei, guru; pelafalan 'sensē'), おとうさん (otōsan, ayah), おおきい (ōkii, besar)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "japanese": "がっこう",
+          "reading": "がっこう",
+          "romaji": "gakkō",
+          "meaning_id": "sekolah"
+        },
+        {
+          "japanese": "きって",
+          "reading": "きって",
+          "romaji": "kitte",
+          "meaning_id": "perangko"
+        },
+        {
+          "japanese": "ざっし",
+          "reading": "ざっし",
+          "romaji": "zasshi",
+          "meaning_id": "majalah"
+        },
+        {
+          "japanese": "おばあさん",
+          "reading": "おばあさん",
+          "romaji": "obāsan",
+          "meaning_id": "nenek"
+        },
+        {
+          "japanese": "おばさん",
+          "reading": "おばさん",
+          "romaji": "obasan",
+          "meaning_id": "bibi"
+        },
+        {
+          "japanese": "おとうさん",
+          "reading": "おとうさん",
+          "romaji": "otōsan",
+          "meaning_id": "ayah"
+        },
+        {
+          "japanese": "おおきい",
+          "reading": "おおきい",
+          "romaji": "ōkii",
+          "meaning_id": "besar"
+        },
+        {
+          "japanese": "ゆうき",
+          "reading": "ゆうき",
+          "romaji": "yūki",
+          "meaning_id": "keberanian"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Aturan umum: vokal panjang a dengan あ, i dengan い, u dengan う, e dengan い (せんせい) atau え (ええ), o dengan う (おとうさん), atau お pada beberapa kata (おおきい, とおい).",
+        "Romaji sistem Hepburn dalam kursus ini menulis せんせい sebagai 'sensei' (mengikuti ejaan kana)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mengabaikan vokal panjang (obasan vs obāsan: bibi vs nenek).",
+        "Menulis っ besar (つ) sehingga bunyi menjadi 'tsu'."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "っ menggandakan konsonan; vokal panjang dilafalkan dua ketukan dan mengubah arti kata."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-WS-012"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "6b739fea4c51447890ea2bcddd52995bc4ec319be59610de8665fefe89b3388e"
+}

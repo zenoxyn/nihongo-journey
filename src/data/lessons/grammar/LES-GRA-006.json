@@ -1,0 +1,183 @@
+{
+  "contentKey": "LES-GRA-006",
+  "unitId": "UNIT-032",
+  "area": "grammar",
+  "title": "Kata kerja bentuk ます, ません, ました",
+  "description": "Mempelajari pola: Bentuk ます (positif sopan); Bentuk ません (negatif sopan); Bentuk ました・ませんでした (lampau).",
+  "sequence": 6,
+  "levelCode": "L1",
+  "pathPosition": 40,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kata kerja bentuk ます, ません, ました»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-008",
+          "name": "Kata kerja bentuk ます, ません, ました",
+          "structure": "V-ます / V-ません / V-ました / V-ませんでした",
+          "function": "Menyatakan aksi sopan (kini, masa depan, lampau)"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata kerja bentuk ます, ません, ました: Bentuk ます dipakai untuk kebiasaan atau masa depan; ません untuk negatif; ました untuk lampau. Selalu letakkan kata kerja di akhir kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "毎日日本語を勉強します。",
+          "reading": "まいにち にほんご を べんきょう します。",
+          "romaji": "Mainichi nihongo o benkyō shimasu.",
+          "meaning_id": "Setiap hari saya belajar bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai です setelah kata kerja bentuk ます"
+      ]
+    },
+    {
+      "blockType": "conjugation_table",
+      "title": "Tabel Konjugasi Kata Kerja",
+      "payload": [
+        {
+          "dict": "たべます",
+          "group": "2",
+          "masu": "たべます",
+          "te": "たべて",
+          "nai": "たべない",
+          "romaji_dict": "taberu",
+          "romaji_masu": "tabemasu",
+          "romaji_te": "tabete",
+          "romaji_nai": "tabenai",
+          "meaning_id": "makan"
+        },
+        {
+          "dict": "のみます",
+          "group": "1",
+          "masu": "のみます",
+          "te": "のんで",
+          "nai": "のまない",
+          "romaji_dict": "nomu",
+          "romaji_masu": "nomimasu",
+          "romaji_te": "nonde",
+          "romaji_nai": "nomanai",
+          "meaning_id": "minum"
+        },
+        {
+          "dict": "いきます",
+          "group": "1",
+          "masu": "いきます",
+          "te": "いって",
+          "nai": "いかない",
+          "romaji_dict": "iku",
+          "romaji_masu": "ikimasu",
+          "romaji_te": "itte",
+          "romaji_nai": "ikanai",
+          "meaning_id": "pergi"
+        },
+        {
+          "dict": "みます",
+          "group": "2",
+          "masu": "みます",
+          "te": "みて",
+          "nai": "みない",
+          "romaji_dict": "miru",
+          "romaji_masu": "mimasu",
+          "romaji_te": "mite",
+          "romaji_nai": "minai",
+          "meaning_id": "melihat"
+        },
+        {
+          "dict": "します",
+          "group": "3",
+          "masu": "します",
+          "te": "して",
+          "nai": "しない",
+          "romaji_dict": "suru",
+          "romaji_masu": "shimasu",
+          "romaji_te": "shite",
+          "romaji_nai": "shinai",
+          "meaning_id": "melakukan"
+        },
+        {
+          "dict": "きます",
+          "group": "3",
+          "masu": "きます",
+          "te": "きて",
+          "nai": "こない",
+          "romaji_dict": "kuru",
+          "romaji_masu": "kimasu",
+          "romaji_te": "kite",
+          "romaji_nai": "konai",
+          "meaning_id": "datang"
+        },
+        {
+          "dict": "かきます",
+          "group": "1",
+          "masu": "かきます",
+          "te": "かいて",
+          "nai": "かかない",
+          "romaji_dict": "kaku",
+          "romaji_masu": "kakimasu",
+          "romaji_te": "kaite",
+          "romaji_nai": "kakanai",
+          "meaning_id": "menulis"
+        },
+        {
+          "dict": "はなします",
+          "group": "1",
+          "masu": "はなします",
+          "te": "はなして",
+          "nai": "はなさない",
+          "romaji_dict": "hanasu",
+          "romaji_masu": "hanashimasu",
+          "romaji_te": "hanashite",
+          "romaji_nai": "hanasanai",
+          "meaning_id": "berbicara"
+        }
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kata kerja bentuk ます, ません, ました sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-008"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-005"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "1e81baeace78a461f04f99176659330e70b67bc3edd6409383b0b14ac69497d5"
+}

@@ -1,0 +1,161 @@
+{
+  "contentKey": "LES-WS-004",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris さ (sa-shi-su-se-so)",
+  "description": "Mempelajari baris さ (sa-shi-su-se-so) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 4,
+  "levelCode": "L0",
+  "pathPosition": 4,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 5 karakter Hiragana (さ し す せ そ).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "さ",
+          "romaji": "sa",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "し",
+          "romaji": "shi",
+          "strokeCount": 1,
+          "script": "hiragana"
+        },
+        {
+          "char": "す",
+          "romaji": "su",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "せ",
+          "romaji": "se",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "そ",
+          "romaji": "so",
+          "strokeCount": 1,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. し dibaca 'shi' (mirip 'syi'), bukan 'si'. す dibaca 'su' tanpa membulatkan bibir berlebihan. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "さ",
+          "romaji": "sa",
+          "word": "さかな",
+          "reading": "さかな",
+          "word_romaji": "sakana",
+          "meaning_id": "ikan"
+        },
+        {
+          "char": "し",
+          "romaji": "shi",
+          "word": "しお",
+          "reading": "しお",
+          "word_romaji": "shio",
+          "meaning_id": "garam"
+        },
+        {
+          "char": "す",
+          "romaji": "su",
+          "word": "すし",
+          "reading": "すし",
+          "word_romaji": "sushi",
+          "meaning_id": "sushi"
+        },
+        {
+          "char": "せ",
+          "romaji": "se",
+          "word": "せなか",
+          "reading": "せなか",
+          "word_romaji": "senaka",
+          "meaning_id": "punggung"
+        },
+        {
+          "char": "そ",
+          "romaji": "so",
+          "word": "そら",
+          "reading": "そら",
+          "word_romaji": "sora",
+          "meaning_id": "langit"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menulis し sebagai 'si' pada romaji Hepburn; yang benar 'shi'.",
+        "さ dan ち mirip bentuknya, terutama pada tulisan tangan."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris さ (sa-shi-su-se-so). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-011"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-012"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-013"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-014"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-015"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-003"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "0cc8255008acd4a0fb97a7592a5a9bf768d5a61a96baa97df5b39f1612b3174c"
+}

@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-011",
+  "unitId": "UNIT-034",
+  "area": "grammar",
+  "title": "Kata sifat-i",
+  "description": "Mempelajari pola: Kata sifat-i (positif/negatif/lampau).",
+  "sequence": 11,
+  "levelCode": "L2",
+  "pathPosition": 59,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kata sifat-i dan konjugasinya»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-013",
+          "name": "Kata sifat-i dan konjugasinya",
+          "structure": "A-い です / A-くない です / A-かった です",
+          "function": "Menggambarkan sifat dan keadaan benda/situasi"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata sifat-i dan konjugasinya: Kata sifat-i berubah pada akhiran い: negatif menjadi くない, lampau menjadi かった. Pengecualian: いい menjadi よくない / よかった. Dapat langsung menerangkan kata benda di depannya (A-い + N)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "今日は暑いです。",
+          "reading": "きょう は あつい です。",
+          "romaji": "Kyō wa atsui desu.",
+          "meaning_id": "Hari ini panas."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menambahkan な setelah kata sifat-i sebelum kata benda"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kata sifat-i sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-013"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-010"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "190dd9da8a125411411c922281c3a21f4befab073cfcf1135a01216ecf8c7324"
+}

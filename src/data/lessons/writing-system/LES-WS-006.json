@@ -1,0 +1,161 @@
+{
+  "contentKey": "LES-WS-006",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris な (na-ni-nu-ne-no)",
+  "description": "Mempelajari baris な (na-ni-nu-ne-no) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 6,
+  "levelCode": "L0",
+  "pathPosition": 6,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 5 karakter Hiragana (な に ぬ ね の).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "な",
+          "romaji": "na",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "に",
+          "romaji": "ni",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぬ",
+          "romaji": "nu",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "ね",
+          "romaji": "ne",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "の",
+          "romaji": "no",
+          "strokeCount": 1,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. Konsonan n seperti pada 'nama'. ぬ dan め, ね dan れ mirip sehingga perlu diperhatikan. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "な",
+          "romaji": "na",
+          "word": "なつ",
+          "reading": "なつ",
+          "word_romaji": "natsu",
+          "meaning_id": "musim panas"
+        },
+        {
+          "char": "に",
+          "romaji": "ni",
+          "word": "にく",
+          "reading": "にく",
+          "word_romaji": "niku",
+          "meaning_id": "daging"
+        },
+        {
+          "char": "ぬ",
+          "romaji": "nu",
+          "word": "ぬの",
+          "reading": "ぬの",
+          "word_romaji": "nuno",
+          "meaning_id": "kain"
+        },
+        {
+          "char": "ね",
+          "romaji": "ne",
+          "word": "ねこ",
+          "reading": "ねこ",
+          "word_romaji": "neko",
+          "meaning_id": "kucing"
+        },
+        {
+          "char": "の",
+          "romaji": "no",
+          "word": "のり",
+          "reading": "のり",
+          "word_romaji": "nori",
+          "meaning_id": "rumput laut"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "ぬ vs め: ぬ memiliki lingkaran kecil di ujung.",
+        "ね vs れ vs わ: ketiganya mirip; perhatikan lengkung akhirnya."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris な (na-ni-nu-ne-no). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-021"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-022"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-023"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-024"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-025"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-005"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "ae08cb5e762454392a4a19421de0bce79fa8d80c9593c7d40fe94de29fc6c7d2"
+}

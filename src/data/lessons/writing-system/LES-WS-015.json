@@ -1,0 +1,135 @@
+{
+  "contentKey": "LES-WS-015",
+  "unitId": "UNIT-003",
+  "area": "writing_system",
+  "title": "Pelafalan Khusus Partikel dan Karakter Hiragana yang Membingungkan",
+  "description": "Mengenal は/へ/を sebagai partikel dan melatih membedakan hiragana yang bentuknya mirip.",
+  "sequence": 15,
+  "levelCode": "L0",
+  "pathPosition": 15,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membaca は, へ, を sebagai wa, e, o saat menjadi partikel.",
+        "Membedakan pasangan karakter mirip: ぬ/め, ね/れ, わ/れ, は/ほ, る/ろ, さ/ち, あ/お, い/り, こ/に."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Materi Utama",
+      "payload": [
+        {
+          "item": "は",
+          "desc": "Partikel topik: dibaca 'wa'. Pada kata lain dibaca 'ha'."
+        },
+        {
+          "item": "へ",
+          "desc": "Partikel arah: dibaca 'e'. Pada kata lain dibaca 'he'."
+        },
+        {
+          "item": "を",
+          "desc": "Partikel objek: dibaca 'o'."
+        },
+        {
+          "item": "ぬ vs め",
+          "desc": "ぬ (nu) dan め (me) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "ね vs れ",
+          "desc": "ね (ne) dan れ (re) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "わ vs れ",
+          "desc": "わ (wa) dan れ (re) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "は vs ほ",
+          "desc": "は (ha) dan ほ (ho) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "る vs ろ",
+          "desc": "る (ru) dan ろ (ro) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "さ vs ち",
+          "desc": "さ (sa) dan ち (chi) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "あ vs お",
+          "desc": "あ (a) dan お (o) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "い vs り",
+          "desc": "い (i) dan り (ri) sering tertukar; perhatikan lengkung dan simpulnya."
+        },
+        {
+          "item": "こ vs に",
+          "desc": "こ (ko) dan に (ni) sering tertukar; perhatikan lengkung dan simpulnya."
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Sebagai partikel, は dibaca 'wa', へ dibaca 'e', dan を dibaca 'o'. Contoh: わたしは がくせいです (Watashi wa gakusei desu) = Saya pelajar. Selain itu, beberapa hiragana mudah tertukar; latih dengan membaca, menulis, dan membedakan secara berpasangan."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "japanese": "わたしは がくせいです。",
+          "reading": "わたしは がくせいです。",
+          "romaji": "Watashi wa gakusei desu.",
+          "meaning_id": "Saya pelajar."
+        },
+        {
+          "japanese": "みずを のみます。",
+          "reading": "みずを のみます。",
+          "romaji": "Mizu o nomimasu.",
+          "meaning_id": "(Saya) minum air."
+        },
+        {
+          "japanese": "がっこうへ いきます。",
+          "reading": "がっこうへ いきます。",
+          "romaji": "Gakkō e ikimasu.",
+          "meaning_id": "(Saya) pergi ke sekolah."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Partikel akan dijelaskan lebih dalam pada Modul Grammar.",
+        "Dalam romaji Hepburn, partikel ditulis menurut bunyi: wa, e, o."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membaca は sebagai 'ha' pada partikel.",
+        "Membaca を sebagai 'wo'."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "は/へ/を berbunyi wa/e/o sebagai partikel. Latih pasangan karakter mirip agar tidak tertukar."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-WS-014"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "ee08e6f598dc00f97928b44e00a1664aad4e63bf460b7321c803d18a228be797"
+}

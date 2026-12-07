@@ -1,0 +1,91 @@
+{
+  "contentKey": "LES-KAN-003",
+  "unitId": "UNIT-042",
+  "area": "kanji",
+  "title": "Kanji: Hari dan unsur alam (bagian 1)",
+  "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+  "sequence": 3,
+  "levelCode": "L1",
+  "pathPosition": 64,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Hari dan unsur alam (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-005",
+          "char": "日",
+          "meaning_id": "hari / matahari",
+          "onyomi": [
+            "ニチ",
+            "ジツ"
+          ],
+          "kunyomi": [
+            "ひ",
+            "か"
+          ],
+          "stroke_count": 4
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 8 kanji kelompok hari dan unsur alam. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Diagram urutan goresan belum tersedia pada dataset ini."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "日本へ行きます。",
+          "reading": "にほん へ いきます。",
+          "romaji": "Nihon e ikimasu.",
+          "meaning_id": "Saya pergi ke Jepang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Diagram urutan goresan belum tersedia; fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar membaca onyomi dan kunyomi saat kanji digabung dengan kanji lain vs diikuti okurigana."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-005"
+    }
+  ],
+  "prerequisites": [
+    "LES-KAN-002"
+  ],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "c8bcab68079d55512dcea30a9531d6544329764b5502f3660abede14771f2637"
+}

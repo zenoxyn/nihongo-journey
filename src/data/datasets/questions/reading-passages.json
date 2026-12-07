@@ -1,0 +1,572 @@
+[
+  {
+    "contentKey": "RDG-001",
+    "lessonId": "LES-RDG-001",
+    "kind": "reading",
+    "passageType": "words",
+    "title": "Tanda di stasiun",
+    "levelCode": "L1",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "入口 / 出口 / 切符売り場",
+        "reading": "いりぐち / でぐち / きっぷうりば",
+        "romaji": "iriguchi / deguchi / kippu-uriba",
+        "translationId": "Pintu masuk / Pintu keluar / Loket tiket"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaningId": "pintu masuk"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaningId": "pintu keluar"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "079a9287b263a9880661cb7824dd22eb2ca80900fd77bd489c26b969b23c14c7"
+  },
+  {
+    "contentKey": "RDG-002",
+    "lessonId": "LES-RDG-001",
+    "kind": "reading",
+    "passageType": "words",
+    "title": "Tanda di stasiun (2)",
+    "levelCode": "L1",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "入口 / 出口 / 切符売り場",
+        "reading": "いりぐち / でぐち / きっぷうりば",
+        "romaji": "iriguchi / deguchi / kippu-uriba",
+        "translationId": "Pintu masuk / Pintu keluar / Loket tiket"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaningId": "pintu masuk"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaningId": "pintu keluar"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "42631872adb743beb9c36de4054e410d7051b8ff67f45c24d12df8f159335154"
+  },
+  {
+    "contentKey": "RDG-003",
+    "lessonId": "LES-RDG-001",
+    "kind": "reading",
+    "passageType": "words",
+    "title": "Tanda di stasiun (3)",
+    "levelCode": "L1",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "入口 / 出口 / 切符売り場",
+        "reading": "いりぐち / でぐち / きっぷうりば",
+        "romaji": "iriguchi / deguchi / kippu-uriba",
+        "translationId": "Pintu masuk / Pintu keluar / Loket tiket"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaningId": "pintu masuk"
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaningId": "pintu keluar"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "e5d4ff796ee112bc390527ff719f8e44c179df8adefe8e8fc8a378ee279aa602"
+  },
+  {
+    "contentKey": "RDG-004",
+    "lessonId": "LES-RDG-002",
+    "kind": "reading",
+    "passageType": "sentences",
+    "title": "Kalimat jadwal harian",
+    "levelCode": "L1",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。",
+        "reading": "わたし は まいにち しちじ に おきます。あさごはん を たべて、 はちじ に がっこう へ いきます。",
+        "romaji": "Watashi wa mainichi shichiji ni okimasu. Asagohan o tabete, hachiji ni gakkō e ikimasu.",
+        "translationId": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "meaningId": "setiap hari"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaningId": "sekolah"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "f3f7b6a0429a130379f9c8a8503df07fbda1740ae868ea94b42f39d7ded05b8c"
+  },
+  {
+    "contentKey": "RDG-005",
+    "lessonId": "LES-RDG-002",
+    "kind": "reading",
+    "passageType": "sentences",
+    "title": "Kalimat jadwal harian (2)",
+    "levelCode": "L1",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。",
+        "reading": "わたし は まいにち しちじ に おきます。あさごはん を たべて、 はちじ に がっこう へ いきます。",
+        "romaji": "Watashi wa mainichi shichiji ni okimasu. Asagohan o tabete, hachiji ni gakkō e ikimasu.",
+        "translationId": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "meaningId": "setiap hari"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaningId": "sekolah"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "3a099f35b8c3dd8028ccb492c5b593091daf9f8b939fd39d5c7610f6e3c4b175"
+  },
+  {
+    "contentKey": "RDG-006",
+    "lessonId": "LES-RDG-002",
+    "kind": "reading",
+    "passageType": "sentences",
+    "title": "Kalimat jadwal harian (3)",
+    "levelCode": "L1",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。",
+        "reading": "わたし は まいにち しちじ に おきます。あさごはん を たべて、 はちじ に がっこう へ いきます。",
+        "romaji": "Watashi wa mainichi shichiji ni okimasu. Asagohan o tabete, hachiji ni gakkō e ikimasu.",
+        "translationId": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "meaningId": "setiap hari"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaningId": "sekolah"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "8e4429408166279977f73db862509d54636f9cbd7175626f32ff3b599d946e98"
+  },
+  {
+    "contentKey": "RDG-007",
+    "lessonId": "LES-RDG-003",
+    "kind": "reading",
+    "passageType": "dialogue",
+    "title": "Percakapan di toko buku",
+    "levelCode": "L2",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。",
+        "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 にほんご の じしょ は あります か。てんいん：はい、 あちら です。",
+        "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, nihongo no jisho wa arimasu ka. Tenin: Hai, achira desu.",
+        "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "meaningId": "kamus"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "be852db9c39be75b54f68c74adda141f7192078ac9f9df60efd1bdaa5e9b9e9f"
+  },
+  {
+    "contentKey": "RDG-008",
+    "lessonId": "LES-RDG-003",
+    "kind": "reading",
+    "passageType": "dialogue",
+    "title": "Percakapan di toko buku (2)",
+    "levelCode": "L2",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。",
+        "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 にほんご の じしょ は あります か。てんいん：はい、 あちら です。",
+        "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, nihongo no jisho wa arimasu ka. Tenin: Hai, achira desu.",
+        "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "meaningId": "kamus"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "b06a7ae07e5e298225f7b5fb6f6812d00c4d4dcd206ce2a9e95896cb765c126a"
+  },
+  {
+    "contentKey": "RDG-009",
+    "lessonId": "LES-RDG-003",
+    "kind": "reading",
+    "passageType": "dialogue",
+    "title": "Percakapan di toko buku (3)",
+    "levelCode": "L2",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。",
+        "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 にほんご の じしょ は あります か。てんいん：はい、 あちら です。",
+        "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, nihongo no jisho wa arimasu ka. Tenin: Hai, achira desu.",
+        "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "meaningId": "kamus"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "a16c772d9e4e93faaef760f6ecde77a823bc58b87931f6cc7a379e12136754cc"
+  },
+  {
+    "contentKey": "RDG-010",
+    "lessonId": "LES-RDG-004",
+    "kind": "reading",
+    "passageType": "paragraph",
+    "title": "Akhir pekan di taman",
+    "levelCode": "L2",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
+        "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
+        "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
+        "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaningId": "taman"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "4557d0d09bc20760ce6a657937b76a93b3d1f3ea79e4ebafadd021f8fd3a2de9"
+  },
+  {
+    "contentKey": "RDG-011",
+    "lessonId": "LES-RDG-004",
+    "kind": "reading",
+    "passageType": "paragraph",
+    "title": "Akhir pekan di taman (2)",
+    "levelCode": "L2",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
+        "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
+        "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
+        "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaningId": "taman"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "b769b8f293072ec45be43fdba6cafbfb2e8d3d6e47903e13b139e3af755c7217"
+  },
+  {
+    "contentKey": "RDG-012",
+    "lessonId": "LES-RDG-004",
+    "kind": "reading",
+    "passageType": "paragraph",
+    "title": "Akhir pekan di taman (3)",
+    "levelCode": "L2",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
+        "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
+        "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
+        "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "meaningId": "taman"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "0ff0f94f7273cedac22b341ed22c2fec4d7c1ed6f06f23ed94a0e1132a25d3ce"
+  },
+  {
+    "contentKey": "RDG-013",
+    "lessonId": "LES-RDG-005",
+    "kind": "reading",
+    "passageType": "diary",
+    "title": "Catatan harian mahasiswa",
+    "levelCode": "L3",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
+        "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
+        "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
+        "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningId": "perpustakaan"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "4ebe973a75e0f4625d71b5557bfe615554b36f54db0e1ad8c86b6aa3322f5dc8"
+  },
+  {
+    "contentKey": "RDG-014",
+    "lessonId": "LES-RDG-005",
+    "kind": "reading",
+    "passageType": "diary",
+    "title": "Catatan harian mahasiswa (2)",
+    "levelCode": "L3",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
+        "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
+        "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
+        "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningId": "perpustakaan"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "f491740241e0655e185bf08e346e66cc7e549172b924e38f899bf76851c0b13b"
+  },
+  {
+    "contentKey": "RDG-015",
+    "lessonId": "LES-RDG-005",
+    "kind": "reading",
+    "passageType": "diary",
+    "title": "Catatan harian mahasiswa (3)",
+    "levelCode": "L3",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
+        "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
+        "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
+        "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningId": "perpustakaan"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "02ae7932f8507ff4e1bbb61f31e5585e23460f30eb04ac87e7a1ddf044cce06f"
+  },
+  {
+    "contentKey": "RDG-016",
+    "lessonId": "LES-RDG-006",
+    "kind": "reading",
+    "passageType": "notice",
+    "title": "Pengumuman kelas bahasa Jepang",
+    "levelCode": "L3",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。",
+        "reading": "らいしゅう の もくようび は テスト が あります。じかん は ごぜん くじ から じゅうじ まで です。ペン を もってきて ください。",
+        "romaji": "Raishū no mokuyōbi wa tesuto ga arimasu. Jikan wa gozen kuji kara jūji made desu. Pen o motte kite kudasai.",
+        "translationId": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaningId": "minggu depan"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "739fd60e458fe41d26143988017a7cf03843a9a88024440f6469fcf2bbeea1ba"
+  },
+  {
+    "contentKey": "RDG-017",
+    "lessonId": "LES-RDG-006",
+    "kind": "reading",
+    "passageType": "notice",
+    "title": "Pengumuman kelas bahasa Jepang (2)",
+    "levelCode": "L3",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。",
+        "reading": "らいしゅう の もくようび は テスト が あります。じかん は ごぜん くじ から じゅうじ まで です。ペン を もってきて ください。",
+        "romaji": "Raishū no mokuyōbi wa tesuto ga arimasu. Jikan wa gozen kuji kara jūji made desu. Pen o motte kite kudasai.",
+        "translationId": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaningId": "minggu depan"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "834eba690bbfea6a21794be76b077d1ea3c82285788e5996278b3308c4dea951"
+  },
+  {
+    "contentKey": "RDG-018",
+    "lessonId": "LES-RDG-006",
+    "kind": "reading",
+    "passageType": "notice",
+    "title": "Pengumuman kelas bahasa Jepang (3)",
+    "levelCode": "L3",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": null,
+        "japanese": "来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。",
+        "reading": "らいしゅう の もくようび は テスト が あります。じかん は ごぜん くじ から じゅうじ まで です。ペン を もってきて ください。",
+        "romaji": "Raishū no mokuyōbi wa tesuto ga arimasu. Jikan wa gozen kuji kara jūji made desu. Pen o motte kite kudasai.",
+        "translationId": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "meaningId": "minggu depan"
+      }
+    ],
+    "audioStatus": "none",
+    "audioPath": null,
+    "ttsScript": null,
+    "status": "published",
+    "contentHash": "589c9ef82b669e1238699b23c1e6a4e2ccfc14dfc0a83296a83213c47da22520"
+  }
+]

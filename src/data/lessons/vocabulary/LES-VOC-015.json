@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-015",
+  "unitId": "UNIT-014",
+  "area": "vocabulary",
+  "title": "Kosakata: Benda sehari-hari (bagian 1)",
+  "description": "Mempelajari 15 kosakata bertema benda sehari-hari.",
+  "sequence": 15,
+  "levelCode": "L2",
+  "pathPosition": 45,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Benda sehari-hari (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-022",
+          "word": "本",
+          "reading": "ほん",
+          "romaji": "hon",
+          "meaning_id": "buku",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema benda sehari-hari. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "日本語の本を読みます。",
+          "reading": "にほんご の ほん を よみます。",
+          "romaji": "Nihongo no hon o yomimasu.",
+          "meaning_id": "Saya membaca buku bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-022"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-014"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "cdd7f01d1ab78372717c2e58048a2ce3c4ce0269ded3ab0ba86aa5180d3d9f9e"
+}

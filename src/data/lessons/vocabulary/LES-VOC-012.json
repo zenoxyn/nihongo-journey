@@ -1,0 +1,104 @@
+{
+  "contentKey": "LES-VOC-012",
+  "unitId": "UNIT-012",
+  "area": "vocabulary",
+  "title": "Kosakata: Sekolah dan pendidikan",
+  "description": "Mempelajari 15 kosakata bertema sekolah dan pendidikan.",
+  "sequence": 12,
+  "levelCode": "L2",
+  "pathPosition": 39,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Sekolah dan pendidikan."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-018",
+          "word": "学校",
+          "reading": "がっこう",
+          "romaji": "gakkō",
+          "meaning_id": "sekolah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-019",
+          "word": "学生",
+          "reading": "がくせい",
+          "romaji": "gakusei",
+          "meaning_id": "pelajar / mahasiswa",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema sekolah dan pendidikan. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "学校は八時からです。",
+          "reading": "がっこう は はちじ から です。",
+          "romaji": "Gakkō wa hachiji kara desu.",
+          "meaning_id": "Sekolah mulai dari jam delapan."
+        },
+        {
+          "japanese": "私は大学生です。",
+          "reading": "わたし は だいがくせい です。",
+          "romaji": "Watashi wa daigakusei desu.",
+          "meaning_id": "Saya mahasiswa."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-018"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-019"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-011"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "76f5e049dc4e11a1bb7be89736f136f587c3baf9f0b7254c2df066a7f418bdec"
+}

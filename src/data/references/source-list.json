@@ -1,0 +1,44 @@
+[
+  {
+    "contentKey": "SRC-001",
+    "title": "Japan Foundation — Irodori",
+    "usage": "Acuan urutan topik komunikasi sehari-hari",
+    "verificationStatus": "unverified"
+  },
+  {
+    "contentKey": "SRC-002",
+    "title": "Japan Foundation — Minato",
+    "usage": "Acuan tema kosakata dan konteks",
+    "verificationStatus": "unverified"
+  },
+  {
+    "contentKey": "SRC-003",
+    "title": "Tae Kim's Guide to Learning Japanese",
+    "usage": "Acuan urutan penjelasan grammar dan kana",
+    "verificationStatus": "unverified"
+  },
+  {
+    "contentKey": "SRC-004",
+    "title": "Jisho (kamus daring)",
+    "usage": "Acuan bacaan kanji dan arti",
+    "verificationStatus": "unverified"
+  },
+  {
+    "contentKey": "SRC-005",
+    "title": "Daftar kosakata/kanji N5 yang umum dikutip (tidak resmi)",
+    "usage": "Acuan cakupan kosakata dan kanji",
+    "verificationStatus": "unverified"
+  },
+  {
+    "contentKey": "SRC-006",
+    "title": "Situs resmi JLPT (jlpt.jp)",
+    "usage": "Acuan format latihan ujian N5",
+    "verificationStatus": "unverified"
+  },
+  {
+    "contentKey": "SRC-007",
+    "title": "NHK Easy Japanese / NHK News Web Easy",
+    "usage": "Acuan tingkat kesulitan bacaan",
+    "verificationStatus": "unverified"
+  }
+]

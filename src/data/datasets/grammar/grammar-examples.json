@@ -1,0 +1,272 @@
+[
+  {
+    "contentKey": "GRA-001-EX-001",
+    "grammarPatternId": "GRA-001",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は毎朝パンを食べます。",
+    "reading": "わたし は まいあさ パン を たべます。",
+    "romaji": "Watashi wa maiasa pan o tabemasu.",
+    "translationId": "Saya makan roti setiap pagi."
+  },
+  {
+    "contentKey": "GRA-001-EX-002",
+    "grammarPatternId": "GRA-001",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "友達は図書館で勉強します。",
+    "reading": "ともだち は としょかん で べんきょう します。",
+    "romaji": "Tomodachi wa toshokan de benkyō shimasu.",
+    "translationId": "Teman saya belajar di perpustakaan."
+  },
+  {
+    "contentKey": "GRA-002-EX-001",
+    "grammarPatternId": "GRA-002",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は学生です。",
+    "reading": "わたし は がくせい です。",
+    "romaji": "Watashi wa gakusei desu.",
+    "translationId": "Saya adalah pelajar."
+  },
+  {
+    "contentKey": "GRA-002-EX-002",
+    "grammarPatternId": "GRA-002",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "田中さんは先生です。",
+    "reading": "たなか さん は せんせい です。",
+    "romaji": "Tanaka san wa sensei desu.",
+    "translationId": "Tanaka adalah guru."
+  },
+  {
+    "contentKey": "GRA-003-EX-001",
+    "grammarPatternId": "GRA-003",
+    "position": 1,
+    "exampleType": "negative",
+    "japanese": "私は先生じゃありません。",
+    "reading": "わたし は せんせい じゃ ありません。",
+    "romaji": "Watashi wa sensei ja arimasen.",
+    "translationId": "Saya bukan guru."
+  },
+  {
+    "contentKey": "GRA-004-EX-001",
+    "grammarPatternId": "GRA-004",
+    "position": 1,
+    "exampleType": "past",
+    "japanese": "昨日は日曜日でした。",
+    "reading": "きのう は にちようび でした。",
+    "romaji": "Kinō wa nichiyōbi deshita.",
+    "translationId": "Kemarin hari Minggu."
+  },
+  {
+    "contentKey": "GRA-004-EX-002",
+    "grammarPatternId": "GRA-004",
+    "position": 2,
+    "exampleType": "question",
+    "japanese": "山田さんは学生ですか。",
+    "reading": "やまだ さん は がくせい です か。",
+    "romaji": "Yamada san wa gakusei desu ka.",
+    "translationId": "Apakah Yamada pelajar?"
+  },
+  {
+    "contentKey": "GRA-005-EX-001",
+    "grammarPatternId": "GRA-005",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "これは本です。",
+    "reading": "これ は ほん です。",
+    "romaji": "Kore wa hon desu.",
+    "translationId": "Ini adalah buku."
+  },
+  {
+    "contentKey": "GRA-006-EX-001",
+    "grammarPatternId": "GRA-006",
+    "position": 1,
+    "exampleType": "question",
+    "japanese": "トイレはどこですか。",
+    "reading": "トイレ は どこ です か。",
+    "romaji": "Toire wa doko desu ka.",
+    "translationId": "Toilet di mana?"
+  },
+  {
+    "contentKey": "GRA-007-EX-001",
+    "grammarPatternId": "GRA-007",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "これは私の本です。",
+    "reading": "これ は わたし の ほん です。",
+    "romaji": "Kore wa watashi no hon desu.",
+    "translationId": "Ini buku saya."
+  },
+  {
+    "contentKey": "GRA-008-EX-001",
+    "grammarPatternId": "GRA-008",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "毎日日本語を勉強します。",
+    "reading": "まいにち にほんご を べんきょう します。",
+    "romaji": "Mainichi nihongo o benkyō shimasu.",
+    "translationId": "Setiap hari saya belajar bahasa Jepang."
+  },
+  {
+    "contentKey": "GRA-009-EX-001",
+    "grammarPatternId": "GRA-009",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "水を飲みます。",
+    "reading": "みず を のみます。",
+    "romaji": "Mizu o nomimasu.",
+    "translationId": "Saya minum air."
+  },
+  {
+    "contentKey": "GRA-010-EX-001",
+    "grammarPatternId": "GRA-010",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "電車で学校へ行きます。",
+    "reading": "でんしゃ で がっこう へ いきます。",
+    "romaji": "Densha de gakkō e ikimasu.",
+    "translationId": "Saya pergi ke sekolah naik kereta."
+  },
+  {
+    "contentKey": "GRA-011-EX-001",
+    "grammarPatternId": "GRA-011",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "学校は八時から三時までです。",
+    "reading": "がっこう は はちじ から さんじ まで です。",
+    "romaji": "Gakkō wa hachiji kara sanji made desu.",
+    "translationId": "Sekolah dari jam delapan sampai jam tiga."
+  },
+  {
+    "contentKey": "GRA-012-EX-001",
+    "grammarPatternId": "GRA-012",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "いすの下に猫がいます。",
+    "reading": "いす の した に ねこ が います。",
+    "romaji": "Isu no shita ni neko ga imasu.",
+    "translationId": "Ada kucing di bawah kursi."
+  },
+  {
+    "contentKey": "GRA-013-EX-001",
+    "grammarPatternId": "GRA-013",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "今日は暑いです。",
+    "reading": "きょう は あつい です。",
+    "romaji": "Kyō wa atsui desu.",
+    "translationId": "Hari ini panas."
+  },
+  {
+    "contentKey": "GRA-014-EX-001",
+    "grammarPatternId": "GRA-014",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "静かな部屋です。",
+    "reading": "しずか な へや です。",
+    "romaji": "Shizuka na heya desu.",
+    "translationId": "Ini kamar yang tenang."
+  },
+  {
+    "contentKey": "GRA-015-EX-001",
+    "grammarPatternId": "GRA-015",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "部屋がきれいになりました。",
+    "reading": "へや が きれい に なりました。",
+    "romaji": "Heya ga kirei ni narimashita.",
+    "translationId": "Kamarnya menjadi bersih."
+  },
+  {
+    "contentKey": "GRA-016-EX-001",
+    "grammarPatternId": "GRA-016",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "毎日二時間勉強します。",
+    "reading": "まいにち にじかん べんきょう します。",
+    "romaji": "Mainichi nijikan benkyō shimasu.",
+    "translationId": "Setiap hari saya belajar dua jam."
+  },
+  {
+    "contentKey": "GRA-017-EX-001",
+    "grammarPatternId": "GRA-017",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "日本へ行きたいです。",
+    "reading": "にほん へ いきたい です。",
+    "romaji": "Nihon e ikitai desu.",
+    "translationId": "Saya ingin pergi ke Jepang."
+  },
+  {
+    "contentKey": "GRA-018-EX-001",
+    "grammarPatternId": "GRA-018",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は音楽が好きです。",
+    "reading": "わたし は おんがく が すき です。",
+    "romaji": "Watashi wa ongaku ga suki desu.",
+    "translationId": "Saya suka musik."
+  },
+  {
+    "contentKey": "GRA-019-EX-001",
+    "grammarPatternId": "GRA-019",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "朝起きて、顔を洗います。",
+    "reading": "あさ おきて、 かお を あらいます。",
+    "romaji": "Asa okite, kao o araimasu.",
+    "translationId": "Pagi bangun lalu mencuci muka."
+  },
+  {
+    "contentKey": "GRA-020-EX-001",
+    "grammarPatternId": "GRA-020",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "ここに名前を書いてください。",
+    "reading": "ここ に なまえ を かいて ください。",
+    "romaji": "Koko ni namae o kaite kudasai.",
+    "translationId": "Tolong tulis nama di sini."
+  },
+  {
+    "contentKey": "GRA-021-EX-001",
+    "grammarPatternId": "GRA-021",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "ここで写真を撮ってもいいです。",
+    "reading": "ここ で しゃしん を とっても いい です。",
+    "romaji": "Koko de shashin o totte mo ii desu.",
+    "translationId": "Di sini boleh mengambil foto."
+  },
+  {
+    "contentKey": "GRA-022-EX-001",
+    "grammarPatternId": "GRA-022",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "電車はバスより速いです。",
+    "reading": "でんしゃ は バス より はやい です。",
+    "romaji": "Densha wa basu yori hayai desu.",
+    "translationId": "Kereta lebih cepat daripada bus."
+  },
+  {
+    "contentKey": "GRA-023-EX-001",
+    "grammarPatternId": "GRA-023",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "時間がないから、タクシーで行きます。",
+    "reading": "じかん が ない から、 タクシー で いきます。",
+    "romaji": "Jikan ga nai kara, takushī de ikimasu.",
+    "translationId": "Karena tidak ada waktu, saya naik taksi."
+  },
+  {
+    "contentKey": "GRA-024-EX-001",
+    "grammarPatternId": "GRA-024",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "今日はいい天気ですね。",
+    "reading": "きょう は いい てんき です ね。",
+    "romaji": "Kyō wa ii tenki desu ne.",
+    "translationId": "Hari ini cuacanya cerah ya."
+  }
+]

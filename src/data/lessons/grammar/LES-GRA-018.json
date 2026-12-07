@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-018",
+  "unitId": "UNIT-036",
+  "area": "grammar",
+  "title": "Permintaan dan keadaan: 〜てください, 〜ています",
+  "description": "Mempelajari pola: 〜てください (permintaan); 〜ています (sedang berlangsung dan kondisi).",
+  "sequence": 18,
+  "levelCode": "L3",
+  "pathPosition": 90,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Permintaan dan keadaan: 〜てください / 〜ています»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-020",
+          "name": "Permintaan dan keadaan: 〜てください / 〜ています",
+          "structure": "V-て ください / V-て います",
+          "function": "Meminta dengan sopan atau menyatakan aksi sedang berlangsung"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Permintaan dan keadaan: 〜てください / 〜ています: V-てください berarti tolong lakukan; V-ています menyatakan aktivitas sedang berlangsung atau keadaan yang berlanjut. Sering digunakan di kelas dan percakapan sehari-hari."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "ここに名前を書いてください。",
+          "reading": "ここ に なまえ を かいて ください。",
+          "romaji": "Koko ni namae o kaite kudasai.",
+          "meaning_id": "Tolong tulis nama di sini."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Lupa mengubah kata kerja ke bentuk て sebelum ください"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Permintaan dan keadaan: 〜てください, 〜ています sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-020"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-017"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "76988c5be0ed0886c3105e3209df17358876a85bb24ebf321deefed65a16ab54"
+}

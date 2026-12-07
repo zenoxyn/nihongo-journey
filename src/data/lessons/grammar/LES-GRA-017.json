@@ -1,0 +1,183 @@
+{
+  "contentKey": "LES-GRA-017",
+  "unitId": "UNIT-036",
+  "area": "grammar",
+  "title": "Bentuk て",
+  "description": "Mempelajari pola: Bentuk て (pembentukan).",
+  "sequence": 17,
+  "levelCode": "L3",
+  "pathPosition": 86,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kata kerja bentuk て»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-019",
+          "name": "Kata kerja bentuk て",
+          "structure": "V-て (Grup 1, 2, 3)",
+          "function": "Membentuk dasar penghubung kalimat, permintaan, dan progresif"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata kerja bentuk て: Grup 2 cukup ganti ます menjadi て; Grup 1 mengikuti pola akhir kata kerja (い・ち・り→って, み・び・に→んで, き→いて, ぎ→いで, し→して). Pengecualian: 行く→行って. Kunci utama tata bahasa N5 lanjutan."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "朝起きて、顔を洗います。",
+          "reading": "あさ おきて、 かお を あらいます。",
+          "romaji": "Asa okite, kao o araimasu.",
+          "meaning_id": "Pagi bangun lalu mencuci muka."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mengubah 行く menjadi 行いて (yang benar 行って)"
+      ]
+    },
+    {
+      "blockType": "conjugation_table",
+      "title": "Tabel Konjugasi Kata Kerja",
+      "payload": [
+        {
+          "dict": "たべます",
+          "group": "2",
+          "masu": "たべます",
+          "te": "たべて",
+          "nai": "たべない",
+          "romaji_dict": "taberu",
+          "romaji_masu": "tabemasu",
+          "romaji_te": "tabete",
+          "romaji_nai": "tabenai",
+          "meaning_id": "makan"
+        },
+        {
+          "dict": "のみます",
+          "group": "1",
+          "masu": "のみます",
+          "te": "のんで",
+          "nai": "のまない",
+          "romaji_dict": "nomu",
+          "romaji_masu": "nomimasu",
+          "romaji_te": "nonde",
+          "romaji_nai": "nomanai",
+          "meaning_id": "minum"
+        },
+        {
+          "dict": "いきます",
+          "group": "1",
+          "masu": "いきます",
+          "te": "いって",
+          "nai": "いかない",
+          "romaji_dict": "iku",
+          "romaji_masu": "ikimasu",
+          "romaji_te": "itte",
+          "romaji_nai": "ikanai",
+          "meaning_id": "pergi"
+        },
+        {
+          "dict": "みます",
+          "group": "2",
+          "masu": "みます",
+          "te": "みて",
+          "nai": "みない",
+          "romaji_dict": "miru",
+          "romaji_masu": "mimasu",
+          "romaji_te": "mite",
+          "romaji_nai": "minai",
+          "meaning_id": "melihat"
+        },
+        {
+          "dict": "します",
+          "group": "3",
+          "masu": "します",
+          "te": "して",
+          "nai": "しない",
+          "romaji_dict": "suru",
+          "romaji_masu": "shimasu",
+          "romaji_te": "shite",
+          "romaji_nai": "shinai",
+          "meaning_id": "melakukan"
+        },
+        {
+          "dict": "きます",
+          "group": "3",
+          "masu": "きます",
+          "te": "きて",
+          "nai": "こない",
+          "romaji_dict": "kuru",
+          "romaji_masu": "kimasu",
+          "romaji_te": "kite",
+          "romaji_nai": "konai",
+          "meaning_id": "datang"
+        },
+        {
+          "dict": "かきます",
+          "group": "1",
+          "masu": "かきます",
+          "te": "かいて",
+          "nai": "かかない",
+          "romaji_dict": "kaku",
+          "romaji_masu": "kakimasu",
+          "romaji_te": "kaite",
+          "romaji_nai": "kakanai",
+          "meaning_id": "menulis"
+        },
+        {
+          "dict": "はなします",
+          "group": "1",
+          "masu": "はなします",
+          "te": "はなして",
+          "nai": "はなさない",
+          "romaji_dict": "hanasu",
+          "romaji_masu": "hanashimasu",
+          "romaji_te": "hanashite",
+          "romaji_nai": "hanasanai",
+          "meaning_id": "berbicara"
+        }
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Bentuk て sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-019"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-016"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "518ee39728c3428a036ea04472293988ba502b1807bfc49aee7b55eab4c7ff44"
+}

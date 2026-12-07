@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-010",
+  "unitId": "UNIT-034",
+  "area": "grammar",
+  "title": "あります/います dan kata lokasi",
+  "description": "Mempelajari pola: あります dan います (keberadaan); Posisi: N1 の 上・下・中・前・後ろ・隣.",
+  "sequence": 10,
+  "levelCode": "L2",
+  "pathPosition": 54,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «あります・います dan kata lokasi»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-012",
+          "name": "あります・います dan kata lokasi",
+          "structure": "Tempat に Benda が あります / Makhluk hidup が います",
+          "function": "Menyatakan keberadaan benda mati dan makhluk hidup"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "あります・います dan kata lokasi: あります dipakai untuk benda mati/tumbuhan; います untuk manusia dan hewan. Kata lokasi (上, 下, 中, 前, 後ろ) dihubungkan dengan の."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "いすの下に猫がいます。",
+          "reading": "いす の した に ねこ が います。",
+          "romaji": "Isu no shita ni neko ga imasu.",
+          "meaning_id": "Ada kucing di bawah kursi."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai あります untuk manusia atau hewan"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada あります/います dan kata lokasi sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-012"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-009"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "f08decb02e98fd611ce2e9438f4f09701f66df907eed5995171dd7f5d8594f78"
+}

@@ -1,0 +1,122 @@
+{
+  "contentKey": "LES-VOC-002",
+  "unitId": "UNIT-006",
+  "area": "vocabulary",
+  "title": "Kosakata: Salam dan ungkapan sehari-hari (bagian 2)",
+  "description": "Mempelajari 12 kosakata bertema salam dan ungkapan sehari-hari.",
+  "sequence": 2,
+  "levelCode": "L1",
+  "pathPosition": 24,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Salam dan ungkapan sehari-hari (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-004",
+          "word": "こんばんは",
+          "reading": "こんばんは",
+          "romaji": "konbanwa",
+          "meaning_id": "selamat malam",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-005",
+          "word": "ありがとうございます",
+          "reading": "ありがとうございます",
+          "romaji": "arigatō gozaimasu",
+          "meaning_id": "terima kasih (sopan)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-006",
+          "word": "すみません",
+          "reading": "すみません",
+          "romaji": "sumimasen",
+          "meaning_id": "maaf / permisi",
+          "pos": "ungkapan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 12 kosakata bertema salam dan ungkapan sehari-hari. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "こんばんは、田中さん。",
+          "reading": "こんばんは、 たなか さん。",
+          "romaji": "Konbanwa, Tanaka san.",
+          "meaning_id": "Selamat malam, Tanaka."
+        },
+        {
+          "japanese": "いつもありがとうございます。",
+          "reading": "いつも ありがとう ございます。",
+          "romaji": "Itsumo arigatō gozaimasu.",
+          "meaning_id": "Terima kasih selalu."
+        },
+        {
+          "japanese": "すみません、駅はどこですか。",
+          "reading": "すみません、 えき は どこ です か。",
+          "romaji": "Sumimasen, eki wa doko desu ka.",
+          "meaning_id": "Permisi, di mana stasiun?"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-004"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-005"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-006"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-001"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "3e5e66a0318c70e313944618fa4c594d9f7bca7f735b8b88c267df2852e3c37d"
+}

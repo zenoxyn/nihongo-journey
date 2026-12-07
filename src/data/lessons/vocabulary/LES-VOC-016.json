@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-016",
+  "unitId": "UNIT-014",
+  "area": "vocabulary",
+  "title": "Kosakata: Benda sehari-hari (bagian 2)",
+  "description": "Mempelajari 15 kosakata bertema benda sehari-hari.",
+  "sequence": 16,
+  "levelCode": "L2",
+  "pathPosition": 46,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Benda sehari-hari (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-023",
+          "word": "傘",
+          "reading": "かさ",
+          "romaji": "kasa",
+          "meaning_id": "payung",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema benda sehari-hari. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "これは私の傘です。",
+          "reading": "これ は わたし の かさ です。",
+          "romaji": "Kore wa watashi no kasa desu.",
+          "meaning_id": "Ini payung saya."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-023"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-015"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "a8cfe99da5b87436934afbef12711b0bd43fa71b5befde0c71dbb6f01387c51e"
+}

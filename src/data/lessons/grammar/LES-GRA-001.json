@@ -1,0 +1,115 @@
+{
+  "contentKey": "LES-GRA-001",
+  "unitId": "UNIT-031",
+  "area": "grammar",
+  "title": "Dasar kalimat: struktur dan 〜は〜です",
+  "description": "Mempelajari pola: Struktur kalimat dasar bahasa Jepang; N1 は N2 です (A adalah B).",
+  "sequence": 1,
+  "levelCode": "L1",
+  "pathPosition": 25,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Struktur kalimat dasar bahasa Jepang».",
+        "Memahami dan memakai pola «Kalimat nomina sopan: N1 は N2 です»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-001",
+          "name": "Struktur kalimat dasar bahasa Jepang",
+          "structure": "Topik は (keterangan) (objek を) Predikat。",
+          "function": "Memahami urutan kata dan peran partikel"
+        },
+        {
+          "grammar_id": "GRA-002",
+          "name": "Kalimat nomina sopan: N1 は N2 です",
+          "structure": "N1 は N2 です",
+          "function": "Menyatakan N1 adalah N2 secara sopan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Struktur kalimat dasar bahasa Jepang: Dalam bahasa Jepang predikat (kata kerja, kata sifat, atau です) selalu berada di akhir kalimat. Peran setiap kata ditandai oleh partikel yang ditempatkan sesudahnya, bukan oleh posisi kata. Susun kalimat dari kiri ke kanan: topik atau pokok, keterangan waktu dan tempat, objek, lalu predikat.\n\nKalimat nomina sopan: N1 は N2 です: は menandai topik pembicaraan (dibaca wa), sedangkan です mengakhiri kalimat dengan nuansa sopan. Dipakai untuk memperkenalkan diri, menyatakan profesi, kewarganegaraan, atau identitas benda."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "私は毎朝パンを食べます。",
+          "reading": "わたし は まいあさ パン を たべます。",
+          "romaji": "Watashi wa maiasa pan o tabemasu.",
+          "meaning_id": "Saya makan roti setiap pagi."
+        },
+        {
+          "japanese": "友達は図書館で勉強します。",
+          "reading": "ともだち は としょかん で べんきょう します。",
+          "romaji": "Tomodachi wa toshokan de benkyō shimasu.",
+          "meaning_id": "Teman saya belajar di perpustakaan."
+        },
+        {
+          "japanese": "私は学生です。",
+          "reading": "わたし は がくせい です。",
+          "romaji": "Watashi wa gakusei desu.",
+          "meaning_id": "Saya adalah pelajar."
+        },
+        {
+          "japanese": "田中さんは先生です。",
+          "reading": "たなか さん は せんせい です。",
+          "romaji": "Tanaka san wa sensei desu.",
+          "meaning_id": "Tanaka adalah guru."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Bahasa Jepang tidak memakai spasi antarkata; spasi di materi ini hanya membantu pemula."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Meletakkan kata kerja di tengah kalimat seperti bahasa Indonesia",
+        "Menghilangkan partikel sehingga peran kata tidak jelas",
+        "Membaca partikel は sebagai ha bukan wa"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Dasar kalimat: struktur dan 〜は〜です sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-001"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-002"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-022",
+    "LES-VOC-001"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "383edff216d8e61ee1ed4479f175924c22ea991f8b834716aa8559e0841ba6f1"
+}

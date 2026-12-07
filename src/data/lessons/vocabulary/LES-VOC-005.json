@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-005",
+  "unitId": "UNIT-009",
+  "area": "vocabulary",
+  "title": "Kosakata: Waktu dan tanggal (bagian 1)",
+  "description": "Mempelajari 15 kosakata bertema waktu dan tanggal.",
+  "sequence": 5,
+  "levelCode": "L1",
+  "pathPosition": 29,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Waktu dan tanggal (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-011",
+          "word": "今日",
+          "reading": "きょう",
+          "romaji": "kyō",
+          "meaning_id": "hari ini",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema waktu dan tanggal. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "今日は暑いです。",
+          "reading": "きょう は あつい です。",
+          "romaji": "Kyō wa atsui desu.",
+          "meaning_id": "Hari ini panas."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-011"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-004"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "ce964ca28512efa85aaf6f4cdc4797403d3ec7b5fa811ecf3b473c79a4183910"
+}

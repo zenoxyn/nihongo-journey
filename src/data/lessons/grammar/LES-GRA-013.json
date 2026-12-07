@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-013",
+  "unitId": "UNIT-035",
+  "area": "grammar",
+  "title": "Menghubungkan kata sifat dan 〜く/〜に なります",
+  "description": "Mempelajari pola: Menghubungkan kata sifat (〜くて, 〜で); Bentuk adverbia (〜く, 〜に) dan なります.",
+  "sequence": 13,
+  "levelCode": "L3",
+  "pathPosition": 68,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Menghubungkan kata sifat & 〜く/〜になります»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-015",
+          "name": "Menghubungkan kata sifat & 〜く/〜になります",
+          "structure": "A-くて / A-で / A-く・A-に なります",
+          "function": "Menggabungkan beberapa sifat atau menyatakan perubahan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Menghubungkan kata sifat & 〜く/〜になります: Kata sifat-i disambung dengan くて (atau く + なります untuk perubahan), kata sifat-na dengan で (atau に + なります). Menjelaskan perubahan keadaan secara alami."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "部屋がきれいになりました。",
+          "reading": "へや が きれい に なりました。",
+          "romaji": "Heya ga kirei ni narimashita.",
+          "meaning_id": "Kamarnya menjadi bersih."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai になる untuk kata sifat-i"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Menghubungkan kata sifat dan 〜く/〜に なります sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-015"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-012"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "93972d2b147be135fc4341ff9f808ff09fac3d8169f7fd4a38964a8146d7d5a2"
+}

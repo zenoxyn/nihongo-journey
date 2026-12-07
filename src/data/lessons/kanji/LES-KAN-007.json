@@ -1,0 +1,90 @@
+{
+  "contentKey": "LES-KAN-007",
+  "unitId": "UNIT-045",
+  "area": "kanji",
+  "title": "Kanji: Posisi dan ukuran",
+  "description": "Mempelajari 7 kanji kelompok posisi dan ukuran.",
+  "sequence": 7,
+  "levelCode": "L1",
+  "pathPosition": 82,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Posisi dan ukuran."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-009",
+          "char": "大",
+          "meaning_id": "besar",
+          "onyomi": [
+            "ダイ",
+            "タイ"
+          ],
+          "kunyomi": [
+            "おお.きい"
+          ],
+          "stroke_count": 3
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 7 kanji kelompok posisi dan ukuran. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Diagram urutan goresan belum tersedia pada dataset ini."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "大学で勉強します。",
+          "reading": "だいがく で べんきょう します。",
+          "romaji": "Daigaku de benkyō shimasu.",
+          "meaning_id": "Saya belajar di universitas."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Diagram urutan goresan belum tersedia; fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar membaca onyomi dan kunyomi saat kanji digabung dengan kanji lain vs diikuti okurigana."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-009"
+    }
+  ],
+  "prerequisites": [
+    "LES-KAN-006"
+  ],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "66837ba3de7a921191592d81fa95f6ebc6cbe9c4e3cf6173a91eac5d21d1cf4e"
+}

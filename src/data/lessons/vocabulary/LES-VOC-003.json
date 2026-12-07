@@ -1,0 +1,104 @@
+{
+  "contentKey": "LES-VOC-003",
+  "unitId": "UNIT-007",
+  "area": "vocabulary",
+  "title": "Kosakata: Perkenalan diri",
+  "description": "Mempelajari 14 kosakata bertema perkenalan diri.",
+  "sequence": 3,
+  "levelCode": "L1",
+  "pathPosition": 26,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Perkenalan diri."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-007",
+          "word": "私",
+          "reading": "わたし",
+          "romaji": "watashi",
+          "meaning_id": "saya",
+          "pos": "kata ganti"
+        },
+        {
+          "vocab_id": "VOC-008",
+          "word": "名前",
+          "reading": "なまえ",
+          "romaji": "namae",
+          "meaning_id": "nama",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 14 kosakata bertema perkenalan diri. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "私は学生です。",
+          "reading": "わたし は がくせい です。",
+          "romaji": "Watashi wa gakusei desu.",
+          "meaning_id": "Saya adalah pelajar."
+        },
+        {
+          "japanese": "お名前は何ですか。",
+          "reading": "おなまえ は なん です か。",
+          "romaji": "Onamae wa nan desu ka.",
+          "meaning_id": "Siapa nama Anda?"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-007"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-008"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-002"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "9220776c4fd879d562f4f166c78b240e6b9d38cb13092f0342403dde8b84e083"
+}

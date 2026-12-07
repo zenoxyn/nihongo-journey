@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-014",
+  "unitId": "UNIT-035",
+  "area": "grammar",
+  "title": "Waktu dan jumlah",
+  "description": "Mempelajari pola: Waktu: 〜時 〜分, に dan ごろ・ぐらい; Jumlah dan kata bantu hitung.",
+  "sequence": 14,
+  "levelCode": "L3",
+  "pathPosition": 72,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Menyatakan waktu dan durasi/jumlah»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-016",
+          "name": "Menyatakan waktu dan durasi/jumlah",
+          "structure": "Durasi / Jumlah + Kata kerja",
+          "function": "Menyebut lama waktu atau kuantitas objek"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Menyatakan waktu dan durasi/jumlah: Penanda jumlah atau durasi (mis. 二時間, 三つ) biasanya muncul tanpa partikel に sebelum kata kerja. Letakkan kata bantu hitung setelah partikel を/が."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "毎日二時間勉強します。",
+          "reading": "まいにち にじかん べんきょう します。",
+          "romaji": "Mainichi nijikan benkyō shimasu.",
+          "meaning_id": "Setiap hari saya belajar dua jam."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menambahkan partikel に setelah durasi seperti 二時間"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Waktu dan jumlah sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-016"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-013"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "e13193489724af47741a70a8022ca34e20732b381268b69e40481bd3f48a2c06"
+}

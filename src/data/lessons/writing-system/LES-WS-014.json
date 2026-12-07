@@ -1,0 +1,647 @@
+{
+  "contentKey": "LES-WS-014",
+  "unitId": "UNIT-003",
+  "area": "writing_system",
+  "title": "Hiragana: Yōon (きゃ, しゃ, ちゃ, dll.)",
+  "description": "Menggabungkan huruf i-kolom dengan ゃ/ゅ/ょ kecil menjadi satu suku kata.",
+  "sequence": 14,
+  "levelCode": "L0",
+  "pathPosition": 14,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membaca 33 kombinasi yōon.",
+        "Membedakan しゃ (sha) dan しや (shiya)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "きゃ",
+          "romaji": "kya",
+          "strokeCount": 7,
+          "script": "hiragana"
+        },
+        {
+          "char": "きゅ",
+          "romaji": "kyu",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "きょ",
+          "romaji": "kyo",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "しゃ",
+          "romaji": "sha",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "しゅ",
+          "romaji": "shu",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "しょ",
+          "romaji": "sho",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ちゃ",
+          "romaji": "cha",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ちゅ",
+          "romaji": "chu",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ちょ",
+          "romaji": "cho",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "にゃ",
+          "romaji": "nya",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "にゅ",
+          "romaji": "nyu",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "にょ",
+          "romaji": "nyo",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ひゃ",
+          "romaji": "hya",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ひゅ",
+          "romaji": "hyu",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ひょ",
+          "romaji": "hyo",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "みゃ",
+          "romaji": "mya",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "みゅ",
+          "romaji": "myu",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "みょ",
+          "romaji": "myo",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "りゃ",
+          "romaji": "rya",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "りゅ",
+          "romaji": "ryu",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "りょ",
+          "romaji": "ryo",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぎゃ",
+          "romaji": "gya",
+          "strokeCount": 9,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぎゅ",
+          "romaji": "gyu",
+          "strokeCount": 8,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぎょ",
+          "romaji": "gyo",
+          "strokeCount": 8,
+          "script": "hiragana"
+        },
+        {
+          "char": "じゃ",
+          "romaji": "ja",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "じゅ",
+          "romaji": "ju",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "じょ",
+          "romaji": "jo",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "びゃ",
+          "romaji": "bya",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "びゅ",
+          "romaji": "byu",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "びょ",
+          "romaji": "byo",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぴゃ",
+          "romaji": "pya",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぴゅ",
+          "romaji": "pyu",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぴょ",
+          "romaji": "pyo",
+          "strokeCount": 4,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Yōon dibentuk dari karakter berakhiran i (き, し, ち, に, ひ, み, り, ぎ, じ, び, ぴ) dan ゃ/ゅ/ょ kecil. Keduanya dibaca sebagai satu ketukan. Mis. きゃく = kyaku, しゅみ = shumi, ちょっと = chotto. Kombinasi ぢゃ/ぢゅ/ぢょ sangat jarang dan bunyinya sama dengan じゃ/じゅ/じょ sehingga tidak dimasukkan dalam dataset."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "きゃ",
+          "romaji": "kya",
+          "word": "きゃく",
+          "reading": "きゃく",
+          "word_romaji": "kyaku",
+          "meaning_id": "tamu"
+        },
+        {
+          "char": "きゅ",
+          "romaji": "kyu",
+          "word": "きゅう",
+          "reading": "きゅう",
+          "word_romaji": "kyū",
+          "meaning_id": "sembilan"
+        },
+        {
+          "char": "きょ",
+          "romaji": "kyo",
+          "word": "きょう",
+          "reading": "きょう",
+          "word_romaji": "kyō",
+          "meaning_id": "hari ini"
+        },
+        {
+          "char": "しゃ",
+          "romaji": "sha",
+          "word": "しゃしん",
+          "reading": "しゃしん",
+          "word_romaji": "shashin",
+          "meaning_id": "foto"
+        },
+        {
+          "char": "しゅ",
+          "romaji": "shu",
+          "word": "しゅみ",
+          "reading": "しゅみ",
+          "word_romaji": "shumi",
+          "meaning_id": "hobi"
+        },
+        {
+          "char": "しょ",
+          "romaji": "sho",
+          "word": "しょくじ",
+          "reading": "しょくじ",
+          "word_romaji": "shokuji",
+          "meaning_id": "makan"
+        },
+        {
+          "char": "ちゃ",
+          "romaji": "cha",
+          "word": "おちゃ",
+          "reading": "おちゃ",
+          "word_romaji": "ocha",
+          "meaning_id": "teh"
+        },
+        {
+          "char": "ちゅ",
+          "romaji": "chu",
+          "word": "ちゅうい",
+          "reading": "ちゅうい",
+          "word_romaji": "chūi",
+          "meaning_id": "perhatian"
+        },
+        {
+          "char": "ちょ",
+          "romaji": "cho",
+          "word": "ちょっと",
+          "reading": "ちょっと",
+          "word_romaji": "chotto",
+          "meaning_id": "sebentar/sedikit"
+        },
+        {
+          "char": "にゃ",
+          "romaji": "nya",
+          "word": "こんにゃく",
+          "reading": "こんにゃく",
+          "word_romaji": "konnyaku",
+          "meaning_id": "konnyaku (olahan umbi)"
+        },
+        {
+          "char": "にゅ",
+          "romaji": "nyu",
+          "word": "にゅういん",
+          "reading": "にゅういん",
+          "word_romaji": "nyūin",
+          "meaning_id": "rawat inap"
+        },
+        {
+          "char": "にょ",
+          "romaji": "nyo",
+          "word": "にょうぼう",
+          "reading": "にょうぼう",
+          "word_romaji": "nyōbō",
+          "meaning_id": "istri (kata akrab/kuno)"
+        },
+        {
+          "char": "ひゃ",
+          "romaji": "hya",
+          "word": "ひゃく",
+          "reading": "ひゃく",
+          "word_romaji": "hyaku",
+          "meaning_id": "seratus"
+        },
+        {
+          "char": "ひゅ",
+          "romaji": "hyu",
+          "word": "ひゅうひゅう",
+          "reading": "ひゅうひゅう",
+          "word_romaji": "hyūhyū",
+          "meaning_id": "desir angin (tiruan bunyi)"
+        },
+        {
+          "char": "ひょ",
+          "romaji": "hyo",
+          "word": "ひょう",
+          "reading": "ひょう",
+          "word_romaji": "hyō",
+          "meaning_id": "tabel/daftar"
+        },
+        {
+          "char": "みゃ",
+          "romaji": "mya",
+          "word": "みゃく",
+          "reading": "みゃく",
+          "word_romaji": "myaku",
+          "meaning_id": "nadi"
+        },
+        {
+          "char": "みょ",
+          "romaji": "myo",
+          "word": "みょうじ",
+          "reading": "みょうじ",
+          "word_romaji": "myōji",
+          "meaning_id": "nama keluarga"
+        },
+        {
+          "char": "りゃ",
+          "romaji": "rya",
+          "word": "りゃく",
+          "reading": "りゃく",
+          "word_romaji": "ryaku",
+          "meaning_id": "singkatan"
+        },
+        {
+          "char": "りゅ",
+          "romaji": "ryu",
+          "word": "りゅう",
+          "reading": "りゅう",
+          "word_romaji": "ryū",
+          "meaning_id": "naga"
+        },
+        {
+          "char": "りょ",
+          "romaji": "ryo",
+          "word": "りょこう",
+          "reading": "りょこう",
+          "word_romaji": "ryokō",
+          "meaning_id": "perjalanan"
+        },
+        {
+          "char": "ぎゃ",
+          "romaji": "gya",
+          "word": "ぎゃく",
+          "reading": "ぎゃく",
+          "word_romaji": "gyaku",
+          "meaning_id": "kebalikan"
+        },
+        {
+          "char": "ぎゅ",
+          "romaji": "gyu",
+          "word": "ぎゅうにゅう",
+          "reading": "ぎゅうにゅう",
+          "word_romaji": "gyūnyū",
+          "meaning_id": "susu sapi"
+        },
+        {
+          "char": "ぎょ",
+          "romaji": "gyo",
+          "word": "ぎょうざ",
+          "reading": "ぎょうざ",
+          "word_romaji": "gyōza",
+          "meaning_id": "pangsit gyoza"
+        },
+        {
+          "char": "じゃ",
+          "romaji": "ja",
+          "word": "じゃがいも",
+          "reading": "じゃがいも",
+          "word_romaji": "jagaimo",
+          "meaning_id": "kentang"
+        },
+        {
+          "char": "じゅ",
+          "romaji": "ju",
+          "word": "じゅう",
+          "reading": "じゅう",
+          "word_romaji": "jū",
+          "meaning_id": "sepuluh"
+        },
+        {
+          "char": "じょ",
+          "romaji": "jo",
+          "word": "じょうず",
+          "reading": "じょうず",
+          "word_romaji": "jōzu",
+          "meaning_id": "pandai/mahir"
+        },
+        {
+          "char": "びゃ",
+          "romaji": "bya",
+          "word": "さんびゃく",
+          "reading": "さんびゃく",
+          "word_romaji": "sanbyaku",
+          "meaning_id": "tiga ratus"
+        },
+        {
+          "char": "びょ",
+          "romaji": "byo",
+          "word": "びょういん",
+          "reading": "びょういん",
+          "word_romaji": "byōin",
+          "meaning_id": "rumah sakit"
+        },
+        {
+          "char": "ぴゃ",
+          "romaji": "pya",
+          "word": "ろっぴゃく",
+          "reading": "ろっぴゃく",
+          "word_romaji": "roppyaku",
+          "meaning_id": "enam ratus"
+        },
+        {
+          "char": "ぴゅ",
+          "romaji": "pyu",
+          "word": "ぴゅうぴゅう",
+          "reading": "ぴゅうぴゅう",
+          "word_romaji": "pyūpyū",
+          "meaning_id": "desing angin (tiruan bunyi)"
+        },
+        {
+          "char": "ぴょ",
+          "romaji": "pyo",
+          "word": "ぴょんぴょん",
+          "reading": "ぴょんぴょん",
+          "word_romaji": "pyonpyon",
+          "meaning_id": "melompat-lompat (tiruan bunyi)"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Contoh kata 'みゅ' dan 'びゅ' tidak diberikan karena sangat jarang dalam kata hiragana; muncul pada kata serapan katakana (ミュージック, ビュッフェ)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menulis ゃ/ゅ/ょ dengan ukuran penuh sehingga bunyi berubah (きや = ki-ya).",
+        "Menyamakan じゃ (ja) dengan jya; romaji Hepburn: ja, ju, jo."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Yōon = karakter i-kolom + ゃゅょ kecil, dibaca sebagai satu ketukan."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-072"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-073"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-074"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-075"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-076"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-077"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-078"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-079"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-080"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-081"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-082"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-083"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-084"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-085"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-086"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-087"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-088"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-089"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-090"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-091"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-092"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-093"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-094"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-095"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-096"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-097"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-098"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-099"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-100"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-101"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-102"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-103"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-104"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-013"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "a46814a9d364ec9af0950d4159aa004758c2172e14e2c9d4bd7a9c12b630f53f"
+}

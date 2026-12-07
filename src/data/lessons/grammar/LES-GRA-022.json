@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-022",
+  "unitId": "UNIT-038",
+  "area": "grammar",
+  "title": "Partikel akhir ね・よ dan pola sehari-hari",
+  "description": "Mempelajari pola: Partikel akhir kalimat ね dan よ; Pola sehari-hari: 〜をください dan 〜はいかがですか.",
+  "sequence": 22,
+  "levelCode": "L2",
+  "pathPosition": 106,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Partikel akhir ね・よ dan pola sehari-hari»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-024",
+          "name": "Partikel akhir ね・よ dan pola sehari-hari",
+          "structure": "Kalimat ね / Kalimat よ",
+          "function": "Menegaskan persetujuan (ね) atau memberi informasi baru (よ)"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Partikel akhir ね・よ dan pola sehari-hari: ね dipakai untuk mencari persetujuan pendengar (\"ya kan?\"); よ dipakai untuk menyampaikan informasi baru yang belum diketahui pendengar. Sangat sering dipakai di akhir percakapan alami."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "今日はいい天気ですね。",
+          "reading": "きょう は いい てんき です ね。",
+          "romaji": "Kyō wa ii tenki desu ne.",
+          "meaning_id": "Hari ini cuacanya cerah ya."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai よ saat pembicara sendiri tidak yakin"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Partikel akhir ね・よ dan pola sehari-hari sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-024"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-021"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "1f0449ae4ce605a4c264136382b62e193451ae3c7bf22efac45c938854c50fec"
+}

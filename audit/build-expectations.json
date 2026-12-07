@@ -1,0 +1,27 @@
+{
+  "expected_build_counts": {
+    "content_modules": 6,
+    "content_units": 50,
+    "lessons": 118,
+    "lesson_blocks": 813,
+    "lesson_prerequisites": 120,
+    "vocabulary_entries": 52,
+    "kanji_entries": 18,
+    "kana_characters": 220,
+    "grammar_patterns": 24,
+    "grammar_examples": 27,
+    "questions": 875,
+    "assessments": 268,
+    "reading_passages": 18,
+    "listening_scripts": 27,
+    "content_sources": 7
+  },
+  "flagged_question_ids": [],
+  "flag_hits": {
+    "lesson_evaluation": 0,
+    "lesson_exercises": 0,
+    "module_exams": 0,
+    "practice_sets": 0,
+    "simulations": 0
+  }
+}

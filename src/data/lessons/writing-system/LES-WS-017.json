@@ -1,0 +1,342 @@
+{
+  "contentKey": "LES-WS-017",
+  "unitId": "UNIT-004",
+  "area": "writing_system",
+  "title": "Katakana: baris さ (sa-shi-su-se-so) dan baris た (ta-chi-tsu-te-to) dan baris な (na-ni-nu-ne-no)",
+  "description": "Mempelajari baris さ (sa-shi-su-se-so) dan baris た (ta-chi-tsu-te-to) dan baris な (na-ni-nu-ne-no) dalam Katakana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 17,
+  "levelCode": "L0",
+  "pathPosition": 17,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 15 karakter Katakana (サ シ ス セ ソ タ チ ツ テ ト ナ ニ ヌ ネ ノ).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "サ",
+          "romaji": "sa",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "シ",
+          "romaji": "shi",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ス",
+          "romaji": "su",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "セ",
+          "romaji": "se",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ソ",
+          "romaji": "so",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "タ",
+          "romaji": "ta",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "チ",
+          "romaji": "chi",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ツ",
+          "romaji": "tsu",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "テ",
+          "romaji": "te",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ト",
+          "romaji": "to",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ナ",
+          "romaji": "na",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ニ",
+          "romaji": "ni",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ヌ",
+          "romaji": "nu",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ネ",
+          "romaji": "ne",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ノ",
+          "romaji": "no",
+          "strokeCount": 1,
+          "script": "katakana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. し dibaca 'shi' (mirip 'syi'), bukan 'si'. す dibaca 'su' tanpa membulatkan bibir berlebihan. ち dibaca 'chi' (mirip 'ci' dalam 'cinta'), つ dibaca 'tsu' (gabungan t + su, satu bunyi). Konsonan n seperti pada 'nama'. ぬ dan め, ね dan れ mirip sehingga perlu diperhatikan. Katakana dipakai terutama untuk kata serapan, nama asing, dan penekanan. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "サ",
+          "romaji": "sa",
+          "word": "サラダ",
+          "reading": "サラダ",
+          "word_romaji": "sarada",
+          "meaning_id": "salad"
+        },
+        {
+          "char": "シ",
+          "romaji": "shi",
+          "word": "システム",
+          "reading": "システム",
+          "word_romaji": "shisutemu",
+          "meaning_id": "sistem"
+        },
+        {
+          "char": "ス",
+          "romaji": "su",
+          "word": "スープ",
+          "reading": "スープ",
+          "word_romaji": "sūpu",
+          "meaning_id": "sup"
+        },
+        {
+          "char": "セ",
+          "romaji": "se",
+          "word": "セーター",
+          "reading": "セーター",
+          "word_romaji": "sētā",
+          "meaning_id": "sweter"
+        },
+        {
+          "char": "ソ",
+          "romaji": "so",
+          "word": "ソファ",
+          "reading": "ソファ",
+          "word_romaji": "sofa",
+          "meaning_id": "sofa"
+        },
+        {
+          "char": "タ",
+          "romaji": "ta",
+          "word": "タクシー",
+          "reading": "タクシー",
+          "word_romaji": "takushī",
+          "meaning_id": "taksi"
+        },
+        {
+          "char": "チ",
+          "romaji": "chi",
+          "word": "チーズ",
+          "reading": "チーズ",
+          "word_romaji": "chīzu",
+          "meaning_id": "keju"
+        },
+        {
+          "char": "ツ",
+          "romaji": "tsu",
+          "word": "ツアー",
+          "reading": "ツアー",
+          "word_romaji": "tsuā",
+          "meaning_id": "tur wisata"
+        },
+        {
+          "char": "テ",
+          "romaji": "te",
+          "word": "テレビ",
+          "reading": "テレビ",
+          "word_romaji": "terebi",
+          "meaning_id": "televisi"
+        },
+        {
+          "char": "ト",
+          "romaji": "to",
+          "word": "トイレ",
+          "reading": "トイレ",
+          "word_romaji": "toire",
+          "meaning_id": "toilet"
+        },
+        {
+          "char": "ナ",
+          "romaji": "na",
+          "word": "ナイフ",
+          "reading": "ナイフ",
+          "word_romaji": "naifu",
+          "meaning_id": "pisau"
+        },
+        {
+          "char": "ニ",
+          "romaji": "ni",
+          "word": "テニス",
+          "reading": "テニス",
+          "word_romaji": "tenisu",
+          "meaning_id": "tenis"
+        },
+        {
+          "char": "ヌ",
+          "romaji": "nu",
+          "word": "ヌードル",
+          "reading": "ヌードル",
+          "word_romaji": "nūdoru",
+          "meaning_id": "mi"
+        },
+        {
+          "char": "ネ",
+          "romaji": "ne",
+          "word": "ネクタイ",
+          "reading": "ネクタイ",
+          "word_romaji": "nekutai",
+          "meaning_id": "dasi"
+        },
+        {
+          "char": "ノ",
+          "romaji": "no",
+          "word": "ノート",
+          "reading": "ノート",
+          "word_romaji": "nōto",
+          "meaning_id": "buku catatan"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mencampur karakter katakana yang mirip bentuknya (misalnya シ/ツ dan ソ/ン); dibahas khusus di lesson perbandingan karakter.",
+        "Membaca kata serapan dengan lafal bahasa Inggris, bukan lafal Jepang (contoh: ホテル dibaca 'hoteru', bukan 'hotel').",
+        "Mengabaikan perpanjangan vokal (ー); dibahas di lesson katakana khusus."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris さ (sa-shi-su-se-so) dan baris た (ta-chi-tsu-te-to) dan baris な (na-ni-nu-ne-no). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-011"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-012"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-013"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-014"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-015"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-016"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-017"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-018"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-019"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-020"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-021"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-022"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-023"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-024"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-025"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-016"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "1e996e0dbd0faded0a6ca5a8aa6d2360bbb5ceab7dd509f669536c249eb459b5"
+}

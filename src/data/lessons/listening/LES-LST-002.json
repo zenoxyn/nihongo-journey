@@ -1,0 +1,175 @@
+{
+  "contentKey": "LES-LST-002",
+  "unitId": "UNIT-062",
+  "area": "listening",
+  "title": "Listening: Kata dan frasa",
+  "description": "Latihan listening bertema kata dan frasa dengan 6 materi.",
+  "sequence": 2,
+  "levelCode": "L1",
+  "pathPosition": 56,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Melatih pemahaman menyimak berbasis naskah untuk topik Listening: Kata dan frasa."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Naskah Menyimak (Script Only)",
+      "payload": [
+        {
+          "id": "LST-006",
+          "title": "Membedakan kata dan frasa",
+          "type": "words",
+          "level": "L1",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "きってを 買います。",
+              "reading": "きって を かいます。",
+              "romaji": "Kitte o kaimasu.",
+              "translationId": "Saya membeli perangko."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "きってを 買います。"
+            }
+          ]
+        },
+        {
+          "id": "LST-007",
+          "title": "Membedakan kata dan frasa (2)",
+          "type": "words",
+          "level": "L1",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "きってを 買います。",
+              "reading": "きって を かいます。",
+              "romaji": "Kitte o kaimasu.",
+              "translationId": "Saya membeli perangko."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "きってを 買います。"
+            }
+          ]
+        },
+        {
+          "id": "LST-008",
+          "title": "Membedakan kata dan frasa (3)",
+          "type": "words",
+          "level": "L1",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "きってを 買います。",
+              "reading": "きって を かいます。",
+              "romaji": "Kitte o kaimasu.",
+              "translationId": "Saya membeli perangko."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "きってを 買います。"
+            }
+          ]
+        },
+        {
+          "id": "LST-009",
+          "title": "Membedakan kata dan frasa (4)",
+          "type": "words",
+          "level": "L1",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "きってを 買います。",
+              "reading": "きって を かいます。",
+              "romaji": "Kitte o kaimasu.",
+              "translationId": "Saya membeli perangko."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "きってを 買います。"
+            }
+          ]
+        },
+        {
+          "id": "LST-010",
+          "title": "Membedakan kata dan frasa (5)",
+          "type": "words",
+          "level": "L1",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "きってを 買います。",
+              "reading": "きって を かいます。",
+              "romaji": "Kitte o kaimasu.",
+              "translationId": "Saya membeli perangko."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "きってを 買います。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Latihan menyimak berbasis naskah — audio belum tersedia. Baca naskah dialog/monolog dengan cermat untuk memahami maksud pembicara."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Audio rekaman belum tersedia pada paket konten saat ini; gunakan panel naskah yang tersedia."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Melewatkan perbedaan vokal panjang (おばあさん vs おばさん) atau bentuk negatif di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Perhatikan kata kunci waktu, tempat, dan penolakan halus dalam percakapan."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-LST-001"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "065799c613ce03cd5cb228b25c65b59363b19a52f822737f7397437e9544c905"
+}

@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-009",
+  "unitId": "UNIT-033",
+  "area": "grammar",
+  "title": "Partikel から dan まで",
+  "description": "Mempelajari pola: Partikel から dan まで (dari ... sampai).",
+  "sequence": 9,
+  "levelCode": "L2",
+  "pathPosition": 51,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Partikel から dan まで»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-011",
+          "name": "Partikel から dan まで",
+          "structure": "Titik awal から Titik akhir まで",
+          "function": "Menyatakan rentang waktu atau tempat (dari ... sampai ...)"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Partikel から dan まで: から berarti dari (titik awal) dan まで berarti sampai (titik akhir). Keduanya bisa dipakai bersama atau terpisah. Dapat disambungkan dengan です di akhir kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "学校は八時から三時までです。",
+          "reading": "がっこう は はちじ から さんじ まで です。",
+          "romaji": "Gakkō wa hachiji kara sanji made desu.",
+          "meaning_id": "Sekolah dari jam delapan sampai jam tiga."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menukar urutan から dan まで"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Partikel から dan まで sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-011"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-008"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "1a46047353b2ea16fffe39187e5c35e2423704b2c561f403de09e6a5de46c761"
+}

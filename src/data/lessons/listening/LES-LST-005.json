@@ -1,0 +1,152 @@
+{
+  "contentKey": "LES-LST-005",
+  "unitId": "UNIT-062",
+  "area": "listening",
+  "title": "Listening: Teks informasi sederhana",
+  "description": "Latihan listening bertema teks informasi sederhana dengan 3 materi.",
+  "sequence": 5,
+  "levelCode": "L2",
+  "pathPosition": 108,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Melatih pemahaman menyimak berbasis naskah untuk topik Listening: Teks informasi sederhana."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Naskah Menyimak (Script Only)",
+      "payload": [
+        {
+          "id": "LST-020",
+          "title": "Informasi kereta ke Tokyo",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "次の電車は東京行きです。三番線から出ます。",
+              "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+              "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+              "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "次の電車は東京行きです。三番線から出ます。"
+            }
+          ]
+        },
+        {
+          "id": "LST-021",
+          "title": "Informasi kereta ke Tokyo (2)",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "次の電車は東京行きです。三番線から出ます。",
+              "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+              "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+              "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "次の電車は東京行きです。三番線から出ます。"
+            }
+          ]
+        },
+        {
+          "id": "LST-022",
+          "title": "Informasi kereta ke Tokyo (3)",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "次の電車は東京行きです。三番線から出ます。",
+              "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+              "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+              "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "次の電車は東京行きです。三番線から出ます。"
+            }
+          ]
+        },
+        {
+          "id": "LST-023",
+          "title": "Informasi kereta ke Tokyo (4)",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "次の電車は東京行きです。三番線から出ます。",
+              "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+              "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+              "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "次の電車は東京行きです。三番線から出ます。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Latihan menyimak berbasis naskah — audio belum tersedia. Baca naskah dialog/monolog dengan cermat untuk memahami maksud pembicara."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Audio rekaman belum tersedia pada paket konten saat ini; gunakan panel naskah yang tersedia."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Melewatkan perbedaan vokal panjang (おばあさん vs おばさん) atau bentuk negatif di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Perhatikan kata kunci waktu, tempat, dan penolakan halus dalam percakapan."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-LST-004"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "b797e2c5821fcbcb7bf1711d88c03ab2043bd910f9e5c86c229d0a741978b670"
+}

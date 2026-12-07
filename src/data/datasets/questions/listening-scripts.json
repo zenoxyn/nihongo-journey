@@ -1,0 +1,785 @@
+[
+  {
+    "contentKey": "LST-001",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan panjang vokal 1",
+    "levelCode": "L1",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "おばあさん",
+        "reading": "おばあさん",
+        "romaji": "Obāsan",
+        "translationId": "nenek"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "おばあさん"
+      }
+    ],
+    "status": "published",
+    "contentHash": "a70bd5a77c17b956afc6725c8c485bf6f433832a60260ce209dfde7ee7eb67d2"
+  },
+  {
+    "contentKey": "LST-002",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan panjang vokal 1 (2)",
+    "levelCode": "L1",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "おばあさん",
+        "reading": "おばあさん",
+        "romaji": "Obāsan",
+        "translationId": "nenek"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "おばあさん"
+      }
+    ],
+    "status": "published",
+    "contentHash": "1d121aa757115857c205289da1b8e0c2e0390912fd466ee1c3f06c4f0b65a536"
+  },
+  {
+    "contentKey": "LST-003",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan panjang vokal 1 (3)",
+    "levelCode": "L1",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "おばあさん",
+        "reading": "おばあさん",
+        "romaji": "Obāsan",
+        "translationId": "nenek"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "おばあさん"
+      }
+    ],
+    "status": "published",
+    "contentHash": "b8197d0c9490f483b5bd022b0ad4297ab35480e722a216c7b4e94653f5652d92"
+  },
+  {
+    "contentKey": "LST-004",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan panjang vokal 1 (4)",
+    "levelCode": "L1",
+    "position": 4,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "おばあさん",
+        "reading": "おばあさん",
+        "romaji": "Obāsan",
+        "translationId": "nenek"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "おばあさん"
+      }
+    ],
+    "status": "published",
+    "contentHash": "5fbd023429e235eca99df6239aa24e86b465cdf37756ba2382f60c8e4b2614ae"
+  },
+  {
+    "contentKey": "LST-005",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan panjang vokal 1 (5)",
+    "levelCode": "L1",
+    "position": 5,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "おばあさん",
+        "reading": "おばあさん",
+        "romaji": "Obāsan",
+        "translationId": "nenek"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "おばあさん"
+      }
+    ],
+    "status": "published",
+    "contentHash": "62a5d283e98addc79d39b959be0064bcdc301f39af530295c6ee8b6701c42a15"
+  },
+  {
+    "contentKey": "LST-006",
+    "lessonId": "LES-LST-002",
+    "kind": "listening",
+    "passageType": "words",
+    "title": "Membedakan kata dan frasa",
+    "levelCode": "L1",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "きってを 買います。",
+        "reading": "きって を かいます。",
+        "romaji": "Kitte o kaimasu.",
+        "translationId": "Saya membeli perangko."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "きってを 買います。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "43f0e47c4517d36feee38fe1ceac6c9212d5b4c0550b2110d7e73eb5b83bc2e4"
+  },
+  {
+    "contentKey": "LST-007",
+    "lessonId": "LES-LST-002",
+    "kind": "listening",
+    "passageType": "words",
+    "title": "Membedakan kata dan frasa (2)",
+    "levelCode": "L1",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "きってを 買います。",
+        "reading": "きって を かいます。",
+        "romaji": "Kitte o kaimasu.",
+        "translationId": "Saya membeli perangko."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "きってを 買います。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "604c6b5dc77d47b1aa366bd45b24ecde64804380ba751274fed9051cb74f0020"
+  },
+  {
+    "contentKey": "LST-008",
+    "lessonId": "LES-LST-002",
+    "kind": "listening",
+    "passageType": "words",
+    "title": "Membedakan kata dan frasa (3)",
+    "levelCode": "L1",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "きってを 買います。",
+        "reading": "きって を かいます。",
+        "romaji": "Kitte o kaimasu.",
+        "translationId": "Saya membeli perangko."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "きってを 買います。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "2137910f6e7cae5ea9515a1edbaf5719d218710b957a14a4e5ac241fe07d1bbe"
+  },
+  {
+    "contentKey": "LST-009",
+    "lessonId": "LES-LST-002",
+    "kind": "listening",
+    "passageType": "words",
+    "title": "Membedakan kata dan frasa (4)",
+    "levelCode": "L1",
+    "position": 4,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "きってを 買います。",
+        "reading": "きって を かいます。",
+        "romaji": "Kitte o kaimasu.",
+        "translationId": "Saya membeli perangko."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "きってを 買います。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "151ddaa85381df9a36544914b0b7ab5278bb87784df36f6c28a0cc2cc6bb1731"
+  },
+  {
+    "contentKey": "LST-010",
+    "lessonId": "LES-LST-002",
+    "kind": "listening",
+    "passageType": "words",
+    "title": "Membedakan kata dan frasa (5)",
+    "levelCode": "L1",
+    "position": 5,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "きってを 買います。",
+        "reading": "きって を かいます。",
+        "romaji": "Kitte o kaimasu.",
+        "translationId": "Saya membeli perangko."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "きってを 買います。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "423428278541223156a6068dcd2eda4ce974fbdc4771b4f23bd924c05a6f2ba8"
+  },
+  {
+    "contentKey": "LST-011",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Percakapan menanyakan waktu",
+    "levelCode": "L2",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今、何時ですか。B：午後三時です。",
+        "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+        "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+        "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今、何時ですか。B：午後三時です。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "86091fffa6cb63984a789f3ec58fc3eaa657c4c54e92340e016fc420b094173c"
+  },
+  {
+    "contentKey": "LST-012",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Percakapan menanyakan waktu (2)",
+    "levelCode": "L2",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今、何時ですか。B：午後三時です。",
+        "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+        "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+        "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今、何時ですか。B：午後三時です。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "aad21b993b613c526efa59ce96a37c7a4a03ddc512302d2898d576fdafc4621c"
+  },
+  {
+    "contentKey": "LST-013",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Percakapan menanyakan waktu (3)",
+    "levelCode": "L2",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今、何時ですか。B：午後三時です。",
+        "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+        "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+        "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今、何時ですか。B：午後三時です。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "5fb9fbd980cba8e33de125fad73aa786a801453dd4e7655b2e58e8f7f083d41d"
+  },
+  {
+    "contentKey": "LST-014",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Percakapan menanyakan waktu (4)",
+    "levelCode": "L2",
+    "position": 4,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今、何時ですか。B：午後三時です。",
+        "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+        "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+        "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今、何時ですか。B：午後三時です。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "e16bdc6ac180367c5cbd99188f26afdfd557418eaa7bd9a3147cd22599a47d02"
+  },
+  {
+    "contentKey": "LST-015",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Percakapan menanyakan waktu (5)",
+    "levelCode": "L2",
+    "position": 5,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今、何時ですか。B：午後三時です。",
+        "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+        "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+        "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今、何時ですか。B：午後三時です。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "a51f1be485f2be80d29622e9231187a43906a3c31bd3f7e38e63c01f445045d6"
+  },
+  {
+    "contentKey": "LST-016",
+    "lessonId": "LES-LST-004",
+    "kind": "listening",
+    "passageType": "monologue",
+    "title": "Aktivitas pagi hari",
+    "levelCode": "L2",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+        "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+        "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+        "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "毎朝六時に起きて、コーヒーを飲みます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "10b0abefe8700a6c8fc531cdddf989371e53fb1c48f37ab18265941ff3d9ffde"
+  },
+  {
+    "contentKey": "LST-017",
+    "lessonId": "LES-LST-004",
+    "kind": "listening",
+    "passageType": "monologue",
+    "title": "Aktivitas pagi hari (2)",
+    "levelCode": "L2",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+        "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+        "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+        "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "毎朝六時に起きて、コーヒーを飲みます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "9e34a23205198a607977b3cd076ab7d44418e86bfe870a13d1407ad885a9fd65"
+  },
+  {
+    "contentKey": "LST-018",
+    "lessonId": "LES-LST-004",
+    "kind": "listening",
+    "passageType": "monologue",
+    "title": "Aktivitas pagi hari (3)",
+    "levelCode": "L2",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+        "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+        "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+        "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "毎朝六時に起きて、コーヒーを飲みます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "841e88361ed0e5859e53fe512f7b47b755b53e68072d3ff69b2d4e84e97bfcbd"
+  },
+  {
+    "contentKey": "LST-019",
+    "lessonId": "LES-LST-004",
+    "kind": "listening",
+    "passageType": "monologue",
+    "title": "Aktivitas pagi hari (4)",
+    "levelCode": "L2",
+    "position": 4,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+        "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+        "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+        "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "毎朝六時に起きて、コーヒーを飲みます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "24094fb66e1e94940b7d6ea08587bb7ed81cedf31fcc8a97e924a30d8e8c8c2b"
+  },
+  {
+    "contentKey": "LST-020",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Informasi kereta ke Tokyo",
+    "levelCode": "L3",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "次の電車は東京行きです。三番線から出ます。",
+        "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+        "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+        "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "次の電車は東京行きです。三番線から出ます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "f8756d54cf6a78fb20240a88c95bfaef69422f1dc2fe695ad671f9d63ded8cec"
+  },
+  {
+    "contentKey": "LST-021",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Informasi kereta ke Tokyo (2)",
+    "levelCode": "L3",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "次の電車は東京行きです。三番線から出ます。",
+        "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+        "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+        "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "次の電車は東京行きです。三番線から出ます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "ab7562a45e53fb3a243db2409309d0f290876df460ccb8ce543f7ba59488fc1f"
+  },
+  {
+    "contentKey": "LST-022",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Informasi kereta ke Tokyo (3)",
+    "levelCode": "L3",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "次の電車は東京行きです。三番線から出ます。",
+        "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+        "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+        "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "次の電車は東京行きです。三番線から出ます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "5c17b9d73130b4aa6c78f7cb1091483e5fa7eb3786f25ca8684bf035de3f6b53"
+  },
+  {
+    "contentKey": "LST-023",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Informasi kereta ke Tokyo (4)",
+    "levelCode": "L3",
+    "position": 4,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "次の電車は東京行きです。三番線から出ます。",
+        "reading": "つぎ の でんしゃ は とうきょう いき です。さんばんせん から でます。",
+        "romaji": "Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.",
+        "translationId": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "次の電車は東京行きです。三番線から出ます。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "037fa0837fcbfce408f85006b211904168a882c694aa2e9ab0975495c1070072"
+  },
+  {
+    "contentKey": "LST-024",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Menentukan maksud pembicara",
+    "levelCode": "L3",
+    "position": 1,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+        "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+        "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+        "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "aab6e0a925c9183f5a7301dfaac95607125846c9f59791e11d974d536f6ccc1c"
+  },
+  {
+    "contentKey": "LST-025",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Menentukan maksud pembicara (2)",
+    "levelCode": "L3",
+    "position": 2,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+        "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+        "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+        "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "dff1b32169757f737e7310803f44029ad58d1a493f0aef274bf0f4974c5268d8"
+  },
+  {
+    "contentKey": "LST-026",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Menentukan maksud pembicara (3)",
+    "levelCode": "L3",
+    "position": 3,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+        "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+        "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+        "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "94314c762598b1711aac1d3beef75217772c82d795d051134345a813168621f1"
+  },
+  {
+    "contentKey": "LST-027",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Menentukan maksud pembicara (4)",
+    "levelCode": "L3",
+    "position": 4,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+        "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+        "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+        "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "script_only",
+    "audioPath": null,
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "c22f49165d5f9ba9d1341d2d8b89a5fb5121d8f9df61b2de9080866bdfc42f36"
+  }
+]

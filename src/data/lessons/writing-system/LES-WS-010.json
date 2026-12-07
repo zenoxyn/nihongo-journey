@@ -1,0 +1,117 @@
+{
+  "contentKey": "LES-WS-010",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris わ (wa, wo, n)",
+  "description": "Mempelajari baris わ (wa, wo, n) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 10,
+  "levelCode": "L0",
+  "pathPosition": 10,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 3 karakter Hiragana (わ を ん).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "わ",
+          "romaji": "wa",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "を",
+          "romaji": "o",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ん",
+          "romaji": "n",
+          "strokeCount": 1,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. わ dibaca 'wa', を dibaca 'o' (hanya sebagai partikel), ん adalah bunyi 'n' yang berdiri sendiri. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "わ",
+          "romaji": "wa",
+          "word": "わたし",
+          "reading": "わたし",
+          "word_romaji": "watashi",
+          "meaning_id": "saya"
+        },
+        {
+          "char": "ん",
+          "romaji": "n",
+          "word": "ほん",
+          "reading": "ほん",
+          "word_romaji": "hon",
+          "meaning_id": "buku"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membaca を sebagai 'wo'; pada romaji Hepburn dibaca/ditulis 'o'.",
+        "Menganggap ん dapat berdiri di awal kata; tidak ada kata Jepang asli yang diawali ん."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris わ (wa, wo, n). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-044"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-045"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-046"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-009"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "7a02d4abaf7d6cd36e9efe58f2d8bd2732eea89a299080fb17b86243b63cbb36"
+}

@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-011",
+  "unitId": "UNIT-011",
+  "area": "vocabulary",
+  "title": "Kosakata: Orang dan pekerjaan (bagian 2)",
+  "description": "Mempelajari 9 kosakata bertema orang dan pekerjaan.",
+  "sequence": 11,
+  "levelCode": "L2",
+  "pathPosition": 38,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Orang dan pekerjaan (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-017",
+          "word": "会社員",
+          "reading": "かいしゃいん",
+          "romaji": "kaishain",
+          "meaning_id": "pegawai perusahaan",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 9 kosakata bertema orang dan pekerjaan. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "兄は会社員です。",
+          "reading": "あに は かいしゃいん です。",
+          "romaji": "Ani wa kaishain desu.",
+          "meaning_id": "Kakak laki-laki saya pegawai kantor."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-017"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-010"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "73da297663883c97d375d0b263300cb075821d40ab1c00a95c4329d084c02789"
+}

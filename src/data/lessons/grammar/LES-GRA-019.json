@@ -1,0 +1,183 @@
+{
+  "contentKey": "LES-GRA-019",
+  "unitId": "UNIT-037",
+  "area": "grammar",
+  "title": "Izin, larangan, dan bentuk ない",
+  "description": "Mempelajari pola: 〜てもいいです・〜てはいけません (izin dan larangan); Bentuk ない dan 〜ないでください.",
+  "sequence": 19,
+  "levelCode": "L3",
+  "pathPosition": 95,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Izin, larangan, dan bentuk ない»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-021",
+          "name": "Izin, larangan, dan bentuk ない",
+          "structure": "V-てもいいです / V-てはいけません / V-ないでください",
+          "function": "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Izin, larangan, dan bentuk ない: 〜てもいいです untuk izin (boleh); 〜てはいけません untuk larangan; 〜ないでください untuk meminta jangan melakukan sesuatu. Catatan: pola izin/larangan ini juga berbatasan dengan awal N4."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "ここで写真を撮ってもいいです。",
+          "reading": "ここ で しゃしん を とっても いい です。",
+          "romaji": "Koko de shashin o totte mo ii desu.",
+          "meaning_id": "Di sini boleh mengambil foto."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai 〜ませんください untuk meminta jangan melakukan sesuatu"
+      ]
+    },
+    {
+      "blockType": "conjugation_table",
+      "title": "Tabel Konjugasi Kata Kerja",
+      "payload": [
+        {
+          "dict": "たべます",
+          "group": "2",
+          "masu": "たべます",
+          "te": "たべて",
+          "nai": "たべない",
+          "romaji_dict": "taberu",
+          "romaji_masu": "tabemasu",
+          "romaji_te": "tabete",
+          "romaji_nai": "tabenai",
+          "meaning_id": "makan"
+        },
+        {
+          "dict": "のみます",
+          "group": "1",
+          "masu": "のみます",
+          "te": "のんで",
+          "nai": "のまない",
+          "romaji_dict": "nomu",
+          "romaji_masu": "nomimasu",
+          "romaji_te": "nonde",
+          "romaji_nai": "nomanai",
+          "meaning_id": "minum"
+        },
+        {
+          "dict": "いきます",
+          "group": "1",
+          "masu": "いきます",
+          "te": "いって",
+          "nai": "いかない",
+          "romaji_dict": "iku",
+          "romaji_masu": "ikimasu",
+          "romaji_te": "itte",
+          "romaji_nai": "ikanai",
+          "meaning_id": "pergi"
+        },
+        {
+          "dict": "みます",
+          "group": "2",
+          "masu": "みます",
+          "te": "みて",
+          "nai": "みない",
+          "romaji_dict": "miru",
+          "romaji_masu": "mimasu",
+          "romaji_te": "mite",
+          "romaji_nai": "minai",
+          "meaning_id": "melihat"
+        },
+        {
+          "dict": "します",
+          "group": "3",
+          "masu": "します",
+          "te": "して",
+          "nai": "しない",
+          "romaji_dict": "suru",
+          "romaji_masu": "shimasu",
+          "romaji_te": "shite",
+          "romaji_nai": "shinai",
+          "meaning_id": "melakukan"
+        },
+        {
+          "dict": "きます",
+          "group": "3",
+          "masu": "きます",
+          "te": "きて",
+          "nai": "こない",
+          "romaji_dict": "kuru",
+          "romaji_masu": "kimasu",
+          "romaji_te": "kite",
+          "romaji_nai": "konai",
+          "meaning_id": "datang"
+        },
+        {
+          "dict": "かきます",
+          "group": "1",
+          "masu": "かきます",
+          "te": "かいて",
+          "nai": "かかない",
+          "romaji_dict": "kaku",
+          "romaji_masu": "kakimasu",
+          "romaji_te": "kaite",
+          "romaji_nai": "kakanai",
+          "meaning_id": "menulis"
+        },
+        {
+          "dict": "はなします",
+          "group": "1",
+          "masu": "はなします",
+          "te": "はなして",
+          "nai": "はなさない",
+          "romaji_dict": "hanasu",
+          "romaji_masu": "hanashimasu",
+          "romaji_te": "hanashite",
+          "romaji_nai": "hanasanai",
+          "meaning_id": "berbicara"
+        }
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Izin, larangan, dan bentuk ない sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-021"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-018"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "3f2079cfbe9def87112605b12fb9cf9720f7eeceaa07dbe2fa7646ac8d16f888"
+}

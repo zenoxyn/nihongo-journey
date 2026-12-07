@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-012",
+  "unitId": "UNIT-034",
+  "area": "grammar",
+  "title": "Kata sifat-na dan menerangkan kata benda",
+  "description": "Mempelajari pola: Kata sifat-na (positif/negatif/lampau); Menerangkan kata benda dengan kata sifat.",
+  "sequence": 12,
+  "levelCode": "L2",
+  "pathPosition": 63,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kata sifat-na dan menerangkan kata benda»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-014",
+          "name": "Kata sifat-na dan menerangkan kata benda",
+          "structure": "A-な です / A-な N / A じゃありません",
+          "function": "Menggambarkan sifat menggunakan kata sifat-na"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata sifat-na dan menerangkan kata benda: Kata sifat-na membutuhkan な saat diletakkan sebelum kata benda, tetapi tidak memakai な saat sebelum です. Negatifnya mengikuti pola kata benda (じゃありません)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "静かな部屋です。",
+          "reading": "しずか な へや です。",
+          "romaji": "Shizuka na heya desu.",
+          "meaning_id": "Ini kamar yang tenang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menghilangkan な di depan kata benda (contoh: 静か部屋)"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kata sifat-na dan menerangkan kata benda sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-014"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-011"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "92be380a3d3e2750a3db022241e077a84dc7491f668dacdfae3a77353582c15e"
+}

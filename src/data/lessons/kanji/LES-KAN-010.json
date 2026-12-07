@@ -1,0 +1,87 @@
+{
+  "contentKey": "LES-KAN-010",
+  "unitId": "UNIT-047",
+  "area": "kanji",
+  "title": "Kanji: Waktu (bagian 2)",
+  "description": "Mempelajari 4 kanji kelompok waktu.",
+  "sequence": 10,
+  "levelCode": "L1",
+  "pathPosition": 96,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Waktu (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-012",
+          "char": "週",
+          "meaning_id": "minggu (pekan)",
+          "onyomi": [
+            "シュウ"
+          ],
+          "kunyomi": [],
+          "stroke_count": 11
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 4 kanji kelompok waktu. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Diagram urutan goresan belum tersedia pada dataset ini."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "来週テストがあります。",
+          "reading": "らいしゅう テスト が あります。",
+          "romaji": "Raishū tesuto ga arimasu.",
+          "meaning_id": "Minggu depan ada ujian."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Diagram urutan goresan belum tersedia; fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar membaca onyomi dan kunyomi saat kanji digabung dengan kanji lain vs diikuti okurigana."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-012"
+    }
+  ],
+  "prerequisites": [
+    "LES-KAN-009"
+  ],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "54edd50c66a8f03bd8be12ad44cbb9ff4c3fda2f7ce849c44ad72e9008944ab7"
+}

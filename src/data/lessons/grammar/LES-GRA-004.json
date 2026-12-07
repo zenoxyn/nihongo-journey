@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-004",
+  "unitId": "UNIT-032",
+  "area": "grammar",
+  "title": "Kata tanya",
+  "description": "Mempelajari pola: Kata tanya (なに, だれ, いつ, どこ, いくら, どう, どうして).",
+  "sequence": 4,
+  "levelCode": "L1",
+  "pathPosition": 34,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kata tanya dasar (なに・だれ・いつ・どこ)»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-006",
+          "name": "Kata tanya dasar (なに・だれ・いつ・どこ)",
+          "structure": "Kata tanya + partikel + Predikat か",
+          "function": "Menanyakan informasi spesifik"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata tanya dasar (なに・だれ・いつ・どこ): Letakkan kata tanya langsung di posisi informasi yang ingin ditanyakan lalu akhiri kalimat dengan か. Partikel は biasanya diganti が setelah kata tanya jika berfungsi sebagai subjek."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "トイレはどこですか。",
+          "reading": "トイレ は どこ です か。",
+          "romaji": "Toire wa doko desu ka.",
+          "meaning_id": "Toilet di mana?"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai は setelah だれ atau なに sebagai subjek"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kata tanya sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-006"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-003"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "3acf843033c9a600385c946542b0d570afbe6952269e6e3daf9eb0ef555ccf77"
+}

@@ -1,0 +1,104 @@
+{
+  "contentKey": "LES-VOC-018",
+  "unitId": "UNIT-015",
+  "area": "vocabulary",
+  "title": "Kosakata: Makanan dan minuman (bagian 2)",
+  "description": "Mempelajari 13 kosakata bertema makanan dan minuman.",
+  "sequence": 18,
+  "levelCode": "L2",
+  "pathPosition": 50,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Makanan dan minuman (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-025",
+          "word": "コーヒー",
+          "reading": "コーヒー",
+          "romaji": "kōhī",
+          "meaning_id": "kopi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-052",
+          "word": "水",
+          "reading": "みず",
+          "romaji": "mizu",
+          "meaning_id": "air",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 13 kosakata bertema makanan dan minuman. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "朝コーヒーを飲みます。",
+          "reading": "あさ コーヒー を のみます。",
+          "romaji": "Asa kōhī o nomimasu.",
+          "meaning_id": "Pagi hari saya minum kopi."
+        },
+        {
+          "japanese": "冷たい水を飲みます。",
+          "reading": "つめたい みず を のみます。",
+          "romaji": "Tsumetai mizu o nomimasu.",
+          "meaning_id": "Saya minum air dingin."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-025"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-052"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-017"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "5fca4137da9236fc2a48007812b5dd3b59b2be18ce5fa11c2969e007452f710c"
+}

@@ -1,0 +1,433 @@
+import { AlertTriangle, Download, Moon, Palette, RotateCcw, Sun, Upload } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { ThemePreviewCard } from '@/src/components/ThemePreviewCard';
+import { useApp } from '@/src/context/AppContext';
+import { isValidTimezone } from '@/src/schemas/user';
+import { type AppThemeId, THEME_LIST, type ThemeMode, useTheme } from '@/src/theme';
+
+const COMMON_TIMEZONES = [
+  'Asia/Jakarta',
+  'Asia/Makassar',
+  'Asia/Jayapura',
+  'Asia/Tokyo',
+  'UTC',
+];
+
+export default function SettingsPage() {
+  const { settings, updateSettings, resetSettings, services, bumpRevision, showToast } = useApp();
+  const { themeId, themeMode, setTheme, setThemeMode } = useTheme();
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const [thresholdInput, setThresholdInput] = useState(String(settings.masteryThresholdPercent));
+  const [timezoneInput, setTimezoneInput] = useState(settings.timezone);
+  const [importMode, setImportMode] = useState<'replace' | 'merge'>('merge');
+  const [confirmReset, setConfirmReset] = useState(false);
+
+  const handleSelectTheme = (nextTheme: AppThemeId) => {
+    const applied = setTheme(nextTheme);
+    const label = THEME_LIST.find((t) => t.id === applied)?.name ?? applied;
+    showToast(`Tema tampilan diubah ke ${label}.`, 'success');
+  };
+
+  const handleSelectMode = (nextMode: ThemeMode) => {
+    const applied = setThemeMode(nextMode);
+    showToast(
+      applied === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.',
+      'info'
+    );
+  };
+
+  const handleSaveThreshold = () => {
+    const val = Number(thresholdInput);
+    if (!Number.isInteger(val) || val < 1 || val > 100) {
+      showToast('Ambang penguasaan harus berupa bilangan bulat 1–100%.', 'error');
+      return;
+    }
+    updateSettings({ masteryThresholdPercent: val });
+    showToast(`Ambang penguasaan diperbarui ke ${val}%.`, 'success');
+  };
+
+  const handleSaveTimezone = (tz: string) => {
+    setTimezoneInput(tz);
+    if (!isValidTimezone(tz)) {
+      showToast('Zona waktu IANA tidak valid.', 'error');
+      return;
+    }
+    updateSettings({ timezone: tz });
+    showToast(`Zona waktu diperbarui ke ${tz}.`, 'success');
+  };
+
+  const handleExport = () => {
+    const data = services.exportImport.exportAll(new Date().toISOString());
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `nihongo-journey-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    showToast('File cadangan JSON berhasil diunduh.', 'success');
+  };
+
+  const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const summary = services.exportImport.importJson(text, importMode);
+      const latest = services.settings.getSettings();
+      updateSettings(latest);
+      setThresholdInput(String(latest.masteryThresholdPercent));
+      setTimezoneInput(latest.timezone);
+      bumpRevision();
+      showToast(
+        `Impor (${summary.mode}) berhasil: ${summary.progressCount} lesson, ${summary.reviewCardsCount} kartu SRS.`,
+        'success'
+      );
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Gagal mengimpor file JSON.', 'error');
+    } finally {
+      if (fileInputRef.current) fileInputRef.current.value = '';
+    }
+  };
+
+  const handleResetAll = async () => {
+    await services.exportImport.resetAllData();
+    const def = resetSettings();
+    setThresholdInput(String(def.masteryThresholdPercent));
+    setTimezoneInput(def.timezone);
+    setConfirmReset(false);
+    bumpRevision();
+    showToast('Seluruh data belajar lokal telah diatur ulang.', 'info');
+  };
+
+  return (
+    <div className="space-y-4 sm:space-y-6 max-w-4xl">
+      <header className="space-y-0.5 sm:space-y-1">
+        <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display">
+          Pengaturan &amp; Cadangan Data
+        </h1>
+        <p className="text-xs sm:text-sm text-[var(--color-text-secondary)]">
+          <span className="sm:hidden">Atur tema, tampilan aksara, streak, dan cadangan JSON.</span>
+          <span className="hidden sm:inline">
+            Atur tema tampilan aplikasi, teks Jepang, zona waktu lokal untuk streak, ambang penguasaan,
+            serta ekspor atau impor data belajar Anda dalam format JSON.
+          </span>
+        </p>
+      </header>
+
+      {/* Appearance -> Theme Selector */}
+      <section className="theme-card p-3.5 sm:p-6 space-y-3 sm:space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+          <div>
+            <div className="text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)] flex items-center gap-1.5">
+              <Palette className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Appearance → Theme</span>
+            </div>
+            <h2 className="text-base font-semibold text-[var(--color-text)] mt-0.5 theme-display">
+              Pilih Tema &amp; Mode Terang / Gelap
+            </h2>
+            <p className="text-xs text-[var(--color-text-secondary)] mt-0.5">
+              Setiap tema mendukung mode terang dan gelap, diterapkan langsung tanpa mengubah
+              progres belajar Anda.
+            </p>
+          </div>
+
+          <div
+            role="group"
+            aria-label="Mode warna terang atau gelap"
+            className="w-full sm:w-auto grid grid-cols-2 sm:inline-flex items-center p-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-subtle)] shrink-0 self-start"
+          >
+            <button
+              type="button"
+              aria-pressed={themeMode === 'light'}
+              data-testid="theme-mode-light"
+              onClick={() => handleSelectMode('light')}
+              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 rounded-md text-xs font-semibold transition-colors whitespace-nowrap ${
+                themeMode === 'light'
+                  ? 'bg-[var(--color-primary)] text-[var(--color-primary-contrast)] shadow-xs'
+                  : 'text-[var(--color-text-secondary)] hover:text-[var(--color-text)]'
+              }`}
+            >
+              <Sun className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Terang</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed={themeMode === 'dark'}
+              data-testid="theme-mode-dark"
+              onClick={() => handleSelectMode('dark')}
+              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 rounded-md text-xs font-semibold transition-colors whitespace-nowrap ${
+                themeMode === 'dark'
+                  ? 'bg-[var(--color-primary)] text-[var(--color-primary-contrast)] shadow-xs'
+                  : 'text-[var(--color-text-secondary)] hover:text-[var(--color-text)]'
+              }`}
+            >
+              <Moon className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Gelap</span>
+            </button>
+          </div>
+        </div>
+
+        <div
+          className="grid sm:grid-cols-3 gap-4"
+          role="radiogroup"
+          aria-label="Appearance Theme"
+        >
+          {THEME_LIST.map((def) => (
+            <ThemePreviewCard
+              key={def.id}
+              definition={def}
+              mode={themeMode}
+              selected={themeId === def.id}
+              onSelect={handleSelectTheme}
+            />
+          ))}
+        </div>
+      </section>
+
+      {/* Display Toggles */}
+      <section className="theme-card p-4 sm:p-6 space-y-5 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+          Tampilan Bacaan
+        </h2>
+
+        <label className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer">
+          <div>
+            <div className="text-sm font-medium text-[var(--color-text)]">Tampilkan Romaji</div>
+            <p className="text-xs text-[var(--color-text-secondary)]">
+              Menampilkan huruf Latin romaji pada materi dan contoh kalimat. Soal yang menguji
+              romaji secara langsung tetap menampilkan opsi romaji.
+            </p>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.showRomaji}
+            onChange={(e) => {
+              updateSettings({ showRomaji: e.target.checked });
+              showToast(
+                e.target.checked ? 'Romaji ditampilkan.' : 'Romaji disembunyikan.',
+                'info'
+              );
+            }}
+            className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-primary)]"
+          />
+        </label>
+
+        <label className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer pt-4 border-t theme-divider">
+          <div>
+            <div className="text-sm font-medium text-[var(--color-text)]">
+              Tampilkan Baris Bacaan (Kana)
+            </div>
+            <p className="text-xs text-[var(--color-text-secondary)]">
+              Menampilkan bacaan hiragana/kana di bawah kata berkanji untuk membantu latihan membaca.
+            </p>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.showReadingLine}
+            onChange={(e) => {
+              updateSettings({ showReadingLine: e.target.checked });
+              showToast(
+                e.target.checked ? 'Baris bacaan ditampilkan.' : 'Baris bacaan disembunyikan.',
+                'info'
+              );
+            }}
+            className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-primary)]"
+          />
+        </label>
+      </section>
+
+      {/* Mastery Threshold & Timezone */}
+      <section className="theme-card p-4 sm:p-6 space-y-5 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+          Aturan Belajar &amp; Zona Waktu
+        </h2>
+
+        <div className="space-y-2">
+          <label
+            htmlFor="threshold-input"
+            className="block text-sm font-medium text-[var(--color-text)]"
+          >
+            Ambang Penguasaan Lesson (%)
+          </label>
+          <p className="text-xs text-[var(--color-text-secondary)]">
+            Skor evaluasi minimum agar lesson berstatus &ldquo;Dikuasai&rdquo; (aturan aplikasi,
+            default 80%).
+          </p>
+          <div className="flex items-center gap-2">
+            <input
+              id="threshold-input"
+              type="number"
+              min={1}
+              max={100}
+              value={thresholdInput}
+              onChange={(e) => setThresholdInput(e.target.value)}
+              className="w-28 px-3 py-2.5 sm:py-2 theme-input text-sm tabular-nums"
+            />
+            <button
+              type="button"
+              onClick={handleSaveThreshold}
+              className="px-4 py-2.5 sm:py-2 theme-btn-primary text-xs font-medium"
+            >
+              Terapkan
+            </button>
+          </div>
+        </div>
+
+        <div className="space-y-2 pt-4 border-t theme-divider">
+          <label
+            htmlFor="timezone-select"
+            className="block text-sm font-medium text-[var(--color-text)]"
+          >
+            Zona Waktu Lokal (IANA)
+          </label>
+          <p className="text-xs text-[var(--color-text-secondary)]">
+            Digunakan untuk menghitung batas hari pada streak, batas harian XP review, dan ringkasan
+            jatuh tempo hari ini.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-2">
+            <select
+              id="timezone-select"
+              value={COMMON_TIMEZONES.includes(timezoneInput) ? timezoneInput : ''}
+              onChange={(e) => {
+                if (e.target.value) handleSaveTimezone(e.target.value);
+              }}
+              className="w-full sm:w-auto px-3 py-2.5 sm:py-2 theme-input text-sm"
+            >
+              {COMMON_TIMEZONES.map((tz) => (
+                <option key={tz} value={tz}>
+                  {tz}
+                </option>
+              ))}
+              {!COMMON_TIMEZONES.includes(timezoneInput) && (
+                <option value="">Kustom ({timezoneInput})</option>
+              )}
+            </select>
+            <div className="flex gap-2 flex-1 min-w-0">
+              <input
+                type="text"
+                aria-label="Zona waktu IANA kustom"
+                value={timezoneInput}
+                onChange={(e) => setTimezoneInput(e.target.value)}
+                className="flex-1 min-w-0 px-3 py-2.5 sm:py-2 theme-input text-sm"
+              />
+              <button
+                type="button"
+                onClick={() => handleSaveTimezone(timezoneInput)}
+                className="px-4 py-2.5 sm:py-2 theme-btn-secondary text-xs font-medium shrink-0"
+              >
+                Simpan
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Export / Import JSON */}
+      <section className="theme-card p-4 sm:p-6 space-y-4 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+          Ekspor &amp; Impor Data (JSON)
+        </h2>
+        <p className="text-xs text-[var(--color-text-secondary)]">
+          Seluruh progres, riwayat asesmen, kartu review SRS, kosakata pribadi, XP, dan pencapaian
+          disimpan lokal di browser Anda. Unduh cadangan secara berkala untuk memindahkan data antar
+          perangkat.
+        </p>
+
+        <div className="flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={handleExport}
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 theme-btn-primary text-xs font-medium"
+          >
+            <Download className="w-4 h-4" />
+            Ekspor Semua Data (JSON)
+          </button>
+        </div>
+
+        <div className="pt-4 border-t theme-divider space-y-3">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[var(--color-text)]">
+            <span className="font-medium">Mode impor:</span>
+            <label className="inline-flex items-center gap-1.5 py-1 cursor-pointer">
+              <input
+                type="radio"
+                name="importMode"
+                checked={importMode === 'merge'}
+                onChange={() => setImportMode('merge')}
+                className="accent-[var(--color-primary)]"
+              />
+              Gabungkan (Merge)
+            </label>
+            <label className="inline-flex items-center gap-1.5 py-1 cursor-pointer">
+              <input
+                type="radio"
+                name="importMode"
+                checked={importMode === 'replace'}
+                onChange={() => setImportMode('replace')}
+                className="accent-[var(--color-primary)]"
+              />
+              Timpa Semua (Replace)
+            </label>
+          </div>
+          <div>
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="application/json,.json"
+              onChange={handleImportFile}
+              className="hidden"
+              id="import-json-input"
+            />
+            <label
+              htmlFor="import-json-input"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 sm:py-2 theme-btn-secondary text-xs font-medium cursor-pointer"
+            >
+              <Upload className="w-4 h-4" />
+              Pilih File JSON untuk Impor
+            </label>
+          </div>
+        </div>
+      </section>
+
+      {/* Danger Zone */}
+      <section className="theme-card border-[var(--color-danger-border)] p-4 sm:p-6 space-y-3 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-danger)] flex items-center gap-2">
+          <AlertTriangle className="w-4 h-4" />
+          Atur Ulang Data Lokal
+        </h2>
+        <p className="text-xs text-[var(--color-text-secondary)]">
+          Menghapus seluruh progres belajar, kartu review, kosakata pribadi, dan riwayat XP dari
+          browser ini. Tindakan ini tidak dapat dibatalkan tanpa cadangan JSON.
+        </p>
+        {!confirmReset ? (
+          <button
+            type="button"
+            onClick={() => setConfirmReset(true)}
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 rounded-lg border border-[var(--color-danger-border)] text-xs font-medium text-[var(--color-danger)] hover:bg-[var(--color-danger-bg)]"
+          >
+            <RotateCcw className="w-3.5 h-3.5" />
+            Reset Semua Data
+          </button>
+        ) : (
+          <div className="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              onClick={handleResetAll}
+              className="flex-1 sm:flex-none px-4 py-2.5 sm:py-2 theme-btn-danger text-xs font-medium"
+            >
+              Ya, Hapus Seluruh Data
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirmReset(false)}
+              className="px-4 py-2.5 sm:py-2 text-xs text-[var(--color-text-secondary)]"
+            >
+              Batal
+            </button>
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}

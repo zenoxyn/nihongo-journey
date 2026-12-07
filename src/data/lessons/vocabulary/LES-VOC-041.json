@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-041",
+  "unitId": "UNIT-029",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata bantu hitung (bagian 2)",
+  "description": "Mempelajari 9 kosakata bertema kata bantu hitung.",
+  "sequence": 41,
+  "levelCode": "L2",
+  "pathPosition": 102,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata bantu hitung (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-048",
+          "word": "一人",
+          "reading": "ひとり",
+          "romaji": "hitori",
+          "meaning_id": "satu orang / sendirian",
+          "pos": "kata bantu hitung"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 9 kosakata bertema kata bantu hitung. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "一人で日本へ行きました。",
+          "reading": "ひとり で にほん へ いきました。",
+          "romaji": "Hitori de Nihon e ikimashita.",
+          "meaning_id": "Saya pergi ke Jepang sendirian."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-048"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-040"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "7c278659d81af2ca56d306340124b5502a3ec6fbae76c2f14c8abfe9afdb53f6"
+}

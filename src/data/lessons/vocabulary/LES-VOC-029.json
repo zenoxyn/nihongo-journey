@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-029",
+  "unitId": "UNIT-022",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata kerja dasar (bagian 4)",
+  "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+  "sequence": 29,
+  "levelCode": "L2",
+  "pathPosition": 75,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata kerja dasar (bagian 4)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-036",
+          "word": "勉強する",
+          "reading": "べんきょうする",
+          "romaji": "benkyō suru",
+          "meaning_id": "belajar",
+          "pos": "kata kerja"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 14 kosakata bertema kata kerja dasar. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "毎日日本語を勉強します。",
+          "reading": "まいにち にほんご を べんきょう します。",
+          "romaji": "Mainichi nihongo o benkyō shimasu.",
+          "meaning_id": "Setiap hari saya belajar bahasa Jepang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-036"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-028"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "a35d568ba5dcf278ddbbb65aa296910ba1fcc6347e8bf8cb79fee62a6cafd1f7"
+}

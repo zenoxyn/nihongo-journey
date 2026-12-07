@@ -1,0 +1,122 @@
+{
+  "contentKey": "LES-VOC-001",
+  "unitId": "UNIT-006",
+  "area": "vocabulary",
+  "title": "Kosakata: Salam dan ungkapan sehari-hari (bagian 1)",
+  "description": "Mempelajari 13 kosakata bertema salam dan ungkapan sehari-hari.",
+  "sequence": 1,
+  "levelCode": "L1",
+  "pathPosition": 23,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Salam dan ungkapan sehari-hari (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-001",
+          "word": "おはよう",
+          "reading": "おはよう",
+          "romaji": "ohayō",
+          "meaning_id": "selamat pagi (akrab)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-002",
+          "word": "おはようございます",
+          "reading": "おはようございます",
+          "romaji": "ohayō gozaimasu",
+          "meaning_id": "selamat pagi (sopan)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-003",
+          "word": "こんにちは",
+          "reading": "こんにちは",
+          "romaji": "konnichiwa",
+          "meaning_id": "selamat siang / halo",
+          "pos": "ungkapan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 13 kosakata bertema salam dan ungkapan sehari-hari. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "おはよう、山田さん。",
+          "reading": "おはよう、 やまだ さん。",
+          "romaji": "Ohayō, Yamada san.",
+          "meaning_id": "Selamat pagi, Yamada."
+        },
+        {
+          "japanese": "先生、おはようございます。",
+          "reading": "せんせい、 おはよう ございます。",
+          "romaji": "Sensei, ohayō gozaimasu.",
+          "meaning_id": "Selamat pagi, guru."
+        },
+        {
+          "japanese": "みなさん、こんにちは。",
+          "reading": "みなさん、 こんにちは。",
+          "romaji": "Minasan, konnichiwa.",
+          "meaning_id": "Halo semuanya."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-001"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-002"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-003"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-010"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "e13294ef53669d9bf2145a9f74ebab2c843b579603983c81a39e221f5640fdc8"
+}

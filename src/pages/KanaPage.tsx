@@ -1,0 +1,296 @@
+import { Check, PlusCircle, Search, X } from 'lucide-react';
+import { useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router';
+import { SpeechButton } from '@/src/components/SpeechPlayer';
+import { useApp } from '@/src/context/AppContext';
+import { filterKana } from '@/src/services';
+import type { KanaCharacter } from '@/src/types/content';
+
+const GROUP_LABELS: Array<{ key: 'ALL' | KanaCharacter['groupType']; label: string }> = [
+  { key: 'ALL', label: 'Semua' },
+  { key: 'basic', label: 'Dasar (Gojūon)' },
+  { key: 'dakuten', label: 'Dakuten' },
+  { key: 'handakuten', label: 'Handakuten' },
+  { key: 'yoon', label: 'Yōon' },
+  { key: 'extended', label: 'Ekstensi Katakana' },
+];
+
+export default function KanaPage() {
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialScript = searchParams.get('script') === 'katakana' ? 'katakana' : 'hiragana';
+  const [script, setScript] = useState<'hiragana' | 'katakana'>(initialScript);
+  const [group, setGroup] = useState<'ALL' | KanaCharacter['groupType']>('ALL');
+  const [query, setQuery] = useState('');
+  const [selected, setSelected] = useState<KanaCharacter | null>(null);
+  const { services, bumpRevision, revision, showToast } = useApp();
+  void revision;
+
+  const list = useMemo(
+    () => filterKana(script, group === 'ALL' ? undefined : group, query),
+    [script, group, query]
+  );
+
+  const handleSelectScript = (next: 'hiragana' | 'katakana') => {
+    setScript(next);
+    setGroup('ALL');
+    setSelected(null);
+    setSearchParams({ script: next });
+  };
+
+  const handleEnroll = (kana: KanaCharacter) => {
+    const res = services.review.enrollCard('kana', kana.contentKey, new Date().toISOString());
+    bumpRevision();
+    showToast(
+      res.created
+        ? `Karakter ${kana.kanaChar} ditambahkan ke Review SRS.`
+        : `Karakter ${kana.kanaChar} sudah terdaftar di Review SRS.`,
+      'success'
+    );
+  };
+
+  const selectedCard = selected
+    ? services.review.findCardByTarget('kana', selected.contentKey)
+    : undefined;
+
+  return (
+    <div className="space-y-4 sm:space-y-6">
+      <header className="space-y-0.5 sm:space-y-1">
+        <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display">
+          Tabel Hiragana &amp; Katakana
+        </h1>
+        <p className="hidden sm:block text-sm text-[var(--color-text-secondary)]">
+          104 karakter Hiragana dan 116 karakter Katakana termasuk dakuten, handakuten, yōon, dan
+          kombinasi kata serapan.
+        </p>
+      </header>
+
+      {/* Script Tabs & Search */}
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3">
+        <div className="grid grid-cols-2 sm:flex gap-2">
+          {(['hiragana', 'katakana'] as const).map((sc) => (
+            <button
+              key={sc}
+              type="button"
+              onClick={() => handleSelectScript(sc)}
+              className={`px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium capitalize text-center ${
+                script === sc
+                  ? 'theme-btn-primary'
+                  : 'theme-btn-secondary text-[var(--color-text-secondary)]'
+              }`}
+            >
+              {sc === 'hiragana' ? 'Hiragana (104)' : 'Katakana (116)'}
+            </button>
+          ))}
+        </div>
+
+        <div className="relative w-full sm:w-64">
+          <Search className="w-4 h-4 text-[var(--color-muted)] absolute left-3 top-1/2 -translate-y-1/2" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Cari romaji atau kana..."
+            className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm theme-input"
+          />
+        </div>
+      </div>
+
+      {/* Group filter buttons */}
+      <div className="flex gap-1.5 overflow-x-auto pb-1 sm:overflow-visible sm:pb-0 sm:flex-wrap sm:gap-2">
+        {GROUP_LABELS.filter((g) => !(script === 'hiragana' && g.key === 'extended')).map((g) => (
+          <button
+            key={g.key}
+            type="button"
+            onClick={() => setGroup(g.key)}
+            className={`px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-lg text-xs font-medium border whitespace-nowrap shrink-0 transition-colors ${
+              group === g.key
+                ? 'bg-[var(--color-primary-soft)] text-[var(--color-primary)] border-[var(--color-primary)]'
+                : 'bg-[var(--color-surface)] border-[var(--color-border)] text-[var(--color-text-secondary)]'
+            }`}
+          >
+            {g.label}
+          </button>
+        ))}
+      </div>
+
+      <div className="grid lg:grid-cols-3 gap-4 sm:gap-6 items-start">
+        {/* Character Grid */}
+        <div className="lg:col-span-2 grid grid-cols-4 sm:grid-cols-5 gap-2 sm:gap-2.5">
+          {list.map((k) => {
+            const isSel = selected?.contentKey === k.contentKey;
+            return (
+              <button
+                key={k.contentKey}
+                type="button"
+                onClick={() => setSelected(k)}
+                className={`p-2 sm:p-3 rounded-xl border text-center transition-colors ${
+                  isSel
+                    ? 'border-[var(--color-primary)] bg-[var(--color-primary-soft)]'
+                    : 'theme-card-interactive'
+                }`}
+              >
+                <div lang="ja" className="text-2xl sm:text-3xl font-medium text-[var(--color-primary)]">
+                  {k.kanaChar}
+                </div>
+                <div className="text-[11px] sm:text-xs font-semibold text-[var(--color-text)] mt-0.5 sm:mt-1">
+                  {k.romaji}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Desktop Detail Panel */}
+        <aside className="hidden lg:block theme-card p-5 space-y-4 sticky top-6">
+          {!selected ? (
+            <p className="text-sm text-[var(--color-muted)]">
+              Klik salah satu karakter kana di sebelah kiri untuk melihat detail bacaan, jumlah
+              goresan, dan contoh kata.
+            </p>
+          ) : (
+            <>
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex items-center gap-4">
+                  <div
+                    lang="ja"
+                    className="w-16 h-16 theme-card-subtle flex items-center justify-center text-4xl font-medium text-[var(--color-primary)] shrink-0"
+                  >
+                    {selected.kanaChar}
+                  </div>
+                  <div>
+                    <div className="text-xs uppercase text-[var(--color-muted)]">
+                      {selected.script} · {selected.groupType}
+                    </div>
+                    <div className="text-2xl font-bold text-[var(--color-text)]">
+                      {selected.romaji}
+                    </div>
+                    <div className="text-xs text-[var(--color-text-secondary)] tabular-nums">
+                      {selected.strokeCount
+                        ? `${selected.strokeCount} goresan`
+                        : 'Jumlah goresan tidak tercatat'}
+                    </div>
+                  </div>
+                </div>
+                <SpeechButton
+                  speechId={`kana-desk-${selected.contentKey}`}
+                  text={selected.kanaChar}
+                  size="xs"
+                />
+              </div>
+
+              {selected.exampleWord && (
+                <div className="p-3 theme-card-subtle space-y-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="text-xs text-[var(--color-muted)]">Contoh Kata</div>
+                    <SpeechButton
+                      speechId={`kana-desk-ex-${selected.contentKey}`}
+                      text={selected.exampleWord}
+                      size="xs"
+                    />
+                  </div>
+                  <div lang="ja" className="text-lg font-medium text-[var(--color-text)]">
+                    {selected.exampleWord}
+                  </div>
+                  <div className="text-xs text-[var(--color-text-secondary)]">
+                    {selected.exampleRomaji} · {selected.exampleMeaningId}
+                  </div>
+                </div>
+              )}
+
+              {selected.notes && (
+                <p className="text-xs text-[var(--color-text-secondary)]">{selected.notes}</p>
+              )}
+
+              <button
+                type="button"
+                onClick={() => handleEnroll(selected)}
+                className={`w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-xs font-medium ${
+                  selectedCard ? 'theme-banner-success rounded-lg' : 'theme-btn-primary'
+                }`}
+              >
+                {selectedCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
+                {selectedCard ? 'Sudah di Review SRS' : 'Tambahkan ke Review SRS'}
+              </button>
+            </>
+          )}
+        </aside>
+      </div>
+
+      {/* Mobile Selected Kana Floating Sheet */}
+      {selected && (
+        <div
+          className="lg:hidden fixed inset-x-3.5 bottom-20 z-40 theme-card p-4 shadow-lg border-[var(--color-primary)]/50 space-y-3"
+          role="region"
+          aria-label={`Detail karakter ${selected.kanaChar}`}
+        >
+          <div className="flex items-start justify-between gap-3">
+            <div className="flex items-center gap-3.5 min-w-0">
+              <div
+                lang="ja"
+                className="w-14 h-14 theme-card-subtle flex items-center justify-center text-3xl font-medium text-[var(--color-primary)] shrink-0"
+              >
+                {selected.kanaChar}
+              </div>
+              <div className="min-w-0">
+                <div className="text-[11px] uppercase text-[var(--color-muted)]">
+                  {selected.script} · {selected.groupType}
+                </div>
+                <div className="text-xl font-bold text-[var(--color-text)]">{selected.romaji}</div>
+                <div className="text-xs text-[var(--color-text-secondary)] tabular-nums">
+                  {selected.strokeCount
+                    ? `${selected.strokeCount} goresan`
+                    : 'Jumlah goresan tidak tercatat'}
+                </div>
+              </div>
+            </div>
+            <div className="flex items-center gap-1.5 shrink-0">
+              <SpeechButton
+                speechId={`kana-mob-${selected.contentKey}`}
+                text={selected.kanaChar}
+                size="xs"
+                label="Dengar"
+              />
+              <button
+                type="button"
+                onClick={() => setSelected(null)}
+                aria-label="Tutup detail kana"
+                className="p-2 -mr-1 rounded-lg text-[var(--color-muted)] hover:bg-[var(--color-surface-subtle)]"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+
+          {selected.exampleWord && (
+            <div className="px-3 py-2 theme-card-subtle flex items-center justify-between gap-2 text-xs">
+              <div className="flex items-center gap-2 min-w-0">
+                <SpeechButton
+                  speechId={`kana-mob-ex-${selected.contentKey}`}
+                  text={selected.exampleWord}
+                  size="xs"
+                />
+                <span lang="ja" className="text-base font-medium text-[var(--color-text)]">
+                  {selected.exampleWord}
+                </span>
+              </div>
+              <span className="text-[var(--color-text-secondary)] text-right shrink-0">
+                {selected.exampleRomaji} · {selected.exampleMeaningId}
+              </span>
+            </div>
+          )}
+
+          <button
+            type="button"
+            onClick={() => handleEnroll(selected)}
+            className={`w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 text-xs font-medium ${
+              selectedCard ? 'theme-banner-success rounded-lg' : 'theme-btn-primary'
+            }`}
+          >
+            {selectedCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
+            {selectedCard ? 'Sudah di Review SRS' : 'Tambahkan ke Review SRS'}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}

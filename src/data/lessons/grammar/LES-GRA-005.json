@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-005",
+  "unitId": "UNIT-032",
+  "area": "grammar",
+  "title": "Partikel の, も, dan は/が",
+  "description": "Mempelajari pola: Partikel の (kepemilikan dan hubungan); Partikel も (juga); Partikel は dan が.",
+  "sequence": 5,
+  "levelCode": "L2",
+  "pathPosition": 37,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Partikel の, も, dan は/が»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-007",
+          "name": "Partikel の, も, dan は/が",
+          "structure": "N1 の N2 / N も / Topik は Subjek が",
+          "function": "Kepemilikan, kesamaan, topik vs fokus"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Partikel の, も, dan は/が: の menghubungkan dua kata benda (milik/keterangan), も berarti juga, dan が menyorot subjek baru. N1 の N2 berarti N2 milik/terkait N1."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "これは私の本です。",
+          "reading": "これ は わたし の ほん です。",
+          "romaji": "Kore wa watashi no hon desu.",
+          "meaning_id": "Ini buku saya."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membalik urutan N1 dan N2 pada frasa kepemilikan"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Partikel の, も, dan は/が sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-007"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-004"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "f86cd1f93d073199f109c996bb65e09e829859b3206a410b2e1f87ee514288a9"
+}

@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-019",
+  "unitId": "UNIT-016",
+  "area": "vocabulary",
+  "title": "Kosakata: Tempat (bagian 1)",
+  "description": "Mempelajari 12 kosakata bertema tempat.",
+  "sequence": 19,
+  "levelCode": "L2",
+  "pathPosition": 52,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Tempat (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-026",
+          "word": "駅",
+          "reading": "えき",
+          "romaji": "eki",
+          "meaning_id": "stasiun",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 12 kosakata bertema tempat. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "駅の前で待ちます。",
+          "reading": "えき の まえ で まちます。",
+          "romaji": "Eki no mae de machimasu.",
+          "meaning_id": "Saya menunggu di depan stasiun."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-026"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-018"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "27ff6962f50b5d88b777023a1b78ac8747898ae3d97759faa7d9dbeeae66a545"
+}

@@ -1,0 +1,158 @@
+{
+  "contentKey": "LES-WS-012",
+  "unitId": "UNIT-003",
+  "area": "writing_system",
+  "title": "Hiragana: Handakuten (゜) — bunyi p",
+  "description": "Mengubah baris は menjadi bunyi p dengan tanda maru (゜).",
+  "sequence": 12,
+  "levelCode": "L0",
+  "pathPosition": 12,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membaca ぱ ぴ ぷ ぺ ぽ.",
+        "Membedakan ば (ba) dan ぱ (pa)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "ぱ",
+          "romaji": "pa",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぴ",
+          "romaji": "pi",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぷ",
+          "romaji": "pu",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぺ",
+          "romaji": "pe",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぽ",
+          "romaji": "po",
+          "strokeCount": 5,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Handakuten (゜) hanya dipakai pada baris は: は→ぱ, ひ→ぴ, ふ→ぷ, へ→ぺ, ほ→ぽ. Kata hiragana asli Jepang jarang diawali bunyi p; bunyi p banyak muncul dalam kata serapan, tiruan bunyi, dan setelah っ atau ん."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "ぱ",
+          "romaji": "pa",
+          "word": "ぱくぱく",
+          "reading": "ぱくぱく",
+          "word_romaji": "pakupaku",
+          "meaning_id": "mengunyah (tiruan bunyi)"
+        },
+        {
+          "char": "ぴ",
+          "romaji": "pi",
+          "word": "ぴかぴか",
+          "reading": "ぴかぴか",
+          "word_romaji": "pikapika",
+          "meaning_id": "berkilau"
+        },
+        {
+          "char": "ぷ",
+          "romaji": "pu",
+          "word": "ぷりん",
+          "reading": "ぷりん",
+          "word_romaji": "purin",
+          "meaning_id": "puding"
+        },
+        {
+          "char": "ぺ",
+          "romaji": "pe",
+          "word": "ぺこぺこ",
+          "reading": "ぺこぺこ",
+          "word_romaji": "pekopeko",
+          "meaning_id": "lapar sekali (akrab)"
+        },
+        {
+          "char": "ぽ",
+          "romaji": "po",
+          "word": "ぽかぽか",
+          "reading": "ぽかぽか",
+          "word_romaji": "pokapoka",
+          "meaning_id": "hangat nyaman"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Contoh kata pada lesson ini sebagian adalah tiruan bunyi/keadaan (giseigo/gitaigo) yang umum di Jepang."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mengira handakuten dapat dipasang pada baris lain."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Baris は dapat menjadi ba (゛) atau pa (゜). Kamu kini mengenal 71 kana hiragana dasar+bersuara."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-067"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-068"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-069"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-070"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-071"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-011"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "eb8e9199d441d9e60e74297e7771596f4d51b09975fd115aaa4e591c5a945740"
+}

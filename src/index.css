@@ -1,0 +1,481 @@
+@import "tailwindcss";
+
+@layer base {
+  /* =========================================================
+     THEME A: DEFAULT (LIGHT & DARK)
+     ========================================================= */
+  :root,
+  :root[data-theme="default"],
+  :root[data-theme="default"][data-theme-mode="light"] {
+    color-scheme: light;
+    --color-bg: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-surface-subtle: #F1F5F9;
+    --color-surface-elevated: #FFFFFF;
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+    --color-primary-contrast: #FFFFFF;
+    --color-primary-soft: rgba(37, 99, 235, 0.08);
+    --color-secondary: #64748B;
+    --color-accent: #2563EB;
+    --color-text: #0F172A;
+    --color-text-secondary: #475569;
+    --color-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-border-strong: #CBD5E1;
+    --color-success: #16A34A;
+    --color-success-bg: #F0FDF4;
+    --color-success-border: #BBF7D0;
+    --color-warning: #D97706;
+    --color-warning-bg: #FFFBEB;
+    --color-warning-border: #FDE68A;
+    --color-danger: #DC2626;
+    --color-danger-bg: #FEF2F2;
+    --color-danger-border: #FECACA;
+    --color-danger-btn: #DC2626;
+    --color-sidebar-bg: #FFFFFF;
+    --color-sidebar-active-bg: #2563EB;
+    --color-sidebar-active-text: #FFFFFF;
+    --color-header-bg: rgba(255, 255, 255, 0.94);
+    --color-progress-track: #E2E8F0;
+    --radius-card: 0.75rem;
+    --radius-control: 0.5rem;
+    --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-interface: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-japanese: 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+    --bg-pattern: none;
+  }
+
+  :root[data-theme="default"][data-theme-mode="dark"] {
+    color-scheme: dark;
+    --color-bg: #0B1120;
+    --color-surface: #111827;
+    --color-surface-subtle: #1E293B;
+    --color-surface-elevated: #1E293B;
+    --color-primary: #60A5FA;
+    --color-primary-hover: #93C5FD;
+    --color-primary-contrast: #0B1120;
+    --color-primary-soft: rgba(96, 165, 250, 0.14);
+    --color-secondary: #94A3B8;
+    --color-accent: #60A5FA;
+    --color-text: #F8FAFC;
+    --color-text-secondary: #CBD5E1;
+    --color-muted: #94A3B8;
+    --color-border: #1E293B;
+    --color-border-strong: #334155;
+    --color-success: #4ADE80;
+    --color-success-bg: #0F291E;
+    --color-success-border: #1E5A3D;
+    --color-warning: #FBBF24;
+    --color-warning-bg: #2A2010;
+    --color-warning-border: #785B1C;
+    --color-danger: #F87171;
+    --color-danger-bg: #2E1418;
+    --color-danger-border: #7F1D1D;
+    --color-danger-btn: #DC2626;
+    --color-sidebar-bg: #0F172A;
+    --color-sidebar-active-bg: #60A5FA;
+    --color-sidebar-active-text: #0B1120;
+    --color-header-bg: rgba(15, 23, 42, 0.94);
+    --color-progress-track: #1E293B;
+    --shadow-card: 0 6px 18px rgba(2, 6, 23, 0.45);
+    --bg-pattern: none;
+  }
+
+  /* =========================================================
+     THEME B: RPG ADVENTURE (LIGHT PARCHMENT & DARK MIDNIGHT)
+     ========================================================= */
+  :root[data-theme="rpg"],
+  :root[data-theme="rpg"][data-theme-mode="light"] {
+    color-scheme: light;
+    --color-bg: #F5EEDB;
+    --color-surface: #FFFDF7;
+    --color-surface-subtle: #ECE2C9;
+    --color-surface-elevated: #FFFFFF;
+    --color-primary: #8C5E14;
+    --color-primary-hover: #724B0E;
+    --color-primary-contrast: #FFFFFF;
+    --color-primary-soft: rgba(140, 94, 20, 0.10);
+    --color-secondary: #5C6F7E;
+    --color-accent: #B8422E;
+    --color-text: #1D2432;
+    --color-text-secondary: #434E61;
+    --color-muted: #5F6D80;
+    --color-border: #DECFA9;
+    --color-border-strong: #B8934A;
+    --color-success: #266041;
+    --color-success-bg: #E7F3EC;
+    --color-success-border: #A3CBB3;
+    --color-warning: #A16207;
+    --color-warning-bg: #FEF4DB;
+    --color-warning-border: #E5C170;
+    --color-danger: #B8422E;
+    --color-danger-bg: #FCECE8;
+    --color-danger-border: #E5A79B;
+    --color-danger-btn: #B8422E;
+    --color-sidebar-bg: #EFE5CD;
+    --color-sidebar-active-bg: #202D42;
+    --color-sidebar-active-text: #F1E8D5;
+    --color-header-bg: rgba(245, 238, 219, 0.95);
+    --color-progress-track: #DFD2B2;
+    --radius-card: 0.625rem;
+    --radius-control: 0.5rem;
+    --shadow-card: 0 3px 10px rgba(32, 45, 66, 0.08);
+    --font-display: 'Cinzel', 'Noto Sans JP', Georgia, serif;
+    --font-interface: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-japanese: 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+    --bg-pattern: radial-gradient(circle at 85% 10%, rgba(140, 94, 20, 0.07), transparent 45%),
+      radial-gradient(circle at 12% 88%, rgba(38, 61, 50, 0.07), transparent 50%);
+  }
+
+  :root[data-theme="rpg"][data-theme-mode="dark"] {
+    color-scheme: dark;
+    --color-bg: #151D2D;
+    --color-surface: #202D42;
+    --color-surface-subtle: #1A2538;
+    --color-surface-elevated: #26354D;
+    --color-primary: #D9AC55;
+    --color-primary-hover: #E6BE6C;
+    --color-primary-contrast: #151D2D;
+    --color-primary-soft: rgba(217, 172, 85, 0.14);
+    --color-secondary: #758B9A;
+    --color-accent: #C74E38;
+    --color-text: #F1E8D5;
+    --color-text-secondary: #CBD5DF;
+    --color-muted: #93A7B5;
+    --color-border: #334561;
+    --color-border-strong: #D9AC55;
+    --color-success: #4ADE80;
+    --color-success-bg: #1D3329;
+    --color-success-border: #355D4A;
+    --color-warning: #FBBF24;
+    --color-warning-bg: #2D2518;
+    --color-warning-border: #785B26;
+    --color-danger: #F28B7A;
+    --color-danger-bg: #361E1E;
+    --color-danger-border: #9E3E2E;
+    --color-danger-btn: #C74E38;
+    --color-sidebar-bg: #182234;
+    --color-sidebar-active-bg: #D9AC55;
+    --color-sidebar-active-text: #151D2D;
+    --color-header-bg: rgba(24, 34, 52, 0.95);
+    --color-progress-track: #131B29;
+    --shadow-card: 0 8px 20px rgba(8, 12, 22, 0.42);
+    --bg-pattern: radial-gradient(circle at 85% 10%, rgba(217, 172, 85, 0.07), transparent 45%),
+      radial-gradient(circle at 12% 88%, rgba(38, 61, 50, 0.22), transparent 50%);
+  }
+
+  /* =========================================================
+     THEME C: JAPANESE TRAVEL JOURNAL (LIGHT WASHI & NIGHT TRAIN)
+     ========================================================= */
+  :root[data-theme="travel"],
+  :root[data-theme="travel"][data-theme-mode="light"] {
+    color-scheme: light;
+    --color-bg: #F3EFE4;
+    --color-surface: #FAF7F0;
+    --color-surface-subtle: #EAE3D2;
+    --color-surface-elevated: #FFFDF8;
+    --color-primary: #263D32;
+    --color-primary-hover: #1C2F26;
+    --color-primary-contrast: #FAF7F0;
+    --color-primary-soft: rgba(38, 61, 50, 0.08);
+    --color-secondary: #758B9A;
+    --color-accent: #C74E38;
+    --color-text: #1E2B24;
+    --color-text-secondary: #48584F;
+    --color-muted: #667970;
+    --color-border: #D8CBB1;
+    --color-border-strong: #B5A482;
+    --color-success: #263D32;
+    --color-success-bg: #E6EFE9;
+    --color-success-border: #A8C2B1;
+    --color-warning: #B45309;
+    --color-warning-bg: #FBF1DC;
+    --color-warning-border: #E0BD7D;
+    --color-danger: #C74E38;
+    --color-danger-bg: #FCECE8;
+    --color-danger-border: #E5A79B;
+    --color-danger-btn: #C74E38;
+    --color-sidebar-bg: #EFE9DA;
+    --color-sidebar-active-bg: #263D32;
+    --color-sidebar-active-text: #FAF7F0;
+    --color-header-bg: rgba(243, 239, 228, 0.95);
+    --color-progress-track: #DFD5BF;
+    --radius-card: 0.5rem;
+    --radius-control: 0.375rem;
+    --shadow-card: 0 2px 10px rgba(38, 61, 50, 0.06);
+    --font-display: 'Cormorant Garamond', 'Noto Sans JP', Georgia, serif;
+    --font-interface: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-japanese: 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+    --bg-pattern: radial-gradient(circle at 18% 12%, rgba(216, 203, 177, 0.32), transparent 52%),
+      radial-gradient(circle at 86% 85%, rgba(117, 139, 154, 0.12), transparent 45%);
+  }
+
+  :root[data-theme="travel"][data-theme-mode="dark"] {
+    color-scheme: dark;
+    --color-bg: #141A17;
+    --color-surface: #1D2622;
+    --color-surface-subtle: #25302B;
+    --color-surface-elevated: #2B3832;
+    --color-primary: #6FB38D;
+    --color-primary-hover: #86C5A2;
+    --color-primary-contrast: #101A14;
+    --color-primary-soft: rgba(111, 179, 141, 0.14);
+    --color-secondary: #8EA3B0;
+    --color-accent: #E06B53;
+    --color-text: #F2ECE1;
+    --color-text-secondary: #D2C9B8;
+    --color-muted: #9AA89F;
+    --color-border: #334039;
+    --color-border-strong: #6A6352;
+    --color-success: #6FB38D;
+    --color-success-bg: #182C22;
+    --color-success-border: #2F5643;
+    --color-warning: #FBBF24;
+    --color-warning-bg: #2D2518;
+    --color-warning-border: #785B26;
+    --color-danger: #F08A75;
+    --color-danger-bg: #361E1C;
+    --color-danger-border: #8B3F33;
+    --color-danger-btn: #C74E38;
+    --color-sidebar-bg: #17201C;
+    --color-sidebar-active-bg: #6FB38D;
+    --color-sidebar-active-text: #101A14;
+    --color-header-bg: rgba(20, 26, 23, 0.95);
+    --color-progress-track: #26312C;
+    --shadow-card: 0 8px 20px rgba(6, 10, 8, 0.44);
+    --bg-pattern: radial-gradient(circle at 18% 12%, rgba(111, 179, 141, 0.08), transparent 52%),
+      radial-gradient(circle at 86% 85%, rgba(224, 107, 83, 0.08), transparent 45%);
+  }
+
+  body {
+    font-family: var(--font-interface);
+    background-color: var(--color-bg);
+    background-image: var(--bg-pattern);
+    background-attachment: fixed;
+    color: var(--color-text);
+    transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  [lang="ja"] {
+    font-family: var(--font-japanese);
+    font-feature-settings: "palt";
+  }
+
+  code, pre, .font-mono {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Semantic Theme Primitives */
+.theme-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.theme-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: border-color 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root[data-theme="rpg"][data-theme-mode="dark"] .theme-card {
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(217, 172, 85, 0.14);
+}
+
+:root[data-theme="rpg"][data-theme-mode="light"] .theme-card {
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(184, 147, 74, 0.18);
+}
+
+.theme-card-subtle {
+  background-color: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.theme-card-interactive {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: border-color 160ms cubic-bezier(0.16, 1, 0.3, 1), transform 160ms cubic-bezier(0.16, 1, 0.3, 1), background-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-card-interactive:hover {
+  border-color: var(--color-primary);
+}
+
+:root[data-theme="rpg"] .theme-card-interactive:hover,
+:root[data-theme="travel"] .theme-card-interactive:hover,
+:root[data-theme="default"][data-theme-mode="dark"] .theme-card-interactive:hover {
+  background-color: var(--color-surface-elevated);
+}
+
+.theme-divider {
+  border-color: var(--color-border);
+}
+
+.theme-divide > * + * {
+  border-top: 1px solid var(--color-border);
+}
+
+.theme-btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-primary-contrast);
+  border-radius: var(--radius-control);
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+.theme-btn-secondary {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  transition: border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.theme-btn-secondary:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background-color: var(--color-surface-subtle);
+}
+
+.theme-btn-danger {
+  background-color: var(--color-danger-btn);
+  color: #FFFFFF;
+  border-radius: var(--radius-control);
+  transition: opacity 150ms ease;
+}
+
+.theme-btn-danger:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.theme-input {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  transition: border-color 150ms ease;
+}
+
+.theme-input::placeholder {
+  color: var(--color-muted);
+}
+
+.theme-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.theme-banner-warning {
+  background-color: var(--color-warning-bg);
+  border: 1px solid var(--color-warning-border);
+  color: var(--color-warning);
+  border-radius: var(--radius-card);
+}
+
+.theme-banner-success {
+  background-color: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-success);
+  border-radius: var(--radius-card);
+}
+
+.theme-banner-danger {
+  background-color: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger);
+  border-radius: var(--radius-card);
+}
+
+.theme-progress-track {
+  background-color: var(--color-progress-track);
+}
+
+.theme-progress-fill {
+  background-color: var(--color-primary);
+}
+
+.theme-sidebar {
+  background-color: var(--color-sidebar-bg);
+  border-color: var(--color-border);
+}
+
+.theme-mobile-bar {
+  background-color: var(--color-header-bg);
+  border-color: var(--color-border);
+  backdrop-filter: blur(8px);
+}
+
+/* Travel Journal perforated ticket edge */
+:root[data-theme="travel"] .travel-ticket-divider {
+  border-top: 1px dashed var(--color-border-strong);
+}
+
+/* RPG subtle ornamental frame accent */
+:root[data-theme="rpg"][data-theme-mode="dark"] .rpg-ornate-panel {
+  border-color: rgba(217, 172, 85, 0.45);
+}
+
+:root[data-theme="rpg"][data-theme-mode="light"] .rpg-ornate-panel {
+  border-color: rgba(140, 94, 20, 0.45);
+}
+
+/* Stamp / Seal styling for Travel & RPG collectibles */
+.travel-eki-stamp {
+  border: 2px solid var(--color-accent);
+  color: var(--color-accent);
+  border-radius: 9999px;
+}
+
+/* Tactile 3D Flashcard Flip */
+.flashcard-scene {
+  perspective: 1200px;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flashcard-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flashcard-face-back {
+  transform: rotateY(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

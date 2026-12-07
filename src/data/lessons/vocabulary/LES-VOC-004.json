@@ -1,0 +1,104 @@
+{
+  "contentKey": "LES-VOC-004",
+  "unitId": "UNIT-008",
+  "area": "vocabulary",
+  "title": "Kosakata: Angka",
+  "description": "Mempelajari 15 kosakata bertema angka.",
+  "sequence": 4,
+  "levelCode": "L1",
+  "pathPosition": 27,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Angka."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-009",
+          "word": "一",
+          "reading": "いち",
+          "romaji": "ichi",
+          "meaning_id": "satu",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-010",
+          "word": "二",
+          "reading": "に",
+          "romaji": "ni",
+          "meaning_id": "dua",
+          "pos": "angka"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema angka. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "一時に会いましょう。",
+          "reading": "いちじ に あいましょう。",
+          "romaji": "Ichiji ni aimashō.",
+          "meaning_id": "Mari bertemu jam satu."
+        },
+        {
+          "japanese": "二月に行きます。",
+          "reading": "にがつ に いきます。",
+          "romaji": "Nigatsu ni ikimasu.",
+          "meaning_id": "Saya pergi pada bulan Februari."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-009"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-010"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-003"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "77eae19f6474b2f6195f73ac8ed5d4099119107c2f4f20219ed6ee4cec5896be"
+}

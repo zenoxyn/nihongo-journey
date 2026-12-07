@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-020",
+  "unitId": "UNIT-016",
+  "area": "vocabulary",
+  "title": "Kosakata: Tempat (bagian 2)",
+  "description": "Mempelajari 11 kosakata bertema tempat.",
+  "sequence": 20,
+  "levelCode": "L2",
+  "pathPosition": 53,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Tempat (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-027",
+          "word": "図書館",
+          "reading": "としょかん",
+          "romaji": "toshokan",
+          "meaning_id": "perpustakaan",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 11 kosakata bertema tempat. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "友達は図書館で勉強します。",
+          "reading": "ともだち は としょかん で べんきょう します。",
+          "romaji": "Tomodachi wa toshokan de benkyō shimasu.",
+          "meaning_id": "Teman belajar di perpustakaan."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-027"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-019"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "a233b6e0b775e0ad6c7583c18f22e9f51a5c70709999f093bc59593fd319b619"
+}

@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-014",
+  "unitId": "UNIT-013",
+  "area": "vocabulary",
+  "title": "Kosakata: Rumah dan ruangan (bagian 2)",
+  "description": "Mempelajari 10 kosakata bertema rumah dan ruangan.",
+  "sequence": 14,
+  "levelCode": "L2",
+  "pathPosition": 43,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Rumah dan ruangan (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-021",
+          "word": "台所",
+          "reading": "だいどころ",
+          "romaji": "daidokoro",
+          "meaning_id": "dapur",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 10 kosakata bertema rumah dan ruangan. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "母は台所にいます。",
+          "reading": "はは は だいどころ に います。",
+          "romaji": "Haha wa daidokoro ni imasu.",
+          "meaning_id": "Ibu ada di dapur."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-021"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-013"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "39236a2c31bd76f7b6491046f2849d5627b278fa095cc2737865a468b179d8f9"
+}

@@ -1,0 +1,89 @@
+{
+  "contentKey": "LES-KAN-014",
+  "unitId": "UNIT-049",
+  "area": "kanji",
+  "title": "Kanji: Kata kerja (bagian 2)",
+  "description": "Mempelajari 7 kanji kelompok kata kerja.",
+  "sequence": 14,
+  "levelCode": "L2",
+  "pathPosition": 109,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Kata kerja (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-016",
+          "char": "食",
+          "meaning_id": "makan",
+          "onyomi": [
+            "ショク"
+          ],
+          "kunyomi": [
+            "た.べる"
+          ],
+          "stroke_count": 9
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 7 kanji kelompok kata kerja. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Diagram urutan goresan belum tersedia pada dataset ini."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "パンを食べます。",
+          "reading": "パン を たべます。",
+          "romaji": "Pan o tabemasu.",
+          "meaning_id": "Saya makan roti."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Diagram urutan goresan belum tersedia; fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar membaca onyomi dan kunyomi saat kanji digabung dengan kanji lain vs diikuti okurigana."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-016"
+    }
+  ],
+  "prerequisites": [
+    "LES-KAN-013"
+  ],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "f0ca9b4fed0fc2aa4b5859c069bc48d28742d4b8eaaba765664f6e99cde7a2d5"
+}

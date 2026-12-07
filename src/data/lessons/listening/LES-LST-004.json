@@ -1,0 +1,152 @@
+{
+  "contentKey": "LES-LST-004",
+  "unitId": "UNIT-062",
+  "area": "listening",
+  "title": "Listening: Teks aktivitas sehari-hari",
+  "description": "Latihan listening bertema teks aktivitas sehari-hari dengan 3 materi.",
+  "sequence": 4,
+  "levelCode": "L2",
+  "pathPosition": 92,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Melatih pemahaman menyimak berbasis naskah untuk topik Listening: Teks aktivitas sehari-hari."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Naskah Menyimak (Script Only)",
+      "payload": [
+        {
+          "id": "LST-016",
+          "title": "Aktivitas pagi hari",
+          "type": "monologue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+              "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+              "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+              "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "毎朝六時に起きて、コーヒーを飲みます。"
+            }
+          ]
+        },
+        {
+          "id": "LST-017",
+          "title": "Aktivitas pagi hari (2)",
+          "type": "monologue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+              "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+              "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+              "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "毎朝六時に起きて、コーヒーを飲みます。"
+            }
+          ]
+        },
+        {
+          "id": "LST-018",
+          "title": "Aktivitas pagi hari (3)",
+          "type": "monologue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+              "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+              "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+              "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "毎朝六時に起きて、コーヒーを飲みます。"
+            }
+          ]
+        },
+        {
+          "id": "LST-019",
+          "title": "Aktivitas pagi hari (4)",
+          "type": "monologue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "毎朝六時に起きて、コーヒーを飲みます。",
+              "reading": "まいあさ ろくじ に おきて、 コーヒー を のみます。",
+              "romaji": "Maiasa rokuji ni okite, kōhī o nomimasu.",
+              "translationId": "Setiap pagi saya bangun jam 6 dan minum kopi."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "毎朝六時に起きて、コーヒーを飲みます。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Latihan menyimak berbasis naskah — audio belum tersedia. Baca naskah dialog/monolog dengan cermat untuk memahami maksud pembicara."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Audio rekaman belum tersedia pada paket konten saat ini; gunakan panel naskah yang tersedia."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Melewatkan perbedaan vokal panjang (おばあさん vs おばさん) atau bentuk negatif di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Perhatikan kata kunci waktu, tempat, dan penolakan halus dalam percakapan."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-LST-003"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "1be4f93c2879ca0f6e40fbb9ba0ceaeec53667cb353ca97423bdef9bfe181cd7"
+}

@@ -1,0 +1,89 @@
+{
+  "contentKey": "LES-KAN-009",
+  "unitId": "UNIT-047",
+  "area": "kanji",
+  "title": "Kanji: Waktu (bagian 1)",
+  "description": "Mempelajari 5 kanji kelompok waktu.",
+  "sequence": 9,
+  "levelCode": "L1",
+  "pathPosition": 91,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Waktu (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-011",
+          "char": "時",
+          "meaning_id": "waktu / jam",
+          "onyomi": [
+            "ジ"
+          ],
+          "kunyomi": [
+            "とき"
+          ],
+          "stroke_count": 10
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 5 kanji kelompok waktu. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Diagram urutan goresan belum tersedia pada dataset ini."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "今何時ですか。",
+          "reading": "いま なんじ です か。",
+          "romaji": "Ima nanji desu ka.",
+          "meaning_id": "Sekarang jam berapa?"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Diagram urutan goresan belum tersedia; fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar membaca onyomi dan kunyomi saat kanji digabung dengan kanji lain vs diikuti okurigana."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-011"
+    }
+  ],
+  "prerequisites": [
+    "LES-KAN-008"
+  ],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "222857716f352953165691d77d56903a1308348bfe5cc8ad51c3c8bbcf6bf698"
+}

@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-026",
+  "unitId": "UNIT-022",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata kerja dasar (bagian 1)",
+  "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+  "sequence": 26,
+  "levelCode": "L2",
+  "pathPosition": 67,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata kerja dasar (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-033",
+          "word": "行く",
+          "reading": "いく",
+          "romaji": "iku",
+          "meaning_id": "pergi",
+          "pos": "kata kerja"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 14 kosakata bertema kata kerja dasar. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "日本へ行きます。",
+          "reading": "にほん へ いきます。",
+          "romaji": "Nihon e ikimasu.",
+          "meaning_id": "Saya pergi ke Jepang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-033"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-025"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "fc0dc56832bf2420523693810fb11021f80644ce933f3413611744dff9c56435"
+}

@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-038",
+  "unitId": "UNIT-027",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata tunjuk (bagian 2)",
+  "description": "Mempelajari 8 kosakata bertema kata tunjuk.",
+  "sequence": 38,
+  "levelCode": "L1",
+  "pathPosition": 94,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata tunjuk (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-045",
+          "word": "ここ",
+          "reading": "ここ",
+          "romaji": "koko",
+          "meaning_id": "di sini",
+          "pos": "kata tunjuk"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 8 kosakata bertema kata tunjuk. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "ここは教室です。",
+          "reading": "ここ は きょうしつ です。",
+          "romaji": "Koko wa kyōshitsu desu.",
+          "meaning_id": "Di sini adalah ruang kelas."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-045"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-037"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "9cb8080b0a487d8dedb2f9cd4e3d3506f8b2667502f8984e1a12ac7fc3fd9eb1"
+}

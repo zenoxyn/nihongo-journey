@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-033",
+  "unitId": "UNIT-024",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata sifat-i (bagian 3)",
+  "description": "Mempelajari 13 kosakata bertema kata sifat-i.",
+  "sequence": 33,
+  "levelCode": "L2",
+  "pathPosition": 84,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata sifat-i (bagian 3)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-040",
+          "word": "高い",
+          "reading": "たかい",
+          "romaji": "takai",
+          "meaning_id": "tinggi / mahal",
+          "pos": "kata sifat-i"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 13 kosakata bertema kata sifat-i. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "この時計は高いです。",
+          "reading": "この とけい は たかい です。",
+          "romaji": "Kono tokei wa takai desu.",
+          "meaning_id": "Jam tangan ini mahal."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-040"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-032"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "acda2215348a7786e1be38645b4db2df87398f47ea4a65cae3b847b58585af25"
+}

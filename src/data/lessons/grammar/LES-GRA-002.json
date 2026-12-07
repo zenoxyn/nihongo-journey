@@ -1,0 +1,105 @@
+{
+  "contentKey": "LES-GRA-002",
+  "unitId": "UNIT-031",
+  "area": "grammar",
+  "title": "Negatif, lampau, dan kalimat tanya dengan です",
+  "description": "Mempelajari pola: N1 は N2 じゃありません (bentuk negatif); N1 は N2 でした (bentuk lampau); Kalimat tanya dengan か.",
+  "sequence": 2,
+  "levelCode": "L1",
+  "pathPosition": 28,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «N1 は N2 じゃありません (bentuk negatif)».",
+        "Memahami dan memakai pola «Bentuk lampau & tanya: でした / ですか»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-003",
+          "name": "N1 は N2 じゃありません (bentuk negatif)",
+          "structure": "N1 は N2 じゃ ありません / では ありません",
+          "function": "Menyatakan 'bukan'"
+        },
+        {
+          "grammar_id": "GRA-004",
+          "name": "Bentuk lampau & tanya: でした / ですか",
+          "structure": "N1 は N2 でした / N1 は N2 ですか",
+          "function": "Menyatakan lampau atau kalimat tanya"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "N1 は N2 じゃありません (bentuk negatif): じゃありません adalah bentuk negatif sopan dalam percakapan, sedangkan ではありません lebih formal. Gantikan です dengan じゃありません untuk menyangkal pernyataan nomina.\n\nBentuk lampau & tanya: でした / ですか: Ubah です menjadi でした untuk lampau, dan tambahkan か di akhir kalimat untuk membuat pertanyaan tanpa perlu mengubah urutan kata. Dalam bahasa Jepang tulis, tanda tanya tidak wajib jika sudah ada か."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "私は先生じゃありません。",
+          "reading": "わたし は せんせい じゃ ありません。",
+          "romaji": "Watashi wa sensei ja arimasen.",
+          "meaning_id": "Saya bukan guru."
+        },
+        {
+          "japanese": "昨日は日曜日でした。",
+          "reading": "きのう は にちようび でした。",
+          "romaji": "Kinō wa nichiyōbi deshita.",
+          "meaning_id": "Kemarin hari Minggu."
+        },
+        {
+          "japanese": "山田さんは学生ですか。",
+          "reading": "やまだ さん は がくせい です か。",
+          "romaji": "Yamada san wa gakusei desu ka.",
+          "meaning_id": "Apakah Yamada pelajar?"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menulis じゃ ない です sebagai kalimat sopan formal (lebih tepat じゃありません)",
+        "Mengubah urutan kata saat membuat kalimat tanya"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Negatif, lampau, dan kalimat tanya dengan です sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-003"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-004"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-001"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "cbf18c3403de1a020f441937a7b0071fbfeaa237b164735d376eafefc52fff9e"
+}

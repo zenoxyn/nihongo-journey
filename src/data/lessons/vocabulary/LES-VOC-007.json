@@ -1,0 +1,104 @@
+{
+  "contentKey": "LES-VOC-007",
+  "unitId": "UNIT-009",
+  "area": "vocabulary",
+  "title": "Kosakata: Waktu dan tanggal (bagian 3)",
+  "description": "Mempelajari 13 kosakata bertema waktu dan tanggal.",
+  "sequence": 7,
+  "levelCode": "L1",
+  "pathPosition": 32,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Waktu dan tanggal (bagian 3)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-013",
+          "word": "昨日",
+          "reading": "きのう",
+          "romaji": "kinō",
+          "meaning_id": "kemarin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-051",
+          "word": "先週",
+          "reading": "せんしゅう",
+          "romaji": "senshū",
+          "meaning_id": "minggu lalu",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 13 kosakata bertema waktu dan tanggal. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "昨日は雨でした。",
+          "reading": "きのう は あめ でした。",
+          "romaji": "Kinō wa ame deshita.",
+          "meaning_id": "Kemarin hujan."
+        },
+        {
+          "japanese": "先週友達に会いました。",
+          "reading": "せんしゅう ともだち に あいました。",
+          "romaji": "Senshū tomodachi ni aimashita.",
+          "meaning_id": "Minggu lalu saya bertemu teman."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-013"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-051"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-006"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "730c40f8f489d617db875e0b069afeb46b801e1f143d4a7293d3448c6ab6ee68"
+}

@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-027",
+  "unitId": "UNIT-022",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata kerja dasar (bagian 2)",
+  "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+  "sequence": 27,
+  "levelCode": "L2",
+  "pathPosition": 70,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata kerja dasar (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-034",
+          "word": "食べる",
+          "reading": "たべる",
+          "romaji": "taberu",
+          "meaning_id": "makan",
+          "pos": "kata kerja"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 14 kosakata bertema kata kerja dasar. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "昼ごはんを食べます。",
+          "reading": "ひるごはん を たべます。",
+          "romaji": "Hirugohan o tabemasu.",
+          "meaning_id": "Saya makan siang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-034"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-026"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "243871c368041c3f5cbd7ac7c44c6e538b2c1725234109f9e825161355ca5fd5"
+}

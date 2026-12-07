@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id" data-theme="default" data-theme-mode="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nihongo Journey — Belajar Bahasa Jepang N5</title>
+    <meta
+      name="description"
+      content="Platform belajar bahasa Jepang pribadi dari nol hingga persiapan JLPT N5 dalam bahasa Indonesia."
+    />
+    <meta property="og:title" content="Nihongo Journey — Belajar Bahasa Jepang N5" />
+    <meta
+      property="og:description"
+      content="Platform belajar bahasa Jepang pribadi dari nol hingga persiapan JLPT N5 dalam bahasa Indonesia."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var rawTheme = localStorage.getItem('nihongo-journey-theme');
+          var t = rawTheme ? rawTheme.trim().toLowerCase() : 'default';
+          if (t !== 'default' && t !== 'rpg' && t !== 'travel') {
+            t = 'default';
+          }
+          var rawMode = localStorage.getItem('nihongo-journey-theme-mode');
+          var m = rawMode ? rawMode.trim().toLowerCase() : 'light';
+          if (m !== 'light' && m !== 'dark') {
+            m = 'light';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+          document.documentElement.setAttribute('data-theme-mode', m);
+          document.documentElement.classList.remove('dark');
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'default');
+          document.documentElement.setAttribute('data-theme-mode', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,216 @@
+{
+  "contentKey": "LES-WS-009",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro)",
+  "description": "Mempelajari baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 9,
+  "levelCode": "L0",
+  "pathPosition": 9,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 8 karakter Hiragana (や ゆ よ ら り る れ ろ).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "や",
+          "romaji": "ya",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ゆ",
+          "romaji": "yu",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "よ",
+          "romaji": "yo",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "ら",
+          "romaji": "ra",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "り",
+          "romaji": "ri",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "る",
+          "romaji": "ru",
+          "strokeCount": 1,
+          "script": "hiragana"
+        },
+        {
+          "char": "れ",
+          "romaji": "re",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "ろ",
+          "romaji": "ro",
+          "strokeCount": 1,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. Bunyi ya-yu-yo seperti 'yatim', 'yuk', 'yoga'. Baris ini hanya memiliki tiga karakter karena 'yi' dan 'ye' tidak ada dalam bahasa Jepang standar. Konsonan r Jepang berupa ketukan lidah ringan di antara r dan l. Jangan digetarkan seperti 'r' Indonesia. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "や",
+          "romaji": "ya",
+          "word": "やま",
+          "reading": "やま",
+          "word_romaji": "yama",
+          "meaning_id": "gunung"
+        },
+        {
+          "char": "ゆ",
+          "romaji": "yu",
+          "word": "ゆき",
+          "reading": "ゆき",
+          "word_romaji": "yuki",
+          "meaning_id": "salju"
+        },
+        {
+          "char": "よ",
+          "romaji": "yo",
+          "word": "よる",
+          "reading": "よる",
+          "word_romaji": "yoru",
+          "meaning_id": "malam"
+        },
+        {
+          "char": "ら",
+          "romaji": "ra",
+          "word": "さくら",
+          "reading": "さくら",
+          "word_romaji": "sakura",
+          "meaning_id": "bunga sakura"
+        },
+        {
+          "char": "り",
+          "romaji": "ri",
+          "word": "りんご",
+          "reading": "りんご",
+          "word_romaji": "ringo",
+          "meaning_id": "apel"
+        },
+        {
+          "char": "る",
+          "romaji": "ru",
+          "word": "るす",
+          "reading": "るす",
+          "word_romaji": "rusu",
+          "meaning_id": "tidak ada di rumah"
+        },
+        {
+          "char": "れ",
+          "romaji": "re",
+          "word": "れきし",
+          "reading": "れきし",
+          "word_romaji": "rekishi",
+          "meaning_id": "sejarah"
+        },
+        {
+          "char": "ろ",
+          "romaji": "ro",
+          "word": "ろく",
+          "reading": "ろく",
+          "word_romaji": "roku",
+          "meaning_id": "enam"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mengira ada karakter 'yi' atau 'ye'; tidak ada.",
+        "る dan ろ mirip; る berakhir dengan lingkaran kecil.",
+        "り dan い mirip, perhatikan panjang goresan."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-036"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-037"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-038"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-039"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-040"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-041"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-042"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-043"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-008"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "f837e4507328c01377ac4db698c6003ffa8f854f4725f8a42fc31d9f70d5d376"
+}

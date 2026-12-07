@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-025",
+  "unitId": "UNIT-021",
+  "area": "vocabulary",
+  "title": "Kosakata: Tubuh",
+  "description": "Mempelajari 13 kosakata bertema tubuh.",
+  "sequence": 25,
+  "levelCode": "L2",
+  "pathPosition": 66,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Tubuh."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-032",
+          "word": "目",
+          "reading": "め",
+          "romaji": "me",
+          "meaning_id": "mata",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 13 kosakata bertema tubuh. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "目が疲れました。",
+          "reading": "め が つかれました。",
+          "romaji": "Me ga tsukaremashita.",
+          "meaning_id": "Mata saya lelah."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-032"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-024"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "05ad25b8bc6315c53877a0ac17cc40b2621b0fc5ae5bc655ea7745ee94959f93"
+}

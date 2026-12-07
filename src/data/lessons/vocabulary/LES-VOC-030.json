@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-030",
+  "unitId": "UNIT-023",
+  "area": "vocabulary",
+  "title": "Kosakata: Hobi",
+  "description": "Mempelajari 15 kosakata bertema hobi.",
+  "sequence": 30,
+  "levelCode": "L2",
+  "pathPosition": 76,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Hobi."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-037",
+          "word": "音楽",
+          "reading": "おんがく",
+          "romaji": "ongaku",
+          "meaning_id": "musik",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema hobi. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "趣味は音楽を聞くことです。",
+          "reading": "しゅみ は おんがく を きく こと です。",
+          "romaji": "Shumi wa ongaku o kiku koto desu.",
+          "meaning_id": "Hobi saya mendengarkan musik."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-037"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-029"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "68f33414f5553a66d926fd218fdc3154d69604663c9b305b3eb174892ec83173"
+}

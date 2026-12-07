@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-010",
+  "unitId": "UNIT-011",
+  "area": "vocabulary",
+  "title": "Kosakata: Orang dan pekerjaan (bagian 1)",
+  "description": "Mempelajari 9 kosakata bertema orang dan pekerjaan.",
+  "sequence": 10,
+  "levelCode": "L2",
+  "pathPosition": 36,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Orang dan pekerjaan (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-016",
+          "word": "先生",
+          "reading": "せんせい",
+          "romaji": "sensei",
+          "meaning_id": "guru / dosen",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 9 kosakata bertema orang dan pekerjaan. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "田中さんは先生です。",
+          "reading": "たなか さん は せんせい です。",
+          "romaji": "Tanaka san wa sensei desu.",
+          "meaning_id": "Tanaka adalah guru."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-016"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-009"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "89776597a6af477f4997ca07582739ba2e5c744ac59f5258126204530dcee992"
+}

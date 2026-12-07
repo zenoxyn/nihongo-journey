@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-007",
+  "unitId": "UNIT-033",
+  "area": "grammar",
+  "title": "Partikel を, と, dan や",
+  "description": "Mempelajari pola: Partikel を (objek langsung); Partikel と dan や (dan; bersama).",
+  "sequence": 7,
+  "levelCode": "L1",
+  "pathPosition": 44,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Partikel を, と, dan や»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-009",
+          "name": "Partikel を, と, dan や",
+          "structure": "N を V / N1 と N2 / N1 や N2",
+          "function": "Menandai objek langsung dan daftar kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Partikel を, と, dan や: を menandai objek langsung kata kerja transitif; と mendaftar lengkap atau berarti bersama; や mendaftar contoh tidak lengkap. Partikel を selalu dibaca o."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "水を飲みます。",
+          "reading": "みず を のみます。",
+          "romaji": "Mizu o nomimasu.",
+          "meaning_id": "Saya minum air."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membaca を sebagai wo dalam percakapan standar"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Partikel を, と, dan や sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-009"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-006"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "d19368595302b38e32294f36953032654698854c6ced47d2f85e51f2b01aae6b"
+}

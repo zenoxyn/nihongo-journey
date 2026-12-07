@@ -1,0 +1,252 @@
+{
+  "contentKey": "LES-WS-018",
+  "unitId": "UNIT-004",
+  "area": "writing_system",
+  "title": "Katakana: baris は (ha-hi-fu-he-ho) dan baris ま (ma-mi-mu-me-mo)",
+  "description": "Mempelajari baris は (ha-hi-fu-he-ho) dan baris ま (ma-mi-mu-me-mo) dalam Katakana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 18,
+  "levelCode": "L0",
+  "pathPosition": 18,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 10 karakter Katakana (ハ ヒ フ ヘ ホ マ ミ ム メ モ).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "ハ",
+          "romaji": "ha",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ヒ",
+          "romaji": "hi",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "フ",
+          "romaji": "fu",
+          "strokeCount": 1,
+          "script": "katakana"
+        },
+        {
+          "char": "ヘ",
+          "romaji": "he",
+          "strokeCount": 1,
+          "script": "katakana"
+        },
+        {
+          "char": "ホ",
+          "romaji": "ho",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "マ",
+          "romaji": "ma",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ミ",
+          "romaji": "mi",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ム",
+          "romaji": "mu",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "メ",
+          "romaji": "me",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "モ",
+          "romaji": "mo",
+          "strokeCount": 3,
+          "script": "katakana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. Konsonan h seperti 'hari'. ふ berada di antara 'f' dan 'h': tiupkan udara dengan bibir hampir rapat, tanpa gigi menyentuh bibir. Konsonan m seperti 'mata'. む bukan 'mu' dengan bibir membulat berlebihan. Katakana dipakai terutama untuk kata serapan, nama asing, dan penekanan. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "ハ",
+          "romaji": "ha",
+          "word": "ハンバーガー",
+          "reading": "ハンバーガー",
+          "word_romaji": "hanbāgā",
+          "meaning_id": "hamburger"
+        },
+        {
+          "char": "ヒ",
+          "romaji": "hi",
+          "word": "ヒーター",
+          "reading": "ヒーター",
+          "word_romaji": "hītā",
+          "meaning_id": "pemanas"
+        },
+        {
+          "char": "フ",
+          "romaji": "fu",
+          "word": "フォーク",
+          "reading": "フォーク",
+          "word_romaji": "fōku",
+          "meaning_id": "garpu"
+        },
+        {
+          "char": "ヘ",
+          "romaji": "he",
+          "word": "ヘリコプター",
+          "reading": "ヘリコプター",
+          "word_romaji": "herikoputā",
+          "meaning_id": "helikopter"
+        },
+        {
+          "char": "ホ",
+          "romaji": "ho",
+          "word": "ホテル",
+          "reading": "ホテル",
+          "word_romaji": "hoteru",
+          "meaning_id": "hotel"
+        },
+        {
+          "char": "マ",
+          "romaji": "ma",
+          "word": "マスク",
+          "reading": "マスク",
+          "word_romaji": "masuku",
+          "meaning_id": "masker"
+        },
+        {
+          "char": "ミ",
+          "romaji": "mi",
+          "word": "ミルク",
+          "reading": "ミルク",
+          "word_romaji": "miruku",
+          "meaning_id": "susu"
+        },
+        {
+          "char": "ム",
+          "romaji": "mu",
+          "word": "ゲーム",
+          "reading": "ゲーム",
+          "word_romaji": "gēmu",
+          "meaning_id": "permainan (game)"
+        },
+        {
+          "char": "メ",
+          "romaji": "me",
+          "word": "メモ",
+          "reading": "メモ",
+          "word_romaji": "memo",
+          "meaning_id": "catatan kecil"
+        },
+        {
+          "char": "モ",
+          "romaji": "mo",
+          "word": "モデル",
+          "reading": "モデル",
+          "word_romaji": "moderu",
+          "meaning_id": "model"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mencampur karakter katakana yang mirip bentuknya (misalnya シ/ツ dan ソ/ン); dibahas khusus di lesson perbandingan karakter.",
+        "Membaca kata serapan dengan lafal bahasa Inggris, bukan lafal Jepang (contoh: ホテル dibaca 'hoteru', bukan 'hotel').",
+        "Mengabaikan perpanjangan vokal (ー); dibahas di lesson katakana khusus."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris は (ha-hi-fu-he-ho) dan baris ま (ma-mi-mu-me-mo). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-026"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-027"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-028"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-029"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-030"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-031"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-032"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-033"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-034"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-035"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-017"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "258f2d945ab14c3af1a2176f61bfb0cba9c05161a0fa7ce5c531989a830cca39"
+}

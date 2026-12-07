@@ -1,0 +1,50 @@
+[
+  {
+    "contentKey": "MOD-001",
+    "title": "Sistem Tulisan Jepang",
+    "description": "Hiragana, katakana, dakuten/handakuten, yōon, sokuon, chōon, dan pasangan karakter yang mirip.",
+    "position": 1,
+    "status": "published",
+    "contentHash": "614f6be4f3c3bab009b89b4177669888120ef7a0dc950ae4675e9bd38de660d2"
+  },
+  {
+    "contentKey": "MOD-002",
+    "title": "Kosakata",
+    "description": "Kosakata tematik N5 lengkap dengan kanji, kana, romaji, jenis kata, arti, dan contoh kalimat.",
+    "position": 2,
+    "status": "published",
+    "contentHash": "eff82e59d82dbb63e5be54ea133b6a3ff8d6ff6385a4beb76a9b7f298ed01144"
+  },
+  {
+    "contentKey": "MOD-003",
+    "title": "Tata Bahasa",
+    "description": "Pola kalimat dasar N5, partikel, kata tunjuk, konjugasi kata kerja, dan kata sifat.",
+    "position": 3,
+    "status": "published",
+    "contentHash": "472b086d4555cc56110c7ea00f4a61bb4f8482994d9d7dd9a1bdfbd25276f3b4"
+  },
+  {
+    "contentKey": "MOD-004",
+    "title": "Kanji",
+    "description": "Kanji dasar N5 beserta onyomi, kunyomi, jumlah goresan, kosakata, dan contoh kalimat.",
+    "position": 4,
+    "status": "published",
+    "contentHash": "082399682ff746dca3accc717219fc6a5a9f47d8214f1e34c7b9a320919c1289"
+  },
+  {
+    "contentKey": "MOD-005",
+    "title": "Reading & Listening",
+    "description": "Teks bacaan sederhana dan latihan menyimak berbasis naskah.",
+    "position": 5,
+    "status": "published",
+    "contentHash": "e031d54ce17b0756fee75e09dd804a635f380a644a0b7bb6384434b8332fa2a7"
+  },
+  {
+    "contentKey": "MOD-006",
+    "title": "Persiapan JLPT N5",
+    "description": "Panduan strategi, set latihan campuran, evaluasi modul, dan 3 simulasi format N5 orisinal.",
+    "position": 6,
+    "status": "published",
+    "contentHash": "877ff2120dff20c6aa924a31323d231d6e0ce93878444a760d677cccf32b6ba5"
+  }
+]

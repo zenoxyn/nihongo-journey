@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-008",
+  "unitId": "UNIT-033",
+  "area": "grammar",
+  "title": "Partikel に, で, dan へ",
+  "description": "Mempelajari pola: Partikel に (waktu, tujuan, penerima, tempat); Partikel で (tempat aksi dan alat); Partikel へ (arah).",
+  "sequence": 8,
+  "levelCode": "L2",
+  "pathPosition": 47,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Partikel に, で, dan へ»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-010",
+          "name": "Partikel に, で, dan へ",
+          "structure": "Waktu/Tujuan に / Tempat/Alat で / Arah へ",
+          "function": "Waktu spesifik, tempat aksi, alat, dan arah tujuan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Partikel に, で, dan へ: に untuk waktu spesifik dan titik tujuan; で untuk tempat berlangsungnya aksi atau alat transportasi; へ (dibaca e) untuk arah. Bedakan に (keberadaan/tujuan) dan で (lokasi aktivitas)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "電車で学校へ行きます。",
+          "reading": "でんしゃ で がっこう へ いきます。",
+          "romaji": "Densha de gakkō e ikimasu.",
+          "meaning_id": "Saya pergi ke sekolah naik kereta."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai に untuk tempat aktivitas seperti makan di restoran"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Partikel に, で, dan へ sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-010"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-007"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "dfbdda1064708a3714fdd29de945be053507270c9fd46673d19499573b8dbf21"
+}

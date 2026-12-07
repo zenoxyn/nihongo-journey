@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-028",
+  "unitId": "UNIT-022",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata kerja dasar (bagian 3)",
+  "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+  "sequence": 28,
+  "levelCode": "L2",
+  "pathPosition": 71,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata kerja dasar (bagian 3)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-035",
+          "word": "飲む",
+          "reading": "のむ",
+          "romaji": "nomu",
+          "meaning_id": "minum",
+          "pos": "kata kerja"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 14 kosakata bertema kata kerja dasar. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "水を飲みます。",
+          "reading": "みず を のみます。",
+          "romaji": "Mizu o nomimasu.",
+          "meaning_id": "Saya minum air."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-035"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-027"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "d03bda0b8df229c38dca0803c2a9489293e92cefbcbc7ac1347509c556e494d5"
+}

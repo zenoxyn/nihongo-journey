@@ -1,0 +1,152 @@
+{
+  "contentKey": "LES-LST-006",
+  "unitId": "UNIT-062",
+  "area": "listening",
+  "title": "Listening: Menentukan maksud pembicara",
+  "description": "Latihan listening bertema menentukan maksud pembicara dengan 6 materi.",
+  "sequence": 6,
+  "levelCode": "L3",
+  "pathPosition": 113,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Melatih pemahaman menyimak berbasis naskah untuk topik Listening: Menentukan maksud pembicara."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Naskah Menyimak (Script Only)",
+      "payload": [
+        {
+          "id": "LST-024",
+          "title": "Menentukan maksud pembicara",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+              "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+              "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+              "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+            }
+          ]
+        },
+        {
+          "id": "LST-025",
+          "title": "Menentukan maksud pembicara (2)",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+              "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+              "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+              "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+            }
+          ]
+        },
+        {
+          "id": "LST-026",
+          "title": "Menentukan maksud pembicara (3)",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+              "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+              "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+              "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+            }
+          ]
+        },
+        {
+          "id": "LST-027",
+          "title": "Menentukan maksud pembicara (4)",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。",
+              "reading": "A：きょう いっしょ に としょかん へ いきません か。B：すみません、 きょう は ようじ が あります。",
+              "romaji": "A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.",
+              "translationId": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Latihan menyimak berbasis naskah — audio belum tersedia. Baca naskah dialog/monolog dengan cermat untuk memahami maksud pembicara."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Audio rekaman belum tersedia pada paket konten saat ini; gunakan panel naskah yang tersedia."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Melewatkan perbedaan vokal panjang (おばあさん vs おばさん) atau bentuk negatif di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Perhatikan kata kunci waktu, tempat, dan penolakan halus dalam percakapan."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-LST-005"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "db31b1c7db800123db5046b4e9d5ad9d750b4fefef3278d72489e5f328e9ff23"
+}

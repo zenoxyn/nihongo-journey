@@ -1,0 +1,175 @@
+{
+  "contentKey": "LES-LST-003",
+  "unitId": "UNIT-062",
+  "area": "listening",
+  "title": "Listening: Percakapan pendek",
+  "description": "Latihan listening bertema percakapan pendek dengan 3 materi.",
+  "sequence": 3,
+  "levelCode": "L1",
+  "pathPosition": 74,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Melatih pemahaman menyimak berbasis naskah untuk topik Listening: Percakapan pendek."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Naskah Menyimak (Script Only)",
+      "payload": [
+        {
+          "id": "LST-011",
+          "title": "Percakapan menanyakan waktu",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今、何時ですか。B：午後三時です。",
+              "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+              "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+              "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今、何時ですか。B：午後三時です。"
+            }
+          ]
+        },
+        {
+          "id": "LST-012",
+          "title": "Percakapan menanyakan waktu (2)",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今、何時ですか。B：午後三時です。",
+              "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+              "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+              "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今、何時ですか。B：午後三時です。"
+            }
+          ]
+        },
+        {
+          "id": "LST-013",
+          "title": "Percakapan menanyakan waktu (3)",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今、何時ですか。B：午後三時です。",
+              "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+              "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+              "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今、何時ですか。B：午後三時です。"
+            }
+          ]
+        },
+        {
+          "id": "LST-014",
+          "title": "Percakapan menanyakan waktu (4)",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今、何時ですか。B：午後三時です。",
+              "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+              "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+              "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今、何時ですか。B：午後三時です。"
+            }
+          ]
+        },
+        {
+          "id": "LST-015",
+          "title": "Percakapan menanyakan waktu (5)",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "script_only",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "A：今、何時ですか。B：午後三時です。",
+              "reading": "A：いま、 なんじ です か。B：ごご さんじ です。",
+              "romaji": "A: Ima, nanji desu ka. B: Gogo sanji desu.",
+              "translationId": "A: Sekarang jam berapa? B: Jam tiga sore."
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "A：今、何時ですか。B：午後三時です。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Latihan menyimak berbasis naskah — audio belum tersedia. Baca naskah dialog/monolog dengan cermat untuk memahami maksud pembicara."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Audio rekaman belum tersedia pada paket konten saat ini; gunakan panel naskah yang tersedia."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Melewatkan perbedaan vokal panjang (おばあさん vs おばさん) atau bentuk negatif di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Perhatikan kata kunci waktu, tempat, dan penolakan halus dalam percakapan."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-LST-002"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "d10edd488018d7e0535236d4843eff78bd0b44a116bc8c8cbb6b8ad5aadfbc5e"
+}

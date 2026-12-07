@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-024",
+  "unitId": "UNIT-020",
+  "area": "vocabulary",
+  "title": "Kosakata: Hewan",
+  "description": "Mempelajari 7 kosakata bertema hewan.",
+  "sequence": 24,
+  "levelCode": "L2",
+  "pathPosition": 62,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Hewan."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-031",
+          "word": "猫",
+          "reading": "ねこ",
+          "romaji": "neko",
+          "meaning_id": "kucing",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 7 kosakata bertema hewan. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "いすの下に猫がいます。",
+          "reading": "いす の した に ねこ が います。",
+          "romaji": "Isu no shita ni neko ga imasu.",
+          "meaning_id": "Ada kucing di bawah kursi."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-031"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-023"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "fb255228918eaa06836048f3fe916493c0bc44bcae9e29e154c80a5c18670441"
+}

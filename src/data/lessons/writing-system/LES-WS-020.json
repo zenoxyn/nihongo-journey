@@ -1,0 +1,961 @@
+{
+  "contentKey": "LES-WS-020",
+  "unitId": "UNIT-004",
+  "area": "writing_system",
+  "title": "Katakana: Dakuten, Handakuten, dan Yōon",
+  "description": "Menerapkan tanda ゛ ゜ dan kombinasi yōon pada katakana.",
+  "sequence": 20,
+  "levelCode": "L0",
+  "pathPosition": 20,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membaca 25 katakana bersuara dan 33 yōon katakana.",
+        "Mengenali kata serapan yang memakainya."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "ガ",
+          "romaji": "ga",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ギ",
+          "romaji": "gi",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "グ",
+          "romaji": "gu",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ゲ",
+          "romaji": "ge",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ゴ",
+          "romaji": "go",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ザ",
+          "romaji": "za",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ジ",
+          "romaji": "ji",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ズ",
+          "romaji": "zu",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ゼ",
+          "romaji": "ze",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ゾ",
+          "romaji": "zo",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ダ",
+          "romaji": "da",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ヂ",
+          "romaji": "ji",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ヅ",
+          "romaji": "zu",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "デ",
+          "romaji": "de",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ド",
+          "romaji": "do",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "バ",
+          "romaji": "ba",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ビ",
+          "romaji": "bi",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ブ",
+          "romaji": "bu",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ベ",
+          "romaji": "be",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ボ",
+          "romaji": "bo",
+          "strokeCount": 6,
+          "script": "katakana"
+        },
+        {
+          "char": "パ",
+          "romaji": "pa",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ピ",
+          "romaji": "pi",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "プ",
+          "romaji": "pu",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ペ",
+          "romaji": "pe",
+          "strokeCount": 2,
+          "script": "katakana"
+        },
+        {
+          "char": "ポ",
+          "romaji": "po",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "キャ",
+          "romaji": "kya",
+          "strokeCount": 7,
+          "script": "katakana"
+        },
+        {
+          "char": "キュ",
+          "romaji": "kyu",
+          "strokeCount": 6,
+          "script": "katakana"
+        },
+        {
+          "char": "キョ",
+          "romaji": "kyo",
+          "strokeCount": 6,
+          "script": "katakana"
+        },
+        {
+          "char": "シャ",
+          "romaji": "sha",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "シュ",
+          "romaji": "shu",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ショ",
+          "romaji": "sho",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "チャ",
+          "romaji": "cha",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "チュ",
+          "romaji": "chu",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "チョ",
+          "romaji": "cho",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ニャ",
+          "romaji": "nya",
+          "strokeCount": 6,
+          "script": "katakana"
+        },
+        {
+          "char": "ニュ",
+          "romaji": "nyu",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ニョ",
+          "romaji": "nyo",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ヒャ",
+          "romaji": "hya",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ヒュ",
+          "romaji": "hyu",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ヒョ",
+          "romaji": "hyo",
+          "strokeCount": 3,
+          "script": "katakana"
+        },
+        {
+          "char": "ミャ",
+          "romaji": "mya",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ミュ",
+          "romaji": "myu",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ミョ",
+          "romaji": "myo",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "リャ",
+          "romaji": "rya",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "リュ",
+          "romaji": "ryu",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "リョ",
+          "romaji": "ryo",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ギャ",
+          "romaji": "gya",
+          "strokeCount": 9,
+          "script": "katakana"
+        },
+        {
+          "char": "ギュ",
+          "romaji": "gyu",
+          "strokeCount": 8,
+          "script": "katakana"
+        },
+        {
+          "char": "ギョ",
+          "romaji": "gyo",
+          "strokeCount": 8,
+          "script": "katakana"
+        },
+        {
+          "char": "ジャ",
+          "romaji": "ja",
+          "strokeCount": 6,
+          "script": "katakana"
+        },
+        {
+          "char": "ジュ",
+          "romaji": "ju",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ジョ",
+          "romaji": "jo",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ビャ",
+          "romaji": "bya",
+          "strokeCount": 6,
+          "script": "katakana"
+        },
+        {
+          "char": "ビュ",
+          "romaji": "byu",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ビョ",
+          "romaji": "byo",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ピャ",
+          "romaji": "pya",
+          "strokeCount": 5,
+          "script": "katakana"
+        },
+        {
+          "char": "ピュ",
+          "romaji": "pyu",
+          "strokeCount": 4,
+          "script": "katakana"
+        },
+        {
+          "char": "ピョ",
+          "romaji": "pyo",
+          "strokeCount": 4,
+          "script": "katakana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Aturannya sama dengan hiragana: ゛ mengubah bunyi menjadi bersuara dan ゜ menghasilkan 'p'. Yōon katakana memakai ャ ュ ョ kecil: シャ (sha), ジュ (ju), チョ (cho). Contoh kata serapan: ジュース (jūsu, jus), チョコレート (chokorēto, cokelat), シャツ (shatsu, kemeja), ニュース (nyūsu, berita)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "ガ",
+          "romaji": "ga",
+          "word": "ガム",
+          "reading": "ガム",
+          "word_romaji": "gamu",
+          "meaning_id": "permen karet"
+        },
+        {
+          "char": "ギ",
+          "romaji": "gi",
+          "word": "ギター",
+          "reading": "ギター",
+          "word_romaji": "gitā",
+          "meaning_id": "gitar"
+        },
+        {
+          "char": "グ",
+          "romaji": "gu",
+          "word": "グラス",
+          "reading": "グラス",
+          "word_romaji": "gurasu",
+          "meaning_id": "gelas"
+        },
+        {
+          "char": "ゲ",
+          "romaji": "ge",
+          "word": "ゲーム",
+          "reading": "ゲーム",
+          "word_romaji": "gēmu",
+          "meaning_id": "permainan (game)"
+        },
+        {
+          "char": "ゴ",
+          "romaji": "go",
+          "word": "ゴルフ",
+          "reading": "ゴルフ",
+          "word_romaji": "gorufu",
+          "meaning_id": "golf"
+        },
+        {
+          "char": "ザ",
+          "romaji": "za",
+          "word": "ピザ",
+          "reading": "ピザ",
+          "word_romaji": "piza",
+          "meaning_id": "pizza"
+        },
+        {
+          "char": "ジ",
+          "romaji": "ji",
+          "word": "ジーンズ",
+          "reading": "ジーンズ",
+          "word_romaji": "jīnzu",
+          "meaning_id": "jeans"
+        },
+        {
+          "char": "ズ",
+          "romaji": "zu",
+          "word": "ズボン",
+          "reading": "ズボン",
+          "word_romaji": "zubon",
+          "meaning_id": "celana panjang"
+        },
+        {
+          "char": "ゼ",
+          "romaji": "ze",
+          "word": "ゼロ",
+          "reading": "ゼロ",
+          "word_romaji": "zero",
+          "meaning_id": "nol"
+        },
+        {
+          "char": "ゾ",
+          "romaji": "zo",
+          "word": "ゾーン",
+          "reading": "ゾーン",
+          "word_romaji": "zōn",
+          "meaning_id": "zona"
+        },
+        {
+          "char": "ダ",
+          "romaji": "da",
+          "word": "ダンス",
+          "reading": "ダンス",
+          "word_romaji": "dansu",
+          "meaning_id": "dansa"
+        },
+        {
+          "char": "デ",
+          "romaji": "de",
+          "word": "デパート",
+          "reading": "デパート",
+          "word_romaji": "depāto",
+          "meaning_id": "pusat perbelanjaan"
+        },
+        {
+          "char": "ド",
+          "romaji": "do",
+          "word": "ドア",
+          "reading": "ドア",
+          "word_romaji": "doa",
+          "meaning_id": "pintu"
+        },
+        {
+          "char": "バ",
+          "romaji": "ba",
+          "word": "バス",
+          "reading": "バス",
+          "word_romaji": "basu",
+          "meaning_id": "bus"
+        },
+        {
+          "char": "ビ",
+          "romaji": "bi",
+          "word": "ビール",
+          "reading": "ビール",
+          "word_romaji": "bīru",
+          "meaning_id": "bir"
+        },
+        {
+          "char": "ブ",
+          "romaji": "bu",
+          "word": "ブーツ",
+          "reading": "ブーツ",
+          "word_romaji": "būtsu",
+          "meaning_id": "sepatu bot"
+        },
+        {
+          "char": "ベ",
+          "romaji": "be",
+          "word": "ベッド",
+          "reading": "ベッド",
+          "word_romaji": "beddo",
+          "meaning_id": "tempat tidur"
+        },
+        {
+          "char": "ボ",
+          "romaji": "bo",
+          "word": "ボール",
+          "reading": "ボール",
+          "word_romaji": "bōru",
+          "meaning_id": "bola"
+        },
+        {
+          "char": "パ",
+          "romaji": "pa",
+          "word": "パン",
+          "reading": "パン",
+          "word_romaji": "pan",
+          "meaning_id": "roti"
+        },
+        {
+          "char": "ピ",
+          "romaji": "pi",
+          "word": "ピアノ",
+          "reading": "ピアノ",
+          "word_romaji": "piano",
+          "meaning_id": "piano"
+        },
+        {
+          "char": "プ",
+          "romaji": "pu",
+          "word": "プール",
+          "reading": "プール",
+          "word_romaji": "pūru",
+          "meaning_id": "kolam renang"
+        },
+        {
+          "char": "ペ",
+          "romaji": "pe",
+          "word": "ペン",
+          "reading": "ペン",
+          "word_romaji": "pen",
+          "meaning_id": "pena"
+        },
+        {
+          "char": "ポ",
+          "romaji": "po",
+          "word": "ポスト",
+          "reading": "ポスト",
+          "word_romaji": "posuto",
+          "meaning_id": "kotak pos"
+        },
+        {
+          "char": "キャ",
+          "romaji": "kya",
+          "word": "キャンプ",
+          "reading": "キャンプ",
+          "word_romaji": "kyanpu",
+          "meaning_id": "berkemah"
+        },
+        {
+          "char": "キュ",
+          "romaji": "kyu",
+          "word": "キューブ",
+          "reading": "キューブ",
+          "word_romaji": "kyūbu",
+          "meaning_id": "kubus"
+        },
+        {
+          "char": "シャ",
+          "romaji": "sha",
+          "word": "シャツ",
+          "reading": "シャツ",
+          "word_romaji": "shatsu",
+          "meaning_id": "kemeja"
+        },
+        {
+          "char": "シュ",
+          "romaji": "shu",
+          "word": "シュークリーム",
+          "reading": "シュークリーム",
+          "word_romaji": "shūkurīmu",
+          "meaning_id": "kue sus"
+        },
+        {
+          "char": "ショ",
+          "romaji": "sho",
+          "word": "ショップ",
+          "reading": "ショップ",
+          "word_romaji": "shoppu",
+          "meaning_id": "toko"
+        },
+        {
+          "char": "チャ",
+          "romaji": "cha",
+          "word": "チャンス",
+          "reading": "チャンス",
+          "word_romaji": "chansu",
+          "meaning_id": "kesempatan"
+        },
+        {
+          "char": "チュ",
+          "romaji": "chu",
+          "word": "チューブ",
+          "reading": "チューブ",
+          "word_romaji": "chūbu",
+          "meaning_id": "tabung"
+        },
+        {
+          "char": "チョ",
+          "romaji": "cho",
+          "word": "チョコレート",
+          "reading": "チョコレート",
+          "word_romaji": "chokorēto",
+          "meaning_id": "cokelat"
+        },
+        {
+          "char": "ニュ",
+          "romaji": "nyu",
+          "word": "ニュース",
+          "reading": "ニュース",
+          "word_romaji": "nyūsu",
+          "meaning_id": "berita"
+        },
+        {
+          "char": "ミュ",
+          "romaji": "myu",
+          "word": "ミュージック",
+          "reading": "ミュージック",
+          "word_romaji": "myūjikku",
+          "meaning_id": "musik"
+        },
+        {
+          "char": "リュ",
+          "romaji": "ryu",
+          "word": "リュック",
+          "reading": "リュック",
+          "word_romaji": "ryukku",
+          "meaning_id": "ransel"
+        },
+        {
+          "char": "ギャ",
+          "romaji": "gya",
+          "word": "ギャグ",
+          "reading": "ギャグ",
+          "word_romaji": "gyagu",
+          "meaning_id": "lelucon (gag)"
+        },
+        {
+          "char": "ジャ",
+          "romaji": "ja",
+          "word": "ジャム",
+          "reading": "ジャム",
+          "word_romaji": "jamu",
+          "meaning_id": "selai"
+        },
+        {
+          "char": "ジュ",
+          "romaji": "ju",
+          "word": "ジュース",
+          "reading": "ジュース",
+          "word_romaji": "jūsu",
+          "meaning_id": "jus"
+        },
+        {
+          "char": "ジョ",
+          "romaji": "jo",
+          "word": "ジョギング",
+          "reading": "ジョギング",
+          "word_romaji": "jogingu",
+          "meaning_id": "jogging"
+        },
+        {
+          "char": "ピュ",
+          "romaji": "pyu",
+          "word": "ピューマ",
+          "reading": "ピューマ",
+          "word_romaji": "pyūma",
+          "meaning_id": "puma"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Beberapa kombinasi yōon katakana tidak diberi contoh kata karena jarang dijumpai (lihat dataset)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menulis ャ/ュ/ョ ukuran penuh.",
+        "Membaca ズ sebagai 'su' (tanpa dakuten)."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Aturan dakuten/handakuten/yōon pada katakana sama dengan hiragana."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-047"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-048"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-049"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-050"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-051"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-052"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-053"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-054"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-055"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-056"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-057"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-058"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-059"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-060"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-061"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-062"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-063"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-064"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-065"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-066"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-067"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-068"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-069"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-070"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-071"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-072"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-073"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-074"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-075"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-076"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-077"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-078"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-079"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-080"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-081"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-082"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-083"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-084"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-085"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-086"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-087"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-088"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-089"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-090"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-091"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-092"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-093"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-094"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-095"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-096"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-097"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-098"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-099"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-100"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-101"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-102"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-103"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-104"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-019"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "0deb8de4b6de3f31181da5fc45262f912cf5b9a2720930346174eb4eca0c2623"
+}

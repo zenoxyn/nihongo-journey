@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-016",
+  "unitId": "UNIT-036",
+  "area": "grammar",
+  "title": "Kesukaan dan kemampuan: 好き・上手・わかります",
+  "description": "Mempelajari pola: が 好きです・嫌いです・上手です・下手です; が わかります・できます・あります (kemampuan dan kepemilikan).",
+  "sequence": 16,
+  "levelCode": "L3",
+  "pathPosition": 81,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kesukaan dan kemampuan: 好き・上手・わかります»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-018",
+          "name": "Kesukaan dan kemampuan: 好き・上手・わかります",
+          "structure": "N が 好き / 上手 / わかります",
+          "function": "Menyatakan rasa suka, kemahiran, dan pemahaman"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kesukaan dan kemampuan: 好き・上手・わかります: Objek dari 好き, 嫌い, 上手, 下手, dan わかります ditandai dengan partikel が, bukan を. Catatan batas: hindari menyebut 自分 sebagai topik berulang."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "私は音楽が好きです。",
+          "reading": "わたし は おんがく が すき です。",
+          "romaji": "Watashi wa ongaku ga suki desu.",
+          "meaning_id": "Saya suka musik."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai partikel を sebelum 好きです"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kesukaan dan kemampuan: 好き・上手・わかります sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-018"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-015"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "b2ac72a2e0b89957d06bb9e4e7152bc78749992e2e73f4d697a40e6d737be611"
+}

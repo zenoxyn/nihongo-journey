@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-006",
+  "unitId": "UNIT-009",
+  "area": "vocabulary",
+  "title": "Kosakata: Waktu dan tanggal (bagian 2)",
+  "description": "Mempelajari 15 kosakata bertema waktu dan tanggal.",
+  "sequence": 6,
+  "levelCode": "L1",
+  "pathPosition": 30,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Waktu dan tanggal (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-012",
+          "word": "明日",
+          "reading": "あした",
+          "romaji": "ashita",
+          "meaning_id": "besok",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 15 kosakata bertema waktu dan tanggal. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "明日学校へ行きます。",
+          "reading": "あした がっこう へ いきます。",
+          "romaji": "Ashita gakkō e ikimasu.",
+          "meaning_id": "Besok saya pergi ke sekolah."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-012"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-005"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "e1f1cda03a0c350647e26fe6f57760b4f246d64851bc5cf723b5b6e66dfb8880"
+}

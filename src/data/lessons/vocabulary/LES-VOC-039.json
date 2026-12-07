@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-039",
+  "unitId": "UNIT-028",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata tanya",
+  "description": "Mempelajari 9 kosakata bertema kata tanya.",
+  "sequence": 39,
+  "levelCode": "L1",
+  "pathPosition": 97,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata tanya."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-046",
+          "word": "どこ",
+          "reading": "どこ",
+          "romaji": "doko",
+          "meaning_id": "di mana",
+          "pos": "kata tanya"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 9 kosakata bertema kata tanya. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "トイレはどこですか。",
+          "reading": "トイレ は どこ です か。",
+          "romaji": "Toire wa doko desu ka.",
+          "meaning_id": "Toilet di mana?"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-046"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-038"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "cf9a507a3818abd6cb52c0611db1daaeb6772334812d3ec6dd232de421fba537"
+}

@@ -1,0 +1,221 @@
+import { Award, CheckCircle2, Flame, Lock, Sparkles, Stamp } from 'lucide-react';
+import { Link } from 'react-router';
+import { ACHIEVEMENT_DEFINITIONS } from '@/src/config/gamification';
+import { getAssessmentById } from '@/src/content/contentRegistry';
+import { useApp } from '@/src/context/AppContext';
+import { calculateStreak } from '@/src/services';
+import { useTheme } from '@/src/theme';
+
+export default function ProgressPage() {
+  const { settings, services, storage, revision } = useApp();
+  void revision;
+  const { themeId, labels } = useTheme();
+
+  const nowUtc = new Date().toISOString();
+  const progressList = services.progress.getAllProgress();
+  const attempts = storage.getAttempts();
+  const reviewLogs = storage.getReviewLogs();
+  const xpEvents = services.xp.getEvents();
+  const unlocked = services.achievements.getUnlocked();
+  const unlockedMap = new Map(unlocked.map((a) => [a.achievementKey, a]));
+
+  const global = services.progress.getGlobalSummary(settings.masteryThresholdPercent);
+  const moduleSummaries = services.progress.getModuleSummaries(settings.masteryThresholdPercent);
+  const totalXp = services.xp.getTotalXp();
+  const todayXp = services.xp.getTodayXp(nowUtc, settings.timezone);
+  const streak = calculateStreak(
+    { xpEvents, reviewLogs, progress: progressList, attempts },
+    nowUtc,
+    settings.timezone
+  );
+
+  const submittedAttempts = attempts
+    .filter((a) => a.status === 'submitted' || a.status === 'expired')
+    .sort((a, b) => (b.submittedAt ?? b.startedAt).localeCompare(a.submittedAt ?? a.startedAt))
+    .slice(0, 15);
+
+  return (
+    <div className="space-y-4 sm:space-y-7">
+      <header className="space-y-0.5 sm:space-y-1">
+        <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display">
+          {themeId === 'rpg'
+            ? 'Adventure Log & Collectibles'
+            : themeId === 'travel'
+              ? 'Stamp Collection & Travel Records'
+              : 'Laporan Progres & Pencapaian'}
+        </h1>
+        <p className="hidden sm:block text-sm text-[var(--color-text-secondary)]">
+          Ringkasan penyelesaian kurikulum, penguasaan materi (ambang{' '}
+          {settings.masteryThresholdPercent}%), XP, streak, dan riwayat asesmen.
+        </p>
+      </header>
+
+      {/* Overview Stats */}
+      <section className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
+        <div className="min-w-0 theme-card p-3 sm:p-4 space-y-0.5 sm:space-y-1">
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)]">{labels.lessonSingular} Selesai</div>
+          <div className="text-lg sm:text-2xl font-bold tabular-nums text-[var(--color-text)]">
+            {global.completedLessons} / {global.totalLessons}
+          </div>
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
+            {global.percentCompleted}%
+          </div>
+        </div>
+        <div className="min-w-0 theme-card p-3 sm:p-4 space-y-0.5 sm:space-y-1">
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)]">{labels.lessonSingular} Dikuasai</div>
+          <div className="text-lg sm:text-2xl font-bold tabular-nums text-[var(--color-success)]">
+            {global.masteredLessons}
+          </div>
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
+            Skor ≥ {settings.masteryThresholdPercent}%
+          </div>
+        </div>
+        <div className="min-w-0 theme-card p-3 sm:p-4 space-y-0.5 sm:space-y-1">
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)] flex items-center gap-1.5">
+            <Sparkles className="w-3.5 h-3.5 text-[var(--color-primary)] shrink-0" />
+            <span>Total XP</span>
+          </div>
+          <div className="text-lg sm:text-2xl font-bold tabular-nums text-[var(--color-text)]">
+            {totalXp}
+          </div>
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
+            Hari ini: +{todayXp} XP
+          </div>
+        </div>
+        <div className="min-w-0 theme-card p-3 sm:p-4 space-y-0.5 sm:space-y-1">
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)] flex items-center gap-1.5">
+            <Flame className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
+            <span>Streak</span>
+          </div>
+          <div className="text-lg sm:text-2xl font-bold tabular-nums text-[var(--color-text)]">
+            {streak.currentStreak} hari
+          </div>
+          <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
+            Rekor: {streak.longestStreak} hari
+          </div>
+        </div>
+      </section>
+
+      {/* Module Breakdown */}
+      <section className="theme-card p-3.5 sm:p-6 space-y-3 sm:space-y-4">
+        <h2 className="text-sm sm:text-base font-semibold text-[var(--color-text)] theme-display">
+          Progres Per {labels.moduleSingular}
+        </h2>
+        <div className="space-y-4">
+          {moduleSummaries.map((m) => (
+            <div key={m.module.contentKey} className="space-y-1.5">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-0.5 sm:gap-3 text-sm">
+                <Link
+                  to={`/modules/${m.module.contentKey}`}
+                  className="font-medium text-[var(--color-text)] hover:text-[var(--color-primary)]"
+                >
+                  {m.module.contentKey} · {m.module.title}
+                </Link>
+                <span className="text-xs text-[var(--color-text-secondary)] tabular-nums shrink-0">
+                  {m.completedLessons}/{m.totalLessons} selesai · {m.masteredLessons} dikuasai
+                </span>
+              </div>
+              <div className="h-2 w-full rounded-full theme-progress-track overflow-hidden">
+                <div
+                  className="h-full theme-progress-fill"
+                  style={{ width: `${m.percentCompleted}%` }}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 6 Achievements / Collectibles / Stamp Collection */}
+      <section className="space-y-3">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display flex items-center gap-2">
+          {themeId === 'travel' ? (
+            <Stamp className="w-4 h-4 text-[var(--color-accent)]" />
+          ) : (
+            <Award className="w-4 h-4 text-[var(--color-primary)]" />
+          )}
+          {labels.achievementsTitle} ({unlocked.length} / {ACHIEVEMENT_DEFINITIONS.length})
+        </h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {ACHIEVEMENT_DEFINITIONS.map((def) => {
+            const earned = unlockedMap.get(def.key);
+            return (
+              <div
+                key={def.key}
+                className={`p-4 rounded-xl border space-y-2 ${
+                  earned
+                    ? 'theme-card border-[var(--color-primary)]'
+                    : 'theme-card-subtle opacity-80'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-semibold text-sm text-[var(--color-text)] theme-display">
+                    {def.title}
+                  </span>
+                  {earned ? (
+                    themeId === 'travel' ? (
+                      <span
+                        className="travel-eki-stamp w-7 h-7 flex items-center justify-center text-[11px] font-bold shrink-0"
+                        title="Stempel Terkumpul"
+                      >
+                        済
+                      </span>
+                    ) : (
+                      <CheckCircle2 className="w-4 h-4 text-[var(--color-success)] shrink-0" />
+                    )
+                  ) : (
+                    <Lock className="w-4 h-4 text-[var(--color-muted)] shrink-0" />
+                  )}
+                </div>
+                <p className="text-xs text-[var(--color-text-secondary)]">{def.description}</p>
+                {earned && (
+                  <p className="text-[11px] text-[var(--color-muted)] tabular-nums">
+                    Terbuka: {new Date(earned.unlockedAt).toLocaleDateString('id-ID')}
+                  </p>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Assessment History / Adventure Log / Travel Records */}
+      <section className="theme-card p-4 sm:p-6 space-y-3">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+          {labels.historyTitle}
+        </h2>
+        {submittedAttempts.length === 0 ? (
+          <p className="text-sm text-[var(--color-muted)]">
+            Belum ada evaluasi, latihan, atau simulasi yang dikirim.
+          </p>
+        ) : (
+          <div className="theme-divide">
+            {submittedAttempts.map((a) => {
+              const assess = getAssessmentById(a.assessmentId);
+              return (
+                <Link
+                  key={a.id}
+                  to={`/attempts/${a.id}`}
+                  state={{ from: '/progress' }}
+                  className="py-3 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-3 hover:text-[var(--color-primary)]"
+                >
+                  <div className="min-w-0">
+                    <div className="text-sm font-medium text-[var(--color-text)]">
+                      {assess?.title ?? a.assessmentId}
+                    </div>
+                    <div className="text-xs text-[var(--color-muted)] tabular-nums">
+                      {new Date(a.submittedAt ?? a.startedAt).toLocaleString('id-ID')}
+                    </div>
+                  </div>
+                  <div className="text-sm font-semibold tabular-nums text-[var(--color-primary)] shrink-0">
+                    {Math.round(a.scorePercent ?? 0)}% ({a.correctCount ?? 0}/{a.scorableCount})
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}

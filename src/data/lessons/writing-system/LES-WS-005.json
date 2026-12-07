@@ -1,0 +1,161 @@
+{
+  "contentKey": "LES-WS-005",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris た (ta-chi-tsu-te-to)",
+  "description": "Mempelajari baris た (ta-chi-tsu-te-to) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 5,
+  "levelCode": "L0",
+  "pathPosition": 5,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 5 karakter Hiragana (た ち つ て と).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "た",
+          "romaji": "ta",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ち",
+          "romaji": "chi",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "つ",
+          "romaji": "tsu",
+          "strokeCount": 1,
+          "script": "hiragana"
+        },
+        {
+          "char": "て",
+          "romaji": "te",
+          "strokeCount": 1,
+          "script": "hiragana"
+        },
+        {
+          "char": "と",
+          "romaji": "to",
+          "strokeCount": 2,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. ち dibaca 'chi' (mirip 'ci' dalam 'cinta'), つ dibaca 'tsu' (gabungan t + su, satu bunyi). Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "た",
+          "romaji": "ta",
+          "word": "たまご",
+          "reading": "たまご",
+          "word_romaji": "tamago",
+          "meaning_id": "telur"
+        },
+        {
+          "char": "ち",
+          "romaji": "chi",
+          "word": "ちかい",
+          "reading": "ちかい",
+          "word_romaji": "chikai",
+          "meaning_id": "dekat"
+        },
+        {
+          "char": "つ",
+          "romaji": "tsu",
+          "word": "つくえ",
+          "reading": "つくえ",
+          "word_romaji": "tsukue",
+          "meaning_id": "meja"
+        },
+        {
+          "char": "て",
+          "romaji": "te",
+          "word": "てがみ",
+          "reading": "てがみ",
+          "word_romaji": "tegami",
+          "meaning_id": "surat"
+        },
+        {
+          "char": "と",
+          "romaji": "to",
+          "word": "とり",
+          "reading": "とり",
+          "word_romaji": "tori",
+          "meaning_id": "burung"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membaca つ sebagai 'tu'; yang benar 'tsu'.",
+        "つ kecil (っ) berbeda fungsi; dipelajari di lesson sokuon."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris た (ta-chi-tsu-te-to). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-016"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-017"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-018"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-019"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-020"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-004"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "ac3f9472b3d09ee3325a05a187c2e67ca6f64cc1ab3a60f3b93923dc76ffea26"
+}

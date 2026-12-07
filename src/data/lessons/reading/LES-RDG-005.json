@@ -1,0 +1,126 @@
+{
+  "contentKey": "LES-RDG-005",
+  "unitId": "UNIT-061",
+  "area": "reading",
+  "title": "Reading: Teks aktivitas sehari-hari",
+  "description": "Latihan reading bertema teks aktivitas sehari-hari dengan 3 materi.",
+  "sequence": 5,
+  "levelCode": "L2",
+  "pathPosition": 111,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami isi bacaan bahasa Jepang pada topik Reading: Teks aktivitas sehari-hari."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-013",
+          "title": "Catatan harian mahasiswa",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
+              "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
+              "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
+              "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            }
+          ]
+        },
+        {
+          "id": "RDG-014",
+          "title": "Catatan harian mahasiswa (2)",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
+              "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
+              "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
+              "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            }
+          ]
+        },
+        {
+          "id": "RDG-015",
+          "title": "Catatan harian mahasiswa (3)",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
+              "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
+              "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
+              "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Baca teks secara menyeluruh terlebih dahulu, identifikasi partikel penanda topik/objek/tempat, lalu gunakan daftar kosakata penting bila diperlukan."
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Gunakan pengaturan baris reading untuk membantu membaca kanji yang belum dikuasai."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menerjemahkan kata demi kata tanpa memperhatikan predikat di akhir kalimat."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-RDG-004"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-007"
+  ],
+  "contentHash": "80015ab6bf2b66fd021ffe082b3235838019038e575393ef332503791693f443"
+}

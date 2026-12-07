@@ -1,0 +1,661 @@
+import {
+  AlertTriangle,
+  ArrowLeft,
+  ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  CheckCircle2,
+  Clock,
+  Flag,
+  Info,
+  LayoutGrid,
+  List,
+  RotateCcw,
+  Send,
+} from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, useLocation, useNavigate, useParams } from 'react-router';
+import { QuestionPresenter } from '@/src/components/QuestionPresenter';
+import { getNextLessonById } from '@/src/content/contentRegistry';
+import { useApp } from '@/src/context/AppContext';
+import type { LoadedAttempt } from '@/src/services';
+import {
+  isQuestionCompleteForInstantFeedback,
+  isResponseAnswered,
+  orderResponsesForExam,
+  readFlaggedQuestions,
+  resolveAttemptBackHref,
+  saveFlaggedQuestions,
+  toggleFlaggedQuestion,
+} from '@/src/services';
+
+interface AttemptPageProps {
+  mode?: 'practice' | 'evaluation' | 'assessment' | 'attempt';
+}
+
+export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
+  const { lessonId, assessmentId: paramAssessmentId, attemptId } = useParams();
+  const navigate = useNavigate();
+  const location = useLocation();
+  const { services, settings, bumpRevision, showToast } = useApp();
+
+  const resolvedAssessmentId = useMemo(() => {
+    if (mode === 'practice' && lessonId) return `PRAC-${lessonId}`;
+    if (mode === 'evaluation' && lessonId) return `EVAL-${lessonId}`;
+    return paramAssessmentId ?? '';
+  }, [mode, lessonId, paramAssessmentId]);
+
+  const [loaded, setLoaded] = useState<LoadedAttempt | null>(null);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
+  const [confirmAbandon, setConfirmAbandon] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
+  const [reviewShowAll, setReviewShowAll] = useState(false);
+
+  // Load or start attempt
+  useEffect(() => {
+    const now = new Date().toISOString();
+    try {
+      if (attemptId) {
+        const res = services.attempts.getAttemptById(attemptId, now);
+        if (!res) {
+          setErrorMsg('Riwayat attempt tidak ditemukan.');
+        } else {
+          setLoaded(res);
+          setActiveIndex(0);
+          setFlaggedIds(readFlaggedQuestions(res.attempt.id));
+          setReviewShowAll(false);
+        }
+      } else if (resolvedAssessmentId) {
+        const res = services.attempts.startOrResume(resolvedAssessmentId, now);
+        setLoaded(res);
+        setActiveIndex(0);
+        setFlaggedIds(readFlaggedQuestions(res.attempt.id));
+        setReviewShowAll(false);
+      } else {
+        setErrorMsg('Parameter asesmen tidak valid.');
+      }
+    } catch (err) {
+      setErrorMsg(err instanceof Error ? err.message : 'Gagal memuat asesmen.');
+    }
+  }, [attemptId, resolvedAssessmentId, services]);
+
+  // Simulation countdown timer (lazy expiry enforcement)
+  useEffect(() => {
+    if (!loaded || loaded.attempt.status !== 'in_progress' || !loaded.attempt.expiresAt) {
+      setRemainingSeconds(null);
+      return;
+    }
+    const tick = () => {
+      const nowMs = Date.now();
+      const expMs = new Date(loaded.attempt.expiresAt!).getTime();
+      const diff = Math.max(0, Math.floor((expMs - nowMs) / 1000));
+      setRemainingSeconds(diff);
+      if (diff <= 0) {
+        const finalized = services.attempts.getAttemptById(
+          loaded.attempt.id,
+          new Date().toISOString()
+        );
+        if (finalized) {
+          setLoaded(finalized);
+          bumpRevision();
+          showToast('Waktu simulasi habis. Jawaban Anda telah dinilai otomatis.', 'info');
+        }
+      }
+    };
+    tick();
+    const timer = setInterval(tick, 1000);
+    return () => clearInterval(timer);
+  }, [loaded?.attempt.id, loaded?.attempt.status, loaded?.attempt.expiresAt]);
+
+  const orderedQuestions = useMemo(() => {
+    if (!loaded) return [];
+    return orderResponsesForExam(loaded.responses, loaded.assessment.sections);
+  }, [loaded]);
+
+  // Clamp activeIndex safely
+  const safeIndex =
+    orderedQuestions.length > 0 ? Math.min(activeIndex, orderedQuestions.length - 1) : 0;
+
+  // Keyboard Left/Right navigation outside text inputs
+  useEffect(() => {
+    if (!loaded || orderedQuestions.length === 0) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.key === 'ArrowLeft') {
+        setActiveIndex((i) => Math.max(0, i - 1));
+      } else if (e.key === 'ArrowRight') {
+        setActiveIndex((i) => Math.min(orderedQuestions.length - 1, i + 1));
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [loaded, orderedQuestions.length]);
+
+  if (errorMsg) {
+    return (
+      <div className="theme-card p-6 space-y-3">
+        <h1 className="text-xl font-semibold text-[var(--color-text)] theme-display">
+          Tidak Dapat Membuka Asesmen
+        </h1>
+        <p className="text-sm text-[var(--color-text-secondary)]">{errorMsg}</p>
+        <Link to="/" className="text-sm text-[var(--color-primary)] hover:underline inline-block">
+          ← Kembali ke Beranda
+        </Link>
+      </div>
+    );
+  }
+
+  if (!loaded) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        Memuat soal...
+      </div>
+    );
+  }
+
+  const { attempt, assessment, responses } = loaded;
+  const isFinal = attempt.status === 'submitted' || attempt.status === 'expired';
+  const isPractice = assessment.assessmentType === 'lesson_practice';
+  const isSimulation = assessment.assessmentType === 'simulation';
+
+  const scorableResponses = responses.filter(
+    (r) => r.questionSnapshot.questionType !== 'flashcard'
+  );
+  const answeredCount = scorableResponses.filter((r) =>
+    isResponseAnswered(r.questionSnapshot.questionType, r.response)
+  ).length;
+
+  const activeEntry = orderedQuestions[safeIndex];
+  const flaggedSet = new Set(flaggedIds);
+  const currentIsFlagged = activeEntry ? flaggedSet.has(activeEntry.item.questionId) : false;
+
+  const nextLesson = assessment.lessonId ? getNextLessonById(assessment.lessonId) : null;
+  const lessonProgress = assessment.lessonId
+    ? services.progress.getLessonProgress(assessment.lessonId)
+    : undefined;
+
+  const handleToggleFlag = (questionId: string) => {
+    const next = saveFlaggedQuestions(attempt.id, toggleFlaggedQuestion(flaggedIds, questionId));
+    setFlaggedIds(next);
+  };
+
+  const handleAnswer = (questionId: string, value: unknown) => {
+    const res = services.attempts.saveResponse(
+      attempt.id,
+      questionId,
+      value,
+      null,
+      new Date().toISOString()
+    );
+    setLoaded(res.loaded);
+    if (res.expired) {
+      bumpRevision();
+      showToast('Waktu simulasi telah berakhir.', 'info');
+    }
+  };
+
+  const handleSubmit = () => {
+    const finalized = services.attempts.submitAttempt(attempt.id, new Date().toISOString());
+    setLoaded(finalized);
+    bumpRevision();
+    showToast(
+      `Selesai! Skor Anda: ${Math.round(finalized.attempt.scorePercent ?? 0)}% (${finalized.attempt.correctCount ?? 0}/${finalized.attempt.scorableCount})`,
+      'success'
+    );
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleRetryNewAttempt = () => {
+    const next = services.attempts.startOrResume(
+      assessment.contentKey,
+      new Date().toISOString()
+    );
+    setLoaded(next);
+    setActiveIndex(0);
+    setFlaggedIds(readFlaggedQuestions(next.attempt.id));
+    setReviewShowAll(false);
+    navigate(`/attempts/${next.attempt.id}`, { state: location.state });
+  };
+
+  const originFrom = (location.state as { from?: string } | null)?.from;
+  const backHref = resolveAttemptBackHref({
+    from: originFrom,
+    assessment,
+  });
+
+  const handleAbandonAndBack = () => {
+    services.attempts.abandonAttempt(attempt.id);
+    bumpRevision();
+    navigate(backHref);
+  };
+
+  const formatTimer = (secs: number) => {
+    const m = Math.floor(secs / 60);
+    const s = secs % 60;
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  };
+
+  return (
+    <div className="space-y-3.5 sm:space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
+        <Link
+          to={backHref}
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-primary)]"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" />
+          Kembali
+        </Link>
+
+        {!isFinal && remainingSeconds !== null && (
+          <div
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-xs sm:text-sm font-semibold tabular-nums ${
+              remainingSeconds < 180
+                ? 'theme-banner-danger'
+                : 'theme-card text-[var(--color-primary)]'
+            }`}
+          >
+            <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+            <span>Sisa waktu: {formatTimer(remainingSeconds)}</span>
+          </div>
+        )}
+      </div>
+
+      {/* Assessment Header */}
+      <header className="theme-card p-3 sm:p-6 space-y-2 sm:space-y-3">
+        <div className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+          {assessment.contentKey} · {formatAssessmentType(assessment.assessmentType)}
+        </div>
+        <h1 className="text-base sm:text-2xl font-bold text-[var(--color-text)] theme-display leading-snug">
+          {assessment.title}
+        </h1>
+        {assessment.instructions && (
+          <p className="hidden sm:block text-sm text-[var(--color-text-secondary)]">
+            {assessment.instructions}
+          </p>
+        )}
+        {assessment.disclaimer && (
+          <div className="hidden sm:flex p-3 theme-card-subtle text-xs text-[var(--color-text-secondary)] items-start gap-2">
+            <Info className="w-4 h-4 text-[var(--color-primary)] shrink-0 mt-0.5" />
+            <span>{assessment.disclaimer}</span>
+          </div>
+        )}
+
+        {!isFinal && (
+          <div className="pt-2 border-t theme-divider flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--color-text-secondary)] tabular-nums">
+            <span>
+              Terjawab: {answeredCount}/{scorableResponses.length} · Ditandai: {flaggedIds.length}
+            </span>
+            {!confirmAbandon ? (
+              <button
+                type="button"
+                onClick={() => setConfirmAbandon(true)}
+                className="text-[var(--color-muted)] hover:text-[var(--color-danger)]"
+              >
+                Batalkan sesi
+              </button>
+            ) : (
+              <span className="flex items-center gap-2">
+                <span>Yakin batalkan?</span>
+                <button
+                  type="button"
+                  onClick={handleAbandonAndBack}
+                  className="font-semibold text-[var(--color-danger)] hover:underline"
+                >
+                  Ya, batalkan
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setConfirmAbandon(false)}
+                  className="text-[var(--color-text-secondary)] hover:underline"
+                >
+                  Lanjut
+                </button>
+              </span>
+            )}
+          </div>
+        )}
+      </header>
+
+      {/* Score Summary Card (When Submitted / Expired) */}
+      {isFinal && (
+        <section className="theme-card p-4 sm:p-6 space-y-5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="space-y-1">
+              <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--color-success)]">
+                {attempt.status === 'expired' ? (
+                  <>
+                    <AlertTriangle className="w-4 h-4 text-[var(--color-warning)]" />
+                    <span className="text-[var(--color-warning)]">
+                      Selesai Otomatis (Waktu Habis)
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <CheckCircle2 className="w-4 h-4" />
+                    <span>Hasil Penilaian</span>
+                  </>
+                )}
+              </div>
+              <div className="text-2xl sm:text-3xl font-bold text-[var(--color-text)] tabular-nums">
+                {Math.round(attempt.scorePercent ?? 0)}%
+                <span className="text-sm sm:text-base font-normal text-[var(--color-text-secondary)] ml-2">
+                  ({attempt.correctCount ?? 0} benar dari {attempt.scorableCount} soal dinilai)
+                </span>
+              </div>
+              {assessment.assessmentType === 'lesson_evaluation' && (
+                <p className="text-xs text-[var(--color-text-secondary)]">
+                  {(attempt.scorePercent ?? 0) >= settings.masteryThresholdPercent
+                    ? `Memenuhi ambang penguasaan (${settings.masteryThresholdPercent}%).`
+                    : `Belum mencapai ambang penguasaan (${settings.masteryThresholdPercent}%). Anda dapat mengulang kapan saja.`}
+                  {!lessonProgress?.completedAt &&
+                    ' Tandai materi selesai di halaman lesson untuk melengkapi status lesson.'}
+                </p>
+              )}
+              {assessment.scoringNote && (
+                <p className="text-xs text-[var(--color-muted)]">{assessment.scoringNote}</p>
+              )}
+            </div>
+
+            <div className="flex flex-wrap gap-2.5 w-full sm:w-auto">
+              <button
+                type="button"
+                onClick={handleRetryNewAttempt}
+                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 theme-btn-secondary text-sm font-medium whitespace-nowrap"
+              >
+                <RotateCcw className="w-4 h-4" />
+                Ulangi Asesmen
+              </button>
+              <Link
+                to={backHref}
+                className={`flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 text-sm font-medium whitespace-nowrap ${
+                  nextLesson && assessment.assessmentType === 'lesson_evaluation'
+                    ? 'theme-btn-secondary'
+                    : 'theme-btn-primary'
+                }`}
+              >
+                {backHref.startsWith('/lessons/')
+                  ? 'Kembali ke Lesson'
+                  : backHref.startsWith('/practice')
+                    ? 'Kembali ke Latihan'
+                    : 'Selesai'}
+              </Link>
+              {nextLesson && assessment.assessmentType === 'lesson_evaluation' && (
+                <Link
+                  to={`/lessons/${nextLesson.contentKey}`}
+                  data-testid="attempt-next-lesson-btn"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 theme-btn-primary text-sm font-medium whitespace-nowrap"
+                >
+                  <span>Lesson Berikutnya</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              )}
+            </div>
+          </div>
+
+          {/* Simulation Section Breakdown */}
+          {attempt.sectionScores && assessment.sections.length > 0 && (
+            <div className="pt-4 border-t theme-divider space-y-2.5">
+              <h2 className="text-sm font-semibold text-[var(--color-text)]">Skor Per Bagian</h2>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                {assessment.sections.map((sec) => (
+                  <div key={sec.contentKey} className="p-3 theme-card-subtle">
+                    <div className="text-xs text-[var(--color-text-secondary)] line-clamp-1">
+                      {sec.title}
+                    </div>
+                    <div className="text-lg font-bold text-[var(--color-primary)] tabular-nums mt-0.5">
+                      {Math.round(attempt.sectionScores?.[sec.contentKey] ?? 0)}%
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Review mode toggle */}
+          <div className="pt-3 border-t theme-divider flex flex-wrap items-center justify-between gap-2.5">
+            <span className="text-xs text-[var(--color-muted)]">Tampilan pembahasan:</span>
+            <button
+              type="button"
+              onClick={() => setReviewShowAll((v) => !v)}
+              className="inline-flex items-center gap-1.5 px-3 py-2 sm:py-1.5 theme-btn-secondary text-xs font-medium"
+            >
+              {reviewShowAll ? (
+                <>
+                  <LayoutGrid className="w-3.5 h-3.5" />
+                  <span>Satu per Satu</span>
+                </>
+              ) : (
+                <>
+                  <List className="w-3.5 h-3.5" />
+                  <span>Lihat Semua ({orderedQuestions.length})</span>
+                </>
+              )}
+            </button>
+          </div>
+        </section>
+      )}
+
+      {/* Results "View All" mode */}
+      {isFinal && reviewShowAll ? (
+        <div className="space-y-4">
+          {orderedQuestions.map((entry) => (
+            <div key={entry.item.id} className="space-y-2">
+              {entry.section && (
+                <div className="text-xs font-semibold text-[var(--color-primary)] px-1">
+                  Bagian {entry.section.position}: {entry.section.title}
+                </div>
+              )}
+              <QuestionPresenter
+                item={entry.item}
+                revealFeedback={true}
+                disabled={true}
+                onAnswer={() => {}}
+              />
+            </div>
+          ))}
+        </div>
+      ) : activeEntry ? (
+        /* One-by-One Exam Layout with Question Navigator Palette */
+        <div className="grid lg:grid-cols-[1fr_280px] gap-6 items-start">
+          {/* Active Question Column */}
+          <div className="space-y-4 min-w-0">
+            {activeEntry.section && (
+              <div className="theme-card-subtle px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="font-semibold text-[var(--color-primary)]">
+                  Bagian {activeEntry.section.position}: {activeEntry.section.title}
+                </span>
+                <span className="text-[var(--color-muted)] tabular-nums">
+                  Soal {activeEntry.displayNumber} dari {orderedQuestions.length}
+                </span>
+              </div>
+            )}
+
+            <QuestionPresenter
+              key={activeEntry.item.id}
+              item={activeEntry.item}
+              revealFeedback={
+                isFinal ||
+                (isPractice &&
+                  isQuestionCompleteForInstantFeedback(
+                    activeEntry.item.questionSnapshot,
+                    activeEntry.item.response
+                  ))
+              }
+              disabled={isFinal}
+              onAnswer={(val) => handleAnswer(activeEntry.item.questionId, val)}
+            />
+
+            {/* Per-Question Navigation & Flag Bar */}
+            <div className="theme-card p-3 sm:p-4 grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-2.5">
+              <button
+                type="button"
+                disabled={safeIndex === 0}
+                onClick={() => setActiveIndex((i) => Math.max(0, i - 1))}
+                data-testid="prev-question-btn"
+                className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 theme-btn-secondary text-xs sm:text-sm font-medium disabled:opacity-40 whitespace-nowrap"
+              >
+                <ChevronLeft className="w-4 h-4" />
+                <span>Sebelumnya</span>
+              </button>
+
+              {safeIndex < orderedQuestions.length - 1 ? (
+                <button
+                  type="button"
+                  onClick={() =>
+                    setActiveIndex((i) => Math.min(orderedQuestions.length - 1, i + 1))
+                  }
+                  data-testid="next-question-btn"
+                  className="sm:order-3 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 theme-btn-primary text-xs sm:text-sm font-medium whitespace-nowrap"
+                >
+                  <span>Berikutnya</span>
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              ) : !isFinal ? (
+                <button
+                  type="button"
+                  onClick={handleSubmit}
+                  data-testid="submit-attempt-inline-btn"
+                  className="sm:order-3 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 theme-btn-primary text-xs sm:text-sm font-medium whitespace-nowrap"
+                >
+                  <Send className="w-3.5 h-3.5" />
+                  <span>Kirim Jawaban</span>
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  disabled
+                  className="sm:order-3 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 theme-btn-secondary text-xs sm:text-sm font-medium opacity-40 whitespace-nowrap"
+                >
+                  <span>Akhir Soal</span>
+                </button>
+              )}
+
+              {!isFinal && (
+                <button
+                  type="button"
+                  aria-pressed={currentIsFlagged}
+                  onClick={() => handleToggleFlag(activeEntry.item.questionId)}
+                  data-testid="flag-question-btn"
+                  className={`col-span-2 sm:col-span-1 sm:order-2 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 sm:py-2 rounded-lg border text-xs sm:text-sm font-medium transition-colors whitespace-nowrap ${
+                    currentIsFlagged
+                      ? 'theme-banner-warning font-semibold'
+                      : 'theme-btn-secondary'
+                  }`}
+                >
+                  <Flag
+                    className={`w-3.5 h-3.5 ${currentIsFlagged ? 'fill-current' : ''}`}
+                    aria-hidden="true"
+                  />
+                  <span>{currentIsFlagged ? 'Ditandai' : 'Tandai Soal'}</span>
+                </button>
+              )}
+            </div>
+          </div>
+
+          {/* Question Navigator / Palette Panel */}
+          <aside
+            aria-label="Navigasi nomor soal"
+            className="theme-card p-4 sm:p-5 space-y-4 lg:sticky lg:top-6"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-sm font-semibold text-[var(--color-text)] theme-display">
+                Daftar Soal
+              </h2>
+              <span className="text-xs font-medium text-[var(--color-primary)] tabular-nums">
+                {safeIndex + 1} / {orderedQuestions.length}
+              </span>
+            </div>
+
+            {/* Numbered Question Grid */}
+            <div className="grid grid-cols-5 sm:grid-cols-8 lg:grid-cols-5 gap-1.5">
+              {orderedQuestions.map((entry, idx) => {
+                const isActive = idx === safeIndex;
+                const isAnswered = isResponseAnswered(
+                  entry.item.questionSnapshot.questionType,
+                  entry.item.response
+                );
+                const isFlagged = flaggedSet.has(entry.item.questionId);
+                const isScorable = entry.item.questionSnapshot.questionType !== 'flashcard';
+
+                let tileStyle =
+                  'bg-[var(--color-surface)] border-[var(--color-border)] text-[var(--color-text-secondary)] hover:border-[var(--color-primary)]';
+
+                if (isFinal && isScorable) {
+                  tileStyle = entry.item.isCorrect
+                    ? 'theme-banner-success font-semibold'
+                    : 'theme-banner-danger font-semibold';
+                } else if (isAnswered) {
+                  tileStyle =
+                    'bg-[var(--color-primary-soft)] border-[var(--color-primary)]/60 text-[var(--color-primary)] font-semibold';
+                }
+
+                return (
+                  <button
+                    key={entry.item.id}
+                    type="button"
+                    onClick={() => setActiveIndex(idx)}
+                    data-testid={`nav-question-${entry.displayNumber}`}
+                    aria-label={`Soal ${entry.displayNumber}${isFlagged ? ' (ditandai)' : ''}${
+                      isAnswered ? ' (terjawab)' : ''
+                    }`}
+                    aria-current={isActive ? 'step' : undefined}
+                    className={`relative h-10 sm:h-9 rounded-lg border text-xs tabular-nums transition-colors flex items-center justify-center ${tileStyle} ${
+                      isActive ? 'ring-2 ring-[var(--color-primary)] ring-offset-1 ring-offset-[var(--color-surface)] font-bold' : ''
+                    }`}
+                  >
+                    {entry.displayNumber}
+                    {isFlagged && (
+                      <span
+                        aria-hidden="true"
+                        className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-[var(--color-warning)] border border-[var(--color-surface)]"
+                      />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Legend */}
+            <div className="pt-3 border-t theme-divider flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] text-[var(--color-muted)]">
+              <span className="inline-flex items-center gap-1.5">
+                <span className="w-2.5 h-2.5 rounded-sm bg-[var(--color-primary-soft)] border border-[var(--color-primary)]/60" />
+                Terjawab ({answeredCount})
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <span className="w-2.5 h-2.5 rounded-full bg-[var(--color-warning)]" />
+                Ditandai ({flaggedIds.length})
+              </span>
+            </div>
+
+            {/* Submit Button */}
+            {!isFinal && (
+              <button
+                type="button"
+                onClick={handleSubmit}
+                data-testid="submit-attempt-btn"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 theme-btn-primary text-sm font-medium"
+              >
+                <Send className="w-4 h-4" />
+                <span>Kirim &amp; Nilai Jawaban</span>
+              </button>
+            )}
+          </aside>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function formatAssessmentType(t: string): string {
+  const map: Record<string, string> = {
+    lesson_practice: 'Latihan Lesson',
+    lesson_evaluation: 'Evaluasi Lesson',
+    module_exam: 'Evaluasi Modul',
+    practice_set: 'Set Latihan',
+    simulation: 'Simulasi N5',
+  };
+  return map[t] ?? t;
+}

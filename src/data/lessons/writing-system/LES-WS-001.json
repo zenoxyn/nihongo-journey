@@ -1,0 +1,90 @@
+{
+  "contentKey": "LES-WS-001",
+  "unitId": "UNIT-001",
+  "area": "writing_system",
+  "title": "Pengantar Sistem Tulisan Jepang",
+  "description": "Mengenal empat sistem tulisan yang dipakai dalam bahasa Jepang dan peran masing-masing.",
+  "sequence": 1,
+  "levelCode": "L0",
+  "pathPosition": 1,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Menyebutkan empat sistem tulisan Jepang.",
+        "Menjelaskan fungsi hiragana, katakana, dan kanji.",
+        "Memahami peran romaji sebagai alat bantu."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Materi Utama",
+      "payload": [
+        {
+          "item": "Hiragana",
+          "desc": "46 karakter dasar; huruf bulat; untuk partikel, akhiran, kata asli Jepang."
+        },
+        {
+          "item": "Katakana",
+          "desc": "46 karakter dasar; huruf bersudut; untuk kata serapan, nama asing, penekanan."
+        },
+        {
+          "item": "Kanji",
+          "desc": "Karakter berarti; dipakai untuk kata inti (kata benda, akar kata kerja dan kata sifat)."
+        },
+        {
+          "item": "Romaji",
+          "desc": "Huruf Latin; dalam kursus ini memakai sistem Hepburn sebagai bantuan."
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Satu kalimat Jepang biasanya memadukan ketiganya: kanji untuk makna inti, hiragana untuk tata bahasa, katakana untuk kata serapan. Contoh: 私はコーヒーを飲みます。 (Watashi wa kōhī o nomimasu. Saya minum kopi.) Di sini 私/飲 adalah kanji, は/を/みます adalah hiragana, コーヒー adalah katakana. Kamu akan belajar hiragana lebih dulu, lalu katakana, dan kanji secara bertahap."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "japanese": "私はコーヒーを飲みます。",
+          "reading": "わたしは コーヒーを のみます。",
+          "romaji": "Watashi wa kōhī o nomimasu.",
+          "meaning_id": "Saya minum kopi."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Romaji hanya jembatan sementara; target kursus adalah membaca kana.",
+        "Romaji dalam kursus ini memakai Hepburn, dengan tanda makron (ā, ī, ū, ē, ō) untuk vokal panjang."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menganggap bahasa Jepang cukup dipelajari lewat romaji saja.",
+        "Mengira kanji adalah 'huruf' seperti alfabet; kanji adalah karakter yang membawa makna."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Bahasa Jepang memakai hiragana, katakana, kanji, dan romaji. Kuasai kana dulu sebelum melangkah ke kosakata dan tata bahasa."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "f17151532445206352277b55bfafad457e65392929b07897ae404224558450c2"
+}

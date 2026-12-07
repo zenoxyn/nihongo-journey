@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-003",
+  "unitId": "UNIT-031",
+  "area": "grammar",
+  "title": "Kata tunjuk: これ・それ・あれ, この・その・あの, ここ・そこ・あそこ",
+  "description": "Mempelajari pola: Kata tunjuk benda: これ・それ・あれ・どれ; Kata tunjuk + benda: この・その・あの・どの; Kata tunjuk tempat dan arah: ここ・そこ・あそこ・どこ.",
+  "sequence": 3,
+  "levelCode": "L1",
+  "pathPosition": 31,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kata tunjuk benda: これ・それ・あれ・どれ»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-005",
+          "name": "Kata tunjuk benda: これ・それ・あれ・どれ",
+          "structure": "これ / それ / あれ / どれ は N です",
+          "function": "Menunjuk benda berdasarkan jarak"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata tunjuk benda: これ・それ・あれ・どれ: これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya, どれ untuk bertanya pilihan. Berdiri sendiri sebagai subjek atau objek tanpa diikuti langsung oleh kata benda."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "これは本です。",
+          "reading": "これ は ほん です。",
+          "romaji": "Kore wa hon desu.",
+          "meaning_id": "Ini adalah buku."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai これ sebelum kata benda (seharusnya この + N)"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kata tunjuk: これ・それ・あれ, この・その・あの, ここ・そこ・あそこ sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-005"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-002"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "e9bd7ced3780965475c5da845f7e536395f542b7fb3f41696883648cd2d14196"
+}

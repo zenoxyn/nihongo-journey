@@ -1,0 +1,71 @@
+{
+  "contentKey": "LES-JLP-003",
+  "unitId": "UNIT-070",
+  "area": "jlpt_preparation",
+  "title": "Strategi tata bahasa dan membaca",
+  "description": "Strategi tata bahasa dan membaca",
+  "sequence": 3,
+  "levelCode": "L3",
+  "pathPosition": 117,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami strategi dan format latihan persiapan JLPT N5: Strategi tata bahasa dan membaca."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Panduan & Strategi",
+      "payload": [
+        {
+          "topic": "Strategi tata bahasa dan membaca"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Materi ini memberikan panduan strategi pengerjaan format JLPT N5 secara bertahap. Ingat bahwa simulasi di aplikasi ini adalah latihan orisinal untuk persiapan, bukan soal resmi JLPT dan tidak memprediksi kelulusan."
+    },
+    {
+      "blockType": "practice_set_links",
+      "title": "Tautan Latihan & Simulasi",
+      "payload": [
+        {
+          "assessmentId": "SIM-001",
+          "label": "Simulasi Ujian N5 #1",
+          "kind": "simulation"
+        },
+        {
+          "assessmentId": "PRC-MIX-ALL",
+          "label": "Set Latihan Campuran Lintas Modul",
+          "kind": "practice_set"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Lesson persiapan JLPT N5 selesai setelah Anda menekan tombol \"Selesai membaca\"."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Gunakan set latihan campuran dan 3 paket simulasi di menu Simulator untuk membiasakan diri dengan manajemen waktu."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-JLP-002"
+  ],
+  "sources": [
+    "SRC-006"
+  ],
+  "contentHash": "fd5f606fdd3b6d3e79317ae6bfc7f71b88da1be37f035c737102d38b72618a0f"
+}

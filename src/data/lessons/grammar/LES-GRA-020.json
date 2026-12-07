@@ -1,0 +1,81 @@
+{
+  "contentKey": "LES-GRA-020",
+  "unitId": "UNIT-037",
+  "area": "grammar",
+  "title": "Perbandingan",
+  "description": "Mempelajari pola: Perbandingan: AはBより〜です / AとBとどちらが〜ですか / 一番.",
+  "sequence": 20,
+  "levelCode": "L3",
+  "pathPosition": 99,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Perbandingan: 〜より / どちらが»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-022",
+          "name": "Perbandingan: 〜より / どちらが",
+          "structure": "A は B より Adj です / A と B と どちらが Adj ですか",
+          "function": "Membandingkan dua hal atau menanyakan pilihan terbaik"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Perbandingan: 〜より / どちらが: 〜より berarti daripada 〜; どちらが menanyakan mana di antara dua hal. Jawab dengan 〜のほうが lebih ..."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "電車はバスより速いです。",
+          "reading": "でんしゃ は バス より はやい です。",
+          "romaji": "Densha wa basu yori hayai desu.",
+          "meaning_id": "Kereta lebih cepat daripada bus."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": []
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menempatkan より sebelum objek pembanding yang salah"
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Perbandingan sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-022"
+    }
+  ],
+  "prerequisites": [
+    "LES-GRA-019"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "091f133a4d4d21f80fb7ca8b5aaae6b52867ad0174e8520b8bbdee24c1e8d9f7"
+}

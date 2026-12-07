@@ -1,0 +1,139 @@
+{
+  "contentKey": "LES-WS-022",
+  "unitId": "UNIT-004",
+  "area": "writing_system",
+  "title": "Katakana: Karakter yang Mudah Tertukar",
+  "description": "Latihan membedakan pasangan katakana yang mirip bentuknya, terutama シ/ツ dan ソ/ン.",
+  "sequence": 22,
+  "levelCode": "L0",
+  "pathPosition": 22,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membedakan シ/ツ, ソ/ン, ク/タ, ウ/ワ, ヌ/ス, コ/ユ, ナ/メ, ア/マ, チ/テ."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Materi Utama",
+      "payload": [
+        {
+          "item": "シ vs ツ",
+          "desc": "シ (shi) dan ツ (tsu)."
+        },
+        {
+          "item": "ソ vs ン",
+          "desc": "ソ (so) dan ン (n)."
+        },
+        {
+          "item": "ク vs タ",
+          "desc": "ク (ku) dan タ (ta)."
+        },
+        {
+          "item": "ウ vs ワ",
+          "desc": "ウ (u) dan ワ (wa)."
+        },
+        {
+          "item": "ヌ vs ス",
+          "desc": "ヌ (nu) dan ス (su)."
+        },
+        {
+          "item": "コ vs ユ",
+          "desc": "コ (ko) dan ユ (yu)."
+        },
+        {
+          "item": "ナ vs メ",
+          "desc": "ナ (na) dan メ (me)."
+        },
+        {
+          "item": "ア vs マ",
+          "desc": "ア (a) dan マ (ma)."
+        },
+        {
+          "item": "チ vs テ",
+          "desc": "チ (chi) dan テ (te)."
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kebanyakan kesalahan baca katakana terjadi pada pasangan yang mirip. Perhatikan arah goresan: シ ditulis mendatar-miring; ツ dengan goresan hampir tegak. ソ dengan goresan pendek; ン dengan goresan panjang melengkung ke kanan-atas. Biasakan membaca kata, bukan huruf lepas — konteks membantu mengenali kata."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "japanese": "シャツ",
+          "reading": "シャツ",
+          "romaji": "shatsu",
+          "meaning_id": "kemeja"
+        },
+        {
+          "japanese": "ツアー",
+          "reading": "ツアー",
+          "romaji": "tsuā",
+          "meaning_id": "tur"
+        },
+        {
+          "japanese": "ソファ",
+          "reading": "ソファ",
+          "romaji": "sofa",
+          "meaning_id": "sofa"
+        },
+        {
+          "japanese": "パン",
+          "reading": "パン",
+          "romaji": "pan",
+          "meaning_id": "roti"
+        },
+        {
+          "japanese": "ヌードル",
+          "reading": "ヌードル",
+          "romaji": "nūdoru",
+          "meaning_id": "mi"
+        },
+        {
+          "japanese": "スープ",
+          "reading": "スープ",
+          "romaji": "sūpu",
+          "meaning_id": "sup"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Pasangan-pasangan ini dipilih berdasarkan tingkat kemiripan umum bagi pelajar pemula (dapat disesuaikan setelah uji coba pengguna)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menukar シ dan ツ.",
+        "Menukar ソ dan ン."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Perhatikan arah goresan pada pasangan mirip, dan latih membaca lewat kata."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-WS-021"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "9aa030a0476c6084b899c4a1771fadba5a765b085a3c4c107d2a11070b4ea17d"
+}

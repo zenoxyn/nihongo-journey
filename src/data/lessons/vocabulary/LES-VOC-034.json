@@ -1,0 +1,104 @@
+{
+  "contentKey": "LES-VOC-034",
+  "unitId": "UNIT-025",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata sifat-na",
+  "description": "Mempelajari 14 kosakata bertema kata sifat-na.",
+  "sequence": 34,
+  "levelCode": "L2",
+  "pathPosition": 85,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata sifat-na."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-041",
+          "word": "静か",
+          "reading": "しずか",
+          "romaji": "shizuka",
+          "meaning_id": "tenang / sepi",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-050",
+          "word": "元気",
+          "reading": "げんき",
+          "romaji": "genki",
+          "meaning_id": "sehat / bersemangat",
+          "pos": "kata sifat-na"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 14 kosakata bertema kata sifat-na. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "図書館は静かです。",
+          "reading": "としょかん は しずか です。",
+          "romaji": "Toshokan wa shizuka desu.",
+          "meaning_id": "Perpustakaan itu tenang."
+        },
+        {
+          "japanese": "私は元気です。",
+          "reading": "わたし は げんき です。",
+          "romaji": "Watashi wa genki desu.",
+          "meaning_id": "Saya sehat."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-041"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-050"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-033"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "3abd4db8f899e47f92795f5dc95659581551e40071f30339f1ddf3ac75593302"
+}

@@ -1,0 +1,33 @@
+export interface StorageBackend {
+  getItem(key: string): string | null;
+  setItem(key: string, value: string): void;
+  removeItem(key: string): void;
+}
+
+export function createMemoryStorage(): StorageBackend {
+  const store = new Map<string, string>();
+  return {
+    getItem(key) {
+      return store.get(key) ?? null;
+    },
+    setItem(key, value) {
+      store.set(key, value);
+    },
+    removeItem(key) {
+      store.delete(key);
+    },
+  };
+}
+
+const fallbackStore = createMemoryStorage();
+
+export function getDefaultStorageBackend(): StorageBackend {
+  try {
+    if (typeof globalThis !== 'undefined' && 'localStorage' in globalThis && globalThis.localStorage) {
+      return globalThis.localStorage;
+    }
+  } catch {
+    // Private browsing or non-DOM runtime
+  }
+  return fallbackStore;
+}

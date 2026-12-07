@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-037",
+  "unitId": "UNIT-027",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata tunjuk (bagian 1)",
+  "description": "Mempelajari 8 kosakata bertema kata tunjuk.",
+  "sequence": 37,
+  "levelCode": "L1",
+  "pathPosition": 93,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata tunjuk (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-044",
+          "word": "これ",
+          "reading": "これ",
+          "romaji": "kore",
+          "meaning_id": "ini (benda dekat pembicara)",
+          "pos": "kata tunjuk"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 8 kosakata bertema kata tunjuk. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "これは辞書です。",
+          "reading": "これ は じしょ です。",
+          "romaji": "Kore wa jisho desu.",
+          "meaning_id": "Ini adalah kamus."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-044"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-036"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "e4a0c606be1a1d9c0ed54f733b973ff41286d34e658c94ab235fc01ea791b642"
+}

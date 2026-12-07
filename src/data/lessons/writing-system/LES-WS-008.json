@@ -1,0 +1,161 @@
+{
+  "contentKey": "LES-WS-008",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris ま (ma-mi-mu-me-mo)",
+  "description": "Mempelajari baris ま (ma-mi-mu-me-mo) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 8,
+  "levelCode": "L0",
+  "pathPosition": 8,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 5 karakter Hiragana (ま み む め も).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "ま",
+          "romaji": "ma",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "み",
+          "romaji": "mi",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "む",
+          "romaji": "mu",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "め",
+          "romaji": "me",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "も",
+          "romaji": "mo",
+          "strokeCount": 3,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. Konsonan m seperti 'mata'. む bukan 'mu' dengan bibir membulat berlebihan. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "ま",
+          "romaji": "ma",
+          "word": "まど",
+          "reading": "まど",
+          "word_romaji": "mado",
+          "meaning_id": "jendela"
+        },
+        {
+          "char": "み",
+          "romaji": "mi",
+          "word": "みず",
+          "reading": "みず",
+          "word_romaji": "mizu",
+          "meaning_id": "air"
+        },
+        {
+          "char": "む",
+          "romaji": "mu",
+          "word": "むし",
+          "reading": "むし",
+          "word_romaji": "mushi",
+          "meaning_id": "serangga"
+        },
+        {
+          "char": "め",
+          "romaji": "me",
+          "word": "めがね",
+          "reading": "めがね",
+          "word_romaji": "megane",
+          "meaning_id": "kacamata"
+        },
+        {
+          "char": "も",
+          "romaji": "mo",
+          "word": "もり",
+          "reading": "もり",
+          "word_romaji": "mori",
+          "meaning_id": "hutan"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "ま dan ほ/も sering tertukar pada pemula.",
+        "め dan ぬ: め tidak punya lingkaran di ujung."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris ま (ma-mi-mu-me-mo). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-031"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-032"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-033"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-034"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-035"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-007"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "5fa95ef225cf4bbc61a58dc67b1b39d6b9b2986e82f1d2b0896fd1193315bfbf"
+}

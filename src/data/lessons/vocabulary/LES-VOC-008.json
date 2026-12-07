@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-008",
+  "unitId": "UNIT-010",
+  "area": "vocabulary",
+  "title": "Kosakata: Keluarga (bagian 1)",
+  "description": "Mempelajari 10 kosakata bertema keluarga.",
+  "sequence": 8,
+  "levelCode": "L1",
+  "pathPosition": 33,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Keluarga (bagian 1)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-014",
+          "word": "家族",
+          "reading": "かぞく",
+          "romaji": "kazoku",
+          "meaning_id": "keluarga",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 10 kosakata bertema keluarga. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "私の家族は四人です。",
+          "reading": "わたし の かぞく は よにん です。",
+          "romaji": "Watashi no kazoku wa yonin desu.",
+          "meaning_id": "Keluarga saya empat orang."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-014"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-007"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "87423aec1853ed4b89db0345a801db735954b3c32c20b6d969a92b4551c9277a"
+}

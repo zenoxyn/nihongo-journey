@@ -1,0 +1,387 @@
+[
+  {
+    "contentKey": "GRA-001",
+    "name": "Struktur kalimat dasar bahasa Jepang",
+    "structure": "Topik は (keterangan) (objek を) Predikat。",
+    "functionText": "Memahami urutan kata dan peran partikel",
+    "levelCode": "L1",
+    "explanation": "Dalam bahasa Jepang predikat (kata kerja, kata sifat, atau です) selalu berada di akhir kalimat. Peran setiap kata ditandai oleh partikel yang ditempatkan sesudahnya, bukan oleh posisi kata.",
+    "usageText": "Susun kalimat dari kiri ke kanan: topik atau pokok, keterangan waktu dan tempat, objek, lalu predikat.",
+    "notes": "Bahasa Jepang tidak memakai spasi antarkata; spasi di materi ini hanya membantu pemula.",
+    "commonMistakes": [
+      "Meletakkan kata kerja di tengah kalimat seperti bahasa Indonesia",
+      "Menghilangkan partikel sehingga peran kata tidak jelas"
+    ],
+    "focusParticle": "は",
+    "status": "published",
+    "contentHash": "dc61f4e2a6e3ac2cc7d5d624291441b82055dc6e9ca91820f39a3922506880b1"
+  },
+  {
+    "contentKey": "GRA-002",
+    "name": "Kalimat nomina sopan: N1 は N2 です",
+    "structure": "N1 は N2 です",
+    "functionText": "Menyatakan N1 adalah N2 secara sopan",
+    "levelCode": "L1",
+    "explanation": "は menandai topik pembicaraan (dibaca wa), sedangkan です mengakhiri kalimat dengan nuansa sopan.",
+    "usageText": "Dipakai untuk memperkenalkan diri, menyatakan profesi, kewarganegaraan, atau identitas benda.",
+    "notes": null,
+    "commonMistakes": [
+      "Membaca partikel は sebagai ha bukan wa"
+    ],
+    "focusParticle": "は",
+    "status": "published",
+    "contentHash": "5b8fe9c490c3ca59d9b11f4cb7271a9d4eed30f589de3d15062ea5a79745ec27"
+  },
+  {
+    "contentKey": "GRA-003",
+    "name": "N1 は N2 じゃありません (bentuk negatif)",
+    "structure": "N1 は N2 じゃ ありません / では ありません",
+    "functionText": "Menyatakan 'bukan'",
+    "levelCode": "L1",
+    "explanation": "じゃありません adalah bentuk negatif sopan dalam percakapan, sedangkan ではありません lebih formal.",
+    "usageText": "Gantikan です dengan じゃありません untuk menyangkal pernyataan nomina.",
+    "notes": null,
+    "commonMistakes": [
+      "Menulis じゃ ない です sebagai kalimat sopan formal (lebih tepat じゃありません)"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "1224d4f0ec231bea3c3d5998631b70cb40585e0d97c3fba35580cda6193d372c"
+  },
+  {
+    "contentKey": "GRA-004",
+    "name": "Bentuk lampau & tanya: でした / ですか",
+    "structure": "N1 は N2 でした / N1 は N2 ですか",
+    "functionText": "Menyatakan lampau atau kalimat tanya",
+    "levelCode": "L1",
+    "explanation": "Ubah です menjadi でした untuk lampau, dan tambahkan か di akhir kalimat untuk membuat pertanyaan tanpa perlu mengubah urutan kata.",
+    "usageText": "Dalam bahasa Jepang tulis, tanda tanya tidak wajib jika sudah ada か.",
+    "notes": null,
+    "commonMistakes": [
+      "Mengubah urutan kata saat membuat kalimat tanya"
+    ],
+    "focusParticle": "か",
+    "status": "published",
+    "contentHash": "5960a88879bcefbd6995729f9e0c10ebcee51a651b70a4158107f4056a50e400"
+  },
+  {
+    "contentKey": "GRA-005",
+    "name": "Kata tunjuk benda: これ・それ・あれ・どれ",
+    "structure": "これ / それ / あれ / どれ は N です",
+    "functionText": "Menunjuk benda berdasarkan jarak",
+    "levelCode": "L1",
+    "explanation": "これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya, どれ untuk bertanya pilihan.",
+    "usageText": "Berdiri sendiri sebagai subjek atau objek tanpa diikuti langsung oleh kata benda.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai これ sebelum kata benda (seharusnya この + N)"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "9a8c6ced5bcaeff36a283622fc919921d8307ec70ee1779da16a18274d51bcf2"
+  },
+  {
+    "contentKey": "GRA-006",
+    "name": "Kata tanya dasar (なに・だれ・いつ・どこ)",
+    "structure": "Kata tanya + partikel + Predikat か",
+    "functionText": "Menanyakan informasi spesifik",
+    "levelCode": "L1",
+    "explanation": "Letakkan kata tanya langsung di posisi informasi yang ingin ditanyakan lalu akhiri kalimat dengan か.",
+    "usageText": "Partikel は biasanya diganti が setelah kata tanya jika berfungsi sebagai subjek.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai は setelah だれ atau なに sebagai subjek"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "2daeec41507830adf56015bd95b1afbf80e1cf2bc0906069befd2f9c39efa934"
+  },
+  {
+    "contentKey": "GRA-007",
+    "name": "Partikel の, も, dan は/が",
+    "structure": "N1 の N2 / N も / Topik は Subjek が",
+    "functionText": "Kepemilikan, kesamaan, topik vs fokus",
+    "levelCode": "L2",
+    "explanation": "の menghubungkan dua kata benda (milik/keterangan), も berarti juga, dan が menyorot subjek baru.",
+    "usageText": "N1 の N2 berarti N2 milik/terkait N1.",
+    "notes": null,
+    "commonMistakes": [
+      "Membalik urutan N1 dan N2 pada frasa kepemilikan"
+    ],
+    "focusParticle": "の",
+    "status": "published",
+    "contentHash": "aeb49e94898863b7537bde9a646714e5f81a6ff72dbba82efeb30d2be750d609"
+  },
+  {
+    "contentKey": "GRA-008",
+    "name": "Kata kerja bentuk ます, ません, ました",
+    "structure": "V-ます / V-ません / V-ました / V-ませんでした",
+    "functionText": "Menyatakan aksi sopan (kini, masa depan, lampau)",
+    "levelCode": "L1",
+    "explanation": "Bentuk ます dipakai untuk kebiasaan atau masa depan; ません untuk negatif; ました untuk lampau.",
+    "usageText": "Selalu letakkan kata kerja di akhir kalimat.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai です setelah kata kerja bentuk ます"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "186353b47a8fb82cdcec953967999efd678e5f2849508fe485c6c731de9ab406"
+  },
+  {
+    "contentKey": "GRA-009",
+    "name": "Partikel を, と, dan や",
+    "structure": "N を V / N1 と N2 / N1 や N2",
+    "functionText": "Menandai objek langsung dan daftar kata benda",
+    "levelCode": "L1",
+    "explanation": "を menandai objek langsung kata kerja transitif; と mendaftar lengkap atau berarti bersama; や mendaftar contoh tidak lengkap.",
+    "usageText": "Partikel を selalu dibaca o.",
+    "notes": null,
+    "commonMistakes": [
+      "Membaca を sebagai wo dalam percakapan standar"
+    ],
+    "focusParticle": "を",
+    "status": "published",
+    "contentHash": "c2da06c136381c281f96e12df6addcc98a9e9b908c73b678c7be20c31faa06ff"
+  },
+  {
+    "contentKey": "GRA-010",
+    "name": "Partikel に, で, dan へ",
+    "structure": "Waktu/Tujuan に / Tempat/Alat で / Arah へ",
+    "functionText": "Waktu spesifik, tempat aksi, alat, dan arah tujuan",
+    "levelCode": "L2",
+    "explanation": "に untuk waktu spesifik dan titik tujuan; で untuk tempat berlangsungnya aksi atau alat transportasi; へ (dibaca e) untuk arah.",
+    "usageText": "Bedakan に (keberadaan/tujuan) dan で (lokasi aktivitas).",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai に untuk tempat aktivitas seperti makan di restoran"
+    ],
+    "focusParticle": "に",
+    "status": "published",
+    "contentHash": "4c5a6881f4b44dd137f9cfd4cc318cbcadb94bd277585e838a1b084bade02f1d"
+  },
+  {
+    "contentKey": "GRA-011",
+    "name": "Partikel から dan まで",
+    "structure": "Titik awal から Titik akhir まで",
+    "functionText": "Menyatakan rentang waktu atau tempat (dari ... sampai ...)",
+    "levelCode": "L1",
+    "explanation": "から berarti dari (titik awal) dan まで berarti sampai (titik akhir). Keduanya bisa dipakai bersama atau terpisah.",
+    "usageText": "Dapat disambungkan dengan です di akhir kalimat.",
+    "notes": null,
+    "commonMistakes": [
+      "Menukar urutan から dan まで"
+    ],
+    "focusParticle": "から",
+    "status": "published",
+    "contentHash": "fdc2935269838c893e92e428ae8a7d54bd15c8111d6629e7f199fb3c06dabaea"
+  },
+  {
+    "contentKey": "GRA-012",
+    "name": "あります・います dan kata lokasi",
+    "structure": "Tempat に Benda が あります / Makhluk hidup が います",
+    "functionText": "Menyatakan keberadaan benda mati dan makhluk hidup",
+    "levelCode": "L2",
+    "explanation": "あります dipakai untuk benda mati/tumbuhan; います untuk manusia dan hewan.",
+    "usageText": "Kata lokasi (上, 下, 中, 前, 後ろ) dihubungkan dengan の.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai あります untuk manusia atau hewan"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "039d196dd0b83909a5b74848e312b272eb6add1d8b344afc4e2f7632576ac38b"
+  },
+  {
+    "contentKey": "GRA-013",
+    "name": "Kata sifat-i dan konjugasinya",
+    "structure": "A-い です / A-くない です / A-かった です",
+    "functionText": "Menggambarkan sifat dan keadaan benda/situasi",
+    "levelCode": "L2",
+    "explanation": "Kata sifat-i berubah pada akhiran い: negatif menjadi くない, lampau menjadi かった. Pengecualian: いい menjadi よくない / よかった.",
+    "usageText": "Dapat langsung menerangkan kata benda di depannya (A-い + N).",
+    "notes": null,
+    "commonMistakes": [
+      "Menambahkan な setelah kata sifat-i sebelum kata benda"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "d8c9d38003e2956ce8537d2e1e754b56b9aad2e2039922e154be81484052d817"
+  },
+  {
+    "contentKey": "GRA-014",
+    "name": "Kata sifat-na dan menerangkan kata benda",
+    "structure": "A-な です / A-な N / A じゃありません",
+    "functionText": "Menggambarkan sifat menggunakan kata sifat-na",
+    "levelCode": "L2",
+    "explanation": "Kata sifat-na membutuhkan な saat diletakkan sebelum kata benda, tetapi tidak memakai な saat sebelum です.",
+    "usageText": "Negatifnya mengikuti pola kata benda (じゃありません).",
+    "notes": null,
+    "commonMistakes": [
+      "Menghilangkan な di depan kata benda (contoh: 静か部屋)"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "6d85fd55736a7bb752795005608f9f8fdab05208eb8819123c0e7cb0fcf79943"
+  },
+  {
+    "contentKey": "GRA-015",
+    "name": "Menghubungkan kata sifat & 〜く/〜になります",
+    "structure": "A-くて / A-で / A-く・A-に なります",
+    "functionText": "Menggabungkan beberapa sifat atau menyatakan perubahan",
+    "levelCode": "L2",
+    "explanation": "Kata sifat-i disambung dengan くて (atau く + なります untuk perubahan), kata sifat-na dengan で (atau に + なります).",
+    "usageText": "Menjelaskan perubahan keadaan secara alami.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai になる untuk kata sifat-i"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "e9aa8618ec01e3862f3f5a5247ed66a11cbff2dbab587d16d5315ee0c01b8313"
+  },
+  {
+    "contentKey": "GRA-016",
+    "name": "Menyatakan waktu dan durasi/jumlah",
+    "structure": "Durasi / Jumlah + Kata kerja",
+    "functionText": "Menyebut lama waktu atau kuantitas objek",
+    "levelCode": "L2",
+    "explanation": "Penanda jumlah atau durasi (mis. 二時間, 三つ) biasanya muncul tanpa partikel に sebelum kata kerja.",
+    "usageText": "Letakkan kata bantu hitung setelah partikel を/が.",
+    "notes": null,
+    "commonMistakes": [
+      "Menambahkan partikel に setelah durasi seperti 二時間"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "492c32f536e7c3740641cf6002991d3677c99affe2558722588092164e79a06e"
+  },
+  {
+    "contentKey": "GRA-017",
+    "name": "Ajakan dan keinginan: 〜ましょう / 〜たいです",
+    "structure": "V-ましょう / V-たいです",
+    "functionText": "Mengajak bersama atau menyatakan keinginan pembicara",
+    "levelCode": "L2",
+    "explanation": "Akar ます + ましょう berarti mari; akar ます + たい berarti ingin (untuk keinginan pembicara sendiri).",
+    "usageText": "Gunakan 〜ませんか untuk ajakan yang lebih halus.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai 〜たい untuk keinginan orang ketiga tanpa tambahan"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "7f5fcae3be0190f1faab49ae151ac7fa6afdf4c6dd7cf88ab0f8bed8ee560a0b"
+  },
+  {
+    "contentKey": "GRA-018",
+    "name": "Kesukaan dan kemampuan: 好き・上手・わかります",
+    "structure": "N が 好き / 上手 / わかります",
+    "functionText": "Menyatakan rasa suka, kemahiran, dan pemahaman",
+    "levelCode": "L2",
+    "explanation": "Objek dari 好き, 嫌い, 上手, 下手, dan わかります ditandai dengan partikel が, bukan を.",
+    "usageText": "Catatan batas: hindari menyebut 自分 sebagai topik berulang.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai partikel を sebelum 好きです"
+    ],
+    "focusParticle": "が",
+    "status": "published",
+    "contentHash": "6cfe62d360ff2dc95c25e846b1b2fd2e9a0b948358733d82dd7daa5c0b5dd932"
+  },
+  {
+    "contentKey": "GRA-019",
+    "name": "Kata kerja bentuk て",
+    "structure": "V-て (Grup 1, 2, 3)",
+    "functionText": "Membentuk dasar penghubung kalimat, permintaan, dan progresif",
+    "levelCode": "L3",
+    "explanation": "Grup 2 cukup ganti ます menjadi て; Grup 1 mengikuti pola akhir kata kerja (い・ち・り→って, み・び・に→んで, き→いて, ぎ→いで, し→して). Pengecualian: 行く→行って.",
+    "usageText": "Kunci utama tata bahasa N5 lanjutan.",
+    "notes": null,
+    "commonMistakes": [
+      "Mengubah 行く menjadi 行いて (yang benar 行って)"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "541bb206537b1d84346c299b42a4fb3c311d8372ac92c55f795e3df3c0f87b05"
+  },
+  {
+    "contentKey": "GRA-020",
+    "name": "Permintaan dan keadaan: 〜てください / 〜ています",
+    "structure": "V-て ください / V-て います",
+    "functionText": "Meminta dengan sopan atau menyatakan aksi sedang berlangsung",
+    "levelCode": "L3",
+    "explanation": "V-てください berarti tolong lakukan; V-ています menyatakan aktivitas sedang berlangsung atau keadaan yang berlanjut.",
+    "usageText": "Sering digunakan di kelas dan percakapan sehari-hari.",
+    "notes": null,
+    "commonMistakes": [
+      "Lupa mengubah kata kerja ke bentuk て sebelum ください"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "13c546227c1a44dd11128aa9ab9f28e12cc02df58b91e54794e5a467559db392"
+  },
+  {
+    "contentKey": "GRA-021",
+    "name": "Izin, larangan, dan bentuk ない",
+    "structure": "V-てもいいです / V-てはいけません / V-ないでください",
+    "functionText": "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan",
+    "levelCode": "L3",
+    "explanation": "〜てもいいです untuk izin (boleh); 〜てはいけません untuk larangan; 〜ないでください untuk meminta jangan melakukan sesuatu.",
+    "usageText": "Catatan: pola izin/larangan ini juga berbatasan dengan awal N4.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai 〜ませんください untuk meminta jangan melakukan sesuatu"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "2df2a71fc6f486398660f905e6b5d24418175d916d8ed700e7a0993bf2e77b0f"
+  },
+  {
+    "contentKey": "GRA-022",
+    "name": "Perbandingan: 〜より / どちらが",
+    "structure": "A は B より Adj です / A と B と どちらが Adj ですか",
+    "functionText": "Membandingkan dua hal atau menanyakan pilihan terbaik",
+    "levelCode": "L3",
+    "explanation": "〜より berarti daripada 〜; どちらが menanyakan mana di antara dua hal.",
+    "usageText": "Jawab dengan 〜のほうが lebih ...",
+    "notes": null,
+    "commonMistakes": [
+      "Menempatkan より sebelum objek pembanding yang salah"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "aabf2483753a45cb5614086ebbaf066512aaced3ee90d0e5d0eca1f04ca7cf27"
+  },
+  {
+    "contentKey": "GRA-023",
+    "name": "Alasan dan kontras: 〜から / 〜が",
+    "structure": "Alasan から、Hasil / Kalimat1 が、Kalimat2",
+    "functionText": "Menyatakan sebab-akibat atau pertentangan halus",
+    "levelCode": "L3",
+    "explanation": "から diletakkan setelah alasan (karena ...); が di akhir klausa pertama menyatakan kontras (tetapi ...).",
+    "usageText": "Dalam bahasa sopan, gunakan bentuk です/ます sebelum から.",
+    "notes": null,
+    "commonMistakes": [
+      "Memulai kalimat kedua dengan から padahal harusnya di akhir klausa alasan"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "df9940afb2571a42a8093ecb87ae662b23a3b5c2da77d4c559c73c0c9da00263"
+  },
+  {
+    "contentKey": "GRA-024",
+    "name": "Partikel akhir ね・よ dan pola sehari-hari",
+    "structure": "Kalimat ね / Kalimat よ",
+    "functionText": "Menegaskan persetujuan (ね) atau memberi informasi baru (よ)",
+    "levelCode": "L3",
+    "explanation": "ね dipakai untuk mencari persetujuan pendengar (\"ya kan?\"); よ dipakai untuk menyampaikan informasi baru yang belum diketahui pendengar.",
+    "usageText": "Sangat sering dipakai di akhir percakapan alami.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai よ saat pembicara sendiri tidak yakin"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "93abcd61024307e076014d88152e5aeff04561f84b2c53e2db4a7d629b3ed8ee"
+  }
+]

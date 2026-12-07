@@ -1,0 +1,431 @@
+{
+  "contentKey": "LES-WS-011",
+  "unitId": "UNIT-003",
+  "area": "writing_system",
+  "title": "Hiragana: Dakuten (゛) — bunyi bersuara",
+  "description": "Mengubah konsonan tak bersuara menjadi bersuara dengan tanda tenten (゛).",
+  "sequence": 11,
+  "levelCode": "L0",
+  "pathPosition": 11,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membentuk dan membaca 20 karakter dakuten.",
+        "Mengenali pasangan か→が, さ→ざ, た→だ, は→ば.",
+        "Memahami bahwa じ/ぢ dan ず/づ berbunyi sama."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "が",
+          "romaji": "ga",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぎ",
+          "romaji": "gi",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぐ",
+          "romaji": "gu",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "げ",
+          "romaji": "ge",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ご",
+          "romaji": "go",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ざ",
+          "romaji": "za",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "じ",
+          "romaji": "ji",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ず",
+          "romaji": "zu",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぜ",
+          "romaji": "ze",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぞ",
+          "romaji": "zo",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "だ",
+          "romaji": "da",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぢ",
+          "romaji": "ji",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "づ",
+          "romaji": "zu",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "で",
+          "romaji": "de",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ど",
+          "romaji": "do",
+          "strokeCount": 4,
+          "script": "hiragana"
+        },
+        {
+          "char": "ば",
+          "romaji": "ba",
+          "strokeCount": 5,
+          "script": "hiragana"
+        },
+        {
+          "char": "び",
+          "romaji": "bi",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぶ",
+          "romaji": "bu",
+          "strokeCount": 6,
+          "script": "hiragana"
+        },
+        {
+          "char": "べ",
+          "romaji": "be",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "ぼ",
+          "romaji": "bo",
+          "strokeCount": 6,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Dakuten (゛) diletakkan di kanan atas karakter. Konsonan k → g, s → z (し → ji), t → d (ち → ji, つ → zu), h → b. Pada baris h, dakuten mengubah bunyi 'ha' menjadi 'ba'; handakuten (゜) menghasilkan 'pa' dan dipelajari di lesson berikutnya."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "が",
+          "romaji": "ga",
+          "word": "がくせい",
+          "reading": "がくせい",
+          "word_romaji": "gakusei",
+          "meaning_id": "pelajar"
+        },
+        {
+          "char": "ぎ",
+          "romaji": "gi",
+          "word": "みぎ",
+          "reading": "みぎ",
+          "word_romaji": "migi",
+          "meaning_id": "kanan"
+        },
+        {
+          "char": "ぐ",
+          "romaji": "gu",
+          "word": "ぐあい",
+          "reading": "ぐあい",
+          "word_romaji": "guai",
+          "meaning_id": "kondisi"
+        },
+        {
+          "char": "げ",
+          "romaji": "ge",
+          "word": "げんき",
+          "reading": "げんき",
+          "word_romaji": "genki",
+          "meaning_id": "sehat/bersemangat"
+        },
+        {
+          "char": "ご",
+          "romaji": "go",
+          "word": "ごはん",
+          "reading": "ごはん",
+          "word_romaji": "gohan",
+          "meaning_id": "nasi/makan"
+        },
+        {
+          "char": "ざ",
+          "romaji": "za",
+          "word": "ざせき",
+          "reading": "ざせき",
+          "word_romaji": "zaseki",
+          "meaning_id": "tempat duduk"
+        },
+        {
+          "char": "じ",
+          "romaji": "ji",
+          "word": "じかん",
+          "reading": "じかん",
+          "word_romaji": "jikan",
+          "meaning_id": "waktu"
+        },
+        {
+          "char": "ず",
+          "romaji": "zu",
+          "word": "みず",
+          "reading": "みず",
+          "word_romaji": "mizu",
+          "meaning_id": "air"
+        },
+        {
+          "char": "ぜ",
+          "romaji": "ze",
+          "word": "かぜ",
+          "reading": "かぜ",
+          "word_romaji": "kaze",
+          "meaning_id": "angin/masuk angin"
+        },
+        {
+          "char": "ぞ",
+          "romaji": "zo",
+          "word": "かぞく",
+          "reading": "かぞく",
+          "word_romaji": "kazoku",
+          "meaning_id": "keluarga"
+        },
+        {
+          "char": "だ",
+          "romaji": "da",
+          "word": "だれ",
+          "reading": "だれ",
+          "word_romaji": "dare",
+          "meaning_id": "siapa"
+        },
+        {
+          "char": "ぢ",
+          "romaji": "ji",
+          "word": "はなぢ",
+          "reading": "はなぢ",
+          "word_romaji": "hanaji",
+          "meaning_id": "mimisan"
+        },
+        {
+          "char": "づ",
+          "romaji": "zu",
+          "word": "つづく",
+          "reading": "つづく",
+          "word_romaji": "tsuzuku",
+          "meaning_id": "berlanjut"
+        },
+        {
+          "char": "で",
+          "romaji": "de",
+          "word": "でぐち",
+          "reading": "でぐち",
+          "word_romaji": "deguchi",
+          "meaning_id": "pintu keluar"
+        },
+        {
+          "char": "ど",
+          "romaji": "do",
+          "word": "どこ",
+          "reading": "どこ",
+          "word_romaji": "doko",
+          "meaning_id": "di mana"
+        },
+        {
+          "char": "ば",
+          "romaji": "ba",
+          "word": "かばん",
+          "reading": "かばん",
+          "word_romaji": "kaban",
+          "meaning_id": "tas"
+        },
+        {
+          "char": "び",
+          "romaji": "bi",
+          "word": "くび",
+          "reading": "くび",
+          "word_romaji": "kubi",
+          "meaning_id": "leher"
+        },
+        {
+          "char": "ぶ",
+          "romaji": "bu",
+          "word": "ぶた",
+          "reading": "ぶた",
+          "word_romaji": "buta",
+          "meaning_id": "babi"
+        },
+        {
+          "char": "べ",
+          "romaji": "be",
+          "word": "たべる",
+          "reading": "たべる",
+          "word_romaji": "taberu",
+          "meaning_id": "makan"
+        },
+        {
+          "char": "ぼ",
+          "romaji": "bo",
+          "word": "ぼく",
+          "reading": "ぼく",
+          "word_romaji": "boku",
+          "meaning_id": "saya (pria, akrab)"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "ぢ dan づ jarang dipakai; ketik/tulis じ dan ず untuk kebanyakan kata.",
+        "Romaji じ = ji, ず = zu (Hepburn)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menulis ぢ/づ ketika yang dimaksud じ/ず.",
+        "Lupa menulis tenten sehingga bunyi dan arti berubah (misalnya かん vs がん)."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Dakuten mengubah bunyi tak bersuara menjadi bersuara. Hafalkan pasangan baris k-g, s-z, t-d, h-b."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-047"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-048"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-049"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-050"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-051"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-052"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-053"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-054"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-055"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-056"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-057"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-058"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-059"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-060"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-061"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-062"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-063"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-064"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-065"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-066"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-010"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "2ab89b6727b70ec19857b99f9e168a933992c36d597a8367591fed2769b188cb"
+}

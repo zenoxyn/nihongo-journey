@@ -1,0 +1,286 @@
+{
+  "contentKey": "LES-WS-021",
+  "unitId": "UNIT-004",
+  "area": "writing_system",
+  "title": "Katakana: ー, ッ, dan Kombinasi Khusus Kata Serapan",
+  "description": "Mempelajari penanda vokal panjang ー, sokuon ッ, dan kombinasi khusus (ファ, ティ, ウィ, dst.).",
+  "sequence": 21,
+  "levelCode": "L0",
+  "pathPosition": 21,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Membaca kata serapan dengan ー dan ッ.",
+        "Mengenali kombinasi ファ フィ フェ フォ ティ ディ ウィ ウェ ウォ シェ ジェ チェ."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "ファ",
+          "romaji": "fa",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "フィ",
+          "romaji": "fi",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "フェ",
+          "romaji": "fe",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "フォ",
+          "romaji": "fo",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "ティ",
+          "romaji": "ti",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "ディ",
+          "romaji": "di",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "ウィ",
+          "romaji": "wi",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "ウェ",
+          "romaji": "we",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "ウォ",
+          "romaji": "wo",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "シェ",
+          "romaji": "she",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "ジェ",
+          "romaji": "je",
+          "strokeCount": null,
+          "script": "katakana"
+        },
+        {
+          "char": "チェ",
+          "romaji": "che",
+          "strokeCount": null,
+          "script": "katakana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pada katakana, vokal panjang ditulis dengan tanda ー (contoh: コーヒー kōhī, ケーキ kēki, ノート nōto). ッ kecil menggandakan konsonan berikutnya (ロボット robotto, ホッチキス). Kombinasi khusus muncul untuk meniru bunyi asing: ファ (fa), ティ (ti), ウィ (wi), チェ (che), dst."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "ファ",
+          "romaji": "fa",
+          "word": "ファイル",
+          "reading": "ファイル",
+          "word_romaji": "fairu",
+          "meaning_id": "berkas (file)"
+        },
+        {
+          "char": "フィ",
+          "romaji": "fi",
+          "word": "フィルム",
+          "reading": "フィルム",
+          "word_romaji": "firumu",
+          "meaning_id": "film"
+        },
+        {
+          "char": "フェ",
+          "romaji": "fe",
+          "word": "フェリー",
+          "reading": "フェリー",
+          "word_romaji": "ferī",
+          "meaning_id": "kapal feri"
+        },
+        {
+          "char": "フォ",
+          "romaji": "fo",
+          "word": "フォーク",
+          "reading": "フォーク",
+          "word_romaji": "fōku",
+          "meaning_id": "garpu"
+        },
+        {
+          "char": "ティ",
+          "romaji": "ti",
+          "word": "パーティー",
+          "reading": "パーティー",
+          "word_romaji": "pātī",
+          "meaning_id": "pesta"
+        },
+        {
+          "char": "ディ",
+          "romaji": "di",
+          "word": "ディスク",
+          "reading": "ディスク",
+          "word_romaji": "disuku",
+          "meaning_id": "cakram (disk)"
+        },
+        {
+          "char": "ウィ",
+          "romaji": "wi",
+          "word": "ウィンドウ",
+          "reading": "ウィンドウ",
+          "word_romaji": "windō",
+          "meaning_id": "jendela (tampilan)"
+        },
+        {
+          "char": "ウェ",
+          "romaji": "we",
+          "word": "ウェブ",
+          "reading": "ウェブ",
+          "word_romaji": "webu",
+          "meaning_id": "web"
+        },
+        {
+          "char": "ウォ",
+          "romaji": "wo",
+          "word": "ウォーター",
+          "reading": "ウォーター",
+          "word_romaji": "uōtā",
+          "meaning_id": "air (water)"
+        },
+        {
+          "char": "シェ",
+          "romaji": "she",
+          "word": "シェフ",
+          "reading": "シェフ",
+          "word_romaji": "shefu",
+          "meaning_id": "koki"
+        },
+        {
+          "char": "ジェ",
+          "romaji": "je",
+          "word": "ジェット",
+          "reading": "ジェット",
+          "word_romaji": "jetto",
+          "meaning_id": "jet"
+        },
+        {
+          "char": "チェ",
+          "romaji": "che",
+          "word": "チェック",
+          "reading": "チェック",
+          "word_romaji": "chekku",
+          "meaning_id": "pemeriksaan (check)"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Jumlah goresan pada kombinasi khusus tidak dicantumkan (kosong) karena kombinasi terdiri dari dua karakter dan perlu verifikasi manual.",
+        "Cara tulis kata serapan dapat bervariasi (misalnya ウェブ/ウエブ)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Mengabaikan ー sehingga mengubah arti (ビル vs ビール).",
+        "Membaca ティ sebagai 'tei'; benar 'ti'."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "ー memperpanjang vokal, ッ menggandakan konsonan, dan kombinasi khusus dipakai untuk bunyi asing."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-105"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-106"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-107"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-108"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-109"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-110"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-111"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-112"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-113"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-114"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-115"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-KAT-116"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-020"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "ee380cbc81da2f708ebccc29dc02a0e87b6ab5b090334bbdb343c6a57b6258cc"
+}

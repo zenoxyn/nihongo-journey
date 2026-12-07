@@ -1,0 +1,161 @@
+{
+  "contentKey": "LES-WS-002",
+  "unitId": "UNIT-002",
+  "area": "writing_system",
+  "title": "Hiragana: baris あ (a-i-u-e-o)",
+  "description": "Mempelajari baris あ (a-i-u-e-o) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+  "sequence": 2,
+  "levelCode": "L0",
+  "pathPosition": 2,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan membaca 5 karakter Hiragana (あ い う え お).",
+        "Menyebutkan romaji Hepburn tiap karakter.",
+        "Membaca contoh kata sederhana yang memuat karakter tersebut."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Karakter yang Dipelajari",
+      "payload": [
+        {
+          "char": "あ",
+          "romaji": "a",
+          "strokeCount": 3,
+          "script": "hiragana"
+        },
+        {
+          "char": "い",
+          "romaji": "i",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "う",
+          "romaji": "u",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "え",
+          "romaji": "e",
+          "strokeCount": 2,
+          "script": "hiragana"
+        },
+        {
+          "char": "お",
+          "romaji": "o",
+          "strokeCount": 3,
+          "script": "hiragana"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Pelajari tiap karakter satu per satu: lihat bentuk, ucapkan bunyinya keras-keras, lalu tulis berulang kali. Lima vokal Jepang pendek dan jelas, mirip a-i-u-e-o dalam bahasa Indonesia. Bunyi う diucapkan dengan bibir tidak terlalu maju. Jumlah goresan pada tabel mengikuti standar tulisan tangan; diagram urutan goresan harus disediakan sebagai aset visual terpisah (lihat unresolved-items)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh",
+      "payload": [
+        {
+          "char": "あ",
+          "romaji": "a",
+          "word": "あめ",
+          "reading": "あめ",
+          "word_romaji": "ame",
+          "meaning_id": "hujan"
+        },
+        {
+          "char": "い",
+          "romaji": "i",
+          "word": "いぬ",
+          "reading": "いぬ",
+          "word_romaji": "inu",
+          "meaning_id": "anjing"
+        },
+        {
+          "char": "う",
+          "romaji": "u",
+          "word": "うみ",
+          "reading": "うみ",
+          "word_romaji": "umi",
+          "meaning_id": "laut"
+        },
+        {
+          "char": "え",
+          "romaji": "e",
+          "word": "えき",
+          "reading": "えき",
+          "word_romaji": "eki",
+          "meaning_id": "stasiun"
+        },
+        {
+          "char": "お",
+          "romaji": "o",
+          "word": "おかね",
+          "reading": "おかね",
+          "word_romaji": "okane",
+          "meaning_id": "uang"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Ucapkan setiap karakter sambil menulis; jangan hanya menghafal tampilan.",
+        "Romaji hanya alat bantu; targetnya adalah membaca kana tanpa romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "あ dan お sering tertukar: お tidak memiliki simpul silang di sisi kiri seperti あ.",
+        "Mengucapkan え seperti 'ei'; bunyinya pendek, murni 'e'."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Kamu telah mengenal baris あ (a-i-u-e-o). Ulangi tabel, baca contoh kata, lalu kerjakan latihan hingga bisa membaca tanpa melihat romaji."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-001"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-002"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-003"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-004"
+    },
+    {
+      "targetType": "kana",
+      "targetId": "CHR-HIR-005"
+    }
+  ],
+  "prerequisites": [
+    "LES-WS-001"
+  ],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "6fd3359c087f650be690df8afdb83fd71e4c6d9c64d420ba4392e6ee211e2706"
+}

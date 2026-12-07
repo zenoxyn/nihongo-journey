@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-036",
+  "unitId": "UNIT-026",
+  "area": "vocabulary",
+  "title": "Kosakata: Kata keterangan (bagian 2)",
+  "description": "Mempelajari 8 kosakata bertema kata keterangan.",
+  "sequence": 36,
+  "levelCode": "L3",
+  "pathPosition": 89,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Kata keterangan (bagian 2)."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-043",
+          "word": "とても",
+          "reading": "とても",
+          "romaji": "totemo",
+          "meaning_id": "sangat",
+          "pos": "kata keterangan"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 8 kosakata bertema kata keterangan. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "日本語はとても面白いです。",
+          "reading": "にほんご は とても おもしろい です。",
+          "romaji": "Nihongo wa totemo omoshiroi desu.",
+          "meaning_id": "Bahasa Jepang sangat menarik."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-043"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-035"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "61f4ab5b0e022618336b1a5765942ff827e14a4868716b60aca8fb67c2fd3cc1"
+}

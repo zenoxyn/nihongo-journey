@@ -1,0 +1,71 @@
+{
+  "contentKey": "LES-JLP-004",
+  "unitId": "UNIT-070",
+  "area": "jlpt_preparation",
+  "title": "Strategi menyimak dan manajemen waktu",
+  "description": "Strategi menyimak dan manajemen waktu",
+  "sequence": 4,
+  "levelCode": "L3",
+  "pathPosition": 118,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami strategi dan format latihan persiapan JLPT N5: Strategi menyimak dan manajemen waktu."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Panduan & Strategi",
+      "payload": [
+        {
+          "topic": "Strategi menyimak dan manajemen waktu"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Materi ini memberikan panduan strategi pengerjaan format JLPT N5 secara bertahap. Ingat bahwa simulasi di aplikasi ini adalah latihan orisinal untuk persiapan, bukan soal resmi JLPT dan tidak memprediksi kelulusan."
+    },
+    {
+      "blockType": "practice_set_links",
+      "title": "Tautan Latihan & Simulasi",
+      "payload": [
+        {
+          "assessmentId": "SIM-001",
+          "label": "Simulasi Ujian N5 #1",
+          "kind": "simulation"
+        },
+        {
+          "assessmentId": "PRC-MIX-ALL",
+          "label": "Set Latihan Campuran Lintas Modul",
+          "kind": "practice_set"
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Lesson persiapan JLPT N5 selesai setelah Anda menekan tombol \"Selesai membaca\"."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Gunakan set latihan campuran dan 3 paket simulasi di menu Simulator untuk membiasakan diri dengan manajemen waktu."
+    }
+  ],
+  "contentLinks": [],
+  "prerequisites": [
+    "LES-JLP-003"
+  ],
+  "sources": [
+    "SRC-006"
+  ],
+  "contentHash": "c250d32290389a0092b09f8f6c92cb6988c440c3be04c7ec4ab36f08769590a5"
+}

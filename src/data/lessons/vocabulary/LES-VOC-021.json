@@ -1,0 +1,86 @@
+{
+  "contentKey": "LES-VOC-021",
+  "unitId": "UNIT-017",
+  "area": "vocabulary",
+  "title": "Kosakata: Transportasi",
+  "description": "Mempelajari 9 kosakata bertema transportasi.",
+  "sequence": 21,
+  "levelCode": "L2",
+  "pathPosition": 57,
+  "hasEvaluation": true,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Transportasi."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-028",
+          "word": "電車",
+          "reading": "でんしゃ",
+          "romaji": "densha",
+          "meaning_id": "kereta listrik",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Mempelajari 9 kosakata bertema transportasi. Perhatikan penulisan kanji/kana, perbedaan bentuk sopan dan akrab, serta konteks penggunaannya dalam kalimat."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "電車で会社へ行きます。",
+          "reading": "でんしゃ で かいしゃ へ いきます。",
+          "romaji": "Densha de kaisha e ikimasu.",
+          "meaning_id": "Saya pergi ke kantor naik kereta."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kalimat contoh merupakan pratinjau penggunaan nyata dalam bahasa Jepang sehari-hari."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara kata yang memiliki pelafalan mirip atau membaca vokal panjang secara pendek."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-028"
+    }
+  ],
+  "prerequisites": [
+    "LES-VOC-020"
+  ],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "c624520b4724f2aa2ec01fff126e3eaea6a462391caf5dff6a7cbc868431e96e"
+}

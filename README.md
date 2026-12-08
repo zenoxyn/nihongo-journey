@@ -1,116 +1,135 @@
 # Nihongo Journey
 
-> Platform belajar bahasa Jepang pribadi, dari nol sampai siap JLPT N5, dalam bahasa Indonesia.
+**A structured, self-paced Japanese learning platform in Indonesian, from absolute beginner to JLPT N5 readiness.**
 
-## Kenapa Proyek Ini Dibuat
+<div align="center">
 
-Saya membuat proyek ini karena saya sendiri ingin belajar bahasa Jepang, dan sebagian besar materi bagus di internet disajikan dalam bahasa Inggris. Nihongo Journey hadir sebagai ruang belajar pribadi berbahasa Indonesia yang:
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-nihongo--journey--pied.vercel.app-000000?logo=vercel&logoColor=white)](https://nihongo-journey-pied.vercel.app/)
+![React](https://img.shields.io/badge/React%2019-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
 
-- **Terstruktur** — materi disusun berurutan dari hiragana/katakana sampai simulasi JLPT N5, jadi tinggal ikut alurnya tanpa bingung mau mulai dari mana.
-- **Lengkap dalam satu tempat** — sistem tulisan, kosakata, tata bahasa, kanji, reading, listening, dan latihan soal ada di satu aplikasi.
-- **Bisa dipakai mandiri** — progres belajar tersimpan di perangkat (offline-friendly), tanpa perlu akun atau server.
-- **Gratis dan terbuka** — bisa dipakai, dipelajari, dan dimodifikasi siapa saja yang ingin belajar bahasa Jepang.
+</div>
 
-Jadi pada intinya: ini alat belajar bahasa Jepang yang saya bangun untuk diri sendiri, sekaligus berbagi ke orang lain yang punya tujuan yang sama.
+**🔗 Live demo: [nihongo-journey-pied.vercel.app](https://nihongo-journey-pied.vercel.app/)**
 
-## Fitur
+## Why This Project
 
-- **6 modul terstruktur**: Sistem Tulisan Jepang, Kosakata, Tata Bahasa, Kanji, Reading & Listening, dan Persiapan JLPT N5.
-- **Latihan kana** (hiragana & katakana) lengkap dengan dakuten, handakuten, yōon, sokuon, dan chōon.
-- **Kamus & kosakata** dengan pencarian, detail entri, dan kosakata pribadi buatan pengguna.
-- **Tata bahasa** dengan pola kalimat, partikel, dan contoh kalimat.
-- **Kanji** dengan onyomi, kunyomi, jumlah goresan, dan contoh penggunaan.
-- **Reading & listening** berbasis naskah, dilengkapi pemutar suara (speech).
-- **Latihan & kuis** serta simulasi berformat JLPT N5.
-- **Review terjadwal & sistem pengulangan** untuk memperkuat hafalan.
-- **Gamifikasi**: XP, streak, dan achievement untuk menjaga motivasi.
-- **Tema visual**: `default`, `rpg`, dan `travel`, masing-masing dengan mode terang/gelap.
-- **Progres lokal**: data belajar disimpan di IndexedDB (`idb`) dengan cadangan LocalStorage, serta fitur ekspor/impor data.
+I built this because I wanted to learn Japanese myself, and most good learning material online is written in English. Nihongo Journey is a personal study space in Indonesian that is:
 
-## Teknologi
+- **Structured**: lessons run in order from hiragana and katakana to a JLPT N5 simulation, so there is always a clear next step.
+- **All in one place**: writing systems, vocabulary, grammar, kanji, reading, listening, and practice questions live in a single app.
+- **Self-contained**: progress is saved on your device (offline-friendly), with no account or server required.
+- **Free and open**: anyone learning Japanese can use, study, and modify it.
 
-- **React 19 + TypeScript**
-- **Vite 8** + **Tailwind CSS v4**
-- **React Router v8** (single-page application)
-- **Zod** (validasi skema konten)
-- **`idb` (IndexedDB)** + **LocalStorage** (penyimpanan progres)
-- **lucide-react** (ikon) & **motion** (animasi)
+## Features
 
-## Menjalankan Secara Lokal
+- **6 structured modules**: Japanese Writing Systems, Vocabulary, Grammar, Kanji, Reading & Listening, and JLPT N5 Preparation
+- **Kana practice** (hiragana and katakana) including dakuten, handakuten, yōon, sokuon, and chōon
+- **Dictionary and vocabulary** with search, entry details, and user-created personal vocabulary
+- **Grammar** with sentence patterns, particles, and example sentences
+- **Kanji** with onyomi, kunyomi, stroke count, and usage examples
+- **Reading and listening** based on scripts, with a built-in speech player
+- **Exercises and quizzes**, plus JLPT N5-style simulations
+- **Scheduled review and spaced repetition** to reinforce memorization
+- **Gamification**: XP, streaks, and achievements to stay motivated
+- **Visual themes**: `default`, `rpg`, and `travel`, each with light and dark modes
+- **Local-first progress**: study data stored in IndexedDB (`idb`) with a LocalStorage fallback, plus data export and import
 
-**Prasyarat:** Node.js 22+
+## Tech Stack
 
-1. Pasang dependensi:
-   ```bash
-   npm install
-   ```
-2. Jalankan dev server:
-   ```bash
-   npm run dev
-   ```
-   Aplikasi dapat diakses di `http://localhost:3000`.
+| Layer | Technology |
+| ----- | ---------- |
+| UI | React 19, TypeScript |
+| Build | Vite 8 |
+| Styling | Tailwind CSS v4 |
+| Routing | React Router v8 (single-page app) |
+| Validation | Zod (content schema validation) |
+| Persistence | IndexedDB (`idb`), LocalStorage |
+| Icons and motion | lucide-react, motion |
+| Deployment | Vercel |
 
-## Scripts
+## Learning Content
 
-| Script | Deskripsi |
-| --- | --- |
-| `npm run dev` | Menjalankan dev server Vite pada port 3000 |
-| `npm run content:validate` | Memvalidasi skema, integritas referensi, dan jumlah data di `src/data/` |
-| `npm run build` | Build produksi ke `dist/` (menjalankan `content:validate` lewat `prebuild` terlebih dahulu) |
-| `npm run preview` | Melihat hasil build produksi |
-| `npm run lint` | Type-check dengan `tsc --noEmit` |
-| `npm test` | Menjalankan unit test di `src/services/__tests__/` |
-| `npm run clean` | Menghapus `dist/` dan `server.js` |
+All content is stored as structured JSON in `src/data/`.
 
-## Struktur Proyek
+| Category | Count |
+| -------- | ----- |
+| Modules | 6 |
+| Units | 50 |
+| Lessons | 118 |
+| Kana characters | 220 |
+| Vocabulary entries | 52 |
+| Kanji entries | 18 |
+| Grammar patterns | 24 |
+| Questions | 875 |
+| Assessment questions | 268 |
+| Reading texts | 18 |
+| Listening scripts | 27 |
 
+Content is validated automatically on `prebuild` and in the CI workflow (`.github/workflows/ci.yml`). Expected counts are stored in `audit/build-expectations.json`.
+
+## Getting Started
+
+**Prerequisite:** Node.js 22+
+
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+npm install
+npm run dev
 ```
+
+The app runs at `http://localhost:3000`.
+
+### Scripts
+
+| Script | Description |
+| ------ | ----------- |
+| `npm run dev` | Start the Vite dev server on port 3000 |
+| `npm run content:validate` | Validate schemas, reference integrity, and data counts in `src/data/` |
+| `npm run build` | Production build to `dist/` (runs `content:validate` first via `prebuild`) |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Type check with `tsc --noEmit` |
+| `npm test` | Run unit tests in `src/services/__tests__/` |
+| `npm run clean` | Remove `dist/` and `server.js` |
+
+## Project Structure
+
+```text
 src/
-├── components/     # Komponen UI bersama (layout, renderer, speech player, dsb.)
-├── config/         # Konfigurasi aplikasi (gamifikasi, review)
-├── content/        # Registri & akses konten pembelajaran
-├── context/        # React context (state aplikasi)
-├── data/           # Konten pembelajaran (JSON)
-│   ├── curriculum/ # Modul, unit, dan urutan jalur belajar
-│   ├── datasets/   # Kana, kosakata, kanji, tata bahasa, bacaan, soal
-│   ├── lessons/    # Pelajaran per area/modul
-│   └── references/ # Katalog sumber
-├── pages/          # Halaman aplikasi (dashboard, kamus, kana, latihan, dsb.)
-├── persistence/    # Adapter IndexedDB & LocalStorage + migrasi
-├── schemas/        # Skema Zod untuk validasi konten
-├── services/       # Logika bisnis (grading, progres, review, XP, ekspor/impor)
-└── theme/          # Sistem tema dan tes
+├── components/     # Shared UI (layout, renderers, speech player, etc.)
+├── config/         # App configuration (gamification, review)
+├── content/        # Learning content registry and access
+├── context/        # React context (app state)
+├── data/           # Learning content (JSON)
+│   ├── curriculum/ # Modules, units, and learning path order
+│   ├── datasets/   # Kana, vocabulary, kanji, grammar, readings, questions
+│   ├── lessons/    # Lessons per area/module
+│   └── references/ # Source catalog
+├── pages/          # App pages (dashboard, dictionary, kana, practice, etc.)
+├── persistence/    # IndexedDB and LocalStorage adapters + migrations
+├── schemas/        # Zod schemas for content validation
+├── services/       # Business logic (grading, progress, review, XP, export/import)
+└── theme/          # Theme system and tests
 ```
 
-## Konten Pembelajaran
+## Testing and CI
 
-Konten belajar tersimpan sebagai JSON terstruktur di `src/data/`, mencakup antara lain:
-
-| Kategori | Jumlah |
-| --- | --- |
-| Modul | 6 |
-| Unit | 50 |
-| Pelajaran | 118 |
-| Karakter kana | 220 |
-| Entri kosakata | 52 |
-| Entri kanji | 18 |
-| Pola tata bahasa | 24 |
-| Soal | 875 |
-| Soal asesmen | 268 |
-| Teks bacaan | 18 |
-| Naskah listening | 27 |
-
-Validasi konten berjalan otomatis pada `prebuild` dan di workflow CI (`.github/workflows/ci.yml`), dengan jumlah data yang diharapkan tersimpan di `audit/build-expectations.json`.
-
-## Pengujian & CI
-
-- Unit test berada di `src/services/__tests__/` dan `src/theme/__tests__/`.
-- Workflow CI (`.github/workflows/ci.yml`) menjalankan `content:validate`, `lint`, `test`, dan `build` pada setiap push/PR ke branch `main`.
+- Unit tests live in `src/services/__tests__/` and `src/theme/__tests__/`.
+- The CI workflow runs `content:validate`, `lint`, `test`, and `build` on every push and pull request to `main`.
 
 ## Deployment
 
-Proyek dipersiapkan untuk deploy ke **Vercel**. `vercel.json` menyediakan rewrite SPA ke `index.html` beserta header keamanan (CSP, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`).
+Deployed on **Vercel**. `vercel.json` provides an SPA rewrite to `index.html` and security headers (CSP, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`).
 
-## Lisensi
+## License
 
-Belum ditetapkan. Tambahkan berkas `LICENSE` bila ingin menentukan lisensinya.
+No license specified yet. Add a `LICENSE` file to define one.
+
+## Author
+
+**Novanda Ega Arenta**
+Informatics Engineering student, Universitas Negeri Surabaya (UNESA)

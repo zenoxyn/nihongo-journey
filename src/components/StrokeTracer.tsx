@@ -38,11 +38,14 @@ export function StrokeTracer({
   className,
   level = 1,
   onComplete,
+  onReset,
 }: {
   char: string;
   className?: string;
   level?: number;
   onComplete?: (stats: { skipped: number }) => void;
+  /** Fires when the user explicitly restarts the exercise (redo button). */
+  onReset?: () => void;
 }) {
   const effectiveLevel = Math.min(4, Math.max(1, Math.trunc(level) || 1));
   const glyph = GLYPHS[char];
@@ -166,6 +169,7 @@ export function StrokeTracer({
   };
 
   const handleRedo = () => {
+    onReset?.();
     if (done) {
       setStatuses([]);
       completedRef.current = false;

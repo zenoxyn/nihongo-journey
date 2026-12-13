@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { hasStrokeOrder } from '@/src/components/StrokeOrderDiagram';
 import { StrokeTracer } from '@/src/components/StrokeTracer';
@@ -8,6 +8,13 @@ import type { WritingProgressService } from '@/src/services/WritingProgressServi
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 
 const SESSION_SIZE = 10;
+
+// After a character is completed its result is recorded immediately, but the
+// move to the next character is delayed by this long so the tracer's
+// "Berhasil! Semua goresan selesai." state is actually readable instead of
+// flashing for a single frame (see audit/writing-blink-fix-plan.md). The
+// "Lanjut" button shown during the delay advances immediately.
+const ADVANCE_DELAY_MS = 900;
 
 // Every character the tracer can practice: kana with stroke data, plus kanji
 // with stroke data. Glyphs are static (stroke-order.json), so no question
@@ -36,6 +43,40 @@ export default function WritingSessionPage() {
   const [session, setSession] = useState<SessionPlan>(() => buildSession(services.writing));
   const [index, setIndex] = useState(0);
   const [sessionKey, setSessionKey] = useState(0);
+  const [pendingAdvance, setPendingAdvance] = useState(false);
+  // Synchronous mirror of `pendingAdvance` plus the timer handle: the state
+  // alone cannot guard a second `onComplete` arriving in the same tick,
+  // before the re-render commits.
+  const pendingAdvanceRef = useRef(false);
+  const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const clearAdvanceTimer = () => {
+    if (advanceTimerRef.current !== null) {
+      clearTimeout(advanceTimerRef.current);
+      advanceTimerRef.current = null;
+    }
+  };
+
+  // Never advance (or set state) after leaving the page.
+  useEffect(() => {
+    return () => {
+      if (advanceTimerRef.current !== null) {
+        clearTimeout(advanceTimerRef.current);
+        advanceTimerRef.current = null;
+      }
+    };
+  }, []);
+
+  const cancelPendingAdvance = () => {
+    clearAdvanceTimer();
+    pendingAdvanceRef.current = false;
+    setPendingAdvance(false);
+  };
+
+  const advanceNow = () => {
+    cancelPendingAdvance();
+    setIndex((i) => i + 1);
+  };
 
   const finished = index >= session.chars.length;
   const currentChar = finished ? undefined : session.chars[index];
@@ -43,6 +84,12 @@ export default function WritingSessionPage() {
 
   const handleComplete = (skipped: number) => {
     if (!currentChar) return;
+    // Anti-double guard: a second onComplete for the same character while
+    // its advance is pending must neither record again nor advance again.
+    // (StrokeTracer has its own once-guard, but this layer is where
+    // recordSessionResult is called.)
+    if (pendingAdvanceRef.current) return;
+    pendingAdvanceRef.current = true;
     try {
       services.writing.recordSessionResult(
         currentChar,
@@ -53,15 +100,31 @@ export default function WritingSessionPage() {
       showToast(storageErrorMessage(err), 'error');
     }
     bumpRevision();
-    setIndex((i) => i + 1);
+    // Recorded immediately above, but hold the completed character on
+    // screen (same tracer key) for ADVANCE_DELAY_MS before moving on.
+    setPendingAdvance(true);
+    clearAdvanceTimer();
+    advanceTimerRef.current = setTimeout(() => {
+      advanceNow();
+    }, ADVANCE_DELAY_MS);
+  };
+
+  const handleContinue = () => {
+    // "Lanjut" during the delay: cancel the timer and advance now. The
+    // ref guard makes a repeated click a no-op instead of a double skip.
+    if (!pendingAdvanceRef.current) return;
+    advanceNow();
   };
 
   const handleSkipCharacter = () => {
-    // Skipping a whole character in the session records nothing.
-    setIndex((i) => i + 1);
+    // Skipping a whole character in the session records nothing. During a
+    // pending advance this cancels the timer and advances normally (the
+    // completed character's result was already recorded by handleComplete).
+    advanceNow();
   };
 
   const handleNewSession = () => {
+    cancelPendingAdvance();
     setSession(buildSession(services.writing));
     setIndex(0);
     setSessionKey((k) => k + 1);
@@ -141,9 +204,20 @@ export default function WritingSessionPage() {
                 char={currentChar}
                 level={currentLevel}
                 onComplete={({ skipped }) => handleComplete(skipped)}
+                onReset={() => cancelPendingAdvance()}
                 className="w-52 h-52 sm:w-64 sm:h-64 mx-auto text-[var(--color-text)]"
               />
             </div>
+
+            {pendingAdvance && (
+              <button
+                type="button"
+                onClick={handleContinue}
+                className="w-full theme-btn-primary px-4 py-2.5 text-xs font-medium"
+              >
+                Lanjut
+              </button>
+            )}
 
             <button
               type="button"

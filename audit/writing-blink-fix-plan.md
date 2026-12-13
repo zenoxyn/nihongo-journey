@@ -36,6 +36,9 @@ Di `WritingSessionPage` saja — `StrokeTracer` tidak diubah:
    sesi baru dimulai, saat karakter dilewati manual, dan saat unmount.
 3. Penjaga anti-ganda: ref timer/pending mencegah advance dobel bila
    `onComplete` terpanggil lebih dari sekali untuk karakter yang sama.
+4. Klik "Ulangi goresan" selama jeda membatalkan timer advance (via
+   callback `onReset` baru di `StrokeTracer`) — pengguna yang mengulang
+   dari awal tidak dikejutkan pergantian karakter di tengah jalan.
 
 ## 4. Verifikasi
 

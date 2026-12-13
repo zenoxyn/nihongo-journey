@@ -19,6 +19,12 @@ const SEEDED_WRITING_PROGRESS = {
  * diagram — which always uses the same KanjiVG path data — is the source).
  * Points are converted from viewBox units to client coordinates, like
  * tracer-touch.spec.ts.
+ *
+ * On /writing there is no diagram above the tracer, but at level 1 the
+ * tracer renders the active stroke as its faint guide path
+ * (`path[opacity="0.25"]`, the same source tracer-touch.spec.ts samples);
+ * when no diagram is present that guide is sampled instead and
+ * `strokeIndex` is unused because the guide is always the current stroke.
  */
 async function drawDiagramStroke(page: Page, char: string, strokeIndex: number): Promise<void> {
   await page.evaluate(
@@ -33,9 +39,14 @@ async function drawDiagramStroke(page: Page, char: string, strokeIndex: number):
       const diagram = Array.from(
         document.querySelectorAll<SVGSVGElement>('svg[role="img"]'),
       ).find((el) => (el.getAttribute('aria-label') ?? '').startsWith(`Diagram urutan goresan ${char}`));
-      if (!diagram) throw new Error('stroke-order diagram not found');
-      const source = diagram.querySelectorAll<SVGPathElement>('path')[strokeIndex];
-      if (!source) throw new Error(`diagram stroke ${strokeIndex} not found`);
+      const source = diagram
+        ? diagram.querySelectorAll<SVGPathElement>('path')[strokeIndex]
+        : tracer.querySelector<SVGPathElement>('path[opacity="0.25"]');
+      if (!source) {
+        throw new Error(
+          diagram ? `diagram stroke ${strokeIndex} not found` : 'active guide stroke not found',
+        );
+      }
 
       const rect = tracer.getBoundingClientRect();
       const totalLength = source.getTotalLength();
@@ -137,6 +148,72 @@ test('sesi /writing: menampilkan karakter pertama dan tracernya; lewati karakter
 
   const stored = await page.evaluate(() => localStorage.getItem('nihongo:writingProgress'));
   expect(stored === null || stored === '{}').toBeTruthy();
+
+  expect(pageErrors).toEqual([]);
+});
+
+test('tidak berkedip: Berhasil tetap tampil ±300ms lalu auto-lanjut; tombol Lanjut melewati jeda tanpa dobel', async ({
+  page,
+}) => {
+  const pageErrors: string[] = [];
+  page.on('pageerror', (err) => pageErrors.push(err.message));
+
+  await page.goto('/writing');
+  await expect(
+    page.getByRole('heading', { name: 'Sesi latihan menulis' }),
+  ).toBeVisible();
+
+  // Fresh storage: weakest ordering keeps the candidate order, so the first
+  // session character is あ (3 strokes, level 1 guide path on the tracer).
+  await expect(page.getByText('Karakter 1 dari 10')).toBeVisible();
+  await expect(page.locator('[aria-label="Karakter target あ"]')).toBeVisible();
+
+  await drawDiagramStroke(page, 'あ', 0);
+  await expect(page.getByText('Goresan 2 dari 3')).toBeVisible();
+  await drawDiagramStroke(page, 'あ', 1);
+  await expect(page.getByText('Goresan 3 dari 3')).toBeVisible();
+  await drawDiagramStroke(page, 'あ', 2);
+
+  // (a) ~300 ms after completion the same character is still on screen with
+  // its success state (and the "Lanjut" shortcut), not already replaced.
+  // The result is already recorded by then (level 1 -> 2 for a clean pass).
+  await page.waitForTimeout(300);
+  await expect(page.getByText(/Berhasil! Semua goresan selesai/).first()).toBeVisible();
+  await expect(page.locator('[aria-label="Karakter target あ"]')).toBeVisible();
+  await expect(page.getByText('Karakter 1 dari 10')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Lanjut' })).toBeVisible();
+  const storedDuringDelay = await page.evaluate(() => {
+    const raw = localStorage.getItem('nihongo:writingProgress');
+    return raw ? (JSON.parse(raw) as Record<string, { level: number; attempts: number }>) : null;
+  });
+  expect(storedDuringDelay?.['あ']?.attempts).toBe(1);
+  expect(storedDuringDelay?.['あ']?.level).toBe(2);
+
+  // (b) Without clicking anything, the next character appears on its own.
+  await expect(page.getByText('Karakter 2 dari 10')).toBeVisible({ timeout: 3000 });
+  await expect(page.getByRole('button', { name: 'Lanjut' })).toHaveCount(0);
+
+  // Second character of the same session plan (い, 2 strokes): complete it
+  // and click "Lanjut" inside the delay window to advance immediately.
+  // Advancement is asserted via the progress indicator, not the glyph.
+  await expect(page.locator('[aria-label="Karakter target い"]')).toBeVisible();
+  await drawDiagramStroke(page, 'い', 0);
+  await expect(page.getByText('Goresan 2 dari 2')).toBeVisible();
+  await drawDiagramStroke(page, 'い', 1);
+  await page.getByRole('button', { name: 'Lanjut' }).click();
+  await expect(page.getByText('Karakter 3 dari 10')).toBeVisible({ timeout: 3000 });
+
+  // The cancelled timer must not fire later and skip another character,
+  // and neither completion may have been recorded twice.
+  await page.waitForTimeout(1100);
+  await expect(page.getByText('Karakter 3 dari 10')).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Lanjut' })).toHaveCount(0);
+  const storedFinal = await page.evaluate(() => {
+    const raw = localStorage.getItem('nihongo:writingProgress');
+    return raw ? (JSON.parse(raw) as Record<string, { attempts: number }>) : null;
+  });
+  expect(storedFinal?.['あ']?.attempts).toBe(1);
+  expect(storedFinal?.['い']?.attempts).toBe(1);
 
   expect(pageErrors).toEqual([]);
 });

@@ -1,11 +1,23 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, { before } from 'node:test';
+import {
+  ALL_QUESTION_MODULE_IDS,
+  loadPassages,
+  loadQuestionsForModules,
+} from '@/src/content/contentRegistry';
 import { createMemoryStorage, LocalStorageAdapter } from '@/src/persistence';
 import { AttemptService } from '@/src/services/AttemptService';
 import { isLessonMastered } from '@/src/services/MasteryEvaluator';
 import { ProgressService } from '@/src/services/ProgressService';
 import { SettingsService } from '@/src/services/SettingsService';
 import { XpService } from '@/src/services/XpService';
+
+// Questions are lazy-loaded per module; preload all datasets once so the
+// synchronous AttemptService.startOrResume calls below can resolve them.
+before(async () => {
+  await loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]);
+  await loadPassages();
+});
 
 function createServices() {
   const storage = new LocalStorageAdapter(createMemoryStorage());

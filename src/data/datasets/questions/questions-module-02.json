@@ -75,7 +75,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata おはよう berarti \"selamat pagi (akrab)\".",
+    "prompt": "Pernyataan: Kata おはよう berarti \"selamat malam\".",
     "options": [
       "true",
       "false"
@@ -86,11 +86,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, おはよう (おはよう) berarti selamat pagi (akrab).",
-    "contentHash": "60e53768ffc534da55439c6de9d29bad05ce60f2bf1a225605fa711f2664fe3f"
+    "explanation": "Salah, おはよう (おはよう) berarti selamat pagi (akrab).",
+    "contentHash": "d23f61a67f93097bae42beec134732b521156b10506b9980b572da5e042d68c8"
   },
   {
     "contentKey": "QST-VOC-0005",
@@ -358,7 +358,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 私 berarti \"saya\".",
+    "prompt": "Pernyataan: Kata 私 berarti \"kamu\".",
     "options": [
       "true",
       "false"
@@ -369,11 +369,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 私 (わたし) berarti saya.",
-    "contentHash": "6474869af1fb197fa316a4f73031283cc707721f549341a0832b49c40ab0a5ac"
+    "explanation": "Salah, 私 (わたし) berarti saya.",
+    "contentHash": "f1345d579ffdb7988bd4b9317fdd045d0962d77b75771bc5410ed16e3402e1f2"
   },
   {
     "contentKey": "QST-VOC-0017",
@@ -782,7 +782,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 明日 berarti \"besok\".",
+    "prompt": "Pernyataan: Kata 明日 berarti \"hari ini\".",
     "options": [
       "true",
       "false"
@@ -793,11 +793,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 明日 (あした) berarti besok.",
-    "contentHash": "a46f0bf8683c853e6ca64b9348a556dbbdb699c78ae7dd7db494a8318e7cd23e"
+    "explanation": "Salah, 明日 (あした) berarti besok.",
+    "contentHash": "7759c5bcb03077137c363740ee55aa18493a91b9e6d2744ac1fcecc918f5cdc7"
   },
   {
     "contentKey": "QST-VOC-0035",
@@ -1065,7 +1065,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 家族 berarti \"keluarga\".",
+    "prompt": "Pernyataan: Kata 家族 berarti \"teman\".",
     "options": [
       "true",
       "false"
@@ -1076,11 +1076,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 家族 (かぞく) berarti keluarga.",
-    "contentHash": "c1069d681b506179f5f09310a86ac94a7b49c0e1de44275a5ca5193af14c2b81"
+    "explanation": "Salah, 家族 (かぞく) berarti keluarga.",
+    "contentHash": "bf5938cdf44cc7334de1790d271e139f4f802a999fcc614a56f242f6ddb3bc5e"
   },
   {
     "contentKey": "QST-VOC-0047",
@@ -1206,7 +1206,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 母 berarti \"ibu (sendiri)\".",
+    "prompt": "Pernyataan: Kata 母 berarti \"ayah (sendiri)\".",
     "options": [
       "true",
       "false"
@@ -1217,11 +1217,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 母 (はは) berarti ibu (sendiri).",
-    "contentHash": "c8bc04f3c75c652e9f1e15c82e9a949e2f9afa672c464fb02b7ffa5234da4363"
+    "explanation": "Salah, 母 (はは) berarti ibu (sendiri).",
+    "contentHash": "ee145d4c9f4ea5edf2f8b1e4f856ce445f235e1940493a9fa3bfe9b2808c092b"
   },
   {
     "contentKey": "QST-VOC-0053",
@@ -1488,7 +1488,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 会社員 berarti \"pegawai perusahaan\".",
+    "prompt": "Pernyataan: Kata 会社員 berarti \"petani\".",
     "options": [
       "true",
       "false"
@@ -1499,11 +1499,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 会社員 (かいしゃいん) berarti pegawai perusahaan.",
-    "contentHash": "6f1bbd74dab9bb6486e459af539fd6034c121c445f18341a219b0426acb0144a"
+    "explanation": "Salah, 会社員 (かいしゃいん) berarti pegawai perusahaan.",
+    "contentHash": "2000acc84fa631ae550e97f971e0a08a5e49265195d4d8a6fb9ca32096c94f85"
   },
   {
     "contentKey": "QST-VOC-0065",
@@ -1771,7 +1771,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 部屋 berarti \"kamar\".",
+    "prompt": "Pernyataan: Kata 部屋 berarti \"dapur\".",
     "options": [
       "true",
       "false"
@@ -1782,11 +1782,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 部屋 (へや) berarti kamar.",
-    "contentHash": "e407bbdf71b07f1878ea8a43cdc375930281644602397b5a17d5fa2b5ff48e56"
+    "explanation": "Salah, 部屋 (へや) berarti kamar.",
+    "contentHash": "95b955d5d211cc4599c1112a92f934cb3f0da6a6a9752f3a9be74724a8e2cace"
   },
   {
     "contentKey": "QST-VOC-0077",
@@ -2053,7 +2053,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 本 berarti \"buku\".",
+    "prompt": "Pernyataan: Kata 本 berarti \"pensil\".",
     "options": [
       "true",
       "false"
@@ -2064,11 +2064,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 本 (ほん) berarti buku.",
-    "contentHash": "e03f6cb1ed07fc252b97a185cf5e6d6c639a1c877533037c44018f2ca876f0fb"
+    "explanation": "Salah, 本 (ほん) berarti buku.",
+    "contentHash": "fe7fbd18c191e294d48bcdada7e0870fd2d70b620a62544329497ec18550ecd5"
   },
   {
     "contentKey": "QST-VOC-0089",
@@ -2335,7 +2335,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata パン berarti \"roti\".",
+    "prompt": "Pernyataan: Kata パン berarti \"nasi\".",
     "options": [
       "true",
       "false"
@@ -2346,11 +2346,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, パン (パン) berarti roti.",
-    "contentHash": "97567b76fba7bd37b7084d06f318525656395bbabac3c50207012a87159663d8"
+    "explanation": "Salah, パン (パン) berarti roti.",
+    "contentHash": "98cfb264fb00e629aebff2918b2fa817036376bdcaf24d021e305982d8778ad5"
   },
   {
     "contentKey": "QST-VOC-0101",
@@ -2618,7 +2618,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 駅 berarti \"stasiun\".",
+    "prompt": "Pernyataan: Kata 駅 berarti \"bandara\".",
     "options": [
       "true",
       "false"
@@ -2629,11 +2629,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 駅 (えき) berarti stasiun.",
-    "contentHash": "67ab557918236f9b6196246fea9a24264219764508243a38c1bb138d8ce74af5"
+    "explanation": "Salah, 駅 (えき) berarti stasiun.",
+    "contentHash": "52adc7f65a22dc7f7fc9a9badc9adb09105d07d1cf4c7de7e511de7203e72ccc"
   },
   {
     "contentKey": "QST-VOC-0113",
@@ -2900,7 +2900,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 電車 berarti \"kereta listrik\".",
+    "prompt": "Pernyataan: Kata 電車 berarti \"bus\".",
     "options": [
       "true",
       "false"
@@ -2911,11 +2911,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 電車 (でんしゃ) berarti kereta listrik.",
-    "contentHash": "7fc1e434a84792216018f4731ca01cf710fa6c520d6fc6d979446312ca2547de"
+    "explanation": "Salah, 電車 (でんしゃ) berarti kereta listrik.",
+    "contentHash": "bad23f7759ffdf2e68bd761215cebf02acbd425f2eae23ace11dd3cac34350d2"
   },
   {
     "contentKey": "QST-VOC-0125",
@@ -3182,7 +3182,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 白い berarti \"putih\".",
+    "prompt": "Pernyataan: Kata 白い berarti \"hitam\".",
     "options": [
       "true",
       "false"
@@ -3193,11 +3193,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 白い (しろい) berarti putih.",
-    "contentHash": "2d84d611d9771da5ab1a3995d17529b0cd3f135ee3c0fd450cc1e8cee45508d4"
+    "explanation": "Salah, 白い (しろい) berarti putih.",
+    "contentHash": "7308ca09640b4f317cd18cdac0e89abaa4d8ae862f1f6c3d742d8b0497e2ae69"
   },
   {
     "contentKey": "QST-VOC-0137",
@@ -3464,7 +3464,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 目 berarti \"mata\".",
+    "prompt": "Pernyataan: Kata 目 berarti \"telinga\".",
     "options": [
       "true",
       "false"
@@ -3475,11 +3475,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 目 (め) berarti mata.",
-    "contentHash": "377a9760bd537d3ba18ec438f1bac9dcbf98fed284e7dca8a66d40df18a8779a"
+    "explanation": "Salah, 目 (め) berarti mata.",
+    "contentHash": "8af5a320d0f1891bcb1e0bf66615b0d558096ff3354230aa2248d6d5e0d1440f"
   },
   {
     "contentKey": "QST-VOC-0149",
@@ -3746,7 +3746,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 食べる berarti \"makan\".",
+    "prompt": "Pernyataan: Kata 食べる berarti \"minum\".",
     "options": [
       "true",
       "false"
@@ -3757,11 +3757,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 食べる (たべる) berarti makan.",
-    "contentHash": "099462f8ee29e6506303bc2b42d6c598f1edd2c57ca2a6daed1449ba047eabb0"
+    "explanation": "Salah, 食べる (たべる) berarti makan.",
+    "contentHash": "1ced1d09df552f73644f23c3ae087f772e6de8ba6200695e663a5042a21c7cbf"
   },
   {
     "contentKey": "QST-VOC-0161",
@@ -4028,7 +4028,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 勉強する berarti \"belajar\".",
+    "prompt": "Pernyataan: Kata 勉強する berarti \"bekerja\".",
     "options": [
       "true",
       "false"
@@ -4039,11 +4039,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 勉強する (べんきょうする) berarti belajar.",
-    "contentHash": "cb4e0429f49a9031403da199fb48e1a2543ab2be25dffbe9741ffdf5c7ddb498"
+    "explanation": "Salah, 勉強する (べんきょうする) berarti belajar.",
+    "contentHash": "be0f9f334afa1f23a4f67b9eeac280cf1b8e9376ea0173240d72a741ceb9787c"
   },
   {
     "contentKey": "QST-VOC-0173",
@@ -4311,7 +4311,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 大きい berarti \"besar\".",
+    "prompt": "Pernyataan: Kata 大きい berarti \"kecil\".",
     "options": [
       "true",
       "false"
@@ -4322,11 +4322,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 大きい (おおきい) berarti besar.",
-    "contentHash": "f6a548a7974e4a4ab9b2aa1b472240d7a45a0ad2502ac82c8bc3201d5edafd6a"
+    "explanation": "Salah, 大きい (おおきい) berarti besar.",
+    "contentHash": "2bf522ea99389298663e53d92a4fd3d68efe90b201832ba047bcd7ec022d326c"
   },
   {
     "contentKey": "QST-VOC-0185",
@@ -4594,7 +4594,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 高い berarti \"tinggi / mahal\".",
+    "prompt": "Pernyataan: Kata 高い berarti \"rendah / murah\".",
     "options": [
       "true",
       "false"
@@ -4605,11 +4605,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 高い (たかい) berarti tinggi / mahal.",
-    "contentHash": "59fa400bd983ca3f9a94583db7eef2ebb15c28908934363add99078fca395a5e"
+    "explanation": "Salah, 高い (たかい) berarti tinggi / mahal.",
+    "contentHash": "7c4c34484d6fa9d03ff7969c311ff8aa4656a6dde078ce57953427ffadeea7f0"
   },
   {
     "contentKey": "QST-VOC-0197",
@@ -4735,7 +4735,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata 静か berarti \"tenang / sepi\".",
+    "prompt": "Pernyataan: Kata 静か berarti \"ramai\".",
     "options": [
       "true",
       "false"
@@ -4746,11 +4746,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, 静か (しずか) berarti tenang / sepi.",
-    "contentHash": "9258d128da43983eca721ab4a9f638dc766d490b042c8de44a4fc9c39aca43ba"
+    "explanation": "Salah, 静か (しずか) berarti tenang / sepi.",
+    "contentHash": "20a66917c24707d9e97c659287d20ce3613564f39e698f3e05069cff14c13094"
   },
   {
     "contentKey": "QST-VOC-0203",
@@ -5017,7 +5017,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata とても berarti \"sangat\".",
+    "prompt": "Pernyataan: Kata とても berarti \"sedikit\".",
     "options": [
       "true",
       "false"
@@ -5028,11 +5028,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, とても (とても) berarti sangat.",
-    "contentHash": "8e8b7640230f417412e5aec91a1b21091fd67e736a28cb3c130bbffb1a0d08c7"
+    "explanation": "Salah, とても (とても) berarti sangat.",
+    "contentHash": "cc578bdd7502d7c5d1dae0ef0fc6acca458e1a87f2ce1381a00f89cad4d82a67"
   },
   {
     "contentKey": "QST-VOC-0215",
@@ -5299,7 +5299,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata ここ berarti \"di sini\".",
+    "prompt": "Pernyataan: Kata ここ berarti \"di sana\".",
     "options": [
       "true",
       "false"
@@ -5310,11 +5310,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, ここ (ここ) berarti di sini.",
-    "contentHash": "015051bebec9ec1f97b8162a90868c758ef5156100c642cd0ef41c477df95f21"
+    "explanation": "Salah, ここ (ここ) berarti di sini.",
+    "contentHash": "0e5846f98b0bfd6ca419037cd3d8d8c91982d9aa9e25a2caac09e3254aa8152f"
   },
   {
     "contentKey": "QST-VOC-0227",
@@ -5863,7 +5863,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kata そして berarti \"lalu / kemudian / dan\".",
+    "prompt": "Pernyataan: Kata そして berarti \"tetapi\".",
     "options": [
       "true",
       "false"
@@ -5874,11 +5874,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Benar, そして (そして) berarti lalu / kemudian / dan.",
-    "contentHash": "2fd5c7eebee5be3f1472b6c42156d6d640da865573d526cc54be8bb33f95a048"
+    "explanation": "Salah, そして (そして) berarti lalu / kemudian / dan.",
+    "contentHash": "7450e099be4934f20e59092ef6a4313897d975391708560bbc8bf743f7cbde7e"
   },
   {
     "contentKey": "QST-VOC-0251",

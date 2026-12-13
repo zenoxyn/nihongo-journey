@@ -17,15 +17,22 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router';
 import { QuestionPresenter } from '@/src/components/QuestionPresenter';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
-import { getNextLessonById } from '@/src/content/contentRegistry';
+import {
+  getAssessmentById,
+  getNextLessonById,
+  loadQuestionsForAssessment,
+} from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import type { LoadedAttempt } from '@/src/services';
 import {
+  clearActiveIndex,
   isQuestionCompleteForInstantFeedback,
   isResponseAnswered,
   orderResponsesForExam,
+  readActiveIndex,
   readFlaggedQuestions,
   resolveAttemptBackHref,
+  saveActiveIndex,
   saveFlaggedQuestions,
   toggleFlaggedQuestion,
 } from '@/src/services';
@@ -38,7 +45,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const { lessonId, assessmentId: paramAssessmentId, attemptId } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
-  const { services, settings, bumpRevision, showToast } = useApp();
+  const { services, settings, storage, bumpRevision, showToast } = useApp();
 
   const resolvedAssessmentId = useMemo(() => {
     if (mode === 'practice' && lessonId) return `PRAC-${lessonId}`;
@@ -54,33 +61,82 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
   const [reviewShowAll, setReviewShowAll] = useState(false);
 
-  // Load or start attempt
+  // Load or start attempt. Questions/passages are lazy-loaded per module and
+  // must be registered before AttemptService resolves them synchronously
+  // (startOrResume for a new attempt; getAttemptById per task contract).
   useEffect(() => {
-    const now = new Date().toISOString();
-    try {
-      if (attemptId) {
-        const res = services.attempts.getAttemptById(attemptId, now);
-        if (!res) {
-          setErrorMsg('Riwayat attempt tidak ditemukan.');
-        } else {
-          setLoaded(res);
-          setActiveIndex(0);
-          setFlaggedIds(readFlaggedQuestions(res.attempt.id));
-          setReviewShowAll(false);
-        }
-      } else if (resolvedAssessmentId) {
-        const res = services.attempts.startOrResume(resolvedAssessmentId, now);
-        setLoaded(res);
-        setActiveIndex(0);
-        setFlaggedIds(readFlaggedQuestions(res.attempt.id));
-        setReviewShowAll(false);
+    let cancelled = false;
+
+    const applyLoaded = (res: LoadedAttempt) => {
+      if (cancelled) return;
+      setLoaded(res);
+      if (res.attempt.status === 'in_progress') {
+        // Resume on the question the user left open, clamped to the count.
+        setActiveIndex(readActiveIndex(res.attempt.id, undefined, res.responses.length));
       } else {
-        setErrorMsg('Parameter asesmen tidak valid.');
+        clearActiveIndex(res.attempt.id);
+        setActiveIndex(0);
       }
-    } catch (err) {
-      setErrorMsg(err instanceof Error ? err.message : 'Gagal memuat asesmen.');
-    }
-  }, [attemptId, resolvedAssessmentId, services]);
+      setFlaggedIds(readFlaggedQuestions(res.attempt.id));
+      setReviewShowAll(false);
+    };
+
+    const loadQuestions = async (assessment: Parameters<typeof loadQuestionsForAssessment>[0]) => {
+      try {
+        await loadQuestionsForAssessment(assessment);
+      } catch {
+        throw new Error(
+          'Gagal memuat soal asesmen. Periksa koneksi Anda, lalu muat ulang halaman.'
+        );
+      }
+    };
+
+    const load = async () => {
+      const now = new Date().toISOString();
+      try {
+        if (attemptId) {
+          // Peek at the stored attempt only to learn its assessment, so its
+          // questions can be loaded before getAttemptById below.
+          const record = storage.getAttempts().find((a) => a.id === attemptId);
+          const peekedAssessment = record
+            ? getAssessmentById(record.assessmentId)
+            : undefined;
+          if (!record || !peekedAssessment) {
+            if (!cancelled) setErrorMsg('Riwayat attempt tidak ditemukan.');
+            return;
+          }
+          await loadQuestions(peekedAssessment);
+          if (cancelled) return;
+          const res = services.attempts.getAttemptById(attemptId, now);
+          if (!res) {
+            setErrorMsg('Riwayat attempt tidak ditemukan.');
+          } else {
+            applyLoaded(res);
+          }
+        } else if (resolvedAssessmentId) {
+          const assessment = getAssessmentById(resolvedAssessmentId);
+          if (!assessment) {
+            throw new Error(`Asesmen ${resolvedAssessmentId} tidak ditemukan`);
+          }
+          await loadQuestions(assessment);
+          if (cancelled) return;
+          const res = services.attempts.startOrResume(resolvedAssessmentId, now);
+          applyLoaded(res);
+        } else {
+          setErrorMsg('Parameter asesmen tidak valid.');
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setErrorMsg(err instanceof Error ? err.message : 'Gagal memuat asesmen.');
+        }
+      }
+    };
+
+    void load();
+    return () => {
+      cancelled = true;
+    };
+  }, [attemptId, resolvedAssessmentId, services, storage]);
 
   // Simulation countdown timer (lazy expiry enforcement)
   useEffect(() => {
@@ -99,6 +155,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
           new Date().toISOString()
         );
         if (finalized) {
+          clearActiveIndex(finalized.attempt.id);
           setLoaded(finalized);
           bumpRevision();
           showToast('Waktu simulasi habis. Jawaban Anda telah dinilai otomatis.', 'info');
@@ -118,6 +175,14 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   // Clamp activeIndex safely
   const safeIndex =
     orderedQuestions.length > 0 ? Math.min(activeIndex, orderedQuestions.length - 1) : 0;
+
+  // Persist the active question per in-progress attempt so a reload/resume
+  // re-opens on the same question. Final attempts clear the key instead
+  // (see submit/expiry/abandon handlers and applyLoaded above).
+  useEffect(() => {
+    if (!loaded || loaded.attempt.status !== 'in_progress') return;
+    saveActiveIndex(loaded.attempt.id, safeIndex);
+  }, [loaded?.attempt.id, loaded?.attempt.status, safeIndex]);
 
   // Keyboard Left/Right navigation outside text inputs
   useEffect(() => {
@@ -199,6 +264,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
     }
     setLoaded(res.loaded);
     if (res.expired) {
+      clearActiveIndex(attempt.id);
       bumpRevision();
       showToast('Waktu simulasi telah berakhir.', 'info');
     }
@@ -212,6 +278,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
       showToast(storageErrorMessage(err), 'error');
       return;
     }
+    clearActiveIndex(finalized.attempt.id);
     setLoaded(finalized);
     bumpRevision();
     showToast(
@@ -221,7 +288,16 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const handleRetryNewAttempt = () => {
+  const handleRetryNewAttempt = async () => {
+    // Questions for this assessment are normally already loaded, but retry
+    // is itself reachable after a final state, so reload defensively
+    // (idempotent) before startOrResume resolves them synchronously.
+    try {
+      await loadQuestionsForAssessment(assessment);
+    } catch {
+      showToast('Gagal memuat soal asesmen. Coba lagi.', 'error');
+      return;
+    }
     let next: ReturnType<typeof services.attempts.startOrResume>;
     try {
       next = services.attempts.startOrResume(assessment.contentKey, new Date().toISOString());
@@ -230,7 +306,11 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
       return;
     }
     setLoaded(next);
-    setActiveIndex(0);
+    setActiveIndex(
+      next.attempt.status === 'in_progress'
+        ? readActiveIndex(next.attempt.id, undefined, next.responses.length)
+        : 0
+    );
     setFlaggedIds(readFlaggedQuestions(next.attempt.id));
     setReviewShowAll(false);
     navigate(`/attempts/${next.attempt.id}`, { state: location.state });
@@ -245,6 +325,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const handleAbandonAndBack = () => {
     try {
       services.attempts.abandonAttempt(attempt.id);
+      clearActiveIndex(attempt.id);
     } catch (err) {
       showToast(storageErrorMessage(err), 'error');
       return;
@@ -383,7 +464,9 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
             <div className="flex flex-wrap gap-2.5 w-full sm:w-auto">
               <button
                 type="button"
-                onClick={handleRetryNewAttempt}
+                onClick={() => {
+                  void handleRetryNewAttempt();
+                }}
                 className="flex-1 sm:flex-none inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 theme-btn-secondary text-sm font-medium whitespace-nowrap"
               >
                 <RotateCcw className="w-4 h-4" />

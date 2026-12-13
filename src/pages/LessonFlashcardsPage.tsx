@@ -16,7 +16,9 @@ import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
   getFlashcardQuestionsForLesson,
   getLessonById,
+  loadQuestionsForLesson,
 } from '@/src/content/contentRegistry';
+import type { Question } from '@/src/types/content';
 import { useApp } from '@/src/context/AppContext';
 import { hasJapaneseText, pickRandomIndex, shuffleItems } from '@/src/services';
 import { useTheme } from '@/src/theme';
@@ -27,20 +29,45 @@ export default function LessonFlashcardsPage() {
   const { labels } = useTheme();
 
   const lesson = getLessonById(lessonId);
-  const originalCards = getFlashcardQuestionsForLesson(lessonId);
 
-  const [deck, setDeck] = useState(originalCards);
+  const [originalCards, setOriginalCards] = useState<Question[]>([]);
+  const [cardsLoaded, setCardsLoaded] = useState(false);
+  const [deck, setDeck] = useState<Question[]>([]);
   const [isShuffled, setIsShuffled] = useState(false);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
-  // Sync deck when navigating to a different lesson
+  // Questions are lazy-loaded per module; load this lesson's module first,
+  // then sync the deck (also when navigating to a different lesson).
   useEffect(() => {
-    setDeck(getFlashcardQuestionsForLesson(lessonId));
+    let cancelled = false;
+    setCardsLoaded(false);
+    setOriginalCards([]);
+    setDeck([]);
     setIsShuffled(false);
     setIndex(0);
     setFlipped(false);
-  }, [lessonId]);
+
+    const load = async () => {
+      try {
+        await loadQuestionsForLesson(lessonId);
+      } catch {
+        if (!cancelled) {
+          showToast('Gagal memuat flashcard lesson ini. Coba lagi.', 'error');
+        }
+      }
+      if (cancelled) return;
+      const cards = getFlashcardQuestionsForLesson(lessonId);
+      setOriginalCards(cards);
+      setDeck(cards);
+      setCardsLoaded(true);
+    };
+
+    void load();
+    return () => {
+      cancelled = true;
+    };
+  }, [lessonId, showToast]);
 
   const goPrev = useCallback(() => {
     setIndex((i) => Math.max(0, i - 1));
@@ -161,7 +188,11 @@ export default function LessonFlashcardsPage() {
         </h1>
       </header>
 
-      {deck.length === 0 || !current ? (
+      {!cardsLoaded ? (
+        <div className="theme-card p-6 text-center text-sm text-[var(--color-muted)]">
+          Memuat flashcard...
+        </div>
+      ) : deck.length === 0 || !current ? (
         <div className="theme-card p-6 text-center text-sm text-[var(--color-muted)]">
           Belum ada flashcard khusus untuk materi ini.
         </div>

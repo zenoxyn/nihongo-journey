@@ -129,6 +129,13 @@ export class AttemptService {
     const resolvedQuestions = assessment.questionIds
       .map((id) => getQuestionById(id))
       .filter((q): q is Question => Boolean(q));
+    if (resolvedQuestions.length !== assessment.questionIds.length) {
+      // Questions are lazy-loaded per module; creating an attempt with a
+      // silently truncated question set would corrupt scoring.
+      throw new Error(
+        `Soal asesmen ${assessmentId} belum dimuat (${resolvedQuestions.length} dari ${assessment.questionIds.length}). Muat questions modulnya terlebih dahulu.`,
+      );
+    }
 
     const scorableCount = resolvedQuestions.filter((q) => q.isScorable).length;
     const expiresAt =

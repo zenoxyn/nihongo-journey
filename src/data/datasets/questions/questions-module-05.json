@@ -205,12 +205,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-001",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-001] Berdasarkan teks \"Tanda di stasiun\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-001] Berdasarkan teks \"Tanda di stasiun\", kata \"出口\" berarti apa?",
     "options": [
-      "Pintu masuk / Pintu keluar / Loket tiket",
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Pintu masuk",
+      "Loket tiket",
+      "Pintu keluar",
+      "Ruang tunggu"
     ],
     "context": null,
     "difficulty": "medium",
@@ -218,11 +218,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Pintu masuk / Pintu keluar / Loket tiket",
+    "correctAnswer": "Pintu keluar",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 入口 / 出口 / 切符売り場 (Pintu masuk / Pintu keluar / Loket tiket).",
-    "contentHash": "0815d2da3723d8beff2b8de9190744cd15a466c3355b2dc181071ffdc0f2d611"
+    "explanation": "Teks berbunyi: 入口 / 出口 / 切符売り場 (Pintu masuk / Pintu keluar / Loket tiket). Kata \"出口\" berarti pintu keluar.",
+    "contentHash": "ea585141872b4aa7272ea952f0323ae5b4ddfeedb1a9be61273d8bb66db236d9"
   },
   {
     "contentKey": "QST-RL-0010",
@@ -230,12 +230,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-002",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-002] Berdasarkan teks \"Tanda di stasiun (2)\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-002] Berdasarkan teks \"Tanda di stasiun (2)\", tanda urutan ketiga berarti apa?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Pintu masuk / Pintu keluar / Loket tiket",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Loket tiket",
+      "Pintu masuk",
+      "Pintu keluar",
+      "Jadwal kereta"
     ],
     "context": null,
     "difficulty": "medium",
@@ -243,11 +243,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Pintu masuk / Pintu keluar / Loket tiket",
+    "correctAnswer": "Loket tiket",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 入口 / 出口 / 切符売り場 (Pintu masuk / Pintu keluar / Loket tiket).",
-    "contentHash": "95ca6195ef573dabb15be9bcbcb705a73e09f7d90cb0e23abfac2d24d00cfff9"
+    "explanation": "Teks berbunyi: 入口 / 出口 / 切符売り場 (Pintu masuk / Pintu keluar / Loket tiket). Tanda urutan ketiga, \"切符売り場\", berarti loket tiket.",
+    "contentHash": "a6c6c936deda3510efded4dce5a89006610e5862cbfee117306a0c6bb6a5dc2d"
   },
   {
     "contentKey": "QST-RL-0011",
@@ -475,12 +475,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-004",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-004] Berdasarkan teks \"Kalimat jadwal harian\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-004] Berdasarkan teks \"Kalimat jadwal harian\", pukul berapa penulis pergi ke sekolah?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Pukul 7.",
+      "Pukul 6.",
+      "Pukul 9.",
+      "Pukul 8."
     ],
     "context": null,
     "difficulty": "medium",
@@ -488,11 +488,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
+    "correctAnswer": "Pukul 8.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。 (Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.).",
-    "contentHash": "c20c29eccb831c192344ee3889a8b3c3c79e62803f21e83e2ddc46ef2e3af2d0"
+    "explanation": "Teks berbunyi: 私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。 (Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.) Bagian \"八時に学校へ行きます\" berarti penulis pergi ke sekolah pukul 8.",
+    "contentHash": "8cfced9989f79010e265037f245be0918f2422028fbc3fb0295e9bb77013b053"
   },
   {
     "contentKey": "QST-RL-0021",
@@ -500,12 +500,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-005",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-005] Berdasarkan teks \"Kalimat jadwal harian (2)\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-005] Berdasarkan teks \"Kalimat jadwal harian (2)\", pukul berapa penulis bangun setiap hari?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan.",
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+      "Pukul 8.",
+      "Pukul 7.",
+      "Pukul 6.",
+      "Pukul 9."
     ],
     "context": null,
     "difficulty": "medium",
@@ -513,11 +513,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
+    "correctAnswer": "Pukul 7.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。 (Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.).",
-    "contentHash": "a3196ec48ec1dc6e651b1cd6875c17a53abaa4a550a9c3dea7155bf5bb57aa13"
+    "explanation": "Teks berbunyi: 私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。 (Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.) Bagian \"毎日七時に起きます\" berarti penulis bangun pada pukul 7 setiap hari.",
+    "contentHash": "bfe92fa0148d43157dd270a2a0964fce0548df09b3e1eb6a2e2ed6bfcd2b15c4"
   },
   {
     "contentKey": "QST-RL-0022",
@@ -745,12 +745,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-007",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-007] Berdasarkan teks \"Percakapan di toko buku\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-007] Berdasarkan teks \"Percakapan di toko buku\", apa yang pembeli tanyakan kepada pelayan?",
     "options": [
-      "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.",
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Berapa harga kamus bahasa Jepang?",
+      "Apakah kamus bahasa Inggris tersedia?",
+      "Apakah ada kamus bahasa Jepang?",
+      "Di mana letak buku pelajaran?"
     ],
     "context": null,
     "difficulty": "medium",
@@ -758,11 +758,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.",
+    "correctAnswer": "Apakah ada kamus bahasa Jepang?",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。 (Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.).",
-    "contentHash": "a43b94c73e634bd8768c4eaa0be42b0f29b7175ee93fef775a4953821166e137"
+    "explanation": "Teks berbunyi: 店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。 (Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.) Pembeli bertanya \"日本語の辞書はありますか\", artinya apakah ada kamus bahasa Jepang.",
+    "contentHash": "4262fd0a7b1b63dd414ed397f0c691ed065ad3e3a90c5be9c327b234962b62a5"
   },
   {
     "contentKey": "QST-RL-0032",
@@ -770,12 +770,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-008",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-008] Berdasarkan teks \"Percakapan di toko buku (2)\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-008] Berdasarkan teks \"Percakapan di toko buku (2)\", di mana pelayan mengatakan kamus itu berada?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Di sebelah sana.",
+      "Di dekat pintu masuk.",
+      "Di rak paling atas.",
+      "Di meja kasir."
     ],
     "context": null,
     "difficulty": "medium",
@@ -783,11 +783,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.",
+    "correctAnswer": "Di sebelah sana.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。 (Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.).",
-    "contentHash": "af387712b0e0e155b12763d117a5643698f286b14aaa064c53dab9b22014df5c"
+    "explanation": "Teks berbunyi: 店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。 (Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana.) Pelayan menjawab \"はい、あちらです\", artinya ya, di sebelah sana.",
+    "contentHash": "d161eb85c2a113bb449dc7dc4e04371048b441591b8a7eb782e8c595ecc6d2ae"
   },
   {
     "contentKey": "QST-RL-0033",
@@ -915,12 +915,12 @@
     "assessmentSectionId": null,
     "passageId": "LST-016",
     "questionType": "listening_comprehension",
-    "prompt": "[LST-016 · Naskah] Apa arti atau maksud utama dari \"Aktivitas pagi hari\"?",
+    "prompt": "[LST-016 · Naskah] Pukul berapa pembicara bangun setiap pagi dalam naskah \"Aktivitas pagi hari\"?",
     "options": [
-      "Pembicara memesan makanan di restoran",
-      "Pembicara menanyakan harga buku tulis",
-      "Setiap pagi saya bangun jam 6 dan minum kopi.",
-      "Pembicara pulang ke rumah pukul lima pagi"
+      "Pukul 5.",
+      "Pukul 7.",
+      "Pukul 6.",
+      "Pukul 8."
     ],
     "context": null,
     "difficulty": "medium",
@@ -928,11 +928,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Setiap pagi saya bangun jam 6 dan minum kopi.",
+    "correctAnswer": "Pukul 6.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Naskah berbunyi: 毎朝六時に起きて、コーヒーを飲みます。 (Maiasa rokuji ni okite, kōhī o nomimasu.) = Setiap pagi saya bangun jam 6 dan minum kopi..",
-    "contentHash": "829faaf79d785fd5f1379df6dd2e93ac33250b938edac0b01f741d801ac9f557"
+    "explanation": "Naskah berbunyi: 毎朝六時に起きて、コーヒーを飲みます。 (Maiasa rokuji ni okite, kōhī o nomimasu.) = Setiap pagi saya bangun jam 6 dan minum kopi. Bagian \"毎朝六時に起きて\" berarti setiap pagi pembicara bangun pukul 6.",
+    "contentHash": "d08776d0467dfe450469fd23a2fe012ca56ac1a9a2885644ad41587671f81456"
   },
   {
     "contentKey": "QST-RL-0039",
@@ -1015,12 +1015,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-010",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-010] Berdasarkan teks \"Akhir pekan di taman\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-010] Berdasarkan teks \"Akhir pekan di taman\", kapan penulis pergi ke taman besar?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Hari Minggu minggu depan.",
+      "Kemarin.",
+      "Hari ini.",
+      "Hari Minggu minggu lalu."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1028,11 +1028,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.",
+    "correctAnswer": "Hari Minggu minggu lalu.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。 (Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.).",
-    "contentHash": "c0472f5acbd2907d270437c688449a0d0a45da3672cf09a03ddc9ed5a064d68b"
+    "explanation": "Teks berbunyi: 先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。 (Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.) Bagian \"先週の日曜日\" berarti hari Minggu minggu lalu.",
+    "contentHash": "2561b13233b3b3665fc294ab0a5e569ba58991b38c0b9fe0821de2228c214b78"
   },
   {
     "contentKey": "QST-RL-0043",
@@ -1040,12 +1040,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-011",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-011] Berdasarkan teks \"Akhir pekan di taman (2)\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-011] Berdasarkan teks \"Akhir pekan di taman (2)\", dengan siapa penulis pergi ke taman besar?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan.",
-      "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+      "Bersama keluarga.",
+      "Bersama teman.",
+      "Sendirian.",
+      "Bersama guru."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1053,11 +1053,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.",
+    "correctAnswer": "Bersama teman.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。 (Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.).",
-    "contentHash": "34fa43689b380acbfab512cc1d8873de88536d543177b6b1a998f56a46ffb2b1"
+    "explanation": "Teks berbunyi: 先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。 (Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus.) Bagian \"友達と大きい公園へ行きました\" berarti penulis pergi ke taman besar bersama teman.",
+    "contentHash": "a4e1294258caaf180929198d4524e5b6bbb2ba7b87c8418dee3cac41a85b8941"
   },
   {
     "contentKey": "QST-RL-0044",
@@ -1185,12 +1185,12 @@
     "assessmentSectionId": null,
     "passageId": "LST-020",
     "questionType": "listening_comprehension",
-    "prompt": "[LST-020 · Naskah] Apa arti atau maksud utama dari \"Informasi kereta ke Tokyo\"?",
+    "prompt": "[LST-020 · Naskah] Dari peron berapa kereta berikutnya berangkat dalam naskah \"Informasi kereta ke Tokyo\"?",
     "options": [
-      "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3.",
-      "Pembicara memesan makanan di restoran",
-      "Pembicara menanyakan harga buku tulis",
-      "Pembicara pulang ke rumah pukul lima pagi"
+      "Peron 3.",
+      "Peron 1.",
+      "Peron 2.",
+      "Peron 4."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1198,11 +1198,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3.",
+    "correctAnswer": "Peron 3.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Naskah berbunyi: 次の電車は東京行きです。三番線から出ます。 (Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.) = Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3..",
-    "contentHash": "62d42be9bb4a499659fb2d6a5f8267422353fac6fd5df06ac1041eb3219345db"
+    "explanation": "Naskah berbunyi: 次の電車は東京行きです。三番線から出ます。 (Tsugi no densha wa Tōkyō iki desu. Sanbansen kara demasu.) = Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3. Bagian \"三番線から出ます\" berarti kereta berangkat dari peron 3.",
+    "contentHash": "a6890b9aafef23381bf4f2cc9127069032e4d2db2e4f580f90900c9a6f06e72e"
   },
   {
     "contentKey": "QST-RL-0050",
@@ -1285,12 +1285,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-013",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-013] Berdasarkan teks \"Catatan harian mahasiswa\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-013] Berdasarkan teks \"Catatan harian mahasiswa\", berapa lama penulis belajar bahasa Jepang di perpustakaan hari ini?",
     "options": [
-      "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.",
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Satu jam.",
+      "Tiga jam.",
+      "Dua jam.",
+      "Empat jam."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1298,11 +1298,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.",
+    "correctAnswer": "Dua jam.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。 (Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.).",
-    "contentHash": "dc127b3b903f7938e7c9006a117a4c30eed5ad96d37ceceedb72e232a86be251"
+    "explanation": "Teks berbunyi: 今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。 (Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.) Bagian \"二時間日本語を勉強しました\" berarti penulis belajar bahasa Jepang selama dua jam.",
+    "contentHash": "2535df69e566a02dd6f5397dda0873e789e89d1c28eeed10a60fe61ab385bf54"
   },
   {
     "contentKey": "QST-RL-0054",
@@ -1310,12 +1310,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-014",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-014] Berdasarkan teks \"Catatan harian mahasiswa (2)\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-014] Berdasarkan teks \"Catatan harian mahasiswa (2)\", mengapa penulis merasa sangat mudah belajar di perpustakaan?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Karena perpustakaan tenang.",
+      "Karena perpustakaan ramai.",
+      "Karena ada banyak teman di sana.",
+      "Karena perpustakaannya besar."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1323,11 +1323,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.",
+    "correctAnswer": "Karena perpustakaan tenang.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。 (Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.).",
-    "contentHash": "527d57a30e4ac287d6a9715c2e07341fecd5e67cd6e6c651ea8dba3a5afbfca4"
+    "explanation": "Teks berbunyi: 今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。 (Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar.) Penulis mengatakan \"図書館は静かだから、とても勉強しやすいです\", artinya karena perpustakaan tenang, sangat mudah untuk belajar.",
+    "contentHash": "5e3c7d3b625cd6f48d2ee61986bdfcd507f54c971982aafd27d25ff6e12f96df"
   },
   {
     "contentKey": "QST-RL-0055",
@@ -1455,12 +1455,12 @@
     "assessmentSectionId": null,
     "passageId": "LST-024",
     "questionType": "listening_comprehension",
-    "prompt": "[LST-024 · Naskah] Apa arti atau maksud utama dari \"Menentukan maksud pembicara\"?",
+    "prompt": "[LST-024 · Naskah] Mengapa B menolak ajakan A dalam naskah \"Menentukan maksud pembicara\"?",
     "options": [
-      "Pembicara memesan makanan di restoran",
-      "Pembicara menanyakan harga buku tulis",
-      "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan.",
-      "Pembicara pulang ke rumah pukul lima pagi"
+      "Karena B tidak suka perpustakaan.",
+      "Karena perpustakaan tutup hari ini.",
+      "Karena B sudah pergi ke perpustakaan.",
+      "Karena B ada urusan hari ini."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1468,11 +1468,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan.",
+    "correctAnswer": "Karena B ada urusan hari ini.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Naskah berbunyi: A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。 (A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.) = A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan..",
-    "contentHash": "921a10f4d9779b346b7ed6464dbd1816a7e40729a794ee4411ad4dff71edf8c6"
+    "explanation": "Naskah berbunyi: A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。 (A: Kyō issho ni toshokan e ikimasen ka. B: Sumimasen, kyō wa yōji ga arimasu.) = A: Mau pergi ke perpustakaan bersama hari ini? B: Maaf, hari ini saya ada urusan. B menolak karena \"今日は用事があります\", artinya hari ini B ada urusan.",
+    "contentHash": "1f3afb342c821c5635e73a83ca0e0a51ebc13217cf32b6811b3e28abaefd2c4a"
   },
   {
     "contentKey": "QST-RL-0061",
@@ -1555,12 +1555,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-016",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-016] Berdasarkan teks \"Pengumuman kelas bahasa Jepang\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-016] Berdasarkan teks \"Pengumuman kelas bahasa Jepang\", hari apa ujian diadakan?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.",
-      "Semua kegiatan dibatalkan karena hujan."
+      "Hari Jumat minggu depan.",
+      "Hari Kamis minggu ini.",
+      "Hari Rabu minggu depan.",
+      "Hari Kamis minggu depan."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1568,11 +1568,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.",
+    "correctAnswer": "Hari Kamis minggu depan.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。 (Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.).",
-    "contentHash": "a2259262b0f9aabf4a65e92e3e6906b6e3d6df5e893a80a8c6fc4aaab14851ed"
+    "explanation": "Teks berbunyi: 来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。 (Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.) Bagian \"来週の木曜日はテストがあります\" berarti hari Kamis minggu depan ada ujian.",
+    "contentHash": "bd75f9cae5b904116d46b2d135cfa058d273ea1b634f3be7e3d93b2f71d3cb5a"
   },
   {
     "contentKey": "QST-RL-0065",
@@ -1580,12 +1580,12 @@
     "assessmentSectionId": null,
     "passageId": "RDG-017",
     "questionType": "reading_comprehension",
-    "prompt": "[RDG-017] Berdasarkan teks \"Pengumuman kelas bahasa Jepang (2)\", pernyataan manakah yang sesuai?",
+    "prompt": "[RDG-017] Berdasarkan teks \"Pengumuman kelas bahasa Jepang (2)\", apa yang harus dibawa siswa saat ujian?",
     "options": [
-      "Kegiatan dilakukan pada tengah malam.",
-      "Tidak ada informasi tempat atau waktu pada teks.",
-      "Semua kegiatan dibatalkan karena hujan.",
-      "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+      "Pensil.",
+      "Pena.",
+      "Buku catatan.",
+      "Kamus."
     ],
     "context": null,
     "difficulty": "medium",
@@ -1593,11 +1593,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.",
+    "correctAnswer": "Pena.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Teks berbunyi: 来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。 (Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.).",
-    "contentHash": "3316b46745d58d370dbcf81db6ccbe59329b75334e8cc401168135c8049ecf7e"
+    "explanation": "Teks berbunyi: 来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。 (Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena.) Pengumuman meminta \"ペンを持ってきてください\", artinya tolong bawa pena.",
+    "contentHash": "bc8ec45f46569bf0e1adb220438d80f306cf55aae1d530fd33ff88eb73cd8cbf"
   },
   {
     "contentKey": "QST-RL-0066",

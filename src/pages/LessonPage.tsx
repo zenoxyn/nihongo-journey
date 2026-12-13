@@ -24,6 +24,7 @@ import {
   getModuleForLesson,
   getNextLessonById,
   getSourceById,
+  loadQuestionsForLesson,
   getUnitById,
   getVocabularyById,
 } from '@/src/content/contentRegistry';
@@ -49,6 +50,22 @@ export default function LessonPage() {
     }
     bumpRevision();
   }, [lesson?.contentKey]);
+
+  // Questions are lazy-loaded per module now; preload this lesson's module
+  // so the flashcard count below is correct on a cold load.
+  useEffect(() => {
+    let cancelled = false;
+    loadQuestionsForLesson(lessonId)
+      .then(() => {
+        if (!cancelled) bumpRevision();
+      })
+      .catch(() => {
+        // Count simply stays hidden if the chunk fails to load.
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [lessonId]);
 
   if (!lesson) {
     return (

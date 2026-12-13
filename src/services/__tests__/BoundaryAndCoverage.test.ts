@@ -1,8 +1,15 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, { before } from 'node:test';
 import { XP_CONFIG } from '@/src/config/gamification';
 import { REVIEW_CONFIG } from '@/src/config/review';
-import { contentModules, getLessonById, lessons } from '@/src/content/contentRegistry';
+import {
+  ALL_QUESTION_MODULE_IDS,
+  contentModules,
+  getLessonById,
+  lessons,
+  loadPassages,
+  loadQuestionsForModules,
+} from '@/src/content/contentRegistry';
 import { createMemoryStorage, LocalStorageAdapter } from '@/src/persistence';
 import { AchievementService } from '@/src/services/AchievementService';
 import { AttemptService } from '@/src/services/AttemptService';
@@ -17,6 +24,13 @@ import { XpService } from '@/src/services/XpService';
 import type { LessonProgress } from '@/src/types/user';
 
 const T0 = '2026-11-20T03:00:00.000Z';
+
+// Questions are lazy-loaded per module; preload all datasets once so the
+// synchronous AttemptService.startOrResume calls below can resolve them.
+before(async () => {
+  await loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]);
+  await loadPassages();
+});
 
 function createServices() {
   const storage = new LocalStorageAdapter(createMemoryStorage());

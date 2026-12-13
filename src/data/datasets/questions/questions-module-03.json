@@ -75,7 +75,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Struktur kalimat dasar bahasa Jepang\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Struktur kalimat dasar bahasa Jepang\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -86,11 +86,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "4882c786125acd10ca038f85b5070c05889067e49103689a233005af5d27c0d4"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "0481bef73ed6ba96ec293adfb07ed6d473d870c7b3116a748fa568fd243f60df"
   },
   {
     "contentKey": "QST-GRA-0005",
@@ -98,12 +98,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Teman saya belajar di perpustakaan.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "図書館で",
+      "します。",
+      "勉強",
+      "友達は"
     ],
     "context": null,
     "difficulty": "medium",
@@ -112,28 +112,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "友達は",
+      "図書館で",
+      "勉強",
+      "します。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "友達は",
+        "図書館で",
+        "勉強",
+        "します。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "148d8f1b46901ac7493a618e553747f23a7f8c5c8930e9cc7ee1f6f939b2c556"
+    "explanation": "友達は図書館で勉強します。 (Tomodachi wa toshokan de benkyō shimasu.) = Teman saya belajar di perpustakaan. Topik (友達は) dan keterangan tempat (図書館で) mendahului predikat (勉強します。) di akhir kalimat.",
+    "contentHash": "68dd30860df734bf650c3a650c39b779a51d030bce5b5cbfcf28ff1f98e689e5"
   },
   {
     "contentKey": "QST-GRA-0006",
@@ -259,11 +253,10 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya bukan guru.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
+      "ありません。",
+      "先生じゃ",
       "私は"
     ],
     "context": null,
@@ -274,27 +267,19 @@
     "status": "published",
     "correctAnswer": [
       "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "先生じゃ",
+      "ありません。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
         "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "先生じゃ",
+        "ありません。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "28e5b514c3cdf3ec9a8d96a79b81e0263bfedec9c3deb712674a14d442aaf590"
+    "explanation": "私は先生じゃありません。 (Watashi wa sensei ja arimasen.) = Saya bukan guru. Pola N1 は N2 じゃありません: topik (私は) diikuti kata benda yang disangkal (先生じゃ) dan predikat negatif (ありません。) di akhir.",
+    "contentHash": "756f057c2b5f8fe0001f60d3f2064ae01fbcdefe4da1c0465332351c6664bf3e"
   },
   {
     "contentKey": "QST-GRA-0012",
@@ -397,7 +382,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Kata tunjuk benda: これ・それ・あれ・どれ\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Kata tunjuk benda: これ・それ・あれ・どれ\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -408,11 +393,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "9b88ecff250497c29a64224a1ef0001a518452a10dd7a1e3104379f0e812b665"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "03d28ee376492bf88495ab96a37b90eccce32e63883eac66151bda11a825b24d"
   },
   {
     "contentKey": "QST-GRA-0017",
@@ -420,12 +405,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Ini adalah buku.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "です。",
+      "これは",
+      "本"
     ],
     "context": null,
     "difficulty": "medium",
@@ -434,28 +418,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "これは",
+      "本",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "これは",
+        "本",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "13136b8360d1700534fb74d91bb85dd0bc4b3575599cb33801a09612737f5f5d"
+    "explanation": "これは本です。 (Kore wa hon desu.) = Ini adalah buku. Kata tunjuk これ dengan partikel topik (これは) mendahului kata benda (本) dan kopula (です。) di akhir.",
+    "contentHash": "eafa9742ceaae83430d082460287e4ed34046534d7edaa930189fc07d6100a37"
   },
   {
     "contentKey": "QST-GRA-0018",
@@ -581,12 +557,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Toilet di mana?\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "か。",
+      "どこ",
+      "トイレは",
+      "です"
     ],
     "context": null,
     "difficulty": "medium",
@@ -595,28 +571,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "トイレは",
+      "どこ",
+      "です",
+      "か。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "トイレは",
+        "どこ",
+        "です",
+        "か。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "5cb04c69ae2a1deb316bb233f9b005f0d1dc17dca67ea114f55b1e74ade71451"
+    "explanation": "トイレはどこですか。 (Toire wa doko desu ka.) = Toilet di mana? Topik (トイレは) diikuti kata tanya (どこ), kopula (です), dan partikel tanya (か。) di akhir.",
+    "contentHash": "9120f3a62b5e2732d2fa1ff2d29a7eedc83516f02b5d54ced32c449142c0f40c"
   },
   {
     "contentKey": "QST-GRA-0024",
@@ -719,7 +689,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Partikel の, も, dan は/が\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Partikel の, も, dan は/が\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -730,11 +700,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "3fb98e5bdcf910784b0d5b6f850927b07fad2a77db1fdbebb0a6093a3d7c3a57"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "af1708a1a263e6e9fa5d807390cce1e4bf60c2fca6fb077ff1d49bd1b108c7f9"
   },
   {
     "contentKey": "QST-GRA-0029",
@@ -742,12 +712,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Ini buku saya.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "これは",
+      "本",
+      "私の",
+      "です。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -756,28 +726,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "これは",
+      "私の",
+      "本",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "これは",
+        "私の",
+        "本",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "87eba49216003b6eeea9bed5d7ab21e03adf4ff103e9db942f3eaac79ad24c33"
+    "explanation": "これは私の本です。 (Kore wa watashi no hon desu.) = Ini buku saya. Partikel の menghubungkan pemilik (私の) dengan kata benda (本), didahului topik (これは) dan diakhiri kopula (です。).",
+    "contentHash": "471ad5ebe9834dc39f4bf6dcdc9fa79b5f7755ffc66ac2de82b75d778e498872"
   },
   {
     "contentKey": "QST-GRA-0030",
@@ -903,12 +867,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Setiap hari saya belajar bahasa Jepang.\"):",
     "options": [
-      "パンを",
-      "食べます。",
       "毎日",
-      "私は"
+      "勉強",
+      "日本語を",
+      "します。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -917,28 +881,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
       "毎日",
-      "パンを",
-      "食べます。"
+      "日本語を",
+      "勉強",
+      "します。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
         "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "日本語を",
+        "勉強",
+        "します。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "8360c68e4485a5930eaff4483024b847f62a8ec9707ef41eae3c647da809cbad"
+    "explanation": "毎日日本語を勉強します。 (Mainichi nihongo o benkyō shimasu.) = Setiap hari saya belajar bahasa Jepang. Keterangan waktu (毎日) dan objek (日本語を) mendahului predikat bentuk-ます (勉強します。).",
+    "contentHash": "7f9cb8b5b5f9fd1109eb41a59802820794a16ab3873fd8d8b8ce133c59bf192f"
   },
   {
     "contentKey": "QST-GRA-0036",
@@ -1064,12 +1022,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya minum air.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "ます。",
+      "水を",
+      "飲み"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1078,28 +1035,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "水を",
+      "飲み",
+      "ます。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "水を",
+        "飲み",
+        "ます。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "4d8d17a4520093d33f745add7176317a782c7c9d29326c82d685883139117032"
+    "explanation": "水を飲みます。 (Mizu o nomimasu.) = Saya minum air. Partikel を menandai objek langsung (水を) sebelum kata kerja bentuk-ます (飲みます。) di akhir kalimat.",
+    "contentHash": "faaa170f7bc436a4aee064b495431e26a102b378fa327a35c81198a703d2a2a6"
   },
   {
     "contentKey": "QST-GRA-0042",
@@ -1202,7 +1151,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Partikel に, で, dan へ\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Partikel に, で, dan へ\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -1213,11 +1162,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "8617a417183ad2c2e6cadd693aef028725e9266f781d39be48d4c1f37079e67f"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "65af88b972ff270302274df016d327d5a15734eeb3f0be2264a3be4aef08f002"
   },
   {
     "contentKey": "QST-GRA-0047",
@@ -1225,12 +1174,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya pergi ke sekolah naik kereta.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "学校へ",
+      "電車で",
+      "行きます。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1239,28 +1187,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "電車で",
+      "学校へ",
+      "行きます。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "電車で",
+        "学校へ",
+        "行きます。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "db32cc44417d928607aebf9c8000ddc19e3e4c7ef8dd5198969d07ff43ecf531"
+    "explanation": "電車で学校へ行きます。 (Densha de gakkō e ikimasu.) = Saya pergi ke sekolah naik kereta. Partikel で menandai alat (電車で), へ menandai arah tujuan (学校へ), dan kata kerja (行きます。) berada di akhir.",
+    "contentHash": "f65dcea12d40accfb70063c1b33cca3e7dbf3aaa5f6c16d1bc21617dc7729863"
   },
   {
     "contentKey": "QST-GRA-0048",
@@ -1386,12 +1326,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Sekolah dari jam delapan sampai jam tiga.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "三時まで",
+      "学校は",
+      "八時から",
+      "です。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1400,28 +1340,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "学校は",
+      "八時から",
+      "三時まで",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "学校は",
+        "八時から",
+        "三時まで",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "b9842360c136e75b5895ba3e561260483b2755b3931fef0dc63ed2fa5fdc896f"
+    "explanation": "学校は八時から三時までです。 (Gakkō wa hachiji kara sanji made desu.) = Sekolah dari jam delapan sampai jam tiga. Topik (学校は) diikuti rentang titik awal から (八時から) dan titik akhir まで (三時まで), diakhiri kopula (です。).",
+    "contentHash": "510db19b9ce71590266a95feb413233bd313057899d59008bf459bd4a75281cf"
   },
   {
     "contentKey": "QST-GRA-0054",
@@ -1524,7 +1458,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"あります・います dan kata lokasi\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"あります・います dan kata lokasi\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -1535,11 +1469,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "b2ef0eacfc192d8fb20f6894decf7f62bd6bbc728280b472e4876aa0f96258bf"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "90e39a7acf6887f8719097f896f08a9e3c7b75f39a8add333f5378424f8a7e6a"
   },
   {
     "contentKey": "QST-GRA-0059",
@@ -1547,12 +1481,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Ada kucing di bawah kursi.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "猫が",
+      "います。",
+      "下に",
+      "いすの"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1561,28 +1495,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "いすの",
+      "下に",
+      "猫が",
+      "います。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "いすの",
+        "下に",
+        "猫が",
+        "います。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "053bbbcc6bad63cfe5ee766b2f91cb60ff84e548ab5c7226edf26d503f427296"
+    "explanation": "いすの下に猫がいます。 (Isu no shita ni neko ga imasu.) = Ada kucing di bawah kursi. Lokasi (いすの下に) mendahului makhluk hidup (猫が) dengan predikat keberadaan います。 di akhir.",
+    "contentHash": "b9e284093b423e8253df7fad7e6777942dfdbebf6f9b00f78cfc2331e26a1863"
   },
   {
     "contentKey": "QST-GRA-0060",
@@ -1708,12 +1636,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Hari ini panas.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "暑い",
+      "今日は",
+      "です。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1722,28 +1649,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "今日は",
+      "暑い",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "今日は",
+        "暑い",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "94c43c307f49a77e158f81bdef4516cdaa8882e6d85883d8b1cdb435f804a553"
+    "explanation": "今日は暑いです。 (Kyō wa atsui desu.) = Hari ini panas. Kata sifat-i (暑い) mengikuti topik waktu (今日は) dan diakhiri kopula (です。) tanpa partikel な.",
+    "contentHash": "ca103bb838d52b40519f6dbf59b8df1d03ec9b9cf132175f73947cb766b8c7c5"
   },
   {
     "contentKey": "QST-GRA-0066",
@@ -1846,7 +1765,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Kata sifat-na dan menerangkan kata benda\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Kata sifat-na dan menerangkan kata benda\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -1857,11 +1776,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "443f8fb4ed610b49446b7b97879e9648aa1b3451c23d0c2d8d8f3b96dd950a38"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "3e851c084d65c866c530cde512d4c2c3fa74e15a8a906d5f729d8e4c9b33b1c9"
   },
   {
     "contentKey": "QST-GRA-0071",
@@ -1869,12 +1788,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Ini kamar yang tenang.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "です。",
+      "部屋",
+      "静かな"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1883,28 +1801,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "静かな",
+      "部屋",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "静かな",
+        "部屋",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "6661a86788ddc1c5b5f7a4afa475bbc4ecd842eee6341901200680a04435bb83"
+    "explanation": "静かな部屋です。 (Shizuka na heya desu.) = Ini kamar yang tenang. Kata sifat-na (静かな) menerangkan kata benda (部屋) dan diakhiri kopula (です。).",
+    "contentHash": "6effe4d97f43a7d69bc6a4077df6d7cac40fa89d3e045b5a967fd82407bf14fa"
   },
   {
     "contentKey": "QST-GRA-0072",
@@ -2030,12 +1940,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Kamarnya menjadi bersih.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "きれいに",
+      "部屋が",
+      "なりました。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2044,28 +1953,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "部屋が",
+      "きれいに",
+      "なりました。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "部屋が",
+        "きれいに",
+        "なりました。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "d47d699b778e04e7979cf0c79c4bede63bbfb23ece9f3c7933ab87d5b75cd70e"
+    "explanation": "部屋がきれいになりました。 (Heya ga kirei ni narimashita.) = Kamarnya menjadi bersih. Kata sifat-na (きれい) berubah menjadi keadaan dengan に (きれいに) lalu なりました。 yang menyatakan perubahan.",
+    "contentHash": "5c22a7efdc3890fc5f73e4b6aa9164180f50f5c696a7f7eae1c0fbe155e58383"
   },
   {
     "contentKey": "QST-GRA-0078",
@@ -2168,7 +2069,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Menyatakan waktu dan durasi/jumlah\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Menyatakan waktu dan durasi/jumlah\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -2179,11 +2080,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "7c6b0971dd06054d9d4cacf23cdf8f58ca911d172e1932f382709588b8d1457f"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "266e2a9e8c09c04b40beec7f1568c0a8bc893713da7e3a02adfcf0f6bb472ed9"
   },
   {
     "contentKey": "QST-GRA-0083",
@@ -2191,12 +2092,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Setiap hari saya belajar dua jam.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "二時間",
+      "勉強",
+      "します。",
+      "毎日"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2205,28 +2106,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
       "毎日",
-      "パンを",
-      "食べます。"
+      "二時間",
+      "勉強",
+      "します。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
         "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "二時間",
+        "勉強",
+        "します。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "2e71c0bb7ae50bda5a76a021b1357781e7f5788783cfc2a4a8e7034d1b929456"
+    "explanation": "毎日二時間勉強します。 (Mainichi nijikan benkyō shimasu.) = Setiap hari saya belajar dua jam. Durasi (二時間) muncul tanpa partikel に sebelum kata kerja (勉強します。).",
+    "contentHash": "79d7a87ef05dded19e45d571cb72d1e2e26427742d568a36cc5fa2073c1b568c"
   },
   {
     "contentKey": "QST-GRA-0084",
@@ -2352,12 +2247,11 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya ingin pergi ke Jepang.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "行きたい",
+      "です。",
+      "日本へ"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2366,28 +2260,20 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "日本へ",
+      "行きたい",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "日本へ",
+        "行きたい",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "a4f5ca05fbdf53ccdb4f0cc8a968f58ea825cb35aab1b690570e5973e96eb8e7"
+    "explanation": "日本へ行きたいです。 (Nihon e ikitai desu.) = Saya ingin pergi ke Jepang. Tujuan dengan へ (日本へ) diikuti bentuk keinginan たい (行きたい) dan kopula (です。).",
+    "contentHash": "6454c5ff7dc87ec7274ee63e022b726b7f6ab174a8a8dc1afb71ada205853717"
   },
   {
     "contentKey": "QST-GRA-0090",
@@ -2490,7 +2376,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Kesukaan dan kemampuan: 好き・上手・わかります\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Kesukaan dan kemampuan: 好き・上手・わかります\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -2501,11 +2387,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "7d74e964801e881d89865a0c5854679244fa858383e2ae0b542cf9de1b55a506"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "4d952b5f177653aaaad177d3d14bc4e51311e832d35d1fab0a95dc3850a0df65"
   },
   {
     "contentKey": "QST-GRA-0095",
@@ -2513,12 +2399,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya suka musik.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "です。",
+      "音楽が",
+      "私は",
+      "好き"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2528,27 +2414,21 @@
     "status": "published",
     "correctAnswer": [
       "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "音楽が",
+      "好き",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
         "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "音楽が",
+        "好き",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "cfe4d51a568c832797de3b362630bf6f733e1afecefdc2e185f2679602c36ae1"
+    "explanation": "私は音楽が好きです。 (Watashi wa ongaku ga suki desu.) = Saya suka musik. Objek kesukaan ditandai partikel が (音楽が), bukan を, lalu diikuti 好き dan kopula (です。).",
+    "contentHash": "8a55c8037012450550e4c572a0ad5a097405fde7eaee6860ee475c0bad68842e"
   },
   {
     "contentKey": "QST-GRA-0096",
@@ -2674,12 +2554,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Pagi bangun lalu mencuci muka.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "起きて、",
+      "朝",
+      "洗います。",
+      "顔を"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2688,28 +2568,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "朝",
+      "起きて、",
+      "顔を",
+      "洗います。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "朝",
+        "起きて、",
+        "顔を",
+        "洗います。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "f3c20ed3379ec7d5d02af9e9d4a42ebb56ea9f6cfc53aef5191e4570727b185f"
+    "explanation": "朝起きて、顔を洗います。 (Asa okite, kao o araimasu.) = Pagi bangun lalu mencuci muka. Bentuk て (起きて、) menghubungkan dua kegiatan, objek (顔を) mendahului kata kerja akhir (洗います。).",
+    "contentHash": "f30de8d78bb8a51d83e4ff26def8e6fa0862a0fa2de3c6baeccb5aadb6c70a30"
   },
   {
     "contentKey": "QST-GRA-0102",
@@ -2812,7 +2686,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Permintaan dan keadaan: 〜てください / 〜ています\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Permintaan dan keadaan: 〜てください / 〜ています\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -2823,11 +2697,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "3eb57ddd9afe9a64a4a0bd05d54d9d1587923b19690ef42aa912ef5d9cfe7763"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "73f8afeedbd5e966e8789600895257027b01b5d88f94a78bea31cecde53cfc71"
   },
   {
     "contentKey": "QST-GRA-0107",
@@ -2835,12 +2709,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Tolong tulis nama di sini.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "ここに",
+      "書いて",
+      "ください。",
+      "名前を"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2849,28 +2723,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "ここに",
+      "名前を",
+      "書いて",
+      "ください。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "ここに",
+        "名前を",
+        "書いて",
+        "ください。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "f665823c82aea5f5c8dfc0a7e484b356b0c9b818f6018f56f0613f835975f127"
+    "explanation": "ここに名前を書いてください。 (Koko ni namae o kaite kudasai.) = Tolong tulis nama di sini. Tempat tujuan (ここに) dan objek (名前を) mendahului permintaan sopan bentuk て＋ください (書いてください。).",
+    "contentHash": "48b95c111cd57ba2e12c636c99ea321bb33c94f576868b3fd75fb9dcd0dc4eab"
   },
   {
     "contentKey": "QST-GRA-0108",
@@ -2996,12 +2864,13 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Di sini boleh mengambil foto.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "いい",
+      "撮っても",
+      "写真を",
+      "ここで",
+      "です。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3010,28 +2879,24 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "ここで",
+      "写真を",
+      "撮っても",
+      "いい",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "ここで",
+        "写真を",
+        "撮っても",
+        "いい",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "08b6c27323d8fe75a1e7b42e7168cb38641094507e8783ff948d3538dd79f0c2"
+    "explanation": "ここで写真を撮ってもいいです。 (Koko de shashin o totte mo ii desu.) = Di sini boleh mengambil foto. Tempat aktivitas dengan で (ここで), objek (写真を), bentuk izin ても (撮っても), lalu いいです。 di akhir.",
+    "contentHash": "1635923bda83fe965a65fbbbba9c1024602b71884bb9b1863948c65bdddb451b"
   },
   {
     "contentKey": "QST-GRA-0114",
@@ -3134,7 +2999,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Perbandingan: 〜より / どちらが\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Perbandingan: 〜より / どちらが\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -3145,11 +3010,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "cae60e68a741fb45a8bd9eaa626ecb46a1c2f59b50c74768c563d2f1137b7126"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "8fb9e3e600b8c27bbdc52ab22bf381f4646b4667f678ddc9eda034265ce29b95"
   },
   {
     "contentKey": "QST-GRA-0119",
@@ -3157,12 +3022,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Kereta lebih cepat daripada bus.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "バスより",
+      "速い",
+      "電車は",
+      "です。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3171,28 +3036,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "電車は",
+      "バスより",
+      "速い",
+      "です。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "電車は",
+        "バスより",
+        "速い",
+        "です。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "507a0aef5d931508a9cc8804a8c912ecd60394726ded96313c36728cc811306c"
+    "explanation": "電車はバスより速いです。 (Densha wa basu yori hayai desu.) = Kereta lebih cepat daripada bus. Pembanding ditandai より (バスより) setelah topik (電車は), diikuti kata sifat (速い) dan kopula (です。).",
+    "contentHash": "026f084fa59e13ae22d186277c52c56f85b139b2dc580fb0aea4d4a77df0361b"
   },
   {
     "contentKey": "QST-GRA-0120",
@@ -3318,12 +3177,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Karena tidak ada waktu, saya naik taksi.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "行きます。",
+      "時間が",
+      "タクシーで",
+      "ないから、"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3332,28 +3191,22 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "時間が",
+      "ないから、",
+      "タクシーで",
+      "行きます。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "時間が",
+        "ないから、",
+        "タクシーで",
+        "行きます。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "d6101e4c875b1358aaf161c8335f8af0ac9b3128d8bffa993cb09a964c630479"
+    "explanation": "時間がないから、タクシーで行きます。 (Jikan ga nai kara, takushī de ikimasu.) = Karena tidak ada waktu, saya naik taksi. Klausa alasan diakhiri から、 (時間がないから、), lalu cara (タクシーで) dan kata kerja akhir (行きます。).",
+    "contentHash": "692b6247af8b1aa3ecfae1a0d539323aaa82768314176a78efa99f6ef9c6cd54"
   },
   {
     "contentKey": "QST-GRA-0126",
@@ -3456,7 +3309,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Dalam pola \"Partikel akhir ね・よ dan pola sehari-hari\", predikat bahasa Jepang ditempatkan di akhir kalimat.",
+    "prompt": "Pernyataan: Dalam pola \"Partikel akhir ね・よ dan pola sehari-hari\", predikat bahasa Jepang ditempatkan di awal kalimat.",
     "options": [
       "true",
       "false"
@@ -3467,11 +3320,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Predikat bahasa Jepang selalu berada di akhir kalimat.",
-    "contentHash": "7328dff6d82b27cdcb45bc46e75cb68d9917e24ba7354e1f5bebb18a885e252e"
+    "explanation": "Pernyataan itu salah: predikat bahasa Jepang selalu berada di akhir kalimat, bukan di awal kalimat.",
+    "contentHash": "456d83901f084b1446f58ea46476f2b851c4f8e0b4aedc5ef2246c449124d90e"
   },
   {
     "contentKey": "QST-GRA-0131",
@@ -3479,12 +3332,13 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "sentence_arrangement",
-    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Saya makan roti setiap pagi/hari\"):",
+    "prompt": "Susun potongan kata berikut menjadi kalimat yang benar (\"Hari ini cuacanya cerah ya.\"):",
     "options": [
-      "パンを",
-      "食べます。",
-      "毎日",
-      "私は"
+      "です",
+      "いい",
+      "天気",
+      "今日は",
+      "ね。"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3493,28 +3347,24 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": [
-      "私は",
-      "毎日",
-      "パンを",
-      "食べます。"
+      "今日は",
+      "いい",
+      "天気",
+      "です",
+      "ね。"
     ],
     "acceptedAnswers": null,
     "acceptedOrders": [
       [
-        "私は",
-        "毎日",
-        "パンを",
-        "食べます。"
-      ],
-      [
-        "毎日",
-        "私は",
-        "パンを",
-        "食べます。"
+        "今日は",
+        "いい",
+        "天気",
+        "です",
+        "ね。"
       ]
     ],
-    "explanation": "Topik (私は) dan keterangan waktu (毎日) mendahului objek (パンを) dan predikat di akhir (食べます。).",
-    "contentHash": "bbd07db9e5bf6a15b91fa9a8c097603b4c12189b5be684f55b98a74ac25c6a17"
+    "explanation": "今日はいい天気ですね。 (Kyō wa ii tenki desu ne.) = Hari ini cuacanya cerah ya. Topik waktu (今日は) diikuti kata benda cuaca (いい天気), kopula (です), dan partikel akhir ね。 untuk mencari persetujuan.",
+    "contentHash": "2547e21e39a9b3b0785cb034657041f81c36ae1571be32e535d44281bec9b641"
   },
   {
     "contentKey": "QST-GRA-0132",

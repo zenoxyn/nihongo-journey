@@ -12,14 +12,6 @@ import simulationsJson from '../data/datasets/examinations/simulations-n5.json';
 import grammarExamplesJson from '../data/datasets/grammar/grammar-examples.json';
 import grammarPatternsJson from '../data/datasets/grammar/grammar-patterns.json';
 import kanjiJson from '../data/datasets/kanji/kanji.json';
-import listeningScriptsJson from '../data/datasets/questions/listening-scripts.json';
-import qMod01Json from '../data/datasets/questions/questions-module-01.json';
-import qMod02Json from '../data/datasets/questions/questions-module-02.json';
-import qMod03Json from '../data/datasets/questions/questions-module-03.json';
-import qMod04Json from '../data/datasets/questions/questions-module-04.json';
-import qMod05Json from '../data/datasets/questions/questions-module-05.json';
-import qMod06Json from '../data/datasets/questions/questions-module-06.json';
-import readingPassagesJson from '../data/datasets/questions/reading-passages.json';
 import vocabularyJson from '../data/datasets/vocabulary/vocabulary.json';
 import hiraganaJson from '../data/datasets/writing-system/hiragana.json';
 import katakanaJson from '../data/datasets/writing-system/katakana.json';
@@ -57,18 +49,14 @@ export const kanjiList = kanjiJson as unknown as KanjiEntry[];
 export const grammarPatterns = grammarPatternsJson as unknown as GrammarPattern[];
 export const grammarExamples = grammarExamplesJson as unknown as GrammarExample[];
 
-export const readingPassages = readingPassagesJson as unknown as Passage[];
-export const listeningScripts = listeningScriptsJson as unknown as Passage[];
-export const passages: Passage[] = [...readingPassages, ...listeningScripts];
+// Questions & passages are lazy-loaded per module (see loaders below) so
+// they stay out of the main bundle chunk. These arrays are mutated in place
+// by the loaders; importers holding the reference see newly registered items.
+export const readingPassages: Passage[] = [];
+export const listeningScripts: Passage[] = [];
+export const passages: Passage[] = [];
 
-export const questions: Question[] = [
-  ...(qMod01Json as unknown as Question[]),
-  ...(qMod02Json as unknown as Question[]),
-  ...(qMod03Json as unknown as Question[]),
-  ...(qMod04Json as unknown as Question[]),
-  ...(qMod05Json as unknown as Question[]),
-  ...(qMod06Json as unknown as Question[]),
-];
+export const questions: Question[] = [];
 
 export const moduleExams: Assessment[] = [
   ...(exm01Json as unknown as Assessment[]),
@@ -96,10 +84,193 @@ const vocabByIdMap = new Map(vocabularyList.map((v) => [v.contentKey, v]));
 const kanjiByIdMap = new Map(kanjiList.map((k) => [k.contentKey, k]));
 const kanaByIdMap = new Map(kanaList.map((k) => [k.contentKey, k]));
 const grammarByIdMap = new Map(grammarPatterns.map((g) => [g.contentKey, g]));
-const passageByIdMap = new Map(passages.map((p) => [p.contentKey, p]));
-const questionByIdMap = new Map(questions.map((q) => [q.contentKey, q]));
+const passageByIdMap = new Map<string, Passage>();
+const questionByIdMap = new Map<string, Question>();
 const assessmentByIdMap = new Map(assessments.map((a) => [a.contentKey, a]));
 const sourceByIdMap = new Map(contentSources.map((s) => [s.contentKey, s]));
+
+// ---------------------------------------------------------------------------
+// Lazy question/passage loading
+//
+// Question datasets (questions-module-0N.json) and passage datasets
+// (reading-passages.json / listening-scripts.json) are intentionally NOT
+// statically imported: Vite emits each literal dynamic import() below as a
+// separate lazy chunk. Assessments and lesson bodies remain eager.
+//
+// Registration is in-place and idempotent: an item whose contentKey is
+// already registered is skipped, so concurrent/duplicate loads never
+// duplicate entries in the exported arrays.
+// ---------------------------------------------------------------------------
+
+export const ALL_QUESTION_MODULE_IDS = [
+  'MOD-001',
+  'MOD-002',
+  'MOD-003',
+  'MOD-004',
+  'MOD-005',
+  'MOD-006',
+] as const;
+
+type JsonImportOptions = { with: { type: 'json' } };
+
+/**
+ * Import a JSON dataset as a list.
+ *
+ * Dual-environment import: Vite/tsx happily import JSON without an import
+ * attribute, but native Node ESM requires `{ with: { type: 'json' } }`
+ * (ERR_IMPORT_ATTRIBUTE_MISSING). Try the plain form first (the Vite build
+ * path), then retry with the JSON import attribute (native Node path).
+ */
+async function importJsonList<T>(
+  load: (options?: JsonImportOptions) => Promise<unknown>
+): Promise<T[]> {
+  const attempts: Array<JsonImportOptions | undefined> = [
+    undefined,
+    { with: { type: 'json' } },
+  ];
+  let lastError: unknown = null;
+  for (const options of attempts) {
+    try {
+      const mod = await load(options);
+      const list = (mod as { default?: unknown } | null)?.default ?? mod;
+      return Array.isArray(list) ? (list as T[]) : [];
+    } catch (err) {
+      lastError = err;
+    }
+  }
+  throw lastError instanceof Error
+    ? lastError
+    : new Error('Gagal memuat file data soal.');
+}
+
+function registerQuestion(question: Question): void {
+  if (!question?.contentKey || questionByIdMap.has(question.contentKey)) return;
+  questionByIdMap.set(question.contentKey, question);
+  questions.push(question);
+}
+
+function registerPassage(passage: Passage, bucket: 'reading' | 'listening'): void {
+  if (!passage?.contentKey || passageByIdMap.has(passage.contentKey)) return;
+  passageByIdMap.set(passage.contentKey, passage);
+  passages.push(passage);
+  if (bucket === 'reading') readingPassages.push(passage);
+  else listeningScripts.push(passage);
+}
+
+function importQuestionModuleJson(
+  moduleId: string,
+  options?: JsonImportOptions
+): Promise<unknown> {
+  switch (moduleId) {
+    case 'MOD-001':
+      return import('../data/datasets/questions/questions-module-01.json', options as never);
+    case 'MOD-002':
+      return import('../data/datasets/questions/questions-module-02.json', options as never);
+    case 'MOD-003':
+      return import('../data/datasets/questions/questions-module-03.json', options as never);
+    case 'MOD-004':
+      return import('../data/datasets/questions/questions-module-04.json', options as never);
+    case 'MOD-005':
+      return import('../data/datasets/questions/questions-module-05.json', options as never);
+    case 'MOD-006':
+      return import('../data/datasets/questions/questions-module-06.json', options as never);
+    default:
+      return Promise.resolve([]);
+  }
+}
+
+function importPassagesJson(
+  bucket: 'reading' | 'listening',
+  options?: JsonImportOptions
+): Promise<unknown> {
+  return bucket === 'reading'
+    ? import('../data/datasets/questions/reading-passages.json', options as never)
+    : import('../data/datasets/questions/listening-scripts.json', options as never);
+}
+
+const questionModuleLoadPromises = new Map<string, Promise<void>>();
+
+function loadQuestionsForModule(moduleId: string): Promise<void> {
+  const existing = questionModuleLoadPromises.get(moduleId);
+  if (existing) return existing;
+
+  const promise = (async () => {
+    const list = await importJsonList<Question>((options) =>
+      importQuestionModuleJson(moduleId, options)
+    );
+    for (const question of list) registerQuestion(question);
+  })();
+  questionModuleLoadPromises.set(moduleId, promise);
+  // Evict a failed load so a later call can retry instead of caching the error.
+  promise.catch(() => {
+    if (questionModuleLoadPromises.get(moduleId) === promise) {
+      questionModuleLoadPromises.delete(moduleId);
+    }
+  });
+  return promise;
+}
+
+/** Idempotently load question datasets for the given modules (concurrent-safe). */
+export function loadQuestionsForModules(moduleIds: string[]): Promise<void> {
+  const unique = Array.from(new Set(moduleIds.filter(Boolean)));
+  return Promise.all(unique.map((id) => loadQuestionsForModule(id))).then(() => undefined);
+}
+
+let passagesLoadPromise: Promise<void> | null = null;
+
+/** Idempotently load reading passages + listening scripts (concurrent-safe). */
+export function loadPassages(): Promise<void> {
+  if (passagesLoadPromise) return passagesLoadPromise;
+
+  const promise = (async () => {
+    const [reading, listening] = await Promise.all([
+      importJsonList<Passage>((options) => importPassagesJson('reading', options)),
+      importJsonList<Passage>((options) => importPassagesJson('listening', options)),
+    ]);
+    for (const passage of reading) registerPassage(passage, 'reading');
+    for (const passage of listening) registerPassage(passage, 'listening');
+  })();
+  passagesLoadPromise = promise;
+  promise.catch(() => {
+    if (passagesLoadPromise === promise) passagesLoadPromise = null;
+  });
+  return promise;
+}
+
+function resolveAssessmentModuleIds(
+  assessment: Pick<Assessment, 'moduleId' | 'lessonId'>
+): string[] {
+  if (assessment.moduleId) return [assessment.moduleId];
+  if (assessment.lessonId) {
+    const lesson = getLessonById(assessment.lessonId);
+    const mod = lesson ? getModuleForLesson(lesson) : undefined;
+    if (mod) return [mod.contentKey];
+  }
+  // No module/lesson anchor (e.g. a simulation or a mixed practice set
+  // without moduleId): its questions may span any module, so load them all.
+  return [...ALL_QUESTION_MODULE_IDS];
+}
+
+/**
+ * Load every question dataset an assessment needs, plus passages when any
+ * of its questions references a passage. Callers must await this before
+ * AttemptService.startOrResume (which resolves questions synchronously).
+ */
+export async function loadQuestionsForAssessment(assessment: Assessment): Promise<void> {
+  await loadQuestionsForModules(resolveAssessmentModuleIds(assessment));
+  const needsPassages = assessment.questionIds.some(
+    (id) => getQuestionById(id)?.passageId
+  );
+  if (needsPassages) await loadPassages();
+}
+
+/** Load the question dataset for a lesson's module (e.g. its flashcards). */
+export async function loadQuestionsForLesson(lessonId: string): Promise<void> {
+  const lesson = getLessonById(lessonId);
+  if (!lesson) return;
+  const mod = getModuleForLesson(lesson);
+  if (mod) await loadQuestionsForModules([mod.contentKey]);
+}
 
 export function getModuleById(id: string): ContentModule | undefined {
   return moduleByIdMap.get(id);

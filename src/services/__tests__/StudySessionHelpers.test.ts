@@ -3,11 +3,15 @@ import test from 'node:test';
 import { getNextLessonById, lessons } from '@/src/content/contentRegistry';
 import { createMemoryStorage } from '@/src/persistence';
 import {
+  clearActiveIndex,
+  getActiveIndexStorageKey,
   getNextLessonInPath,
   orderResponsesForExam,
   pickRandomIndex,
+  readActiveIndex,
   readFlaggedQuestions,
   resolveAttemptBackHref,
+  saveActiveIndex,
   saveFlaggedQuestions,
   shuffleItems,
   toggleFlaggedQuestion,
@@ -118,6 +122,42 @@ test('Exam flag helpers persist per attempt and recover cleanly from corrupt sto
 
   backend.setItem('nihongo:exam-flags:att_bad', '{not-json');
   assert.deepEqual(readFlaggedQuestions('att_bad', backend), []);
+});
+
+test('Active index helpers persist per attempt, clamp to question count, and recover from corrupt storage', () => {
+  const backend = createMemoryStorage();
+  assert.equal(getActiveIndexStorageKey('att_1'), 'nihongo:activeIndex:att_1');
+  assert.equal(readActiveIndex('att_1', backend), 0);
+
+  saveActiveIndex('att_1', 5, backend);
+  assert.equal(readActiveIndex('att_1', backend), 5);
+  // Another attempt is unaffected.
+  assert.equal(readActiveIndex('att_2', backend), 0);
+
+  // Clamped into the valid range when a question count is known.
+  assert.equal(readActiveIndex('att_1', backend, 3), 2);
+  assert.equal(readActiveIndex('att_1', backend, 10), 5);
+  assert.equal(readActiveIndex('att_1', backend, 0), 5);
+
+  saveActiveIndex('att_1', 0, backend);
+  assert.equal(readActiveIndex('att_1', backend), 0);
+
+  // Invalid values are ignored on save and read back as 0.
+  saveActiveIndex('att_1', -1, backend);
+  saveActiveIndex('att_1', 1.5, backend);
+  assert.equal(readActiveIndex('att_1', backend), 0);
+
+  backend.setItem('nihongo:activeIndex:att_bad', '{not-json');
+  assert.equal(readActiveIndex('att_bad', backend), 0);
+  backend.setItem('nihongo:activeIndex:att_bad2', '"5"');
+  assert.equal(readActiveIndex('att_bad2', backend), 0);
+  backend.setItem('nihongo:activeIndex:att_bad3', '-3');
+  assert.equal(readActiveIndex('att_bad3', backend, 10), 0);
+
+  saveActiveIndex('att_1', 4, backend);
+  clearActiveIndex('att_1', backend);
+  assert.equal(readActiveIndex('att_1', backend), 0);
+  assert.equal(backend.getItem('nihongo:activeIndex:att_1'), null);
 });
 
 test('resolveAttemptBackHref honors origin route and falls back safely by assessment type', () => {

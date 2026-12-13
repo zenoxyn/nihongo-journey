@@ -138,6 +138,62 @@ export function toggleFlaggedQuestion(
   return [...current, questionId];
 }
 
+export function getActiveIndexStorageKey(attemptId: string): string {
+  return `nihongo:activeIndex:${attemptId}`;
+}
+
+/**
+ * Read the persisted active question index for an attempt.
+ * Returns 0 for a missing/corrupt/non-integer value, clamped to
+ * `[0, questionCount - 1]` when `questionCount` is provided.
+ */
+export function readActiveIndex(
+  attemptId: string,
+  backend: StorageBackend = getDefaultStorageBackend(),
+  questionCount?: number
+): number {
+  if (!attemptId) return 0;
+  let parsed = 0;
+  try {
+    const raw = backend.getItem(getActiveIndexStorageKey(attemptId));
+    if (!raw) return 0;
+    const value = JSON.parse(raw);
+    if (typeof value !== 'number' || !Number.isInteger(value) || value < 0) return 0;
+    parsed = value;
+  } catch {
+    return 0;
+  }
+  if (questionCount !== undefined && questionCount > 0) {
+    return Math.min(parsed, questionCount - 1);
+  }
+  return parsed;
+}
+
+export function saveActiveIndex(
+  attemptId: string,
+  index: number,
+  backend: StorageBackend = getDefaultStorageBackend()
+): void {
+  if (!attemptId || !Number.isInteger(index) || index < 0) return;
+  try {
+    backend.setItem(getActiveIndexStorageKey(attemptId), JSON.stringify(index));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function clearActiveIndex(
+  attemptId: string,
+  backend: StorageBackend = getDefaultStorageBackend()
+): void {
+  if (!attemptId) return;
+  try {
+    backend.removeItem(getActiveIndexStorageKey(attemptId));
+  } catch {
+    // Ignore storage errors
+  }
+}
+
 export function resolveAttemptBackHref(params: {
   from?: unknown;
   assessment: {

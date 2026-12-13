@@ -100,7 +100,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 一 memiliki 1 goresan dan berarti \"satu\".",
+    "prompt": "Pernyataan: Kanji 一 memiliki 1 goresan dan berarti \"dua\".",
     "options": [
       "true",
       "false"
@@ -111,11 +111,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一 memiliki 1 goresan dan berarti satu.",
-    "contentHash": "fc82929b2d2e868cee777c063cceed35ab2ea2abc3d2d1d56a16ca33eda95388"
+    "contentHash": "2753124805e33a0e506a2a307c9edc70d7af0b6e5d37211fec96d53cb93b5b1c"
   },
   {
     "contentKey": "QST-KAN-0006",
@@ -383,7 +383,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 日 memiliki 4 goresan dan berarti \"hari / matahari\".",
+    "prompt": "Pernyataan: Kanji 日 memiliki 4 goresan dan berarti \"bulan\".",
     "options": [
       "true",
       "false"
@@ -394,11 +394,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "日 memiliki 4 goresan dan berarti hari / matahari.",
-    "contentHash": "94642591945bfb8b5bbdb945937dce8a08a8fd3e9edbbb182779c321d16337a8"
+    "contentHash": "bddfaabae995551d54aa05e6e13d9d588afb2fa78145153754f705646589140c"
   },
   {
     "contentKey": "QST-KAN-0018",
@@ -666,7 +666,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 人 memiliki 2 goresan dan berarti \"orang\".",
+    "prompt": "Pernyataan: Kanji 人 memiliki 2 goresan dan berarti \"hewan\".",
     "options": [
       "true",
       "false"
@@ -677,11 +677,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "人 memiliki 2 goresan dan berarti orang.",
-    "contentHash": "57f96a3c7278ce698f85e261156db1c237f1f8979f73f32460eb6fb751c1735a"
+    "contentHash": "824b8d0c170a955529046b569a9143c5edc7f6e72aa7044d952260451617423c"
   },
   {
     "contentKey": "QST-KAN-0030",
@@ -948,7 +948,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 大 memiliki 3 goresan dan berarti \"besar\".",
+    "prompt": "Pernyataan: Kanji 大 memiliki 3 goresan dan berarti \"kecil\".",
     "options": [
       "true",
       "false"
@@ -959,11 +959,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "大 memiliki 3 goresan dan berarti besar.",
-    "contentHash": "3c7ae886f9d0f6ac066bc27754f79120a650f45fe5e4007f341d02245205a649"
+    "contentHash": "97ce6bbce462123fcfe9b7510bec4ceb69fbaf7ffc881608597adc180f3ea5c1"
   },
   {
     "contentKey": "QST-KAN-0042",
@@ -1371,7 +1371,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 週 memiliki 11 goresan dan berarti \"minggu (pekan)\".",
+    "prompt": "Pernyataan: Kanji 週 memiliki 11 goresan dan berarti \"bulan\".",
     "options": [
       "true",
       "false"
@@ -1382,11 +1382,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "週 memiliki 11 goresan dan berarti minggu (pekan).",
-    "contentHash": "74c9563fc411f52ef1583bf675b1d9bed27906837987e8b1ab87b0b8067a4edc"
+    "contentHash": "796690ee1f7fc369761f39e284efc6ebecd779785f97d2d6a2ab9b66556cea6f"
   },
   {
     "contentKey": "QST-KAN-0060",
@@ -1654,7 +1654,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 東 memiliki 8 goresan dan berarti \"timur\".",
+    "prompt": "Pernyataan: Kanji 東 memiliki 8 goresan dan berarti \"barat\".",
     "options": [
       "true",
       "false"
@@ -1665,11 +1665,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "東 memiliki 8 goresan dan berarti timur.",
-    "contentHash": "525d03a92f27ec27738d630b1efb1631b8036ba5ddf283e64fab900bc8ba3d8b"
+    "contentHash": "cdce33652b1121ff3f1b50d02e5223c1d112858f6b0798c525752a70a85aa1d4"
   },
   {
     "contentKey": "QST-KAN-0072",
@@ -1938,7 +1938,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 食 memiliki 9 goresan dan berarti \"makan\".",
+    "prompt": "Pernyataan: Kanji 食 memiliki 9 goresan dan berarti \"minum\".",
     "options": [
       "true",
       "false"
@@ -1949,11 +1949,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "食 memiliki 9 goresan dan berarti makan.",
-    "contentHash": "4391a65c84fccc6bbbf8f96ed754818e307f7afc789811efd49e12c40479664d"
+    "contentHash": "c2c7e089d405553a2b9f70ab045a56b78c9a96404347905a786a196f222cf09c"
   },
   {
     "contentKey": "QST-KAN-0084",
@@ -2220,7 +2220,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Kanji 本 memiliki 5 goresan dan berarti \"buku / asal\".",
+    "prompt": "Pernyataan: Kanji 本 memiliki 5 goresan dan berarti \"kertas\".",
     "options": [
       "true",
       "false"
@@ -2231,11 +2231,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "true",
+    "correctAnswer": "false",
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 memiliki 5 goresan dan berarti buku / asal.",
-    "contentHash": "e0890271e8ce65e330442fc60450d54bca09bbbcaea7aa38087e124acb573672"
+    "contentHash": "9c2a26214ce03a506378b9d6b53db39855b00aa2583eb4bf1ba655d280a0034d"
   },
   {
     "contentKey": "QST-KAN-0096",

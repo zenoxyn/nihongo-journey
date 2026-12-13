@@ -18,8 +18,10 @@ const PRACTICE_PATH = `${LESSON_PATH}/practice`;
  *   either the checked radio or the practice feedback banner / the
  *   "Terjawab: n/…" counter, all of which only appear for a saved answer
  *   in lesson_practice (instant feedback).
- * - AttemptPage always re-opens at question 1 after a reload, so after
- *   reloading we navigate back via the palette button marked "(terjawab)".
+ * - AttemptPage persists the active question index per attempt
+ *   (localStorage `nihongo:activeIndex:<attemptId>`), so after a reload it
+ *   re-opens directly on the last-viewed (answered) question — no palette
+ *   navigation needed to prove the saved answer survived.
  */
 
 async function gotoPractice(page: Page): Promise<void> {
@@ -92,13 +94,13 @@ test.describe('persistence', () => {
 
     await page.reload();
 
-    // AttemptPage re-opens at question 1; the saved answer is proven by the
-    // answered counter, the palette "(terjawab)" marker, instant-feedback
-    // banner, and (when present) aria-checked radio for the chosen option.
+    // AttemptPage re-opens directly on the last-viewed question (the one
+    // just answered), without any palette click: the instant-feedback
+    // banner for the saved answer must be visible immediately, alongside
+    // the answered counter and (when present) the aria-checked radio for
+    // the chosen option.
     await expect(page.getByRole('heading', { name: /Latihan:/ })).toBeVisible();
     await expect(page.getByText(/Terjawab:\s*1\//)).toBeVisible();
-
-    await page.getByRole('button', { name: /\(terjawab\)/ }).first().click();
 
     const feedback = page.getByText(/Jawaban Benar|Belum Tepat/);
     await expect(feedback).toBeVisible();

@@ -57,6 +57,7 @@ export function StrokeTracer({
   const drawingRef = useRef<Point[] | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const completedRef = useRef(false);
+  const redoButtonRef = useRef<HTMLButtonElement | null>(null);
   const onCompleteRef = useRef(onComplete);
   useEffect(() => {
     onCompleteRef.current = onComplete;
@@ -94,6 +95,14 @@ export function StrokeTracer({
     completedRef.current = true;
     onCompleteRef.current?.({ skipped: skippedCount });
   }, [done, skippedCount]);
+
+  // The skip button unmounts when done, which would drop keyboard focus to
+  // <body>; land focus on the redo button instead (still inside the tracer).
+  useEffect(() => {
+    if (done) {
+      redoButtonRef.current?.focus({ preventScroll: true });
+    }
+  }, [done]);
 
   if (!glyph) return null;
 
@@ -318,6 +327,7 @@ export function StrokeTracer({
 
       <div className="flex flex-wrap gap-2">
         <button
+          ref={redoButtonRef}
           type="button"
           onClick={handleRedo}
           className="theme-btn-secondary px-3 py-1.5 text-xs font-medium"

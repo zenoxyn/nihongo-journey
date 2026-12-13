@@ -49,6 +49,12 @@ export default function WritingSessionPage() {
   // before the re-render commits.
   const pendingAdvanceRef = useRef(false);
   const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // One recorded result per character per session: redoing a finished
+  // character inside the hold window must not farm extra level-ups.
+  const recordedCharsRef = useRef<Set<string>>(new Set());
+  const continueButtonRef = useRef<HTMLButtonElement | null>(null);
+  const targetRef = useRef<HTMLDivElement | null>(null);
+  const prevIndexRef = useRef(index);
 
   const clearAdvanceTimer = () => {
     if (advanceTimerRef.current !== null) {
@@ -90,14 +96,17 @@ export default function WritingSessionPage() {
     // recordSessionResult is called.)
     if (pendingAdvanceRef.current) return;
     pendingAdvanceRef.current = true;
-    try {
-      services.writing.recordSessionResult(
-        currentChar,
-        skipped === 0 ? 'clean-pass' : 'completed-with-skips',
-        new Date().toISOString(),
-      );
-    } catch (err) {
-      showToast(storageErrorMessage(err), 'error');
+    if (!recordedCharsRef.current.has(currentChar)) {
+      recordedCharsRef.current.add(currentChar);
+      try {
+        services.writing.recordSessionResult(
+          currentChar,
+          skipped === 0 ? 'clean-pass' : 'completed-with-skips',
+          new Date().toISOString(),
+        );
+      } catch (err) {
+        showToast(storageErrorMessage(err), 'error');
+      }
     }
     bumpRevision();
     // Recorded immediately above, but hold the completed character on
@@ -124,12 +133,32 @@ export default function WritingSessionPage() {
   };
 
   const handleNewSession = () => {
+    recordedCharsRef.current.clear();
     cancelPendingAdvance();
     setSession(buildSession(services.writing));
     setIndex(0);
     setSessionKey((k) => k + 1);
     bumpRevision();
   };
+
+  // Focus management: the skip-stroke button unmounts when a character
+  // completes, which would drop keyboard focus to <body>. Move focus to the
+  // Lanjut button while the advance is pending, then to the next character's
+  // target box when the advance happens.
+  useEffect(() => {
+    if (pendingAdvance) {
+      continueButtonRef.current?.focus({ preventScroll: true });
+    }
+  }, [pendingAdvance]);
+
+  useEffect(() => {
+    if (prevIndexRef.current !== index) {
+      prevIndexRef.current = index;
+      if (index < session.chars.length) {
+        targetRef.current?.focus({ preventScroll: true });
+      }
+    }
+  }, [index, session.chars.length]);
 
   const leveledUpCount = session.chars.filter(
     (char) => services.writing.getLevel(char) > (session.levelsBefore[char] ?? 1),
@@ -191,9 +220,11 @@ export default function WritingSessionPage() {
             </div>
 
             <div
+              ref={targetRef}
+              tabIndex={-1}
               lang="ja"
               aria-label={`Karakter target ${currentChar}`}
-              className="w-20 h-20 mx-auto theme-card-subtle flex items-center justify-center text-5xl font-medium text-[var(--color-primary)]"
+              className="w-20 h-20 mx-auto theme-card-subtle flex items-center justify-center text-5xl font-medium text-[var(--color-primary)] outline-none"
             >
               {currentChar}
             </div>
@@ -211,6 +242,7 @@ export default function WritingSessionPage() {
 
             {pendingAdvance && (
               <button
+                ref={continueButtonRef}
                 type="button"
                 onClick={handleContinue}
                 className="w-full theme-btn-primary px-4 py-2.5 text-xs font-medium"
@@ -219,13 +251,15 @@ export default function WritingSessionPage() {
               </button>
             )}
 
-            <button
-              type="button"
-              onClick={handleSkipCharacter}
-              className="w-full theme-btn-secondary px-4 py-2.5 text-xs font-medium"
-            >
-              Lewati karakter
-            </button>
+            {!pendingAdvance && (
+              <button
+                type="button"
+                onClick={handleSkipCharacter}
+                className="w-full theme-btn-secondary px-4 py-2.5 text-xs font-medium"
+              >
+                Lewati karakter
+              </button>
+            )}
           </div>
         )
       )}

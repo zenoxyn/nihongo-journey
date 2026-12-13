@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { ArrowRight, BookOpen, BookmarkPlus, Check } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
 import { kanaList, kanjiList, vocabularyList } from '@/src/content/contentRegistry';
@@ -95,21 +95,24 @@ function BlockBody({ block }: { block: LessonBlock }) {
   const location = useLocation();
   const params = useParams();
   const { services, bumpRevision, showToast } = useApp();
-  const [savedExamples, setSavedExamples] = useState<ReadonlySet<number>>(() => new Set());
+  // Keyed by the sentence text itself, not the row index: BlockBody instances
+  // are reconciled by block position across lessons, so an index-keyed set
+  // would leak "saved" state onto the next lesson's identical-shaped block.
+  const [savedExamples, setSavedExamples] = useState<ReadonlySet<string>>(() => new Set());
   const payload = block.payload;
 
   const lessonId =
     params.lessonId ?? location.pathname.match(/\/lessons\/([^/]+)/)?.[1] ?? '';
 
-  const markExampleSaved = (index: number) => {
+  const markExampleSaved = (word: string) => {
     setSavedExamples((prev) => {
       const next = new Set(prev);
-      next.add(index);
+      next.add(word);
       return next;
     });
   };
 
-  const handleSaveExample = (index: number, input: SaveSentenceInput) => {
+  const handleSaveExample = (input: SaveSentenceInput) => {
     const word = input.word.trim();
     const meaningId = input.meaningId.trim();
     if (!word || !meaningId) return;
@@ -120,7 +123,7 @@ function BlockBody({ block }: { block: LessonBlock }) {
       .listActive()
       .some((item) => item.word.trim() === word);
     if (duplicate) {
-      markExampleSaved(index);
+      markExampleSaved(word);
       showToast('Sudah ada di kosakata pribadi.', 'info');
       return;
     }
@@ -140,18 +143,18 @@ function BlockBody({ block }: { block: LessonBlock }) {
       return;
     }
     bumpRevision();
-    markExampleSaved(index);
+    markExampleSaved(word);
     showToast('Kalimat tersimpan di kosakata pribadi.', 'success');
   };
 
-  const renderSaveExampleButton = (index: number, input: SaveSentenceInput) => {
+  const renderSaveExampleButton = (input: SaveSentenceInput) => {
     if (!input.word.trim() || !input.meaningId.trim()) return null;
-    const saved = savedExamples.has(index);
+    const saved = savedExamples.has(input.word.trim());
     return (
       <button
         type="button"
-        disabled={saved}
-        onClick={() => handleSaveExample(index, input)}
+        aria-label={`Simpan kalimat: ${input.word.trim()}`}
+        onClick={() => handleSaveExample(input)}
         className={`inline-flex items-center gap-1 px-2 py-1 rounded-md border text-[11px] font-medium shrink-0 ${
           saved
             ? 'theme-banner-success cursor-default'
@@ -234,7 +237,7 @@ function BlockBody({ block }: { block: LessonBlock }) {
                   <span className="text-sm text-[var(--color-text-secondary)] text-right">
                     {String(ex.meaning_id ?? '')}
                   </span>
-                  {renderSaveExampleButton(i, {
+                  {renderSaveExampleButton({
                     word: String(ex.word ?? ''),
                     reading: ex.reading ? String(ex.reading) : null,
                     meaningId: String(ex.meaning_id ?? ''),
@@ -261,7 +264,7 @@ function BlockBody({ block }: { block: LessonBlock }) {
                   text={String(ex.japanese ?? ex.word ?? '')}
                   size="xs"
                 />
-                {renderSaveExampleButton(i, {
+                {renderSaveExampleButton({
                   word: String(ex.japanese ?? ex.word ?? ''),
                   reading: ex.reading ? String(ex.reading) : null,
                   meaningId: String(ex.meaning_id ?? ex.translation_id ?? ''),
@@ -535,6 +538,7 @@ function GlossedJapaneseText({
   segments,
   activeSegmentKey,
   onToggleGloss,
+  panelId,
 }: {
   text: string;
   reading?: string | null;
@@ -542,6 +546,7 @@ function GlossedJapaneseText({
   segments: GlossSegment[];
   activeSegmentKey: string | null;
   onToggleGloss: (segment: GlossSegment, segmentIndex: number) => void;
+  panelId?: string;
 }) {
   const { settings } = useApp();
   const showReading = settings.showReadingLine && Boolean(reading) && reading !== text;
@@ -563,6 +568,7 @@ function GlossedJapaneseText({
               data-gloss-surface={segment.gloss.word}
               aria-label={`Arti kata ${segment.gloss.word}`}
               aria-expanded={isActive}
+              aria-controls={isActive ? panelId : undefined}
               onClick={() => onToggleGloss(segment, si)}
               className="bg-transparent p-0 font-[inherit] text-[inherit] cursor-pointer underline decoration-dotted decoration-[var(--color-muted)] underline-offset-4 hover:text-[var(--color-primary)]"
             >
@@ -601,6 +607,7 @@ function PassageCard({
 }) {
   // One active gloss at a time within this passage block.
   const [activeGloss, setActiveGloss] = useState<ActiveGloss | null>(null);
+  const glossPanelId = `${useId().replace(/[^a-zA-Z0-9_-]/g, '')}-gloss-panel`;
 
   const passageLines = (p.lines as Array<Record<string, string | null>>) ?? [];
   const segments = parseListeningSegments({
@@ -678,6 +685,7 @@ function PassageCard({
                       : null
                   }
                   onToggleGloss={(segment, si) => toggleGloss(li, segment, si)}
+                  panelId={glossPanelId}
                 />
               ) : (
                 <JapaneseText
@@ -688,6 +696,7 @@ function PassageCard({
               )}
               {lineActiveGloss && (
                 <p
+                  id={glossPanelId}
                   data-gloss-panel="true"
                   className="text-sm text-[var(--color-text-secondary)] border-l-2 border-[var(--color-primary)] pl-2"
                 >

@@ -1,4 +1,5 @@
 import { clearIndexedDB, LocalStorageAdapter } from '@/src/persistence';
+import { setLastExportAt, setTargetExamDate } from '@/src/services/GoalStorage';
 import { ExportDataSchema } from '@/src/schemas/user';
 import {
   readStoredTheme,
@@ -362,6 +363,14 @@ export class ExportImportService {
 
   async resetAllData(): Promise<void> {
     this.storage.clearAllUserData();
+    // Goal keys live outside STORAGE_KEYS (see GoalStorage): without this a
+    // reset would leave a stale target date and a "recently backed up" claim.
+    try {
+      setTargetExamDate(null);
+      setLastExportAt(null);
+    } catch {
+      // Best-effort: clearing the main user data above already succeeded.
+    }
     await clearIndexedDB();
   }
 }

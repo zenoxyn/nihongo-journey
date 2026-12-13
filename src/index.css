@@ -500,6 +500,20 @@
     background-image: none !important;
   }
 
+  /* Print is always light: dark-theme text/vars would be invisible on paper. */
+  :root {
+    color-scheme: light;
+    --color-bg: #ffffff !important;
+    --color-surface: #ffffff !important;
+    --color-surface-subtle: #f8fafc !important;
+    --color-text: #111827 !important;
+    --color-text-secondary: #374151 !important;
+    --color-muted: #4b5563 !important;
+    --color-primary: #1d4ed8 !important;
+    --color-primary-soft: #eff6ff !important;
+    --color-border: #d1d5db !important;
+  }
+
   main {
     width: 100% !important;
     max-width: none !important;

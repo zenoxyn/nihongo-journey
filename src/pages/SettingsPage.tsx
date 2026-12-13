@@ -183,6 +183,8 @@ export default function SettingsPage() {
     const def = resetSettings();
     setThresholdInput(String(def.masteryThresholdPercent));
     setTimezoneInput(def.timezone);
+    setTargetDateInput('');
+    setLastExportAtValue(null);
     setConfirmReset(false);
     bumpRevision();
     showToast('Seluruh data belajar lokal telah diatur ulang.', 'info');

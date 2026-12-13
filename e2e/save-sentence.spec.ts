@@ -19,9 +19,12 @@ test.describe('simpan kalimat (WS15)', () => {
     await saveButton.click();
 
     await expect(page.getByText(/Kalimat tersimpan di kosakata pribadi/)).toBeVisible();
-    // After a successful save the same row's button is disabled as "Tersimpan".
-    await expect(page.getByRole('button', { name: 'Tersimpan' }).first()).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Tersimpan' }).first()).toBeDisabled();
+    // After a successful save the button shows "Tersimpan" but stays enabled
+    // (so keyboard focus is never dropped); clicking again hits the duplicate path.
+    await expect(page.getByText('Tersimpan', { exact: true }).first()).toBeVisible();
+    await expect(page.getByRole('button', { name: /Simpan kalimat:/ }).first()).toBeEnabled();
+    await page.getByRole('button', { name: /Simpan kalimat:/ }).first().click();
+    await expect(page.getByText(/Sudah ada di kosakata pribadi/).first()).toBeVisible();
 
     await page.goto('/personal-vocabulary');
 
@@ -69,7 +72,7 @@ test.describe('simpan kalimat (WS15)', () => {
     await saveButton.click();
 
     await expect(page.getByText(/Kalimat tersimpan di kosakata pribadi/)).toBeVisible();
-    await expect(page.getByRole('button', { name: 'Tersimpan' }).first()).toBeVisible();
+    await expect(page.getByText('Tersimpan', { exact: true }).first()).toBeVisible();
 
     await page.goto('/personal-vocabulary');
 

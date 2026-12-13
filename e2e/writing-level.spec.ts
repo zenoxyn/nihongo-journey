@@ -16,14 +16,14 @@ test('pemilih level: loncat ke 4 menghilangkan panduan, kembali ke 1 memulihkann
   const picker = page
     .getByRole('group', { name: 'Pilih level menulis' })
     .filter({ visible: true });
-  await expect(picker.getByRole('button', { name: '3', exact: true })).toHaveAttribute(
+  await expect(picker.getByRole('button', { name: 'Level menulis 3 dari 4', exact: true })).toHaveAttribute(
     'aria-pressed',
     'true',
   );
 
   // Jump straight to level 4 (blank writing): no guide path may remain.
-  await picker.getByRole('button', { name: '4', exact: true }).click();
-  await expect(picker.getByRole('button', { name: '4', exact: true })).toHaveAttribute(
+  await picker.getByRole('button', { name: 'Level menulis 4 dari 4', exact: true }).click();
+  await expect(picker.getByRole('button', { name: 'Level menulis 4 dari 4', exact: true })).toHaveAttribute(
     'aria-pressed',
     'true',
   );
@@ -31,8 +31,8 @@ test('pemilih level: loncat ke 4 menghilangkan panduan, kembali ke 1 memulihkann
   await expect(tracerSvg.locator('path')).toHaveCount(0);
 
   // Back down to level 1: the faint guide path returns.
-  await picker.getByRole('button', { name: '1', exact: true }).click();
-  await expect(picker.getByRole('button', { name: '1', exact: true })).toHaveAttribute(
+  await picker.getByRole('button', { name: 'Level menulis 1 dari 4', exact: true }).click();
+  await expect(picker.getByRole('button', { name: 'Level menulis 1 dari 4', exact: true })).toHaveAttribute(
     'aria-pressed',
     'true',
   );
@@ -50,12 +50,12 @@ test('pemilih level di halaman kanji', async ({ page }) => {
   });
   await page.goto('/kanji/KAN-006');
   const picker = page.getByRole('group', { name: 'Pilih level menulis' });
-  await expect(picker.getByRole('button', { name: '2', exact: true })).toHaveAttribute(
+  await expect(picker.getByRole('button', { name: 'Level menulis 2 dari 4', exact: true })).toHaveAttribute(
     'aria-pressed',
     'true',
   );
-  await picker.getByRole('button', { name: '1', exact: true }).click();
-  await expect(picker.getByRole('button', { name: '1', exact: true })).toHaveAttribute(
+  await picker.getByRole('button', { name: 'Level menulis 1 dari 4', exact: true }).click();
+  await expect(picker.getByRole('button', { name: 'Level menulis 1 dari 4', exact: true })).toHaveAttribute(
     'aria-pressed',
     'true',
   );

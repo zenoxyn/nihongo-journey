@@ -142,12 +142,18 @@ export function createAnkiResolvers(deps: AnkiResolverDeps): AnkiCardResolvers {
   };
 }
 
-/** Escaping RFC4180: kutip bila mengandung koma, kutip, atau newline; kutip digandakan. */
+/**
+ * Escaping RFC4180: kutip bila mengandung koma, kutip, atau newline; kutip digandakan.
+ * Formula-injection guard: field yang (setelah spasi awal) diawali =, +, -, @,
+ * tab, atau CR dinetralkan dengan prefix ' agar tidak dievaluasi sebagai
+ * formula saat CSV dibuka di spreadsheet.
+ */
 export function escapeCsvField(field: string): string {
-  if (/[",\n\r]/.test(field)) {
-    return `"${field.replace(/"/g, '""')}"`;
+  const guarded = /^[=+\-@\t\r]/.test(field) || /^\s+[=+\-@]/.test(field) ? `'${field}` : field;
+  if (/[",\n\r]/.test(guarded)) {
+    return `"${guarded.replace(/"/g, '""')}"`;
   }
-  return field;
+  return guarded;
 }
 
 const ANKI_CSV_HEADER = 'Front,Back,Tags';

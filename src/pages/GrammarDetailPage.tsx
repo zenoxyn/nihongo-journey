@@ -148,7 +148,7 @@ export default function GrammarDetailPage() {
                 {ex.japanese.trim() && ex.translationId.trim() && (
                   <button
                     type="button"
-                    disabled={saved}
+                    aria-label={`Simpan kalimat: ${ex.japanese}`}
                     onClick={() =>
                       handleSaveExample(ex.contentKey, ex.japanese, ex.reading, ex.translationId)
                     }

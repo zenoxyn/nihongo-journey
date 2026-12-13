@@ -174,11 +174,12 @@ export default function KanjiDetailPage() {
                   key={lvl}
                   type="button"
                   aria-pressed={writingLevel === lvl}
+                  aria-label={`Level menulis ${lvl} dari 4`}
                   onClick={() => handleSetWritingLevel(lvl)}
                   className={
                     writingLevel === lvl
-                      ? 'theme-btn-primary px-2 py-0.5 text-[11px] font-medium'
-                      : 'theme-btn-secondary px-2 py-0.5 text-[11px] font-medium'
+                      ? 'theme-btn-primary px-2.5 py-1 text-[11px] font-medium'
+                      : 'theme-btn-secondary px-2.5 py-1 text-[11px] font-medium'
                   }
                 >
                   {lvl}

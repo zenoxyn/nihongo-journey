@@ -113,6 +113,11 @@ test('escapeCsvField applies RFC4180 quoting only when needed', () => {
   assert.equal(escapeCsvField('baris\nbaru'), '"baris\nbaru"');
   assert.equal(escapeCsvField('baris\rlama'), '"baris\rlama"');
   assert.equal(escapeCsvField(''), '');
+  // Formula-injection guard: spreadsheet-leading characters are neutralized.
+  assert.equal(escapeCsvField('=2+5+cmd'), "'=2+5+cmd");
+  assert.equal(escapeCsvField('@SUM(A1)'), "'@SUM(A1)");
+  assert.equal(escapeCsvField('+62-812'), "'+62-812");
+  assert.equal(escapeCsvField('=1,"2'), '"\'=1,""2"');
 });
 
 test('buildAnkiCsv emits header only for an empty card list', () => {

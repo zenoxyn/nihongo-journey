@@ -1,7 +1,7 @@
 # Rencana Pengembangan Fitur Pembelajaran N5 — Nihongo Journey
 
 Tanggal: 13 Desember 2026
-Status: **Dokumen acuan. Belum ada fitur di bawah yang dikerjakan.**
+Status: **WS1–WS10 sudah diimplementasikan dan ter-commit. WS11 dan usulan §14 belum dikerjakan.**
 Konteks pemilik: aplikasi untuk belajar sendiri (bukan untuk dijual); review penutur
 asli **tidak** menjadi gate — kualitas konten dijaga lewat template dari pola/
 contoh yang sudah ada di data + validasi mekanis, dan dikoreksi alami selama
@@ -230,3 +230,60 @@ Tangangga per karakter (disimpan per karakter per pengguna):
   diterima dan dimitigasi verifikasi mekanis + penulisan berbasis pola).
 - Split bundle examinations/lessons tahap 2 sebelum ada keluhan nyata.
 - Penjualan/komersialisasi dan perubahan lisensi (MIT tetap).
+
+## 14. Usulan tambahan di luar WS1–WS11 (belum dikerjakan)
+
+Dicatat 13 Desember 2026 atas usulan pemilik setelah WS1–WS10 selesai.
+Belum menjadi komitmen urutan — dipilih per kebutuhan pemakaian.
+
+### U1 — Lesson untuk materi baru + paket grammar lanjutan
+Kosakata 220 dan kanji 100 saat ini hidup di kamus + SRS, tetapi lesson
+resmi (MOD-002/MOD-004) baru mengajar subset awalnya.
+- Paket lesson penguat per tema dari entri kamus yang ada (mis. angka &
+  kata bantu bilangan, kanji waktu, kanji tubuh): blok materi dari entri
+  kamus + latihan flashcard/practice dari soal yang sudah ada atau baru
+  mengikuti pola lesson tetangga. DB tetap 0 soal duplikat intra-asesmen.
+- Paket ±15 pola grammar lanjutan di MOD-003: 〜てもいいです / 〜ないでください /
+  〜てから / 〜たら / 〜すぎる / 〜ほしい / 〜たり〜たり / 〜し (menghubungkan)
+  / 〜と (kondisional) / 〜ば (pengantar) / 〜なければなりません (level
+  pengantar) / dll. — pola dan contoh mengikuti gaya 24 pola yang ada,
+  lalu grammar SRS (WS2) otomatis menampungnya.
+
+### U2 — Grafik statistik mingguan di dashboard
+Diagram batang dari data yang sudah tersimpan: XP per hari (dari
+`xpEvents`), kartu review selesai per hari (`reviewLogs`), dan estimasi
+menit belajar (jumlah `timeSpentMs` responses per hari) untuk 7/28 hari
+terakhir, berbasis timezone pengguna. Tanpa library grafik (div/CSS).
+
+### U3 — Pengingat backup
+Simpan `lastExportAt` setiap export JSON berhasil; dashboard & halaman
+Pengaturan menampilkan peringatan bila >30 hari ("Terakhir backup: … —
+export sekarang"), dan tombol export dibuat lebih menonjol. (Tanggal
+target & data belajar tetap local-first; ini jaring pengaman manual.)
+
+### U4 — Simpan kalimat ke kosakata pribadi
+Aksi "Simpan kalimat ini" pada contoh kalimat di lesson/grammar/reading:
+menyimpan kalimat Jepang + bacaan + arti ke kosakata pribadi (lewat
+`PersonalVocabService.create` yang ada), otomatis masuk SRS personal.
+Tanpa perubahan skema.
+
+### U5 — Papan cheat grammar printable
+Halaman ringkasan semua pola grammar (struktur + satu contoh + arti)
+dengan stylesheet print (nav disembunyikan, layout bersih satu kolom)
+untuk dicetak/dibaca offline. Tautan dari halaman Tata Bahasa.
+
+### U6 — Ikon PWA PNG asli 192/512 (+maskable)
+Generate dari favicon SVG yang ada (rasterisasi via browser/script lokal),
+tambahkan ke `manifest.webmanifest` (termasuk varian maskable), supaya
+prompt install Chrome konsisten. Tanpa dependensi baru bila bisa.
+
+### U7 — Kandidat opsional (kerjakan hanya bila terasa perlu)
+- **Split bundle tahap 2:** examinations & badan lesson lazy per modul
+  (metadata index tipis + loader); potensi chunk utama ±1,13 MB → jauh
+  lebih kecil. Ditunda selama pemakaian pribadi terasa cukup cepat.
+- **Penilaian ucapan (ASR):** `SpeechRecognition` (ja-JP) untuk memberi
+  skor kesamaan ucapan shadowing (WS7). Catatan privasi: Chrome mengirim
+  audio ke Google — fitur opt-in eksplisit bila dikerjakan.
+- **Verifikasi perangkat nyata** oleh pemilik (5 menit): TTS di HP sendiri,
+  layout, dan alur satu lesson penuh — satu-satunya verifikasi yang tidak
+  bisa dilakukan dari lingkungan pengembangan.

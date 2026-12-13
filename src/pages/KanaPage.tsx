@@ -104,6 +104,14 @@ export default function KanaPage() {
           104 karakter Hiragana dan 116 karakter Katakana termasuk dakuten, handakuten, yōon, dan
           kombinasi kata serapan.
         </p>
+        {validFrom && (
+          <Link
+            to={validFrom}
+            className="hidden lg:inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
+          >
+            ← Kembali ke lesson
+          </Link>
+        )}
       </header>
 
       {/* Script Tabs & Search */}

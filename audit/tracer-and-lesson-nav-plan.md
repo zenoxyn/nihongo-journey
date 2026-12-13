@@ -1,7 +1,7 @@
 # Plan Perbaikan: Latihan Menulis dari Lesson, Tombol Kembali, dan Bug Mobile Trace
 
 Tanggal: 13 Desember 2026
-Status: **Plan + hasil audit. Implementasi dikerjakan setelah dokumen ini.**
+Status: **Diimplementasikan pada sesi yang sama (WS-A hardening tracer + WS-B pintu masuk lesson/tombol kembali), menunggu commit integrasi supervisor.**
 Dilaporkan pengguna dari halaman lesson (bukan dari `/kana` langsung).
 
 ## 1. Temuan audit (terbukti di kode & reproduksi)

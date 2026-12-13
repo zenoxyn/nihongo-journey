@@ -1,6 +1,7 @@
 import { Check, PlusCircle, Search, X } from 'lucide-react';
 import { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router';
+import { Link, useSearchParams } from 'react-router';
+import { getKanaById, kanaList } from '@/src/content/contentRegistry';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import {
   StrokeOrderAttribution,
@@ -24,12 +25,30 @@ const GROUP_LABELS: Array<{ key: 'ALL' | KanaCharacter['groupType']; label: stri
 
 export default function KanaPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialScript = searchParams.get('script') === 'katakana' ? 'katakana' : 'hiragana';
+  // Deep-link dari lesson (WS-B): char adalah contentKey — fallback ke
+  // glyph kana bila param berupa karakter itu sendiri. Nilai awal ini hanya
+  // dipakai sebagai initializer state pertama; perubahan searchParams
+  // sesudahnya (mis. ganti tab manual) tidak me-reselect karakter.
+  const initialCharParam = searchParams.get('char');
+  const initialKana: KanaCharacter | null = initialCharParam
+    ? (getKanaById(initialCharParam) ??
+      kanaList.find((k) => k.kanaChar === initialCharParam) ??
+      null)
+    : null;
+  const initialScript: 'hiragana' | 'katakana' = initialKana
+    ? initialKana.script
+    : searchParams.get('script') === 'katakana'
+      ? 'katakana'
+      : 'hiragana';
   const [script, setScript] = useState<'hiragana' | 'katakana'>(initialScript);
   const [group, setGroup] = useState<'ALL' | KanaCharacter['groupType']>('ALL');
   const [query, setQuery] = useState('');
-  const [selected, setSelected] = useState<KanaCharacter | null>(null);
-  const [showTrace, setShowTrace] = useState(false);
+  const [selected, setSelected] = useState<KanaCharacter | null>(initialKana);
+  const [showTrace, setShowTrace] = useState(
+    () => initialKana !== null && searchParams.get('trace') === '1',
+  );
+  const fromParam = searchParams.get('from');
+  const validFrom = fromParam && fromParam.startsWith('/lessons/') ? fromParam : null;
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
 
@@ -43,7 +62,10 @@ export default function KanaPage() {
     setGroup('ALL');
     setSelected(null);
     setShowTrace(false);
-    setSearchParams({ script: next });
+    // User beralih manual: buang char/trace, tapi pertahankan asal lesson.
+    const nextParams: Record<string, string> = { script: next };
+    if (validFrom) nextParams.from = validFrom;
+    setSearchParams(nextParams);
   };
 
   const handleSelectCharacter = (kana: KanaCharacter) => {
@@ -163,6 +185,14 @@ export default function KanaPage() {
 
         {/* Desktop Detail Panel */}
         <aside className="hidden lg:block theme-card p-5 space-y-4 sticky top-6 max-h-[calc(100vh-3rem)] overflow-y-auto">
+          {validFrom && (
+            <Link
+              to={validFrom}
+              className="inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
+            >
+              ← Kembali ke lesson
+            </Link>
+          )}
           {!selected ? (
             <p className="text-sm text-[var(--color-muted)]">
               Klik salah satu karakter kana di sebelah kiri untuk melihat detail bacaan, jumlah
@@ -271,6 +301,18 @@ export default function KanaPage() {
         </aside>
       </div>
 
+      {/* Mobile: asal lesson tetap terlihat walau belum ada karakter terpilih */}
+      {validFrom && !selected && (
+        <div className="lg:hidden">
+          <Link
+            to={validFrom}
+            className="inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
+          >
+            ← Kembali ke lesson
+          </Link>
+        </div>
+      )}
+
       {/* Mobile Selected Kana Floating Sheet */}
       {selected && (
         <div
@@ -278,6 +320,14 @@ export default function KanaPage() {
           role="region"
           aria-label={`Detail karakter ${selected.kanaChar}`}
         >
+          {validFrom && (
+            <Link
+              to={validFrom}
+              className="inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
+            >
+              ← Kembali ke lesson
+            </Link>
+          )}
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-center gap-3.5 min-w-0">
               <div
@@ -342,7 +392,7 @@ export default function KanaPage() {
               {showTrace && (
                 <StrokeTracer
                   char={selected.kanaChar}
-                  className="w-20 h-20 mx-auto text-[var(--color-text)]"
+                  className="w-32 h-32 sm:w-36 sm:h-36 mx-auto text-[var(--color-text)]"
                 />
               )}
             </div>

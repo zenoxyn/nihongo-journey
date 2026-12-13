@@ -10,7 +10,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { useEffect } from 'react';
-import { Link, useParams } from 'react-router';
+import { Link, useLocation, useParams } from 'react-router';
 import { LessonBlocksRenderer } from '@/src/components/LessonBlocksRenderer';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { LessonStatusText } from '@/src/components/StatusText';
@@ -34,6 +34,8 @@ import { useTheme } from '@/src/theme';
 
 export default function LessonPage() {
   const { lessonId = '' } = useParams();
+  const location = useLocation();
+  const encodedFrom = encodeURIComponent(location.pathname);
   const { settings, services, bumpRevision, revision, showToast } = useApp();
   void revision;
   const { labels } = useTheme();
@@ -308,13 +310,15 @@ export default function LessonPage() {
               let label = lnk.targetId;
               let sub = '';
               let href = '/dictionary';
+              let traceHref: string | null = null;
               if (lnk.targetType === 'kana') {
                 const k = getKanaById(lnk.targetId);
                 if (k) {
                   label = k.kanaChar;
                   sub = `${k.script} · ${k.romaji}`;
                 }
-                href = `/kana?script=${k?.script ?? 'hiragana'}`;
+                href = `/kana?script=${k?.script ?? 'hiragana'}&char=${encodeURIComponent(lnk.targetId)}&from=${encodedFrom}`;
+                traceHref = `${href}&trace=1`;
               } else if (lnk.targetType === 'vocabulary') {
                 const v = getVocabularyById(lnk.targetId);
                 if (v) {
@@ -328,7 +332,8 @@ export default function LessonPage() {
                   label = kj.kanjiChar;
                   sub = kj.meaningId;
                 }
-                href = `/kanji/${lnk.targetId}`;
+                href = `/kanji/${lnk.targetId}?from=${encodedFrom}`;
+                traceHref = `/kanji/${lnk.targetId}?trace=1&from=${encodedFrom}`;
               } else if (lnk.targetType === 'grammar') {
                 const g = getGrammarById(lnk.targetId);
                 if (g) {
@@ -339,9 +344,8 @@ export default function LessonPage() {
               }
 
               return (
-                <Link
+                <div
                   key={`${lnk.targetType}:${lnk.targetId}`}
-                  to={href}
                   className="p-3 theme-card-interactive flex items-center justify-between gap-2"
                 >
                   <div className="min-w-0">
@@ -350,8 +354,23 @@ export default function LessonPage() {
                     </div>
                     <div className="text-xs text-[var(--color-muted)] truncate">{sub}</div>
                   </div>
-                  <span className="text-xs text-[var(--color-primary)] shrink-0">Detail →</span>
-                </Link>
+                  <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+                    {traceHref && (
+                      <Link
+                        to={traceHref}
+                        className="text-xs font-medium text-[var(--color-primary)] hover:underline whitespace-nowrap"
+                      >
+                        Latihan menulis
+                      </Link>
+                    )}
+                    <Link
+                      to={href}
+                      className="text-xs text-[var(--color-primary)] shrink-0 whitespace-nowrap"
+                    >
+                      Detail →
+                    </Link>
+                  </div>
+                </div>
               );
             })}
           </div>

@@ -82,10 +82,16 @@ export function StrokeTracer({
     const point = toViewBoxPoint(e.clientX, e.clientY);
     if (!point) return;
     e.preventDefault();
-    svgRef.current?.setPointerCapture?.(e.pointerId);
     drawingRef.current = [point];
     setDrawing(drawingRef.current);
     setMessage(null);
+    // Capture is best-effort: a failed capture (e.g. an inactive pointer)
+    // must not abort the stroke — moves on this element are still received.
+    try {
+      svgRef.current?.setPointerCapture?.(e.pointerId);
+    } catch {
+      // Continue drawing without capture.
+    }
   };
 
   const handlePointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
@@ -120,7 +126,15 @@ export function StrokeTracer({
   };
 
   const handlePointerCancel = () => {
-    clearDrawing();
+    // Score like pointerup when the interrupted stroke has enough points;
+    // a too-short stroke is cleared silently. finishStroke clears
+    // drawingRef before scoring, so a cancel/lost-capture event arriving
+    // after pointerup is a no-op here and can never score twice.
+    if (drawingRef.current && drawingRef.current.length >= 2) {
+      finishStroke();
+    } else {
+      clearDrawing();
+    }
   };
 
   const handleRedo = () => {
@@ -151,7 +165,7 @@ export function StrokeTracer({
       <svg
         ref={svgRef}
         viewBox="0 0 109 109"
-        className={className}
+        className={['touch-none select-none', className].filter(Boolean).join(' ')}
         role="img"
         aria-label={`Area latihan menulis ${char}`}
         style={{ touchAction: 'none' }}
@@ -159,6 +173,7 @@ export function StrokeTracer({
         onPointerMove={handlePointerMove}
         onPointerUp={handlePointerUp}
         onPointerCancel={handlePointerCancel}
+        onLostPointerCapture={handlePointerCancel}
       >
         {glyph.strokes.map((d, i) => {
           const status = statuses[i];

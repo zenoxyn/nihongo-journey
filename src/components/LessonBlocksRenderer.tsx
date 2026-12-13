@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ArrowRight, BookOpen } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
-import { kanjiList, vocabularyList } from '@/src/content/contentRegistry';
+import { kanaList, kanjiList, vocabularyList } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
 import { ListeningAudioPlayer, SpeechButton } from '@/src/components/SpeechPlayer';
@@ -243,28 +243,42 @@ function BlockBody({ block }: { block: LessonBlock }) {
   if ('char' in items[0] && 'script' in items[0]) {
     return (
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
-        {items.map((ch, i) => (
-          <div
-            key={i}
-            className="theme-card-subtle p-3 text-center"
-          >
-            <div lang="ja" className="text-3xl font-medium text-[var(--color-primary)]">
-              {String(ch.char)}
-            </div>
-            <StrokeOrderDiagram
-              char={String(ch.char)}
-              className="w-20 h-20 sm:w-24 sm:h-24 mx-auto mt-1.5 text-[var(--color-text)]"
-            />
-            <div className="mt-1 text-sm font-medium text-[var(--color-text)]">
-              {String(ch.romaji)}
-            </div>
-            {ch.strokeCount && (
-              <div className="text-[11px] text-[var(--color-muted)] tabular-nums">
-                {ch.strokeCount} goresan
+        {items.map((ch, i) => {
+          const kanaEntry =
+            kanaList.find(
+              (k) => k.kanaChar === String(ch.char) && k.script === String(ch.script),
+            ) ?? kanaList.find((k) => k.kanaChar === String(ch.char));
+          return (
+            <div
+              key={i}
+              className="theme-card-subtle p-3 text-center"
+            >
+              <div lang="ja" className="text-3xl font-medium text-[var(--color-primary)]">
+                {String(ch.char)}
               </div>
-            )}
-          </div>
-        ))}
+              <StrokeOrderDiagram
+                char={String(ch.char)}
+                className="w-20 h-20 sm:w-24 sm:h-24 mx-auto mt-1.5 text-[var(--color-text)]"
+              />
+              <div className="mt-1 text-sm font-medium text-[var(--color-text)]">
+                {String(ch.romaji)}
+              </div>
+              {ch.strokeCount && (
+                <div className="text-[11px] text-[var(--color-muted)] tabular-nums">
+                  {ch.strokeCount} goresan
+                </div>
+              )}
+              {kanaEntry && hasStrokeOrder(String(ch.char)) && (
+                <Link
+                  to={`/kana?script=${kanaEntry.script}&char=${encodeURIComponent(kanaEntry.contentKey)}&from=${encodeURIComponent(location.pathname)}&trace=1`}
+                  className="inline-block mt-1 text-[11px] font-medium text-[var(--color-primary)] hover:underline"
+                >
+                  Latihan menulis
+                </Link>
+              )}
+            </div>
+          );
+        })}
       </div>
     );
   }

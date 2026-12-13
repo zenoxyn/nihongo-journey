@@ -6,7 +6,7 @@ import {
   hasStrokeOrder,
 } from '@/src/components/StrokeOrderDiagram';
 import { StrokeTracer } from '@/src/components/StrokeTracer';
-import { Link, useParams } from 'react-router';
+import { Link, useParams, useSearchParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { getKanjiById } from '@/src/content/contentRegistry';
@@ -15,13 +15,21 @@ import { storageErrorMessage } from '@/src/services/storageErrorToast';
 
 export default function KanjiDetailPage() {
   const { kanjiId = '' } = useParams();
+  const [searchParams] = useSearchParams();
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
 
-  const [showTrace, setShowTrace] = useState(false);
+  // Deep-link dari lesson (WS-B): trace=1 membuka tracer, from meneruskan
+  // konteks kembali ke lesson (divalidasi internal).
+  const traceParam = searchParams.get('trace');
+  const fromParam = searchParams.get('from');
+  const validFrom = fromParam && fromParam.startsWith('/lessons/') ? fromParam : null;
+  const [showTrace, setShowTrace] = useState(() => traceParam === '1');
 
   useEffect(() => {
-    setShowTrace(false);
+    setShowTrace(traceParam === '1');
+    // Hanya bergantung pada kanjiId: param dibaca dari render saat kanji berubah.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [kanjiId]);
 
   const entry = getKanjiById(kanjiId);
@@ -60,13 +68,23 @@ export default function KanjiDetailPage() {
 
   return (
     <div className="space-y-6 max-w-3xl">
-      <Link
-        to="/dictionary?tab=kanji"
-        className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-primary)]"
-      >
-        <ArrowLeft className="w-3.5 h-3.5" />
-        Kembali ke Daftar Kanji
-      </Link>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+        {validFrom && (
+          <Link
+            to={validFrom}
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-primary)] hover:underline"
+          >
+            ← Kembali ke lesson
+          </Link>
+        )}
+        <Link
+          to="/dictionary?tab=kanji"
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-text-secondary)] hover:text-[var(--color-primary)]"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" />
+          Kembali ke Daftar Kanji
+        </Link>
+      </div>
 
       <header className="theme-card p-4 sm:p-6 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">

@@ -172,14 +172,54 @@ setiap `AttemptResponse` (`isCorrect === false`).
   tipe termasuk grammar bila WS2 selesai) yang bisa di-import Anki apa adanya.
   Tanpa dependensi `.apkg` pada tahap ini.
 
+## 11B. WS11 — Latihan menulis progresif (garis bantu memudar)
+
+**Nilai:** tracer yang ada (WS4) baru melatih *meniru*; pemilik meminta
+tahapan sadar seperti Duolingo — garis bantu penuh yang **perlahan hilang**
+sampai pengguna bisa menulis karakter dari ingatan. Ini pengembangan
+langsung di atas `StrokeTracer` + `StrokeScoring` yang sudah ada.
+
+Tangangga per karakter (disimpan per karakter per pengguna):
+
+| Level | Nama | Tampilan | Penilaian |
+|---|---|---|---|
+| 0 | Lihat | Diagram urutan goresan bernomor (mode sekarang) | — |
+| 1 | Trace penuh | Goresan panduan samar seperti tracer sekarang | Per goresan, urutan wajib |
+| 2 | Trace sebagian | Hanya titik awal + nomor urutan; garis panduan hilang | Per goresan, urutan wajib |
+| 3 | Bayangan | Kotak karakter kosong + nomor goresan kecil | Per goresan dari ingatan |
+| 4 | Mandiri | Kosong total; tulis seluruh karakter | Per goresan; lulus = karakter dikuasai tulis |
+
+- **Progresi:** lulus satu level tanpa skip → naik level; gagal dua kali
+  berturut pada level yang sama → turun satu level (tidak pernah di bawah
+  level yang sedang dilatih saat itu kecuali gagal total).
+- **Penyimpanan:** `writingProgress` per karakter
+  `{ char, level, attempts, passes, lastPracticedAt }` di key storage baru;
+  ikut export/import sebagai field opsional (kompatibel mundur), jurnal
+  impor otomatis ter-cover lewat `STORAGE_KEYS`.
+- **Sesi campuran:** mode "Latihan Menulis" memilih ±10 karakter terlemah
+  (level terendah, paling lama tidak dilatih) dari kana + kanji, menulis
+  berurutan dengan level masing-masing.
+- **Target awal:** semua kana satu huruf + semua kanji di kamus; yōon dan
+  gabungan tetap dipelajari dari huruf dasarnya.
+- **Integrasi:** dari KanaPage/KanjiDetail tombol latihan memakai level
+  tersimpan karakter itu (bukan selalu dari trace penuh); dari lesson,
+  tautan "Latihan menulis" yang ada membuka sesi karakter itu pada
+  levelnya. Dashboard menambah cakupan tulis (% kana/kanji di level ≥3).
+- **Tes:** unit logika naik/turun level + persistensi (service murni);
+  Playwright: karakter pada level 3 tidak menampilkan path panduan,
+  latihan tetap bisa diselesaikan (sintetis), dan level naik setelah lulus.
+
 ## 12. Urutan eksekusi yang disarankan
 
 1. **WS1 Buku Salah** — paling murah, langsung kepakai tiap belajar.
 2. **WS2 grammar SRS + konjugasi** — fondasi retensi grammar.
 3. **WS3 paket vocab/kanji tahap A** — nilai konten terbesar.
 4. **WS4 trace kana** — unik memanfaatkan data yang sudah ada.
-5. **WS5 simulator + WS6 dashboard target** — motivasi & diagnosis.
-6. Sisanya (WS3 tahap B, WS7, WS8, WS9, WS10) sesuai kebutuhan pemakaian —
+5. **WS11 latihan menulis progresif** — menutup WS4: dari meniru menjadi
+   menulis dari ingatan; prioritas naik karena ini permintaan langsung
+   pemilik dan fondasinya (tracer + skoring) sudah jadi.
+6. **WS5 simulator + WS6 dashboard target** — motivasi & diagnosis.
+7. Sisanya (WS3 tahap B, WS7, WS8, WS9, WS10) sesuai kebutuhan pemakaian —
    tidak ada yang wajib; bundle tahap 2 juga tetap opsional (hanya bila
    terasa lambat di HP).
 

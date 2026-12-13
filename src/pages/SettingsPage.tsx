@@ -43,7 +43,8 @@ export default function SettingsPage() {
       showToast('Ambang penguasaan harus berupa bilangan bulat 1–100%.', 'error');
       return;
     }
-    updateSettings({ masteryThresholdPercent: val });
+    const applied = updateSettings({ masteryThresholdPercent: val });
+    if (applied.masteryThresholdPercent !== val) return;
     showToast(`Ambang penguasaan diperbarui ke ${val}%.`, 'success');
   };
 
@@ -53,7 +54,8 @@ export default function SettingsPage() {
       showToast('Zona waktu IANA tidak valid.', 'error');
       return;
     }
-    updateSettings({ timezone: tz });
+    const applied = updateSettings({ timezone: tz });
+    if (applied.timezone !== tz) return;
     showToast(`Zona waktu diperbarui ke ${tz}.`, 'success');
   };
 
@@ -92,7 +94,12 @@ export default function SettingsPage() {
   };
 
   const handleResetAll = async () => {
-    await services.exportImport.resetAllData();
+    try {
+      await services.exportImport.resetAllData();
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Gagal mengatur ulang data.', 'error');
+      return;
+    }
     const def = resetSettings();
     setThresholdInput(String(def.masteryThresholdPercent));
     setTimezoneInput(def.timezone);

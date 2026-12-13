@@ -1,5 +1,5 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { LocalStorageAdapter } from '@/src/persistence';
+import { LocalStorageAdapter, StorageWriteError } from '@/src/persistence';
 import {
   AchievementService,
   AttemptService,
@@ -20,6 +20,7 @@ export interface ToastMessage {
 
 interface AppContextValue {
   storage: LocalStorageAdapter;
+  storageIsPersistent: boolean;
   settings: UserSettings;
   resolvedTheme: 'light' | 'dark';
   toggleTheme: () => void;
@@ -103,31 +104,64 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setToasts((prev) => prev.filter((t) => t.id !== id));
   }, []);
 
+  const storageIsPersistent = storage.isPersistent;
+
+  useEffect(() => {
+    if (!storageIsPersistent) {
+      showToast(
+        'Penyimpanan persisten tidak tersedia di browser ini. Progres hanya tersimpan selama tab terbuka — ekspor cadangan dari Pengaturan secara berkala.',
+        'error'
+      );
+    }
+  }, [storageIsPersistent, showToast]);
+
   const updateSettings = useCallback(
     (patch: Partial<UserSettings>) => {
-      const next = services.settings.updateSettings(patch);
-      setSettings(next);
-      setRevision((r) => r + 1);
-      return next;
+      try {
+        const next = services.settings.updateSettings(patch);
+        setSettings(next);
+        setRevision((r) => r + 1);
+        return next;
+      } catch (err) {
+        showToast(
+          err instanceof StorageWriteError || err instanceof Error
+            ? err.message
+            : 'Gagal menyimpan perubahan. Penyimpanan penuh atau tidak tersedia.',
+          'error'
+        );
+        return services.settings.getSettings();
+      }
     },
-    [services]
+    [services, showToast]
   );
 
   const toggleTheme = useCallback(() => {
     const nextTheme = resolvedTheme === 'dark' ? 'light' : 'dark';
-    updateSettings({ theme: nextTheme });
-    showToast(
-      nextTheme === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.',
-      'info'
-    );
+    const result = updateSettings({ theme: nextTheme });
+    if (result.theme === nextTheme) {
+      showToast(
+        nextTheme === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.',
+        'info'
+      );
+    }
   }, [resolvedTheme, updateSettings, showToast]);
 
   const resetSettings = useCallback(() => {
-    const next = services.settings.resetSettings();
-    setSettings(next);
-    setRevision((r) => r + 1);
-    return next;
-  }, [services]);
+    try {
+      const next = services.settings.resetSettings();
+      setSettings(next);
+      setRevision((r) => r + 1);
+      return next;
+    } catch (err) {
+      showToast(
+        err instanceof StorageWriteError || err instanceof Error
+          ? err.message
+          : 'Gagal menyimpan perubahan. Penyimpanan penuh atau tidak tersedia.',
+        'error'
+      );
+      return services.settings.getSettings();
+    }
+  }, [services, showToast]);
 
   const dueNowCount = useMemo(() => {
     void revision;
@@ -136,6 +170,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const value: AppContextValue = {
     storage,
+    storageIsPersistent,
     settings,
     resolvedTheme,
     toggleTheme,

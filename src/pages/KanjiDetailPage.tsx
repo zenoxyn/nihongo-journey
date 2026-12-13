@@ -9,6 +9,7 @@ import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { getKanjiById } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 
 export default function KanjiDetailPage() {
   const { kanjiId = '' } = useParams();
@@ -33,7 +34,13 @@ export default function KanjiDetailPage() {
   const existingCard = services.review.findCardByTarget('kanji', entry.contentKey);
 
   const handleAddToSrs = () => {
-    const res = services.review.enrollCard('kanji', entry.contentKey, new Date().toISOString());
+    let res: ReturnType<typeof services.review.enrollCard>;
+    try {
+      res = services.review.enrollCard('kanji', entry.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     showToast(
       res.created

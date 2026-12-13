@@ -4,6 +4,7 @@ import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { getVocabularyById } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { useTheme } from '@/src/theme';
 
 export default function VocabularyDetailPage() {
@@ -28,7 +29,13 @@ export default function VocabularyDetailPage() {
   const existingCard = services.review.findCardByTarget('vocabulary', entry.contentKey);
 
   const handleAddToSrs = () => {
-    const res = services.review.enrollCard('vocabulary', entry.contentKey, new Date().toISOString());
+    let res: ReturnType<typeof services.review.enrollCard>;
+    try {
+      res = services.review.enrollCard('vocabulary', entry.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     showToast(
       res.created
@@ -39,16 +46,22 @@ export default function VocabularyDetailPage() {
   };
 
   const handleSavePersonal = () => {
-    const item = services.personalVocab.create(
-      {
-        word: entry.word,
-        reading: entry.kana,
-        meaningId: entry.meaningId,
-        notes: entry.usageNote,
-        vocabularyEntryId: entry.contentKey,
-      },
-      new Date().toISOString()
-    );
+    let item: ReturnType<typeof services.personalVocab.create>;
+    try {
+      item = services.personalVocab.create(
+        {
+          word: entry.word,
+          reading: entry.kana,
+          meaningId: entry.meaningId,
+          notes: entry.usageNote,
+          vocabularyEntryId: entry.contentKey,
+        },
+        new Date().toISOString(),
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     showToast(`Disalin ke ${labels.personalVocabTitle}.`, 'success');
     navigate(`/personal-vocabulary/${item.id}/edit`);

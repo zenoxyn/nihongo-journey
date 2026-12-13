@@ -2,11 +2,13 @@ export interface StorageBackend {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
   removeItem(key: string): void;
+  isPersistent?: boolean;
 }
 
 export function createMemoryStorage(): StorageBackend {
   const store = new Map<string, string>();
   return {
+    isPersistent: false,
     getItem(key) {
       return store.get(key) ?? null;
     },
@@ -19,12 +21,23 @@ export function createMemoryStorage(): StorageBackend {
   };
 }
 
+export function probeStorageWritable(backend: StorageBackend): boolean {
+  try {
+    backend.setItem('nihongo:storage-probe', '1');
+    backend.removeItem('nihongo:storage-probe');
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 const fallbackStore = createMemoryStorage();
 
 export function getDefaultStorageBackend(): StorageBackend {
   try {
     if (typeof globalThis !== 'undefined' && 'localStorage' in globalThis && globalThis.localStorage) {
-      return globalThis.localStorage;
+      const local = globalThis.localStorage;
+      return probeStorageWritable(local) ? local : fallbackStore;
     }
   } catch {
     // Private browsing or non-DOM runtime

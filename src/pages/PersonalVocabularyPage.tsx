@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { useApp } from '@/src/context/AppContext';
 import { searchPersonalVocabulary } from '@/src/services';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { useTheme } from '@/src/theme';
 
 export default function PersonalVocabularyPage() {
@@ -18,7 +19,12 @@ export default function PersonalVocabularyPage() {
   const filtered = useMemo(() => searchPersonalVocabulary(query, list), [query, list]);
 
   const handleDelete = (id: string) => {
-    services.personalVocab.softDelete(id, new Date().toISOString());
+    try {
+      services.personalVocab.softDelete(id, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     setConfirmDeleteId(null);
     bumpRevision();
     showToast('Kosakata pribadi dihapus & kartu SRS terkait ditangguhkan.', 'info');

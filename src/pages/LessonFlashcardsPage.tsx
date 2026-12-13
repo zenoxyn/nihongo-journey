@@ -12,6 +12,7 @@ import {
 import { useCallback, useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
   getFlashcardQuestionsForLesson,
   getLessonById,
@@ -115,7 +116,13 @@ export default function LessonFlashcardsPage() {
   const progressPercent = deck.length > 0 ? Math.round(((index + 1) / deck.length) * 100) : 0;
 
   const handleEnrollLesson = () => {
-    const added = services.review.enrollFromLesson(lesson.contentKey, new Date().toISOString());
+    let added: number;
+    try {
+      added = services.review.enrollFromLesson(lesson.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     showToast(
       added > 0

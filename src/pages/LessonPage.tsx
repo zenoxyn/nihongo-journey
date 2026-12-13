@@ -12,6 +12,7 @@ import {
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router';
 import { LessonBlocksRenderer } from '@/src/components/LessonBlocksRenderer';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { LessonStatusText } from '@/src/components/StatusText';
 import {
   getFlashcardQuestionsForLesson,
@@ -40,7 +41,12 @@ export default function LessonPage() {
 
   useEffect(() => {
     if (!lesson) return;
-    services.progress.openLesson(lesson.contentKey, new Date().toISOString());
+    try {
+      services.progress.openLesson(lesson.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
   }, [lesson?.contentKey]);
 
@@ -73,9 +79,15 @@ export default function LessonPage() {
 
   const handleCompleteContent = () => {
     const now = new Date().toISOString();
-    const res = services.progress.markContentCompleted(lesson.contentKey, now);
-    if (reviewableLinks.length > 0) {
-      services.review.enrollFromLesson(lesson.contentKey, now);
+    let res: ReturnType<typeof services.progress.markContentCompleted>;
+    try {
+      res = services.progress.markContentCompleted(lesson.contentKey, now);
+      if (reviewableLinks.length > 0) {
+        services.review.enrollFromLesson(lesson.contentKey, now);
+      }
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
     }
     bumpRevision();
     if (res.newlyCompleted) {
@@ -89,7 +101,13 @@ export default function LessonPage() {
 
   const handleEnrollAllReview = () => {
     const now = new Date().toISOString();
-    const added = services.review.enrollFromLesson(lesson.contentKey, now);
+    let added: number;
+    try {
+      added = services.review.enrollFromLesson(lesson.contentKey, now);
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     if (added > 0) {
       showToast(`${added} item baru ditambahkan ke antrean Review SRS.`, 'success');

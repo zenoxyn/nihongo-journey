@@ -9,6 +9,7 @@ import {
 } from '@/src/components/StrokeOrderDiagram';
 import { useApp } from '@/src/context/AppContext';
 import { filterKana } from '@/src/services';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import type { KanaCharacter } from '@/src/types/content';
 
 const GROUP_LABELS: Array<{ key: 'ALL' | KanaCharacter['groupType']; label: string }> = [
@@ -43,7 +44,13 @@ export default function KanaPage() {
   };
 
   const handleEnroll = (kana: KanaCharacter) => {
-    const res = services.review.enrollCard('kana', kana.contentKey, new Date().toISOString());
+    let res: ReturnType<typeof services.review.enrollCard>;
+    try {
+      res = services.review.enrollCard('kana', kana.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     showToast(
       res.created

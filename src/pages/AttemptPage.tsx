@@ -16,6 +16,7 @@ import {
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router';
 import { QuestionPresenter } from '@/src/components/QuestionPresenter';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { getNextLessonById } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import type { LoadedAttempt } from '@/src/services';
@@ -183,13 +184,19 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   };
 
   const handleAnswer = (questionId: string, value: unknown) => {
-    const res = services.attempts.saveResponse(
-      attempt.id,
-      questionId,
-      value,
-      null,
-      new Date().toISOString()
-    );
+    let res: ReturnType<typeof services.attempts.saveResponse>;
+    try {
+      res = services.attempts.saveResponse(
+        attempt.id,
+        questionId,
+        value,
+        null,
+        new Date().toISOString(),
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     setLoaded(res.loaded);
     if (res.expired) {
       bumpRevision();
@@ -198,7 +205,13 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   };
 
   const handleSubmit = () => {
-    const finalized = services.attempts.submitAttempt(attempt.id, new Date().toISOString());
+    let finalized: ReturnType<typeof services.attempts.submitAttempt>;
+    try {
+      finalized = services.attempts.submitAttempt(attempt.id, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     setLoaded(finalized);
     bumpRevision();
     showToast(
@@ -209,10 +222,13 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   };
 
   const handleRetryNewAttempt = () => {
-    const next = services.attempts.startOrResume(
-      assessment.contentKey,
-      new Date().toISOString()
-    );
+    let next: ReturnType<typeof services.attempts.startOrResume>;
+    try {
+      next = services.attempts.startOrResume(assessment.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     setLoaded(next);
     setActiveIndex(0);
     setFlaggedIds(readFlaggedQuestions(next.attempt.id));
@@ -227,7 +243,12 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   });
 
   const handleAbandonAndBack = () => {
-    services.attempts.abandonAttempt(attempt.id);
+    try {
+      services.attempts.abandonAttempt(attempt.id);
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     bumpRevision();
     navigate(backHref);
   };

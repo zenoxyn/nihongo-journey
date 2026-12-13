@@ -11,6 +11,7 @@ import {
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { hasJapaneseText, shuffleItems } from '@/src/services';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { useTheme } from '@/src/theme';
 import type { ReviewCard, ReviewRating } from '@/src/types/user';
 
@@ -60,12 +61,18 @@ export default function ReviewPage() {
       setSessionCards(frozenQueue);
     }
     const durationMs = Math.max(0, Date.now() - cardShownAt);
-    const res = services.review.rateCard(
-      currentCard.id,
-      rating,
-      durationMs,
-      new Date().toISOString()
-    );
+    let res: ReturnType<typeof services.review.rateCard>;
+    try {
+      res = services.review.rateCard(
+        currentCard.id,
+        rating,
+        durationMs,
+        new Date().toISOString(),
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
     setRatedCount((c) => c + 1);
     bumpRevision();
     if (res.xpAwarded > 0) {

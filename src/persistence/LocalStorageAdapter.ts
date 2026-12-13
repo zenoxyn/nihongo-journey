@@ -25,7 +25,12 @@ import {
 } from '@/src/types/user';
 import { mirrorToIndexedDB } from './IndexedDBAdapter';
 import { runStorageMigrations } from './migration';
-import { getDefaultStorageBackend, type StorageBackend } from './StorageBackend';
+import {
+  createMemoryStorage,
+  getDefaultStorageBackend,
+  probeStorageWritable,
+  type StorageBackend,
+} from './StorageBackend';
 
 export const DEFAULT_USER_SETTINGS: UserSettings = {
   showRomaji: true,
@@ -45,9 +50,16 @@ export class StorageWriteError extends Error {
 
 export class LocalStorageAdapter {
   private readonly backend: StorageBackend;
+  readonly isPersistent: boolean;
 
   constructor(backend: StorageBackend = getDefaultStorageBackend()) {
-    this.backend = backend;
+    if (probeStorageWritable(backend)) {
+      this.backend = backend;
+      this.isPersistent = backend.isPersistent ?? true;
+    } else {
+      this.backend = createMemoryStorage();
+      this.isPersistent = false;
+    }
     runStorageMigrations(this.backend);
   }
 

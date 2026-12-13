@@ -1,6 +1,8 @@
 import { expect, test } from '@playwright/test';
 
-test('level menulis terlihat dan bisa diulang dari level 1 (kana)', async ({ page }) => {
+test('pemilih level: loncat ke 4 menghilangkan panduan, kembali ke 1 memulihkannya (kana)', async ({
+  page,
+}) => {
   await page.addInitScript(() => {
     localStorage.setItem(
       'nihongo:writingProgress',
@@ -10,13 +12,34 @@ test('level menulis terlihat dan bisa diulang dari level 1 (kana)', async ({ pag
     );
   });
   await page.goto('/kana?script=hiragana&char=CHR-HIR-001&trace=1');
-  await expect(page.getByText('Level menulis: 3 dari 4').filter({ visible: true })).toBeVisible();
-  await page.getByRole('button', { name: 'Ulangi dari level 1' }).filter({ visible: true }).click();
-  await expect(page.getByText('Level menulis: 1 dari 4').filter({ visible: true })).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Ulangi dari level 1' })).toHaveCount(0);
+
+  const picker = page
+    .getByRole('group', { name: 'Pilih level menulis' })
+    .filter({ visible: true });
+  await expect(picker.getByRole('button', { name: '3', exact: true })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+
+  // Jump straight to level 4 (blank writing): no guide path may remain.
+  await picker.getByRole('button', { name: '4', exact: true }).click();
+  await expect(picker.getByRole('button', { name: '4', exact: true })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  const tracerSvg = page.locator('svg[aria-label^="Area latihan menulis"]:visible');
+  await expect(tracerSvg.locator('path')).toHaveCount(0);
+
+  // Back down to level 1: the faint guide path returns.
+  await picker.getByRole('button', { name: '1', exact: true }).click();
+  await expect(picker.getByRole('button', { name: '1', exact: true })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await expect(tracerSvg.locator('path[opacity="0.25"]')).toHaveCount(1);
 });
 
-test('level menulis terlihat dan bisa diulang dari level 1 (kanji)', async ({ page }) => {
+test('pemilih level di halaman kanji', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem(
       'nihongo:writingProgress',
@@ -26,7 +49,14 @@ test('level menulis terlihat dan bisa diulang dari level 1 (kanji)', async ({ pa
     );
   });
   await page.goto('/kanji/KAN-006');
-  await expect(page.getByText('Level menulis: 2 dari 4')).toBeVisible();
-  await page.getByRole('button', { name: 'Ulangi dari level 1' }).click();
-  await expect(page.getByText('Level menulis: 1 dari 4')).toBeVisible();
+  const picker = page.getByRole('group', { name: 'Pilih level menulis' });
+  await expect(picker.getByRole('button', { name: '2', exact: true })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await picker.getByRole('button', { name: '1', exact: true }).click();
+  await expect(picker.getByRole('button', { name: '1', exact: true })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
 });

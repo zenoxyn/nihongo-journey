@@ -87,6 +87,19 @@ export class WritingProgressService {
 
   /** Back to guided tracing (level 1) — for when a character was forgotten. */
   resetLevel(char: string, nowUtc: string): WritingProgressEntry {
+    return this.setLevel(char, WRITING_MIN_LEVEL, nowUtc);
+  }
+
+  /**
+   * Manually choose a character's practice level (1..4) — e.g. jump straight
+   * to blank writing (4) when the character is already memorized. Attempts
+   * and pass history are preserved; only the level (and fail streak) change.
+   */
+  setLevel(char: string, level: number, nowUtc: string): WritingProgressEntry {
+    const clamped = Math.min(
+      WRITING_MAX_LEVEL,
+      Math.max(WRITING_MIN_LEVEL, Math.trunc(level) || WRITING_MIN_LEVEL),
+    );
     const progress = this.storage.getWritingProgress();
     const base: WritingProgressEntry = progress[char] ?? {
       level: WRITING_MIN_LEVEL,
@@ -97,7 +110,7 @@ export class WritingProgressService {
     };
     const entry: WritingProgressEntry = {
       ...base,
-      level: WRITING_MIN_LEVEL,
+      level: clamped,
       consecutiveFails: 0,
       lastPracticedAt: nowUtc,
     };

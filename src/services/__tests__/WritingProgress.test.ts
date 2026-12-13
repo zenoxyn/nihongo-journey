@@ -270,3 +270,25 @@ test('resetLevel returns to level 1, clears consecutiveFails, and preserves hist
   assert.equal(entry.lastPracticedAt, T4);
   assert.equal(writing.getLevel('あ'), 1);
 });
+
+test('setLevel jumps directly (incl. to 4 = memorized) preserving history, and clamps', () => {
+  const { writing } = createService();
+  writing.recordSessionResult('水', 'clean-pass', T1); // attempts 1, passes 1, level 2
+
+  const jumped = writing.setLevel('水', 4, T2);
+  assert.deepEqual(jumped, {
+    level: 4,
+    attempts: 1,
+    passes: 1,
+    consecutiveFails: 0,
+    lastPracticedAt: T2,
+  });
+  // A clean pass at level 4 stays at 4 (already memorized) and counts the pass.
+  const confirmed = writing.recordSessionResult('水', 'clean-pass', T3);
+  assert.equal(confirmed.level, 4);
+  assert.equal(confirmed.passes, 2);
+
+  // Out-of-range levels clamp instead of corrupting the entry.
+  assert.equal(writing.setLevel('水', 99, T4).level, 4);
+  assert.equal(writing.setLevel('水', 0, T5).level, 1);
+});

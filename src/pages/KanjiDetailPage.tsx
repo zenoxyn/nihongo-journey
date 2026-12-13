@@ -64,15 +64,14 @@ export default function KanjiDetailPage() {
     bumpRevision();
   };
 
-  const handleResetWritingLevel = () => {
+  const handleSetWritingLevel = (level: number) => {
     try {
-      services.writing.resetLevel(entry.kanjiChar, new Date().toISOString());
+      services.writing.setLevel(entry.kanjiChar, level, new Date().toISOString());
     } catch (err) {
       showToast(storageErrorMessage(err), 'error');
       return;
     }
     bumpRevision();
-    showToast('Level menulis dikembalikan ke 1 (trace penuh).', 'success');
   };
 
   const handleAddToSrs = () => {
@@ -164,19 +163,28 @@ export default function KanjiDetailPage() {
             >
               {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
             </button>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-              <span className="text-[11px] text-[var(--color-muted)]">
-                Level menulis: {writingLevel} dari 4
-              </span>
-              {writingLevel > 1 && (
+            <div
+              className="flex flex-wrap items-center gap-1.5"
+              role="group"
+              aria-label="Pilih level menulis"
+            >
+              <span className="text-[11px] text-[var(--color-muted)]">Level menulis:</span>
+              {[1, 2, 3, 4].map((lvl) => (
                 <button
+                  key={lvl}
                   type="button"
-                  onClick={handleResetWritingLevel}
-                  className="text-[11px] font-medium text-[var(--color-primary)] hover:underline"
+                  aria-pressed={writingLevel === lvl}
+                  onClick={() => handleSetWritingLevel(lvl)}
+                  className={
+                    writingLevel === lvl
+                      ? 'theme-btn-primary px-2 py-0.5 text-[11px] font-medium'
+                      : 'theme-btn-secondary px-2 py-0.5 text-[11px] font-medium'
+                  }
                 >
-                  Ulangi dari level 1
+                  {lvl}
                 </button>
-              )}
+              ))}
+              <span className="text-[11px] text-[var(--color-muted)]">dari 4</span>
             </div>
             {showTrace && (
               <div className="theme-card-subtle p-3">

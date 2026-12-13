@@ -127,7 +127,9 @@ Deployed on **Vercel**. `vercel.json` provides an SPA rewrite to `index.html` an
 
 ## License
 
-No license specified yet. Add a `LICENSE` file to define one.
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+Note: the stroke-order dataset (`src/data/datasets/writing-system/stroke-order.json`) is derived from [KanjiVG](https://kanjivg.tagaini.net) and remains under CC BY-SA 3.0; attribution is shown in the app wherever the diagrams appear.
 
 ## Author
 

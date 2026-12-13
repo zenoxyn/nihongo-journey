@@ -50,6 +50,22 @@ function assertUniqueKeys(items: Array<{ contentKey: string }>, label: string): 
   return set;
 }
 
+// contentHash is the sha256 of the JSON-serialized entry without the hash
+// field itself. Recompute it so editing an entry without refreshing its
+// hash fails validation instead of passing silently.
+function assertContentHashes(
+  items: Array<{ contentKey: string; contentHash?: string }>,
+  label: string,
+): void {
+  for (const item of items) {
+    if (typeof item.contentHash !== 'string') continue;
+    const { contentHash, ...rest } = item;
+    if (sha256(rest) !== contentHash) {
+      throw new Error(`Stale contentHash in ${label}: ${item.contentKey}`);
+    }
+  }
+}
+
 function main() {
   const manifest = readJson<ContentManifest>('manifest.json');
 
@@ -134,6 +150,19 @@ function main() {
     ...z.array(AssessmentSchema).parse(readJson('datasets/examinations/simulations-n5.json')),
     ...z.array(AssessmentSchema).parse(readJson('datasets/examinations/lesson-practice-eval.json')),
   ];
+
+  // 2b. Per-entry contentHash integrity (where the field exists)
+  assertContentHashes(modules, 'modules');
+  assertContentHashes(units, 'units');
+  assertContentHashes(kana, 'kana');
+  assertContentHashes(vocabulary, 'vocabulary');
+  assertContentHashes(kanji, 'kanji');
+  assertContentHashes(grammarPatterns, 'grammarPatterns');
+  assertContentHashes(readingPassages, 'readingPassages');
+  assertContentHashes(listeningScripts, 'listeningScripts');
+  assertContentHashes(lessons, 'lessons');
+  assertContentHashes(questions, 'questions');
+  assertContentHashes(assessments, 'assessments');
 
   // 3. Unique key sets
   const sourceKeys = assertUniqueKeys(sources, 'sources');

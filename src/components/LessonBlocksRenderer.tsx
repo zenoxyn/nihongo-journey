@@ -2,11 +2,29 @@ import { ArrowRight, BookOpen } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
 import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
 import { ListeningAudioPlayer, SpeechButton } from '@/src/components/SpeechPlayer';
-import { StrokeOrderDiagram } from '@/src/components/StrokeOrderDiagram';
+import {
+  StrokeOrderAttribution,
+  StrokeOrderDiagram,
+  hasStrokeOrder,
+} from '@/src/components/StrokeOrderDiagram';
 import { parseListeningSegments } from '@/src/services';
 import type { LessonBlock } from '@/src/types/content';
 
+function blocksContainStrokeDiagram(blocks: LessonBlock[]): boolean {
+  return blocks.some((block) => {
+    if (block.blockType !== 'main_material' || !Array.isArray(block.payload)) return false;
+    return (block.payload as Array<Record<string, unknown>>).some(
+      (item) =>
+        item !== null &&
+        typeof item === 'object' &&
+        ('char' in item || 'kanji_id' in item) &&
+        hasStrokeOrder(String(item.char ?? '')),
+    );
+  });
+}
+
 export function LessonBlocksRenderer({ blocks }: { blocks: LessonBlock[] }) {
+  const showStrokeAttribution = blocksContainStrokeDiagram(blocks);
   return (
     <div className="space-y-3.5 sm:space-y-6">
       {blocks.map((block, idx) => (
@@ -20,6 +38,9 @@ export function LessonBlocksRenderer({ blocks }: { blocks: LessonBlock[] }) {
           <BlockBody block={block} />
         </section>
       ))}
+      {showStrokeAttribution && (
+        <StrokeOrderAttribution className="text-[11px] text-[var(--color-muted)]" />
+      )}
     </div>
   );
 }
@@ -193,7 +214,7 @@ function BlockBody({ block }: { block: LessonBlock }) {
             </div>
             <StrokeOrderDiagram
               char={String(ch.char)}
-              className="w-16 h-16 sm:w-20 sm:h-20 mx-auto mt-1.5 text-[var(--color-text)]"
+              className="w-20 h-20 sm:w-24 sm:h-24 mx-auto mt-1.5 text-[var(--color-text)]"
             />
             <div className="mt-1 text-sm font-medium text-[var(--color-text)]">
               {String(ch.romaji)}
@@ -224,7 +245,7 @@ function BlockBody({ block }: { block: LessonBlock }) {
             </span>
             <StrokeOrderDiagram
               char={String(k.char)}
-              className="w-14 h-14 shrink-0 text-[var(--color-text)]"
+              className="w-[72px] h-[72px] shrink-0 text-[var(--color-text)]"
             />
             <div className="min-w-0 space-y-1">
               <div className="font-medium text-[var(--color-text)]">

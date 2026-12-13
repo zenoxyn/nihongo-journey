@@ -50,10 +50,10 @@ export function StrokeOrderDiagram({
           key={i}
           x={x}
           y={y}
-          fontSize={10.5}
+          fontSize={12.5}
           fontWeight={700}
           stroke="var(--color-surface, #FFFFFF)"
-          strokeWidth={3}
+          strokeWidth={3.5}
           strokeLinejoin="round"
           paintOrder="stroke"
           style={{ fill: 'var(--color-danger, #DC2626)' }}

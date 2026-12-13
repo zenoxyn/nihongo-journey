@@ -45,7 +45,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "一 satu イチ イツ ひと.つ ichi itsu hitotsu ichi itsu hitotsu angka dan satuan",
     "status": "published",
-    "contentHash": "c76da328f57a3cffecc2de3600777755b139ed8d779cb2dbbd2ad57a8dc98228"
+    "contentHash": "78e80cffed034e512cd43fa4de325adeeade971960064b6deed17665dfecdae4"
   },
   {
     "contentKey": "KAN-002",
@@ -91,7 +91,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "二 dua ニ ふた.つ ni futatsu ni futatsu angka dan satuan",
     "status": "published",
-    "contentHash": "e5f9dc6baefa72592ad7de07be8630e97e6089b4b1c7e03646102f8546cacbc1"
+    "contentHash": "50d4633f636ae30eeb1206b28478dffe79029c793a796d21c68c8d5e9b318fb2"
   },
   {
     "contentKey": "KAN-003",
@@ -131,7 +131,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "三 tiga サン みっ.つ san mittsu san mittsu angka dan satuan",
     "status": "published",
-    "contentHash": "23a1c9ac8cb96dd500de022c36d2768510a0ff2d85ad8883ab4122f132aedfac"
+    "contentHash": "fa649ce8688fd251e2919462ffeeee5dc22eaf1f846f3762d2e8b7bc772890c0"
   },
   {
     "contentKey": "KAN-004",
@@ -171,7 +171,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "十 sepuluh ジュウ とお jū tō ju to angka dan satuan",
     "status": "published",
-    "contentHash": "7925957cd5f7fd3bdbc6e88156adaadcb4673f099d8396ef9b9aa99d6964c86b"
+    "contentHash": "9c111127d027c9605bb54dc839c0b7b62296b07b3ae32421fa128f70aad95a6b"
   },
   {
     "contentKey": "KAN-005",
@@ -221,7 +221,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "日 hari / matahari ニチ ジツ ひ か nichi jitsu hi ka nichi jitsu hi ka hari dan unsur alam",
     "status": "published",
-    "contentHash": "1c7a2a0befa4f41abf05e758749e277e23d73a1fa7cb49c6f770819d6d12de7d"
+    "contentHash": "c90ebefc69ba76eab6952b62dfcc0a532e3c43aca507dc315fc90023f8fb3074"
   },
   {
     "contentKey": "KAN-006",
@@ -261,7 +261,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "水 air スイ みず sui mizu sui mizu hari dan unsur alam",
     "status": "published",
-    "contentHash": "01099aee18f8bf9560674a3542756010a2e0987e361038e9fdfbdadebc7a28fc"
+    "contentHash": "6503914e5882e9875a779019118acbcffb38b00f4808d5ef588f76173366c4a1"
   },
   {
     "contentKey": "KAN-007",
@@ -303,7 +303,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "人 orang ジン ニン ひと jin nin hito jin nin hito manusia dan keluarga",
     "status": "published",
-    "contentHash": "3ab5ab3008a9e70eddcef6b525bad57e72f634ac3726f10c397ade6837f85d17"
+    "contentHash": "e2c3fdcd5a6e6386bd6c35edd78bee6608724aa03ca8be5d9b0f5e671a9f5c45"
   },
   {
     "contentKey": "KAN-008",
@@ -343,7 +343,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "目 mata モク め moku me moku me bagian tubuh",
     "status": "published",
-    "contentHash": "6bab2efbc693e9e56b878bba037d61fb911e1c07993caa97a2542764f7dd8b18"
+    "contentHash": "352662fe4c85ab0dba7abe406dda70381fb0dc9f5a5e6c185cc75987efbe4ca5"
   },
   {
     "contentKey": "KAN-009",
@@ -385,7 +385,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "大 besar ダイ タイ おお.きい dai tai ōkii dai tai okii posisi dan ukuran",
     "status": "published",
-    "contentHash": "0a14fa193a4a8764c8c5d740dcc0273cb5beefa156de32282ebe2d2d5939df55"
+    "contentHash": "9cb085acfb764df4407e32bac5af7a9c3c30eb4a455489f08660b2e5bdf14c26"
   },
   {
     "contentKey": "KAN-010",
@@ -431,7 +431,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "学 belajar / ilmu ガク まな.ぶ gaku manabu gaku manabu sekolah dan bahasa",
     "status": "published",
-    "contentHash": "7a2bb67d800eb457a0a9cbe132ccdb25143c5695599bd8fbf0e2702a214328e8"
+    "contentHash": "665bdee6684288e24be5074ce505c4b0c5b76ff800c6e8726fd85f6867849b0a"
   },
   {
     "contentKey": "KAN-011",
@@ -471,7 +471,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "時 waktu / jam ジ とき ji toki ji toki waktu",
     "status": "published",
-    "contentHash": "1d92f80c37c54d281a648f88bba02bce1e639972635be6bb951c1cb94ac118a2"
+    "contentHash": "3a8942507921aaf3c39b78547f016d8d347729eb7d9dcdecf55edbda73f91df1"
   },
   {
     "contentKey": "KAN-012",
@@ -513,7 +513,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "週 minggu (pekan) シュウ shū shu waktu",
     "status": "published",
-    "contentHash": "bc4c75a719d867c1b34eb6115b83f996da9d4de945a91a9b0a3d45bf67f7f3a9"
+    "contentHash": "1fd5fae447ef3af6e4746a4bead44c6c519bb0b279d18d92e92fa36888cd9801"
   },
   {
     "contentKey": "KAN-013",
@@ -549,7 +549,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "駅 stasiun エキ eki eki tempat dan arah",
     "status": "published",
-    "contentHash": "cbf4f44cc7dda4850c9c979ecbd8e2f001936078a6afae26b86a8fa79ecfc429"
+    "contentHash": "f8da12a24900faacb355e564421f0e4c7593c9216d88251786283bf299bade02"
   },
   {
     "contentKey": "KAN-014",
@@ -589,7 +589,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "東 timur トウ ひがし tō higashi to higashi tempat dan arah",
     "status": "published",
-    "contentHash": "e4f0a73c77307c84b839bf8d7338c42e66261fdb57971d3ef4b57ebf75ca127d"
+    "contentHash": "af1ff5f505674368810d2921ef37f816e714305169d1bcf41488e05c5bfcea54"
   },
   {
     "contentKey": "KAN-015",
@@ -631,7 +631,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "行 pergi コウ ギョウ い.く kō gyō iku ko gyo iku kata kerja",
     "status": "published",
-    "contentHash": "a491264d6da7a014ffef31f2e40ec682b066b992cbc8812f5c16769a617bdbfc"
+    "contentHash": "43f1a65607f371d5845bba1f675468d70b77a2858abe85a22e49807e62aceaf5"
   },
   {
     "contentKey": "KAN-016",
@@ -671,7 +671,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "食 makan ショク た.べる shoku taberu shoku taberu kata kerja",
     "status": "published",
-    "contentHash": "760295e383a43945fb73a0e761c992b606107e63ffd1b0d193d464388ccefdf3"
+    "contentHash": "2e59bab314c0401934f7e4d11a75ad383f4a0c0a028fe1e667f8afdde7e88fe4"
   },
   {
     "contentKey": "KAN-017",
@@ -711,7 +711,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "新 baru シン あたら.しい shin atarashii shin atarashii kata sifat dan benda umum",
     "status": "published",
-    "contentHash": "e6d72ccf1f6b56360ed59fcf6b95fc341399bdca51dbb9933bd898090541c517"
+    "contentHash": "ef2efbd061d4e44c7abe56215ac5b5c573444d9a3984e702670f0e5f6fe5082a"
   },
   {
     "contentKey": "KAN-018",
@@ -757,6 +757,6 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "本 buku / asal ホン もと hon moto hon moto kata sifat dan benda umum",
     "status": "published",
-    "contentHash": "1a268c35902470cb1846bbf4a975968d39fc16047e7acfc2f51e8fe37851aa3a"
+    "contentHash": "48e15ce1226f125703515b16219206bf25b468b5378bea809ec701e91c5e18ab"
   }
 ]

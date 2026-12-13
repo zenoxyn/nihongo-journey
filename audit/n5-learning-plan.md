@@ -291,3 +291,38 @@ prompt install Chrome konsisten. Tanpa dependensi baru bila bisa.
 - Catatan saran lama "U7" dengan isi di atas **dicoret dari rencana ini**
   atas persetujuan pemilik. Verifikasi perangkat nyata oleh pemilik tetap
   hal personal yang berguna, tetapi bukan workstream pengembangan.
+
+## 15. Rencana eksekusi WS11–WS17 (batch paralel + supervisor)
+
+Dikerjakan dalam **satu batch paralel** oleh agent dengan kepemilikan file
+tidak overlap, lalu integrasi & validasi oleh supervisor (gate penuh,
+audit dedupe ulang, Playwright penuh, commit per batch):
+
+| Agent | Workstream | File utama | Verifikasi khas |
+|---|---|---|---|
+| A | WS11 menulis progresif | `StrokeTracer`, halaman kana/kanji, service progres baru, storage/ekspor, route sesi | Unit progresi level; Playwright level 3 tanpa panduan |
+| B | WS12 lesson + grammar baru | `lessons-index`, file lesson baru (vocab/kanji/grammar), `grammar-patterns/examples`, `curriculum/path.json` | `content:validate` (hash per entri) |
+| C | WS13 statistik + WS14 backup | Dashboard, Settings, service agregasi + goal storage | Unit agregasi timezone; Playwright kartu statistik & banner backup |
+| D | WS15 simpan kalimat + WS16 cheat sheet | `LessonBlocksRenderer`, GrammarDetail, halaman cheat sheet baru, `index.css` print | Playwright simpan kalimat & halaman cetak |
+| E | WS17 ikon PWA asli | `public/icon-*.png`, `manifest.webmanifest` | Header PNG 192/512 terverifikasi; spec PWA lama tetap hijau |
+
+Keputusan desain yang dikunci supervisor untuk batch ini:
+
+- **WS11:** level per karakter 1–4 (trace penuh → titik awal+nomor →
+  nomor saja → kosong); naik bila lulus tanpa skip, turun setelah 2 gagal
+  beruntun; progres ikut export/import (field opsional).
+- **WS12:** lesson baru bersifat *content-only* (`hasEvaluation: false`,
+  pola LES-JLP-001..004) agar tidak butuh asesmen baru; ditempel di akhir
+  urutan global (`pathPosition` baru teratas) sehingga lesson lama tidak
+  berubah nomor. Grammar baru sebagai pola+contoh referensi (masuk SRS
+  grammar WS2 yang sudah ada).
+- **WS13:** agregasi murni dari `xpEvents`/`reviewLogs`/`timeSpentMs`
+  responses per tanggal lokal timezone pengguna; tanpa dependensi grafik.
+- **WS14:** `lastExportAt` dicatat saat export JSON berhasil (dan tidak
+  saat impor), banner muncul bila belum pernah atau >30 hari.
+- **WS15:** tombol simpan memakai `PersonalVocabService.create` yang ada;
+  duplikat ditangani dengan toast info, bukan error.
+- **WS16:** route `/grammar/cheat-sheet` (statis mengalahkan `:grammarId`);
+  stylesheet print menyembunyikan navigasi app.
+- **WS17:** PNG dibuat dari favicon SVG via Chromium headless (tanpa
+  dependensi baru); maskable dengan latar tema + padding safe-zone.

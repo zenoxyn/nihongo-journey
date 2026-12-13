@@ -1,7 +1,7 @@
 # Rencana Pengembangan Fitur Pembelajaran N5 — Nihongo Journey
 
 Tanggal: 13 Desember 2026
-Status: **WS1–WS10 sudah diimplementasikan dan ter-commit. WS11 dan usulan §14 belum dikerjakan.**
+Status: **WS1–WS10 sudah diimplementasikan dan ter-commit. WS11 dan WS12–WS17 (§14) belum dikerjakan.**
 Konteks pemilik: aplikasi untuk belajar sendiri (bukan untuk dijual); review penutur
 asli **tidak** menjadi gate — kualitas konten dijaga lewat template dari pola/
 contoh yang sudah ada di data + validasi mekanis, dan dikoreksi alami selama
@@ -219,9 +219,14 @@ Tangangga per karakter (disimpan per karakter per pengguna):
    menulis dari ingatan; prioritas naik karena ini permintaan langsung
    pemilik dan fondasinya (tracer + skoring) sudah jadi.
 6. **WS5 simulator + WS6 dashboard target** — motivasi & diagnosis.
-7. Sisanya (WS3 tahap B, WS7, WS8, WS9, WS10) sesuai kebutuhan pemakaian —
-   tidak ada yang wajib; bundle tahap 2 juga tetap opsional (hanya bila
-   terasa lambat di HP).
+7. **WS12 lesson materi baru + grammar lanjutan** — nilai belajar terbesar
+   berikutnya setelah WS11.
+8. **WS13 statistik mingguan, WS14 pengingat backup, WS15 simpan kalimat,
+   WS16 cheat sheet, WS17 ikon PWA** — quick-win berurutan, bisa diselipkan
+   lebih dulu dari WS12 bila mau (masing-masing slice kecil yang berdiri sendiri).
+9. Sisanya (WS3 tahap B, WS7, WS8, WS9, WS10) sesuai kebutuhan pemakaian —
+   tidak ada yang wajib. Split bundle tahap 2 dan penilaian ucapan ASR
+   **tidak masuk rencana** (keputusan pemilik, 13 Desember 2026).
 
 ## 13. Di luar lingkup
 
@@ -231,12 +236,13 @@ Tangangga per karakter (disimpan per karakter per pengguna):
 - Split bundle examinations/lessons tahap 2 sebelum ada keluhan nyata.
 - Penjualan/komersialisasi dan perubahan lisensi (MIT tetap).
 
-## 14. Usulan tambahan di luar WS1–WS11 (belum dikerjakan)
+## 14. Workstream lanjutan yang disetujui (WS12–WS17)
 
-Dicatat 13 Desember 2026 atas usulan pemilik setelah WS1–WS10 selesai.
-Belum menjadi komitmen urutan — dipilih per kebutuhan pemakaian.
+Disetujui pemilik 13 Desember 2026 (setelah WS1–WS10 selesai) dan menjadi
+bagian resmi rencana ini. Dikerjakan berurutan sesuai §12 atau diselipkan
+sebagai slice kecil yang berdiri sendiri.
 
-### U1 — Lesson untuk materi baru + paket grammar lanjutan
+### WS12 — Lesson untuk materi baru + paket grammar lanjutan
 Kosakata 220 dan kanji 100 saat ini hidup di kamus + SRS, tetapi lesson
 resmi (MOD-002/MOD-004) baru mengajar subset awalnya.
 - Paket lesson penguat per tema dari entri kamus yang ada (mis. angka &
@@ -249,41 +255,39 @@ resmi (MOD-002/MOD-004) baru mengajar subset awalnya.
   pengantar) / dll. — pola dan contoh mengikuti gaya 24 pola yang ada,
   lalu grammar SRS (WS2) otomatis menampungnya.
 
-### U2 — Grafik statistik mingguan di dashboard
+### WS13 — Grafik statistik mingguan di dashboard
 Diagram batang dari data yang sudah tersimpan: XP per hari (dari
 `xpEvents`), kartu review selesai per hari (`reviewLogs`), dan estimasi
 menit belajar (jumlah `timeSpentMs` responses per hari) untuk 7/28 hari
 terakhir, berbasis timezone pengguna. Tanpa library grafik (div/CSS).
 
-### U3 — Pengingat backup
+### WS14 — Pengingat backup
 Simpan `lastExportAt` setiap export JSON berhasil; dashboard & halaman
 Pengaturan menampilkan peringatan bila >30 hari ("Terakhir backup: … —
 export sekarang"), dan tombol export dibuat lebih menonjol. (Tanggal
 target & data belajar tetap local-first; ini jaring pengaman manual.)
 
-### U4 — Simpan kalimat ke kosakata pribadi
+### WS15 — Simpan kalimat ke kosakata pribadi
 Aksi "Simpan kalimat ini" pada contoh kalimat di lesson/grammar/reading:
 menyimpan kalimat Jepang + bacaan + arti ke kosakata pribadi (lewat
 `PersonalVocabService.create` yang ada), otomatis masuk SRS personal.
 Tanpa perubahan skema.
 
-### U5 — Papan cheat grammar printable
+### WS16 — Papan cheat grammar printable
 Halaman ringkasan semua pola grammar (struktur + satu contoh + arti)
 dengan stylesheet print (nav disembunyikan, layout bersih satu kolom)
 untuk dicetak/dibaca offline. Tautan dari halaman Tata Bahasa.
 
-### U6 — Ikon PWA PNG asli 192/512 (+maskable)
+### WS17 — Ikon PWA PNG asli 192/512 (+maskable)
 Generate dari favicon SVG yang ada (rasterisasi via browser/script lokal),
 tambahkan ke `manifest.webmanifest` (termasuk varian maskable), supaya
 prompt install Chrome konsisten. Tanpa dependensi baru bila bisa.
 
-### U7 — Kandidat opsional (kerjakan hanya bila terasa perlu)
-- **Split bundle tahap 2:** examinations & badan lesson lazy per modul
-  (metadata index tipis + loader); potensi chunk utama ±1,13 MB → jauh
-  lebih kecil. Ditunda selama pemakaian pribadi terasa cukup cepat.
-- **Penilaian ucapan (ASR):** `SpeechRecognition` (ja-JP) untuk memberi
-  skor kesamaan ucapan shadowing (WS7). Catatan privasi: Chrome mengirim
-  audio ke Google — fitur opt-in eksplisit bila dikerjakan.
-- **Verifikasi perangkat nyata** oleh pemilik (5 menit): TTS di HP sendiri,
-  layout, dan alur satu lesson penuh — satu-satunya verifikasi yang tidak
-  bisa dilakukan dari lingkungan pengembangan.
+### Tidak direncanakan (keputusan pemilik, 13 Desember 2026)
+
+- **Split bundle tahap 2** (examinations & badan lesson lazy per modul):
+  tidak masuk rencana; performa sekarang sudah cukup untuk pemakaian pribadi.
+- **Penilaian ucapan otomatis (ASR):** tidak masuk rencana.
+- Catatan saran lama "U7" dengan isi di atas **dicoret dari rencana ini**
+  atas persetujuan pemilik. Verifikasi perangkat nyata oleh pemilik tetap
+  hal personal yang berguna, tetapi bukan workstream pengembangan.

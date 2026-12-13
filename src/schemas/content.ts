@@ -126,7 +126,6 @@ export const KanjiEntrySchema = z.object({
   onyomiRomaji: z.array(z.string()),
   kunyomiRomaji: z.array(z.string()),
   strokeCount: z.number().int().positive(),
-  strokeOrder: z.array(z.array(z.number())).nullable(),
   exampleWords: z.array(
     z.object({
       word: z.string().min(1),

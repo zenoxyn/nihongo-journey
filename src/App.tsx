@@ -31,7 +31,12 @@ function PageLoader({ children }: { children: React.ReactNode }) {
   return (
     <Suspense
       fallback={
-        <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        <div
+          role="status"
+          aria-live="polite"
+          aria-busy="true"
+          className="theme-card p-8 text-center text-sm text-[var(--color-muted)]"
+        >
           Memuat halaman...
         </div>
       }

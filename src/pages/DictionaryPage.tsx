@@ -103,6 +103,7 @@ export default function DictionaryPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Cari kanji, kana, romaji, atau arti..."
+            aria-label="Cari kosakata, kanji, atau tata bahasa berdasarkan kanji, kana, romaji, atau arti"
             className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm theme-input"
           />
         </div>

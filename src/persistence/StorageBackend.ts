@@ -21,6 +21,12 @@ export function createMemoryStorage(): StorageBackend {
   };
 }
 
+export const STORAGE_PROBE_KEY = 'nihongo:storage-probe';
+
+export function isAppStorageKey(key: string | null | undefined): boolean {
+  return typeof key === 'string' && key.startsWith('nihongo:') && key !== STORAGE_PROBE_KEY;
+}
+
 export function probeStorageWritable(backend: StorageBackend): boolean {
   try {
     backend.setItem('nihongo:storage-probe', '1');

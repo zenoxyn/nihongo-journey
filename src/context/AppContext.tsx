@@ -1,5 +1,13 @@
-import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { LocalStorageAdapter, StorageWriteError } from '@/src/persistence';
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
+import { isAppStorageKey, LocalStorageAdapter, StorageWriteError } from '@/src/persistence';
 import {
   AchievementService,
   AttemptService,
@@ -71,6 +79,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [systemPrefersDark, setSystemPrefersDark] = useState<boolean>(() => getSystemPrefersDark());
   const [revision, setRevision] = useState(0);
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
+  const [showOtherTabWarning, setShowOtherTabWarning] = useState(false);
+  const otherTabDismissedAtRef = useRef(0);
 
   const resolvedTheme: 'light' | 'dark' =
     settings.theme === 'dark' || (settings.theme === 'system' && systemPrefersDark)
@@ -114,6 +124,22 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       );
     }
   }, [storageIsPersistent, showToast]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const handler = (e: StorageEvent) => {
+      if (!isAppStorageKey(e.key)) return;
+      if (Date.now() - otherTabDismissedAtRef.current < 10_000) return;
+      setShowOtherTabWarning(true);
+    };
+    window.addEventListener('storage', handler);
+    return () => window.removeEventListener('storage', handler);
+  }, []);
+
+  const dismissOtherTabWarning = useCallback(() => {
+    setShowOtherTabWarning(false);
+    otherTabDismissedAtRef.current = Date.now();
+  }, []);
 
   const updateSettings = useCallback(
     (patch: Partial<UserSettings>) => {
@@ -185,7 +211,38 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     dismissToast,
   };
 
-  return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
+  return (
+    <AppContext.Provider value={value}>
+      {showOtherTabWarning ? (
+        <div
+          role="alert"
+          className="flex flex-wrap items-center gap-2 px-4 py-2.5 text-xs sm:text-sm border-b border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text)]"
+        >
+          <span className="flex-1 min-w-[200px]">
+            {
+              'Data diperbarui di tab lain. Perubahan di tab ini bisa tertimpa — muat ulang halaman untuk melihat data terbaru.'
+            }
+          </span>
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="px-3 py-1.5 rounded-md border border-[var(--color-border)] font-medium"
+          >
+            Muat ulang
+          </button>
+          <button
+            type="button"
+            onClick={dismissOtherTabWarning}
+            aria-label="Tutup"
+            className="px-3 py-1.5 rounded-md font-medium text-[var(--color-text-secondary)]"
+          >
+            Tutup
+          </button>
+        </div>
+      ) : null}
+      {children}
+    </AppContext.Provider>
+  );
 }
 
 export function useApp(): AppContextValue {

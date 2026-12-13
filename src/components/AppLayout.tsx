@@ -22,7 +22,7 @@ import {
   TrainFront,
   X,
 } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet } from 'react-router';
 import { useApp } from '@/src/context/AppContext';
 import { type AppThemeId, THEME_LIST, useTheme } from '@/src/theme';
@@ -42,6 +42,76 @@ export function AppLayout() {
   const { themeId, themeMode, labels, setTheme, toggleThemeMode } = useTheme();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [quickThemeOpen, setQuickThemeOpen] = useState(false);
+
+  const drawerPanelRef = useRef<HTMLDivElement | null>(null);
+  const drawerCloseRef = useRef<HTMLButtonElement | null>(null);
+  const drawerReturnFocusRef = useRef<HTMLElement | null>(null);
+  const quickThemeTriggerRef = useRef<HTMLButtonElement | null>(null);
+
+  const openDrawer = (trigger: HTMLElement) => {
+    drawerReturnFocusRef.current = trigger;
+    setDrawerOpen(true);
+  };
+
+  const closeDrawer = () => {
+    setDrawerOpen(false);
+    requestAnimationFrame(() => drawerReturnFocusRef.current?.focus());
+  };
+
+  // Modal drawer: initial focus on the close button, Escape closes, and Tab
+  // is trapped inside the panel while it is open.
+  useEffect(() => {
+    if (!drawerOpen) return;
+    drawerCloseRef.current?.focus();
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeDrawer();
+        return;
+      }
+      if (e.key !== 'Tab') return;
+      const panel = drawerPanelRef.current;
+      if (!panel) return;
+      const focusable = Array.from(
+        panel.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        )
+      );
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement;
+      if (e.shiftKey) {
+        if (active === first || !panel.contains(active as Node)) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else if (active === last || !panel.contains(active as Node)) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+    // closeDrawer only touches refs/setState, so it is stable enough here.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [drawerOpen]);
+
+  // Quick theme menu: Escape closes and returns focus to its trigger.
+  useEffect(() => {
+    if (!quickThemeOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setQuickThemeOpen(false);
+        quickThemeTriggerRef.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [quickThemeOpen]);
 
   const totalXp = services.xp.getTotalXp();
   const rpgLevel = Math.floor(totalXp / 100) + 1;
@@ -117,6 +187,12 @@ export function AppLayout() {
 
   return (
     <div className="min-h-screen bg-[var(--color-bg)] text-[var(--color-text)] flex flex-col lg:flex-row">
+      <a
+        href="#konten-utama"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:rounded-lg focus:bg-[var(--color-primary)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--color-primary-contrast)]"
+      >
+        Lewati ke konten
+      </a>
       {/* Desktop Sidebar */}
       <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 theme-sidebar border-r sticky top-0 h-screen">
         <div className="px-5 py-5 border-b theme-divider space-y-2">
@@ -205,9 +281,11 @@ export function AppLayout() {
           <div className="pt-1 space-y-1">
             <div className="flex items-center gap-1">
               <button
+                ref={quickThemeTriggerRef}
                 type="button"
                 onClick={() => setQuickThemeOpen((o) => !o)}
                 aria-expanded={quickThemeOpen}
+                aria-haspopup="menu"
                 aria-label="Ganti tema tampilan"
                 className="flex-1 min-w-0 flex items-center justify-between gap-2 px-3 py-2 rounded-lg text-sm font-medium text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text)] transition-colors whitespace-nowrap"
               >
@@ -319,7 +397,10 @@ export function AppLayout() {
           <button
             type="button"
             aria-label="Buka menu navigasi"
-            onClick={() => setDrawerOpen(true)}
+            aria-expanded={drawerOpen}
+            aria-haspopup="dialog"
+            aria-controls="menu-navigasi-mobile"
+            onClick={(e) => openDrawer(e.currentTarget)}
             className="p-2 rounded-lg text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]"
           >
             <Menu className="w-5 h-5" aria-hidden="true" />
@@ -332,10 +413,17 @@ export function AppLayout() {
         <div className="lg:hidden fixed inset-0 z-50 flex">
           <div
             className="fixed inset-0 bg-black/50"
-            onClick={() => setDrawerOpen(false)}
+            onClick={() => closeDrawer()}
             aria-hidden="true"
           />
-          <div className="relative ml-auto w-72 max-w-[85vw] theme-sidebar h-full border-l p-4 flex flex-col">
+          <div
+            ref={drawerPanelRef}
+            id="menu-navigasi-mobile"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu navigasi"
+            className="relative ml-auto w-72 max-w-[85vw] theme-sidebar h-full border-l p-4 flex flex-col"
+          >
             <div className="flex items-center justify-between pb-3 border-b theme-divider">
               <div>
                 <span className="font-semibold text-[var(--color-primary)] theme-display">
@@ -344,12 +432,13 @@ export function AppLayout() {
                 <div className="text-[11px] text-[var(--color-muted)]">{labels.brandSubtitle}</div>
               </div>
               <button
+                ref={drawerCloseRef}
                 type="button"
                 aria-label="Tutup menu"
-                onClick={() => setDrawerOpen(false)}
+                onClick={() => closeDrawer()}
                 className="p-1.5 rounded-lg text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]"
               >
-                <X className="w-5 h-5" />
+                <X className="w-5 h-5" aria-hidden="true" />
               </button>
             </div>
             <div className="mt-3 space-y-1 flex-1 overflow-y-auto">
@@ -360,7 +449,7 @@ export function AppLayout() {
                     key={item.to}
                     to={item.to}
                     end={Boolean(item.end)}
-                    onClick={() => setDrawerOpen(false)}
+                    onClick={() => closeDrawer()}
                     className={({ isActive }) =>
                       `flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium ${
                         isActive
@@ -413,7 +502,7 @@ export function AppLayout() {
                       type="button"
                       onClick={() => {
                         handleQuickSwitch(t.id);
-                        setDrawerOpen(false);
+                        closeDrawer();
                       }}
                       className={`px-2 py-2 rounded-lg text-[11px] font-medium border text-center transition-colors ${
                         active
@@ -432,7 +521,7 @@ export function AppLayout() {
       )}
 
       {/* Main Content Area */}
-      <main className="flex-1 min-w-0 pb-20 lg:pb-10">
+      <main id="konten-utama" tabIndex={-1} className="flex-1 min-w-0 pb-20 lg:pb-10">
         <div className="max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-6">
           <Outlet />
         </div>
@@ -468,10 +557,14 @@ export function AppLayout() {
         })}
         <button
           type="button"
-          onClick={() => setDrawerOpen(true)}
+          aria-label="Lainnya, buka menu navigasi"
+          aria-expanded={drawerOpen}
+          aria-haspopup="dialog"
+          aria-controls="menu-navigasi-mobile"
+          onClick={(e) => openDrawer(e.currentTarget)}
           className="flex flex-col items-center justify-center gap-1 text-[11px] font-medium text-[var(--color-muted)]"
         >
-          <Menu className="w-5 h-5" />
+          <Menu className="w-5 h-5" aria-hidden="true" />
           <span>Lainnya</span>
         </button>
       </nav>

@@ -269,20 +269,9 @@ export default function ReviewPage() {
 
                 <div className="flashcard-scene w-full aspect-[3/4] relative">
                   <div
-                    role="button"
-                    tabIndex={0}
                     onClick={() => setShowAnswer((s) => !s)}
-                    onKeyDown={(e) => {
-                      if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        setShowAnswer((s) => !s);
-                      }
-                    }}
-                    aria-pressed={showAnswer}
-                    aria-label={showAnswer ? 'Balik ke sisi depan kartu' : 'Balik untuk melihat jawaban'}
                     data-testid="review-flashcard"
-                    className={`flashcard-inner block w-full h-full text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-[var(--color-primary)] rounded-2xl ${
+                    className={`flashcard-inner block w-full h-full text-left cursor-pointer rounded-2xl ${
                       showAnswer ? 'is-flipped' : ''
                     }`}
                   >
@@ -353,6 +342,21 @@ export default function ReviewPage() {
                     </div>
                   </div>
                 </div>
+              </div>
+
+              <div className="flex justify-center">
+                <button
+                  type="button"
+                  onClick={() => setShowAnswer((s) => !s)}
+                  aria-pressed={showAnswer}
+                  aria-label={
+                    showAnswer ? 'Balik kartu ke sisi depan' : 'Balik kartu untuk melihat jawaban'
+                  }
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 theme-btn-secondary text-sm font-semibold text-[var(--color-primary)]"
+                >
+                  <Eye className="w-4 h-4" aria-hidden="true" />
+                  <span>{showAnswer ? 'Balik ke Depan' : 'Balik Kartu'}</span>
+                </button>
               </div>
 
               {showAnswer && (

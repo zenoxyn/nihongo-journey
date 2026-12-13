@@ -102,6 +102,7 @@ export default function KanaPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Cari romaji atau kana..."
+            aria-label="Cari karakter kana berdasarkan romaji atau kana"
             className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm theme-input"
           />
         </div>

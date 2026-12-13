@@ -134,7 +134,6 @@ export interface KanjiEntry {
   onyomiRomaji: string[];
   kunyomiRomaji: string[];
   strokeCount: number;
-  strokeOrder: number[][] | null;
   exampleWords: KanjiExampleWord[];
   exampleSentence: KanjiExampleSentence;
   usageNote: string | null;

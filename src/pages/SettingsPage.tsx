@@ -77,6 +77,8 @@ export default function SettingsPage() {
     try {
       const text = await file.text();
       const summary = services.exportImport.importJson(text, importMode);
+      if (summary.appTheme) setTheme(summary.appTheme);
+      if (summary.appThemeMode) setThemeMode(summary.appThemeMode);
       const latest = services.settings.getSettings();
       updateSettings(latest);
       setThresholdInput(String(latest.masteryThresholdPercent));

@@ -236,20 +236,9 @@ export default function LessonFlashcardsPage() {
 
             <div className="flashcard-scene w-full aspect-[3/4] relative">
               <div
-                role="button"
-                tabIndex={0}
                 onClick={() => setFlipped((f) => !f)}
-                onKeyDown={(e) => {
-                  if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    setFlipped((f) => !f);
-                  }
-                }}
-                aria-pressed={flipped}
-                aria-label={flipped ? 'Balik ke sisi depan kartu' : 'Balik untuk melihat jawaban'}
                 data-testid="flashcard-card"
-                className={`flashcard-inner block w-full h-full text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-[var(--color-primary)] rounded-2xl ${
+                className={`flashcard-inner block w-full h-full text-left cursor-pointer rounded-2xl ${
                   flipped ? 'is-flipped' : ''
                 }`}
               >
@@ -338,6 +327,8 @@ export default function LessonFlashcardsPage() {
             <button
               type="button"
               onClick={() => setFlipped((f) => !f)}
+              aria-pressed={flipped}
+              aria-label={flipped ? 'Balik kartu ke sisi depan' : 'Balik kartu untuk melihat jawaban'}
               className="px-3.5 py-2.5 theme-btn-secondary text-xs font-semibold text-[var(--color-primary)] shrink-0"
             >
               Balik

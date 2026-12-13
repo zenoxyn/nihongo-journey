@@ -375,7 +375,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Aturannya sama dengan hiragana: ゛ mengubah bunyi menjadi bersuara dan ゜ menghasilkan 'p'. Yōon katakana memakai ャ ュ ョ kecil: シャ (sha), ジュ (ju), チョ (cho). Contoh kata serapan: ジュース (jūsu, jus), チョコレート (chokorēto, cokelat), シャツ (shatsu, kemeja), ニュース (nyūsu, berita)."
+      "payload": "Aturannya sama dengan hiragana: ゛ mengubah bunyi menjadi bersuara dan ゜ menghasilkan 'p'. Yōon katakana memakai ャ ュ ョ kecil: シャ (sha), ジュ (ju), チョ (cho). Contoh kata serapan: ジュース (jūsu, jus), チョコレート (chokorēto, cokelat), シャツ (shatsu, kemeja), ニュース (nyūsu, berita). Diagram urutan goresan hanya tersedia untuk karakter satu huruf; kombinasi yōon katakana dua huruf pada lesson ini (mis. キャ, シャ) dipelajari dari huruf dasarnya."
     },
     {
       "blockType": "examples",
@@ -957,5 +957,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "0deb8de4b6de3f31181da5fc45262f912cf5b9a2720930346174eb4eca0c2623"
+  "contentHash": "af3cb5aa2615b090f0a53ddff65e75163d3588b0bac16d710fb9f2486bfc08d6"
 }

@@ -61,6 +61,7 @@ export default function PersonalVocabularyPage() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Cari kosakata pribadi Anda..."
+          aria-label="Cari kosakata pribadi Anda"
           className="w-full pl-9 pr-3 py-2.5 text-sm theme-input"
         />
       </div>

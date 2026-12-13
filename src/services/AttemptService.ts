@@ -6,7 +6,7 @@ import {
 } from '@/src/content/contentRegistry';
 import type { LocalStorageAdapter } from '@/src/persistence';
 import type { Assessment, Question } from '@/src/types/content';
-import type { AttemptResponse, QuizAttempt } from '@/src/types/user';
+import type { AttemptResponse, QuizAttempt, XpEvent } from '@/src/types/user';
 import { AchievementService } from './AchievementService';
 import {
   computeAttemptSummary,
@@ -79,6 +79,10 @@ export class AttemptService {
       return this.finalizeAttempt(attempt.id, 'expired', attempt.expiresAt);
     }
 
+    if (attempt.status === 'submitted' || attempt.status === 'expired') {
+      this.reconcileSimulationAttemptXp(attempt, assessment, nowUtc);
+    }
+
     const responses = this.storage
       .getResponses()
       .filter((r) => r.attemptId === attempt.id)
@@ -111,7 +115,8 @@ export class AttemptService {
 
     if (existing) {
       if (existing.expiresAt !== null && nowUtc >= existing.expiresAt) {
-        this.finalizeAttempt(existing.id, 'expired', existing.expiresAt);
+        const finalized = this.finalizeAttempt(existing.id, 'expired', existing.expiresAt);
+        this.reconcileSimulationAttemptXp(finalized.attempt, finalized.assessment, nowUtc);
       } else {
         const responses = this.storage
           .getResponses()
@@ -244,6 +249,69 @@ export class AttemptService {
     this.storage.saveAttempts(next);
   }
 
+  private awardSimulationAttemptXp(
+    attemptId: string,
+    assessment: Assessment,
+    submittedAt: string,
+    timezone: string
+  ): XpEvent | null {
+    return this.xpService.awardIfNew({
+      eventType: 'attempt_submitted',
+      xp: XP_CONFIG.SIMULATION_SUBMITTED,
+      idempotencyKey: `attempt_submitted:${attemptId}`,
+      sourceType: 'assessment',
+      sourceId: assessment.contentKey,
+      occurredAt: submittedAt,
+      timezone,
+    });
+  }
+
+  private reconcileSimulationAttemptXp(
+    attempt: QuizAttempt,
+    assessment: Assessment,
+    fallbackNowUtc: string
+  ): void {
+    if (assessment.assessmentType !== 'simulation') return;
+    if (attempt.status !== 'submitted' && attempt.status !== 'expired') return;
+    const idempotencyKey = `attempt_submitted:${attempt.id}`;
+    if (this.storage.getXpEvents().some((e) => e.idempotencyKey === idempotencyKey)) return;
+
+    const responses = this.storage.getResponses().filter((r) => r.attemptId === attempt.id);
+    let eligible: boolean;
+    if (responses.length > 0) {
+      const summary = computeAttemptSummary(responses, assessment.sections);
+      if (summary.scorableCount > 0) {
+        // Same gate as finalizeAttempt (half answered); stored correct fraction
+        // is a fallback signal for attempts seeded without consistent responses.
+        eligible =
+          summary.answeredScorableCount / summary.scorableCount >= 0.5 ||
+          (attempt.scorableCount > 0 &&
+            attempt.correctCount !== null &&
+            attempt.correctCount / attempt.scorableCount >= 0.5);
+      } else {
+        eligible =
+          attempt.scorableCount > 0 &&
+          attempt.correctCount !== null &&
+          attempt.correctCount / attempt.scorableCount >= 0.5;
+      }
+    } else {
+      // No persisted responses (e.g. directly seeded attempt): fall back to stored counts.
+      eligible =
+        attempt.scorableCount > 0 &&
+        attempt.correctCount !== null &&
+        attempt.correctCount / attempt.scorableCount >= 0.5;
+    }
+    if (!eligible) return;
+
+    const settings = this.storage.getSettings();
+    this.awardSimulationAttemptXp(
+      attempt.id,
+      assessment,
+      attempt.submittedAt ?? fallbackNowUtc,
+      settings.timezone
+    );
+  }
+
   private finalizeAttempt(
     attemptId: string,
     finalStatus: 'submitted' | 'expired',
@@ -359,15 +427,7 @@ export class AttemptService {
         }
       }
     } else if (assessment.assessmentType === 'simulation' && halfOrMoreAnswered) {
-      this.xpService.awardIfNew({
-        eventType: 'attempt_submitted',
-        xp: XP_CONFIG.SIMULATION_SUBMITTED,
-        idempotencyKey: `attempt_submitted:${attempt.id}`,
-        sourceType: 'assessment',
-        sourceId: assessment.contentKey,
-        occurredAt: submittedAt,
-        timezone: settings.timezone,
-      });
+      this.awardSimulationAttemptXp(attempt.id, assessment, submittedAt, settings.timezone);
     } else if (halfOrMoreAnswered) {
       this.xpService.awardIfNew({
         eventType: 'attempt_submitted',

@@ -11,6 +11,7 @@ export const STORAGE_KEYS = {
   XP_EVENTS: 'nihongo:xpEvents',
   ACHIEVEMENTS: 'nihongo:achievements',
   SCHEMA_VERSION: 'nihongo:schemaVersion',
+  IMPORT_BACKUP: 'nihongo:importBackup',
 } as const;
 
 export const CURRENT_SCHEMA_VERSION = 1;
@@ -156,4 +157,7 @@ export interface ExportData {
   personalVocab: PersonalVocabulary[];
   xpEvents: XpEvent[];
   achievements: UserAchievement[];
+  appTheme?: 'default' | 'rpg' | 'travel';
+  appThemeMode?: 'light' | 'dark';
+  themeMode?: 'light' | 'dark';
 }

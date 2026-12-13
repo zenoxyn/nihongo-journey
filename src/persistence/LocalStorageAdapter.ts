@@ -23,7 +23,7 @@ import {
   type UserSettings,
   type XpEvent,
 } from '@/src/types/user';
-import { mirrorToIndexedDB } from './IndexedDBAdapter';
+import { clearIndexedDB } from './IndexedDBAdapter';
 import { runStorageMigrations } from './migration';
 import {
   createMemoryStorage,
@@ -50,6 +50,7 @@ export class StorageWriteError extends Error {
 
 export class LocalStorageAdapter {
   private readonly backend: StorageBackend;
+  private readonly quarantinedKeys = new Set<string>();
   readonly isPersistent: boolean;
 
   constructor(backend: StorageBackend = getDefaultStorageBackend()) {
@@ -61,23 +62,108 @@ export class LocalStorageAdapter {
       this.isPersistent = false;
     }
     runStorageMigrations(this.backend);
+    // Import journal boot recovery: a leftover backup means a previous
+    // import was hard-killed (or its rollback failed part-way).
+    const backup = this.loadImportBackup();
+    if (backup) {
+      try {
+        this.restoreUserDataSnapshot(backup);
+        this.clearImportBackup();
+      } catch {
+        // Keep the journal so the next boot can retry; never crash boot here.
+      }
+    }
+  }
+
+  private quarantineCorrupt(key: string, raw: string): void {
+    if (this.quarantinedKeys.has(key)) return;
+    this.quarantinedKeys.add(key);
+    try {
+      this.backend.setItem(`${key}:corrupt`, raw);
+    } catch {
+      // Quarantine is best-effort; the Set above still prevents re-quarantining.
+    }
+    console.warn(`[storage] Data korup di "${key}" dikarantina ke "${key}:corrupt".`);
+  }
+
+  getQuarantinedKeys(): string[] {
+    return [...this.quarantinedKeys];
+  }
+
+  captureUserDataSnapshot(): Record<string, string | null> {
+    const raw: Record<string, string | null> = {};
+    for (const key of Object.values(STORAGE_KEYS)) {
+      if (key === STORAGE_KEYS.SCHEMA_VERSION || key === STORAGE_KEYS.IMPORT_BACKUP) continue;
+      raw[key] = this.backend.getItem(key);
+    }
+    return raw;
+  }
+
+  restoreUserDataSnapshot(raw: Record<string, string | null>): void {
+    for (const [key, value] of Object.entries(raw)) {
+      if (value === null) {
+        this.backend.removeItem(key);
+      } else {
+        this.backend.setItem(key, value);
+      }
+    }
+  }
+
+  saveImportBackup(raw: Record<string, string | null>): void {
+    try {
+      this.backend.setItem(STORAGE_KEYS.IMPORT_BACKUP, JSON.stringify(raw));
+    } catch (err) {
+      throw new StorageWriteError(
+        `Gagal menyimpan jurnal impor (${err instanceof Error ? err.message : 'unknown'}).`
+      );
+    }
+  }
+
+  loadImportBackup(): Record<string, string | null> | null {
+    let raw: string | null;
+    try {
+      raw = this.backend.getItem(STORAGE_KEYS.IMPORT_BACKUP);
+    } catch {
+      return null;
+    }
+    if (!raw) return null;
+    try {
+      const parsed = JSON.parse(raw) as unknown;
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return null;
+      const out: Record<string, string | null> = {};
+      for (const [key, value] of Object.entries(parsed as Record<string, unknown>)) {
+        if (value === null || typeof value === 'string') out[key] = value;
+      }
+      return out;
+    } catch {
+      return null;
+    }
+  }
+
+  clearImportBackup(): void {
+    this.backend.removeItem(STORAGE_KEYS.IMPORT_BACKUP);
   }
 
   private readJsonArray<T>(key: string, schema: z.ZodType<T>): T[] {
     const raw = this.backend.getItem(key);
     if (!raw) return [];
+    let parsed: unknown;
     try {
-      const parsed = JSON.parse(raw);
-      if (!Array.isArray(parsed)) return [];
-      const valid: T[] = [];
-      for (const item of parsed) {
-        const res = schema.safeParse(item);
-        if (res.success) valid.push(res.data);
-      }
-      return valid;
+      parsed = JSON.parse(raw);
     } catch {
+      this.quarantineCorrupt(key, raw);
       return [];
     }
+    if (!Array.isArray(parsed)) {
+      this.quarantineCorrupt(key, raw);
+      return [];
+    }
+    const valid: T[] = [];
+    for (const item of parsed) {
+      const res = schema.safeParse(item);
+      if (res.success) valid.push(res.data);
+    }
+    return valid;
   }
 
   private writeJson(key: string, value: unknown): void {
@@ -88,20 +174,24 @@ export class LocalStorageAdapter {
         `Penyimpanan penuh atau gagal menulis data (${err instanceof Error ? err.message : 'unknown'}).`
       );
     }
-    if (key === STORAGE_KEYS.RESPONSES || key === STORAGE_KEYS.REVIEW_CARDS) {
-      void mirrorToIndexedDB(key, value);
-    }
   }
 
   getSettings(): UserSettings {
     const raw = this.backend.getItem(STORAGE_KEYS.SETTINGS);
     if (!raw) return { ...DEFAULT_USER_SETTINGS };
+    let parsedJson: unknown;
     try {
-      const parsed = UserSettingsSchema.safeParse(JSON.parse(raw));
-      return parsed.success ? parsed.data : { ...DEFAULT_USER_SETTINGS };
+      parsedJson = JSON.parse(raw);
     } catch {
+      this.quarantineCorrupt(STORAGE_KEYS.SETTINGS, raw);
       return { ...DEFAULT_USER_SETTINGS };
     }
+    const parsed = UserSettingsSchema.safeParse(parsedJson);
+    if (!parsed.success) {
+      this.quarantineCorrupt(STORAGE_KEYS.SETTINGS, raw);
+      return { ...DEFAULT_USER_SETTINGS };
+    }
+    return parsed.data;
   }
 
   saveSettings(settings: UserSettings): UserSettings {
@@ -181,5 +271,6 @@ export class LocalStorageAdapter {
       }
     });
     this.backend.setItem(STORAGE_KEYS.SCHEMA_VERSION, String(CURRENT_SCHEMA_VERSION));
+    void clearIndexedDB();
   }
 }

@@ -52,8 +52,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"satu\"?",
     "options": [
-      "一",
       "二",
+      "一",
       "三",
       "十"
     ],
@@ -67,7 +67,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一 = satu.",
-    "contentHash": "79ced25cc4269884a2caf8ce6b707d8d88fa397f9e664b8dc6f32073b7d2278b"
+    "contentHash": "16eccfc22915ae25fbdad6544bb8c9e2dddb2d926f0e609ecbf65ffaa7fa2214"
   },
   {
     "contentKey": "QST-KAN-0004",
@@ -77,9 +77,9 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 一人? (satu orang)",
     "options": [
-      "ひとり",
       "ふたり",
       "さんがつ",
+      "ひとり",
       "じゅうがつ"
     ],
     "context": null,
@@ -92,7 +92,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一人 (satu orang) dibaca ひとり (hitori).",
-    "contentHash": "ea8cb5253edf5c97f053f1bf193cb7d54542f1dc06261163f80537c9e88f0406"
+    "contentHash": "5dc919e6faf4560771731961a7d2ddd660e7bf2d220c0804069cd0be5011063e"
   },
   {
     "contentKey": "QST-KAN-0005",
@@ -134,12 +134,11 @@
     "correctAnswer": "ひとり",
     "acceptedAnswers": [
       "ひとり",
-      "hitori",
       "hitori"
     ],
     "acceptedOrders": null,
     "explanation": "一人 dibaca ひとり (hitori).",
-    "contentHash": "3dd60811addaa1ea164e36894f706bbff676fabc015bec66e550437554dd1b64"
+    "contentHash": "aec863324754d04677c04b3d929759d6c85f9451d998871f5681ecbdd2e30735"
   },
   {
     "contentKey": "QST-KAN-0007",
@@ -169,10 +168,10 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 十?",
     "options": [
-      "sepuluh",
       "satu",
       "dua",
-      "tiga"
+      "tiga",
+      "sepuluh"
     ],
     "context": null,
     "difficulty": "easy",
@@ -184,7 +183,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "十 berarti \"sepuluh\".",
-    "contentHash": "30e5e49f189c2de7f4af3744b8779c75715cfafd14997085dbe8dbe98c7c0224"
+    "contentHash": "02125ae232acc66302d422b96caa529bbca8a7eff05ae84e9ac8471217957038"
   },
   {
     "contentKey": "QST-KAN-0009",
@@ -219,8 +218,8 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 十月? (Oktober)",
     "options": [
-      "じゅうがつ",
       "ひとり",
+      "じゅうがつ",
       "ふたり",
       "さんがつ"
     ],
@@ -234,7 +233,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "十月 (Oktober) dibaca じゅうがつ (jūgatsu).",
-    "contentHash": "3cc84edfabaebed50087641e2d390bcad69071a488bf3a938a9ad702d87233e2"
+    "contentHash": "86451649c8cfc8d7a4bed8ef7dfd03af0e8a3c351ea246526f6e544cd29ddd10"
   },
   {
     "contentKey": "QST-KAN-0011",
@@ -311,9 +310,9 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 日?",
     "options": [
-      "hari / matahari",
       "satu",
       "dua",
+      "hari / matahari",
       "tiga"
     ],
     "context": null,
@@ -326,7 +325,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "日 berarti \"hari / matahari\".",
-    "contentHash": "ea280c871659cebd1a2f6f9ff5370c169b4ffbb7b156d18625f19ad6a80ff117"
+    "contentHash": "b695f2addb4b13ffc333c203c24f6b32f2b4b29a8f2e8e5ade50adde42f907fc"
   },
   {
     "contentKey": "QST-KAN-0015",
@@ -336,10 +335,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"hari / matahari\"?",
     "options": [
-      "日",
       "一",
       "二",
-      "三"
+      "三",
+      "日"
     ],
     "context": null,
     "difficulty": "easy",
@@ -351,7 +350,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "日 = hari / matahari.",
-    "contentHash": "4ce9b7f360a48ff2d2847553daaf8f3d8a4f2f0fa33d530c3472b7e7bf94b221"
+    "contentHash": "1ec30312c48f6ec24743bffaefc7d110bc331737af50b08ba5f55d8eae8ce536"
   },
   {
     "contentKey": "QST-KAN-0016",
@@ -418,12 +417,11 @@
     "correctAnswer": "にほん",
     "acceptedAnswers": [
       "にほん",
-      "nihon",
       "nihon"
     ],
     "acceptedOrders": null,
     "explanation": "日本 dibaca にほん (nihon).",
-    "contentHash": "f1d56be1c67603a68e841664eeccffdb0645db6fc2fd252792dcef7a134523a1"
+    "contentHash": "c441cfac56188ec1a3302f5d799dd44a70a9cf79125d9bdb16853b527f63d2a4"
   },
   {
     "contentKey": "QST-KAN-0019",
@@ -453,8 +451,8 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 水?",
     "options": [
-      "air",
       "satu",
+      "air",
       "dua",
       "tiga"
     ],
@@ -468,7 +466,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "水 berarti \"air\".",
-    "contentHash": "a9be302d10eab93631925403cf604f25496e713ec3e6b13c689c008ab885c3ac"
+    "contentHash": "56f1a612407285e0ecb293cc1f270658a2520a9a764946f44c59b3ad661b1904"
   },
   {
     "contentKey": "QST-KAN-0021",
@@ -478,9 +476,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"air\"?",
     "options": [
-      "水",
       "一",
       "二",
+      "水",
       "三"
     ],
     "context": null,
@@ -493,7 +491,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "水 = air.",
-    "contentHash": "cf7f7dc9555778f684c568df3852d0a38df5ca224123f8e16cae73f3e1553963"
+    "contentHash": "b38237ef5404857b8ded61c3bc10793e0ca2407cae34d0f48668d142ae50e812"
   },
   {
     "contentKey": "QST-KAN-0022",
@@ -503,10 +501,10 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 水曜日? (hari Rabu)",
     "options": [
-      "すいようび",
       "ひとり",
       "ふたり",
-      "さんがつ"
+      "さんがつ",
+      "すいようび"
     ],
     "context": null,
     "difficulty": "medium",
@@ -518,7 +516,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "水曜日 (hari Rabu) dibaca すいようび (suiyōbi).",
-    "contentHash": "232372c324dcb73abb078c886f8e6d24680d63ec638e341314bb6059cb2301af"
+    "contentHash": "7f29ae20d519503c59301ef5cc8ece4ad5329f09b90acafb0c8ac5a833357d7d"
   },
   {
     "contentKey": "QST-KAN-0023",
@@ -620,8 +618,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"orang\"?",
     "options": [
-      "人",
       "一",
+      "人",
       "二",
       "三"
     ],
@@ -635,7 +633,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "人 = orang.",
-    "contentHash": "d2ff9fc3a76e186b7cd04e6a859c0d1e5eb36868fa952aa1420b6d7623edf7a9"
+    "contentHash": "934f51e8d13e7038fe6d69c0c38381a3208970c1f898699fd0910f1c5bae95b4"
   },
   {
     "contentKey": "QST-KAN-0028",
@@ -645,9 +643,9 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 日本人? (orang Jepang)",
     "options": [
-      "にほんじん",
       "ひとり",
       "ふたり",
+      "にほんじん",
       "さんがつ"
     ],
     "context": null,
@@ -660,7 +658,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "日本人 (orang Jepang) dibaca にほんじん (nihonjin).",
-    "contentHash": "976aa55fcb335445c3a541db8c03ccc660aaab32d25c00e665da817b70d95f9a"
+    "contentHash": "3113cc4674b4cb83222e473f379128ddc59211ea7275eafd7f150e2eb04aa239"
   },
   {
     "contentKey": "QST-KAN-0029",
@@ -702,12 +700,11 @@
     "correctAnswer": "にほんじん",
     "acceptedAnswers": [
       "にほんじん",
-      "nihonjin",
       "nihonjin"
     ],
     "acceptedOrders": null,
     "explanation": "日本人 dibaca にほんじん (nihonjin).",
-    "contentHash": "54d784a1defe1fec9792702f125e7569a3ea8060aaf0327b559dfddb07ad996e"
+    "contentHash": "d330eae94d50bfb010a732d49f575b93c15b95ae5aae56b10520188646a88cf6"
   },
   {
     "contentKey": "QST-KAN-0031",
@@ -737,10 +734,10 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 目?",
     "options": [
-      "mata",
       "satu",
       "dua",
-      "tiga"
+      "tiga",
+      "mata"
     ],
     "context": null,
     "difficulty": "easy",
@@ -752,7 +749,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "目 berarti \"mata\".",
-    "contentHash": "513af01e248c796f03d3b0ee2a29c604c6ef6bc7a5bfff4302df667964935d72"
+    "contentHash": "f601031a0f59a512c250d6a92595c124772501d07beca5a8e67c353022e03a2e"
   },
   {
     "contentKey": "QST-KAN-0033",
@@ -787,8 +784,8 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 目的? (tujuan)",
     "options": [
-      "もくてき",
       "ひとり",
+      "もくてき",
       "ふたり",
       "さんがつ"
     ],
@@ -802,7 +799,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "目的 (tujuan) dibaca もくてき (mokuteki).",
-    "contentHash": "b2fd679cf4531f15b79b32a7044c27984f2f68029361ac8490bccb9547e12537"
+    "contentHash": "61480c6949db1ca446d20794f9c0422a4976e59a37379dd8b03ec011797b27b9"
   },
   {
     "contentKey": "QST-KAN-0035",
@@ -844,12 +841,11 @@
     "correctAnswer": "もくてき",
     "acceptedAnswers": [
       "もくてき",
-      "mokuteki",
       "mokuteki"
     ],
     "acceptedOrders": null,
     "explanation": "目的 dibaca もくてき (mokuteki).",
-    "contentHash": "f54a177989c3cb13f08cfa2ad17882e98ab3b8ca5762d9a1e2bd20270a9f725f"
+    "contentHash": "6aa0cb736f2e663d71f742560f5893bcfd74cfa4fe411f25c1bdf7e96bf20c58"
   },
   {
     "contentKey": "QST-KAN-0037",
@@ -879,9 +875,9 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 大?",
     "options": [
-      "besar",
       "satu",
       "dua",
+      "besar",
       "tiga"
     ],
     "context": null,
@@ -894,7 +890,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "大 berarti \"besar\".",
-    "contentHash": "610fc5888436d89780716251001a1333cef9d6e31cb7164286c97842f8c0eb99"
+    "contentHash": "f87a72caeac7689f3a3969c2b437ef5946f0b0ead85821d7e1a9eeb8aae7f315"
   },
   {
     "contentKey": "QST-KAN-0039",
@@ -904,10 +900,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"besar\"?",
     "options": [
-      "大",
       "一",
       "二",
-      "三"
+      "三",
+      "大"
     ],
     "context": null,
     "difficulty": "easy",
@@ -919,7 +915,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "大 = besar.",
-    "contentHash": "6653d5415842a67944c34b6330fc03c90313a1448207277a614a504deeb2b1d3"
+    "contentHash": "ba7add468a0660843a0c882098ca03f34c44a07170046e8a708b9db6a3e32847"
   },
   {
     "contentKey": "QST-KAN-0040",
@@ -986,12 +982,11 @@
     "correctAnswer": "だいがく",
     "acceptedAnswers": [
       "だいがく",
-      "daigaku",
       "daigaku"
     ],
     "acceptedOrders": null,
     "explanation": "大学 dibaca だいがく (daigaku).",
-    "contentHash": "9105cfe6274379268313ec92412c38da91f225bbc6a795ad792fce17ee07978a"
+    "contentHash": "fad39bc70f7e365973adc89e0cdcc8ffaa42264900a8ca8f7797d576d8665315"
   },
   {
     "contentKey": "QST-KAN-0043",
@@ -1021,8 +1016,8 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 学?",
     "options": [
-      "belajar / ilmu",
       "satu",
+      "belajar / ilmu",
       "dua",
       "tiga"
     ],
@@ -1036,7 +1031,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学 berarti \"belajar / ilmu\".",
-    "contentHash": "47fdc775c6bac6d43b24dc76a35ab64cd80fb76d66969a6fdb7d15437c94de05"
+    "contentHash": "c56c5682396a70a85205ba8e3f9502a8d3fbbf7f0f7ed5bf0234526a63352daf"
   },
   {
     "contentKey": "QST-KAN-0045",
@@ -1046,9 +1041,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"belajar / ilmu\"?",
     "options": [
-      "学",
       "一",
       "二",
+      "学",
       "三"
     ],
     "context": null,
@@ -1061,7 +1056,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学 = belajar / ilmu.",
-    "contentHash": "4660ec3540fd79617840351a5c592df8ec0a412ed939560ae63f8709cb145c6c"
+    "contentHash": "bf4d5a43070bca6f728337fb2fb08051b32449d5e31615344d4e8fa4a5bed1d0"
   },
   {
     "contentKey": "QST-KAN-0046",
@@ -1071,10 +1066,10 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 学生? (pelajar)",
     "options": [
-      "がくせい",
       "ひとり",
       "ふたり",
-      "さんがつ"
+      "さんがつ",
+      "がくせい"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1086,7 +1081,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学生 (pelajar) dibaca がくせい (gakusei).",
-    "contentHash": "350e36e608ddf3b487f4e0d0b56f63bfcc15f3f957d969bb27878932a8cc48c3"
+    "contentHash": "4d08249a8f5897996728ae2ce5db2ab2397c1ac6df18bac2ec6b80fad53400b3"
   },
   {
     "contentKey": "QST-KAN-0047",
@@ -1128,12 +1123,11 @@
     "correctAnswer": "がくせい",
     "acceptedAnswers": [
       "がくせい",
-      "gakusei",
       "gakusei"
     ],
     "acceptedOrders": null,
     "explanation": "学生 dibaca がくせい (gakusei).",
-    "contentHash": "cae1d8492bdbe42605788e512519e9c7b6b6dbcdf480cafd311f6ca6aa63f9c0"
+    "contentHash": "718f3b2b2ea660852e58d4941b484dd22a47e72fcf9a9c21db8aefc4d7a2a4ea"
   },
   {
     "contentKey": "QST-KAN-0049",
@@ -1188,8 +1182,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"waktu / jam\"?",
     "options": [
-      "時",
       "一",
+      "時",
       "二",
       "三"
     ],
@@ -1203,7 +1197,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "時 = waktu / jam.",
-    "contentHash": "45047796d7da5daf98c94b2c7a6e8760bc6bcc178c03ca3c1807d2e5e8e0f392"
+    "contentHash": "9fed710876f82783d2ca85090fe9cdeb7508d34e1b1949073263d5d82666132d"
   },
   {
     "contentKey": "QST-KAN-0052",
@@ -1213,9 +1207,9 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 時間? (waktu)",
     "options": [
-      "じかん",
       "ひとり",
       "ふたり",
+      "じかん",
       "さんがつ"
     ],
     "context": null,
@@ -1228,7 +1222,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "時間 (waktu) dibaca じかん (jikan).",
-    "contentHash": "6ff6b4fd7ed754860e4e4507dd8a28fe32e5adc5cb1c38636058644b2daa5904"
+    "contentHash": "f8f650630e1227ab75223b639ea6ea6f921f2d295b5e66e91b3f7b7638828f66"
   },
   {
     "contentKey": "QST-KAN-0053",
@@ -1270,12 +1264,11 @@
     "correctAnswer": "じかん",
     "acceptedAnswers": [
       "じかん",
-      "jikan",
       "jikan"
     ],
     "acceptedOrders": null,
     "explanation": "時間 dibaca じかん (jikan).",
-    "contentHash": "a834931e71ce81607def5e786b2313f25bb0c9731271b9fb706f5a2dbbc448f4"
+    "contentHash": "ef44eaedbba1ebeb2774bcce976990bdf4dedba64fb92cf564bfb13c71559123"
   },
   {
     "contentKey": "QST-KAN-0055",
@@ -1305,10 +1298,10 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 週?",
     "options": [
-      "minggu (pekan)",
       "satu",
       "dua",
-      "tiga"
+      "tiga",
+      "minggu (pekan)"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1320,7 +1313,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "週 berarti \"minggu (pekan)\".",
-    "contentHash": "264e7f379bfd5c304d5a69b89063a46763fe0907b9f115ac32fb7d1adde66480"
+    "contentHash": "1350b4695581cafb994c623aab7c16d233d680bd3642c9456f08e98f9adedb33"
   },
   {
     "contentKey": "QST-KAN-0057",
@@ -1355,8 +1348,8 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 今週? (minggu ini)",
     "options": [
-      "こんしゅう",
       "ひとり",
+      "こんしゅう",
       "ふたり",
       "さんがつ"
     ],
@@ -1370,7 +1363,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "今週 (minggu ini) dibaca こんしゅう (konshū).",
-    "contentHash": "83c0693fd3c62704fa59056ad3a6cfc2c6883ca950d9d1750910a9f25625ec74"
+    "contentHash": "b5cf71e446d1027dabcbcf1f50fa1d4f4aed099d7105abaa7afcc0e713b65f7a"
   },
   {
     "contentKey": "QST-KAN-0059",
@@ -1447,9 +1440,9 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 駅?",
     "options": [
-      "stasiun",
       "satu",
       "dua",
+      "stasiun",
       "tiga"
     ],
     "context": null,
@@ -1462,7 +1455,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "駅 berarti \"stasiun\".",
-    "contentHash": "712d46a2d8b98317138633f7ed3dae883f05e6a14f86ed855e04b4644c782ff1"
+    "contentHash": "344346974fb493f8dad8eacb51d09e4a88181d15ea22835de3ea892926a0d6ad"
   },
   {
     "contentKey": "QST-KAN-0063",
@@ -1472,10 +1465,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"stasiun\"?",
     "options": [
-      "駅",
       "一",
       "二",
-      "三"
+      "三",
+      "駅"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1487,7 +1480,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "駅 = stasiun.",
-    "contentHash": "fba73d53593a6c28b4dfb7be7e8072983e107931a1e949c57adc80597dc49b3d"
+    "contentHash": "2e88b626ea34cf16dd412be9e9d402423a71ce20045872637fca9c3b6afc4774"
   },
   {
     "contentKey": "QST-KAN-0064",
@@ -1554,12 +1547,11 @@
     "correctAnswer": "えきまえ",
     "acceptedAnswers": [
       "えきまえ",
-      "ekimae",
       "ekimae"
     ],
     "acceptedOrders": null,
     "explanation": "駅前 dibaca えきまえ (ekimae).",
-    "contentHash": "144e4e9bb0ac5aa16c52bc8ea6d3edea72a59cbdd1d73f512b908ebc2f99b42f"
+    "contentHash": "530a1a1c6648fad27486e99802c528b05bfd21d828f00c3adb9763c6a85dfb93"
   },
   {
     "contentKey": "QST-KAN-0067",
@@ -1589,8 +1581,8 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 東?",
     "options": [
-      "timur",
       "satu",
+      "timur",
       "dua",
       "tiga"
     ],
@@ -1604,7 +1596,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "東 berarti \"timur\".",
-    "contentHash": "767bf51fa16a5953936c96805edfed090b5d067c011699542f7251d38c5d8838"
+    "contentHash": "adcf3266650c45cd27088447b143b26c0cbc6831d9bed8abf6b847348fb14d47"
   },
   {
     "contentKey": "QST-KAN-0069",
@@ -1614,9 +1606,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"timur\"?",
     "options": [
-      "東",
       "一",
       "二",
+      "東",
       "三"
     ],
     "context": null,
@@ -1629,7 +1621,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "東 = timur.",
-    "contentHash": "1a253aa28205f4e1e32fb40d3d5febf3798fe8d2a08ed958e2653e82e1ac65d9"
+    "contentHash": "81366f262f00f8690b1ac33823d1a55460201b495dbe6818ad94393265833bca"
   },
   {
     "contentKey": "QST-KAN-0070",
@@ -1639,10 +1631,10 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 東京? (Tokyo)",
     "options": [
-      "とうきょう",
       "ひとり",
       "ふたり",
-      "さんがつ"
+      "さんがつ",
+      "とうきょう"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1654,7 +1646,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "東京 (Tokyo) dibaca とうきょう (tōkyō).",
-    "contentHash": "65946adcb04d62af64b0912ae7d04c309baa9cd06c09ef4eaf8d2a4444cc7d32"
+    "contentHash": "8c678833090e62d88b78e414e080e46a1b1cbebc519cd8353813b6aad56e61b2"
   },
   {
     "contentKey": "QST-KAN-0071",
@@ -1756,8 +1748,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"pergi\"?",
     "options": [
-      "行",
       "一",
+      "行",
       "二",
       "三"
     ],
@@ -1771,7 +1763,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "行 = pergi.",
-    "contentHash": "f1aab663d6c84709c2f4d6e0765cefff593baa5f792ffa72f4ac67660a0d6c53"
+    "contentHash": "23a9503012755813f6ae6dbcb73e0e1bcd04364d1be1d212853384ce563efee0"
   },
   {
     "contentKey": "QST-KAN-0076",
@@ -1781,9 +1773,9 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 銀行? (bank)",
     "options": [
-      "ぎんこう",
       "ひとり",
       "ふたり",
+      "ぎんこう",
       "さんがつ"
     ],
     "context": null,
@@ -1796,7 +1788,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "銀行 (bank) dibaca ぎんこう (ginkō).",
-    "contentHash": "2f35315f23d1b87714dd9bbc6532ad5ca69a73cd20884196ac8cc00f21cf11d4"
+    "contentHash": "c3e63a0b390634c722316439c923138a30eabdc9bcf63760aca22dfdcd92a2e7"
   },
   {
     "contentKey": "QST-KAN-0077",
@@ -1873,10 +1865,10 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 食?",
     "options": [
-      "makan",
       "satu",
       "dua",
-      "tiga"
+      "tiga",
+      "makan"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1888,7 +1880,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "食 berarti \"makan\".",
-    "contentHash": "8ddfd3b13e641e4d6aacb2e16833403ad82655d7528a78aa09eb99530c9540bc"
+    "contentHash": "4ce7c1bb592a9d2bad7986754dc2e0798074e70e62761fa09214a6d60d8baea4"
   },
   {
     "contentKey": "QST-KAN-0081",
@@ -1923,8 +1915,8 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 食事? (makan (jamuan))",
     "options": [
-      "しょくじ",
       "ひとり",
+      "しょくじ",
       "ふたり",
       "さんがつ"
     ],
@@ -1938,7 +1930,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "食事 (makan (jamuan)) dibaca しょくじ (shokuji).",
-    "contentHash": "b5a87021004c6a16b2952deeb2bc0f30804e1baf3ec23100788f3e94f340046a"
+    "contentHash": "73ceae23a55320c46f557a3d2a893c45864b196dffa93b02e91b1934b0627853"
   },
   {
     "contentKey": "QST-KAN-0083",
@@ -1980,12 +1972,11 @@
     "correctAnswer": "しょくじ",
     "acceptedAnswers": [
       "しょくじ",
-      "shokuji",
       "shokuji"
     ],
     "acceptedOrders": null,
     "explanation": "食事 dibaca しょくじ (shokuji).",
-    "contentHash": "de7fbf1cb030b0c167b01b9a4926891da5aa8ec87897c4244688ce3f5d4772d8"
+    "contentHash": "b6f8fbd44ed9408b555e2726e07b5297917da301ba379f002917e56c78ebbce8"
   },
   {
     "contentKey": "QST-KAN-0085",
@@ -2015,9 +2006,9 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 新?",
     "options": [
-      "baru",
       "satu",
       "dua",
+      "baru",
       "tiga"
     ],
     "context": null,
@@ -2030,7 +2021,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "新 berarti \"baru\".",
-    "contentHash": "221a70a49f316387adba6c3c160c4801734b058ecbc08bee673c84192d8920ae"
+    "contentHash": "97e161229dd9a1c3215bb9607d5250553dd70c2505dc994b4aaa89522a710369"
   },
   {
     "contentKey": "QST-KAN-0087",
@@ -2040,10 +2031,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"baru\"?",
     "options": [
-      "新",
       "一",
       "二",
-      "三"
+      "三",
+      "新"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2055,7 +2046,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "新 = baru.",
-    "contentHash": "6c8637c13be4e7099663abe7f0814fff21794dbca73c011567914dace951bf57"
+    "contentHash": "0ce74381476881909b9ba560d103e81769db0049eb7081a69cf2debb91cb0438"
   },
   {
     "contentKey": "QST-KAN-0088",
@@ -2122,12 +2113,11 @@
     "correctAnswer": "しんぶん",
     "acceptedAnswers": [
       "しんぶん",
-      "shinbun",
       "shinbun"
     ],
     "acceptedOrders": null,
     "explanation": "新聞 dibaca しんぶん (shinbun).",
-    "contentHash": "8bd268050b0a911a198df05771e7306499591e62c7f87bed45e1b096e3246e22"
+    "contentHash": "5d132e83ef6160d055b142052dc2e808075e5e5c998c97472a1a68165f0bf982"
   },
   {
     "contentKey": "QST-KAN-0091",
@@ -2157,8 +2147,8 @@
     "questionType": "character_recognition",
     "prompt": "Apa arti kanji 本?",
     "options": [
-      "buku / asal",
       "satu",
+      "buku / asal",
       "dua",
       "tiga"
     ],
@@ -2172,7 +2162,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 berarti \"buku / asal\".",
-    "contentHash": "0f8284cfa3f88429dc8b9bca626e52486cdd9d930443fb006c61a45609e57c81"
+    "contentHash": "a26efd6408bd8f12e4b653ad9eb7c8999c8efdf0b9ab22b0a2e9f059f41f4b33"
   },
   {
     "contentKey": "QST-KAN-0093",
@@ -2182,9 +2172,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kanji manakah yang berarti \"buku / asal\"?",
     "options": [
-      "本",
       "一",
       "二",
+      "本",
       "三"
     ],
     "context": null,
@@ -2197,7 +2187,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 = buku / asal.",
-    "contentHash": "f360e8cbbc61b82ca6947a145ddd8bbd63b8f54985a13b6d7ca6d0d0fad9eb94"
+    "contentHash": "cd3b520d3a055508d661429a516256d3b3985aa7d9ab2427ad2ba478b8aa0794"
   },
   {
     "contentKey": "QST-KAN-0094",
@@ -2207,10 +2197,10 @@
     "questionType": "reading",
     "prompt": "Bagaimana cara membaca kata 本? (buku)",
     "options": [
-      "ほん",
       "ひとり",
       "ふたり",
-      "さんがつ"
+      "さんがつ",
+      "ほん"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2222,7 +2212,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 (buku) dibaca ほん (hon).",
-    "contentHash": "e4058272bba570462525db3f8d3664893cdbff874fd24c94a13617fe6f4fa94f"
+    "contentHash": "347f7e7ff755657569d4432558963da586e948c4edfa62dcbe9d11dc648a7e70"
   },
   {
     "contentKey": "QST-KAN-0095",
@@ -2264,11 +2254,10 @@
     "correctAnswer": "ほん",
     "acceptedAnswers": [
       "ほん",
-      "hon",
       "hon"
     ],
     "acceptedOrders": null,
     "explanation": "本 dibaca ほん (hon).",
-    "contentHash": "bb0c8f1ebd8fc69792ff6d1c7a0a4791f6671926a416067ea428beed7086cdbb"
+    "contentHash": "ce03029501de47303326c94d00032a9c3b28780320276006ef28dde669a588b4"
   }
 ]

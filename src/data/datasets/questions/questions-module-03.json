@@ -27,9 +27,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 私は毎朝パンを食べます。",
     "options": [
-      "Saya makan roti setiap pagi.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
+      "Saya makan roti setiap pagi.",
       "Saya membeli buku baru di stasiun."
     ],
     "context": null,
@@ -42,7 +42,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私は毎朝パンを食べます。 (わたし は まいあさ パン を たべます。; Watashi wa maiasa pan o tabemasu.) = Saya makan roti setiap pagi.",
-    "contentHash": "f67320f625b9375c68bb7c28577475dffed21e5a5762a7fbbf4eaf3e4a0d43f9"
+    "contentHash": "101422237f9b8d4c4aa3a1a33f2fa2c865e26a9a4cfd8bd76e0192a4f25f03a0"
   },
   {
     "contentKey": "QST-GRA-0003",
@@ -52,10 +52,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Struktur kalimat dasar bahasa Jepang\": 私（　）毎朝パンを食べます。",
     "options": [
-      "は",
       "を",
       "に",
-      "で"
+      "で",
+      "は"
     ],
     "context": null,
     "difficulty": "medium",
@@ -67,7 +67,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Dalam bahasa Jepang predikat (kata kerja, kata sifat, atau です) selalu berada di akhir kalimat. Peran setiap kata ditandai oleh partikel yang ditempatkan sesudahnya, bukan oleh posisi kata.",
-    "contentHash": "f8aea165fac7d62fccb0d2e358c1e65ab796758c0ba816cc47e185ec92288ae2"
+    "contentHash": "e4376c190acdbbdd4650a17911da53cc4deb87ed086c5a8f76f6fa97afac5420"
   },
   {
     "contentKey": "QST-GRA-0004",
@@ -188,8 +188,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 私は先生じゃありません。",
     "options": [
-      "Saya bukan guru.",
       "Kemarin saya tidak pergi ke sekolah.",
+      "Saya bukan guru.",
       "Apakah besok cuacanya hujan?",
       "Saya membeli buku baru di stasiun."
     ],
@@ -203,7 +203,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私は先生じゃありません。 (わたし は せんせい じゃ ありません。; Watashi wa sensei ja arimasen.) = Saya bukan guru.",
-    "contentHash": "b432e096ba2c53418316b74de738edc775b7937a739b1324a2ffd655bc719dc6"
+    "contentHash": "776082c05f60ec2799040f341d209b30aeb53f0b444e507543b2f4a27ff19795"
   },
   {
     "contentKey": "QST-GRA-0009",
@@ -213,9 +213,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"N1 は N2 じゃありません (bentuk negatif)\": （　）(Saya bukan guru.)",
     "options": [
-      "N1 は N2 じゃ ありません / では ありません",
       "N1 の N2",
       "V-ません",
+      "N1 は N2 じゃ ありません / では ありません",
       "A-くないです"
     ],
     "context": null,
@@ -228,7 +228,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "じゃありません adalah bentuk negatif sopan dalam percakapan, sedangkan ではありません lebih formal.",
-    "contentHash": "ca1e5d35a05be24f57bf7774e38648873656855a41f492e594b7bfa0ed26db70"
+    "contentHash": "76d334db1e2edf1e3b84af4f2155dca72936f0e16dcf7c192a9b5963ec41aaa1"
   },
   {
     "contentKey": "QST-GRA-0010",
@@ -304,10 +304,10 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"N1 は N2 じゃありません (bentuk negatif)\" (N1 は N2 じゃ ありません / では ありません) adalah...",
     "options": [
-      "Menyatakan 'bukan'",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "Mengubah kata benda menjadi katakana",
+      "Menyatakan 'bukan'"
     ],
     "context": null,
     "difficulty": "easy",
@@ -319,7 +319,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "じゃありません adalah bentuk negatif sopan dalam percakapan, sedangkan ではありません lebih formal.",
-    "contentHash": "5832fc23bc72e73f09efe81c62b3bbd3293072d58c9896a8c40f9ca6b2a6ee9a"
+    "contentHash": "634c896fd9ab8f6ae6b999245bf97921f5d3af465886524b4cd95662767d8d51"
   },
   {
     "contentKey": "QST-GRA-0013",
@@ -374,8 +374,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Kata tunjuk benda: これ・それ・あれ・どれ\": （　）(Ini adalah buku.)",
     "options": [
-      "これ / それ / あれ / どれ は N です",
       "N1 の N2",
+      "これ / それ / あれ / どれ は N です",
       "V-ません",
       "A-くないです"
     ],
@@ -389,7 +389,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya, どれ untuk bertanya pilihan.",
-    "contentHash": "ff3dca19912b3dba8e4977b18f038ebb317cc003a55cb50b43765e5ddf82d212"
+    "contentHash": "9301804bcaa721869550019dc21c1cd43a6435a8d51b46f3df6c908e43986693"
   },
   {
     "contentKey": "QST-GRA-0016",
@@ -465,9 +465,9 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Kata tunjuk benda: これ・それ・あれ・どれ\" (これ / それ / あれ / どれ は N です) adalah...",
     "options": [
-      "Menunjuk benda berdasarkan jarak",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
+      "Menunjuk benda berdasarkan jarak",
       "Mengubah kata benda menjadi katakana"
     ],
     "context": null,
@@ -480,7 +480,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya, どれ untuk bertanya pilihan.",
-    "contentHash": "53730770903d7b175058ccc6229520433d6da6921cb4ce71b512d856601db337"
+    "contentHash": "ac2d4387512af72f54881ab66bd1e3b27c647bc909232e45480664801a364db9"
   },
   {
     "contentKey": "QST-GRA-0019",
@@ -510,10 +510,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? トイレはどこですか。",
     "options": [
-      "Toilet di mana?",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
-      "Saya membeli buku baru di stasiun."
+      "Saya membeli buku baru di stasiun.",
+      "Toilet di mana?"
     ],
     "context": null,
     "difficulty": "easy",
@@ -525,7 +525,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "トイレはどこですか。 (トイレ は どこ です か。; Toire wa doko desu ka.) = Toilet di mana?",
-    "contentHash": "f75f64fb5e1ea953d0b9ba32392aa274bb93a7e6569ad704ba5ee64129fb45f5"
+    "contentHash": "339f6c9bcfe7f0c80193eb554dd2cb2f0a676daf779334733d5a7219aa747d3a"
   },
   {
     "contentKey": "QST-GRA-0021",
@@ -626,8 +626,8 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Kata tanya dasar (なに・だれ・いつ・どこ)\" (Kata tanya + partikel + Predikat か) adalah...",
     "options": [
-      "Menanyakan informasi spesifik",
       "Menghubungkan dua angka secara berurutan",
+      "Menanyakan informasi spesifik",
       "Menunjukkan arah mata angin saja",
       "Mengubah kata benda menjadi katakana"
     ],
@@ -641,7 +641,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Letakkan kata tanya langsung di posisi informasi yang ingin ditanyakan lalu akhiri kalimat dengan か.",
-    "contentHash": "5817767ba0802ec89cfde799bc0467ef1637dd5c67ba927facbc0af7f99f9440"
+    "contentHash": "367513584d8b5d59957aa27d7ec49b12992e6205f4f59fe87bf0c663a91e83bd"
   },
   {
     "contentKey": "QST-GRA-0025",
@@ -671,9 +671,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? これは私の本です。",
     "options": [
-      "Ini buku saya.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
+      "Ini buku saya.",
       "Saya membeli buku baru di stasiun."
     ],
     "context": null,
@@ -686,7 +686,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "これは私の本です。 (これ は わたし の ほん です。; Kore wa watashi no hon desu.) = Ini buku saya.",
-    "contentHash": "50ad37d6aa4a00feccbf0b8f32095335cafcffc0cba35076656cbfefcd43d568"
+    "contentHash": "e6d665072eed533e35d34769d040de5d283d99f32561b23f683035a87ad775e0"
   },
   {
     "contentKey": "QST-GRA-0027",
@@ -696,10 +696,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Partikel の, も, dan は/が\": これは私（　）本です。",
     "options": [
-      "の",
       "を",
       "に",
-      "で"
+      "で",
+      "の"
     ],
     "context": null,
     "difficulty": "medium",
@@ -711,7 +711,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "の menghubungkan dua kata benda (milik/keterangan), も berarti juga, dan が menyorot subjek baru.",
-    "contentHash": "5a79dd87d8f971fc2d7a36e92a567c59f4ac477fec5655a230f9eaacd435af8d"
+    "contentHash": "27a94eb1a43f9f93040d7d06ccc16789c941d964b800a5ec3e2f5fb3e5a5a83a"
   },
   {
     "contentKey": "QST-GRA-0028",
@@ -832,8 +832,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 毎日日本語を勉強します。",
     "options": [
-      "Setiap hari saya belajar bahasa Jepang.",
       "Kemarin saya tidak pergi ke sekolah.",
+      "Setiap hari saya belajar bahasa Jepang.",
       "Apakah besok cuacanya hujan?",
       "Saya membeli buku baru di stasiun."
     ],
@@ -847,7 +847,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "毎日日本語を勉強します。 (まいにち にほんご を べんきょう します。; Mainichi nihongo o benkyō shimasu.) = Setiap hari saya belajar bahasa Jepang.",
-    "contentHash": "fa499060ddc184f8620d164194c1bec24638bf1455b3e5099db9eaed95e0655e"
+    "contentHash": "8b0a8f04ece88db89e2cd872ef8b535868c09106e1814af7a2cbaaac5bdfdfe4"
   },
   {
     "contentKey": "QST-GRA-0033",
@@ -857,9 +857,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Kata kerja bentuk ます, ません, ました\": （　）(Setiap hari saya belajar bahasa Jepang.)",
     "options": [
-      "V-ます / V-ません / V-ました / V-ませんでした",
       "N1 の N2",
       "V-ません",
+      "V-ます / V-ません / V-ました / V-ませんでした",
       "A-くないです"
     ],
     "context": null,
@@ -872,7 +872,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bentuk ます dipakai untuk kebiasaan atau masa depan; ません untuk negatif; ました untuk lampau.",
-    "contentHash": "1164905511fd852c3de1ac3c9e2900ec444027c6adaa7db2ffdf569375088bd9"
+    "contentHash": "fe1b8003e05659025a366f1567c48d5fe9c765a6a6fb72d1a53aa40b171f3a65"
   },
   {
     "contentKey": "QST-GRA-0034",
@@ -948,10 +948,10 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Kata kerja bentuk ます, ません, ました\" (V-ます / V-ません / V-ました / V-ませんでした) adalah...",
     "options": [
-      "Menyatakan aksi sopan (kini, masa depan, lampau)",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "Mengubah kata benda menjadi katakana",
+      "Menyatakan aksi sopan (kini, masa depan, lampau)"
     ],
     "context": null,
     "difficulty": "easy",
@@ -963,7 +963,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bentuk ます dipakai untuk kebiasaan atau masa depan; ません untuk negatif; ました untuk lampau.",
-    "contentHash": "198262e37156f8159654c687c5b1c782c80a9e6490edcadb669641f305280509"
+    "contentHash": "1b4d21e9d449e0156140ff8c1c60c0fb9c4c0b3130ddf787828dca3f191dcddb"
   },
   {
     "contentKey": "QST-GRA-0037",
@@ -1018,8 +1018,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Partikel を, と, dan や\": 水（　）飲みます。",
     "options": [
-      "を",
       "と",
+      "を",
       "へ",
       "や"
     ],
@@ -1033,7 +1033,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "を menandai objek langsung kata kerja transitif; と mendaftar lengkap atau berarti bersama; や mendaftar contoh tidak lengkap.",
-    "contentHash": "8e9b1ac210d90bb49f15f3281b31f220510b5daeddc471d80f9315a850c9da8a"
+    "contentHash": "713d8681e829870c73e02453f5023f29fd0e72c93c10a500a611ba48c331d7b8"
   },
   {
     "contentKey": "QST-GRA-0040",
@@ -1109,9 +1109,9 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Partikel を, と, dan や\" (N を V / N1 と N2 / N1 や N2) adalah...",
     "options": [
-      "Menandai objek langsung dan daftar kata benda",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
+      "Menandai objek langsung dan daftar kata benda",
       "Mengubah kata benda menjadi katakana"
     ],
     "context": null,
@@ -1124,7 +1124,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "を menandai objek langsung kata kerja transitif; と mendaftar lengkap atau berarti bersama; や mendaftar contoh tidak lengkap.",
-    "contentHash": "6e432acf1d93c41ec01a23f24e695b04205c5e1094a723515fa5703ae7c81285"
+    "contentHash": "89a633856ba85777cc32be3483ac56ca8836fd9d17e6d7bcd69edd49464fa926"
   },
   {
     "contentKey": "QST-GRA-0043",
@@ -1154,10 +1154,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 電車で学校へ行きます。",
     "options": [
-      "Saya pergi ke sekolah naik kereta.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
-      "Saya membeli buku baru di stasiun."
+      "Saya membeli buku baru di stasiun.",
+      "Saya pergi ke sekolah naik kereta."
     ],
     "context": null,
     "difficulty": "easy",
@@ -1169,7 +1169,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "電車で学校へ行きます。 (でんしゃ で がっこう へ いきます。; Densha de gakkō e ikimasu.) = Saya pergi ke sekolah naik kereta.",
-    "contentHash": "23834c7fc5e1dcd3d03422ca0a8ac9c20e28f25aa72db7e1d19307ca20f73682"
+    "contentHash": "be27662aa55903208e290bc9f5d20ab89e135c159b8342ecb3f5ffedcd2ddc02"
   },
   {
     "contentKey": "QST-GRA-0045",
@@ -1270,8 +1270,8 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Partikel に, で, dan へ\" (Waktu/Tujuan に / Tempat/Alat で / Arah へ) adalah...",
     "options": [
-      "Waktu spesifik, tempat aksi, alat, dan arah tujuan",
       "Menghubungkan dua angka secara berurutan",
+      "Waktu spesifik, tempat aksi, alat, dan arah tujuan",
       "Menunjukkan arah mata angin saja",
       "Mengubah kata benda menjadi katakana"
     ],
@@ -1285,7 +1285,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "に untuk waktu spesifik dan titik tujuan; で untuk tempat berlangsungnya aksi atau alat transportasi; へ (dibaca e) untuk arah.",
-    "contentHash": "d98867e53088b760b14770201dca6112eedd2052369dad368c12cb4da03dde47"
+    "contentHash": "32338c70d7c1b266f520a76a78e6fa3326b13b566f2a02ec20f544b9ebc354aa"
   },
   {
     "contentKey": "QST-GRA-0049",
@@ -1315,9 +1315,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 学校は八時から三時までです。",
     "options": [
-      "Sekolah dari jam delapan sampai jam tiga.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
+      "Sekolah dari jam delapan sampai jam tiga.",
       "Saya membeli buku baru di stasiun."
     ],
     "context": null,
@@ -1330,7 +1330,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学校は八時から三時までです。 (がっこう は はちじ から さんじ まで です。; Gakkō wa hachiji kara sanji made desu.) = Sekolah dari jam delapan sampai jam tiga.",
-    "contentHash": "dd99b29c477577aeb968e8a3abec6549dcef305bb16551fb987c5c0c83c1a8f9"
+    "contentHash": "fa44084fcd7e4846459cfb41b9ef84115eb49cd216a3ecb8d56ab8c325e0d560"
   },
   {
     "contentKey": "QST-GRA-0051",
@@ -1340,10 +1340,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Partikel から dan まで\": 学校は八時（　）三時までです。",
     "options": [
-      "から",
       "を",
       "に",
-      "で"
+      "で",
+      "から"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1355,7 +1355,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "から berarti dari (titik awal) dan まで berarti sampai (titik akhir). Keduanya bisa dipakai bersama atau terpisah.",
-    "contentHash": "fca521009a39a835a8d7164b69ea9da407d7d8dbbcae648e0e43e5dd73f2857b"
+    "contentHash": "daa1748d3aa9b640cbc5a6870c4ec23954db65c6297e6d7ef1bec69e3e4ae53a"
   },
   {
     "contentKey": "QST-GRA-0052",
@@ -1476,8 +1476,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? いすの下に猫がいます。",
     "options": [
-      "Ada kucing di bawah kursi.",
       "Kemarin saya tidak pergi ke sekolah.",
+      "Ada kucing di bawah kursi.",
       "Apakah besok cuacanya hujan?",
       "Saya membeli buku baru di stasiun."
     ],
@@ -1491,7 +1491,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "いすの下に猫がいます。 (いす の した に ねこ が います。; Isu no shita ni neko ga imasu.) = Ada kucing di bawah kursi.",
-    "contentHash": "e7a2f0c8873006d90b45d5c77e2aa3023ed9113b311a912e3d51281c30762eb2"
+    "contentHash": "0934db74d49b37b6b1d68dca67f8dce63789b9fc1fc0f0dc3489691f2f1501ba"
   },
   {
     "contentKey": "QST-GRA-0057",
@@ -1501,9 +1501,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"あります・います dan kata lokasi\": （　）(Ada kucing di bawah kursi.)",
     "options": [
-      "Tempat に Benda が あります / Makhluk hidup が います",
       "N1 の N2",
       "V-ません",
+      "Tempat に Benda が あります / Makhluk hidup が います",
       "A-くないです"
     ],
     "context": null,
@@ -1516,7 +1516,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "あります dipakai untuk benda mati/tumbuhan; います untuk manusia dan hewan.",
-    "contentHash": "74c7c72894361ea9ce38506bbfe850775b758c8300665d73eb0a22b86e1f7380"
+    "contentHash": "10c0a2c62bd8bc6af48c8aa84425576c39cf98dc419e962d6d25bb44a561eb6d"
   },
   {
     "contentKey": "QST-GRA-0058",
@@ -1592,10 +1592,10 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"あります・います dan kata lokasi\" (Tempat に Benda が あります / Makhluk hidup が います) adalah...",
     "options": [
-      "Menyatakan keberadaan benda mati dan makhluk hidup",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "Mengubah kata benda menjadi katakana",
+      "Menyatakan keberadaan benda mati dan makhluk hidup"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1607,7 +1607,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "あります dipakai untuk benda mati/tumbuhan; います untuk manusia dan hewan.",
-    "contentHash": "a60ed1e58cdeb2af8f52c9e95255c9968a7d407d9819a75956897ab12831cee0"
+    "contentHash": "a15d383b8d30d8fee037d6806a092d7c52a8d7b05d9264eba2f6b97fd0f2d9dc"
   },
   {
     "contentKey": "QST-GRA-0061",
@@ -1662,8 +1662,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Kata sifat-i dan konjugasinya\": （　）(Hari ini panas.)",
     "options": [
-      "A-い です / A-くない です / A-かった です",
       "N1 の N2",
+      "A-い です / A-くない です / A-かった です",
       "V-ません",
       "A-くないです"
     ],
@@ -1677,7 +1677,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata sifat-i berubah pada akhiran い: negatif menjadi くない, lampau menjadi かった. Pengecualian: いい menjadi よくない / よかった.",
-    "contentHash": "56cde21a7027fc069d06fc307f0a6b2473ccf6751c04d090c7aaca01b960cc72"
+    "contentHash": "c3322ca93745141d3f500a264d0d6a82ff0b1c2ee3c52dac8ee12e0ada089de3"
   },
   {
     "contentKey": "QST-GRA-0064",
@@ -1753,9 +1753,9 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Kata sifat-i dan konjugasinya\" (A-い です / A-くない です / A-かった です) adalah...",
     "options": [
-      "Menggambarkan sifat dan keadaan benda/situasi",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
+      "Menggambarkan sifat dan keadaan benda/situasi",
       "Mengubah kata benda menjadi katakana"
     ],
     "context": null,
@@ -1768,7 +1768,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata sifat-i berubah pada akhiran い: negatif menjadi くない, lampau menjadi かった. Pengecualian: いい menjadi よくない / よかった.",
-    "contentHash": "1fd57efa9b29f06d01c132299df56b93b3d3618ae7c6eb99cec2ede003305601"
+    "contentHash": "ae8688155c311afd2c2b9b7aa2c49b962fec942b2daff74f883c1d5421b26fbe"
   },
   {
     "contentKey": "QST-GRA-0067",
@@ -1798,10 +1798,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 静かな部屋です。",
     "options": [
-      "Ini kamar yang tenang.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
-      "Saya membeli buku baru di stasiun."
+      "Saya membeli buku baru di stasiun.",
+      "Ini kamar yang tenang."
     ],
     "context": null,
     "difficulty": "easy",
@@ -1813,7 +1813,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "静かな部屋です。 (しずか な へや です。; Shizuka na heya desu.) = Ini kamar yang tenang.",
-    "contentHash": "769ee3015bd99770f13506925b9903bbef1834271847ee02b63194d3ff63dbd3"
+    "contentHash": "503eef696a004dde2df432a1019b6df8169a05f047e723dc050a8fc28ed4ea88"
   },
   {
     "contentKey": "QST-GRA-0069",
@@ -1914,8 +1914,8 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Kata sifat-na dan menerangkan kata benda\" (A-な です / A-な N / A じゃありません) adalah...",
     "options": [
-      "Menggambarkan sifat menggunakan kata sifat-na",
       "Menghubungkan dua angka secara berurutan",
+      "Menggambarkan sifat menggunakan kata sifat-na",
       "Menunjukkan arah mata angin saja",
       "Mengubah kata benda menjadi katakana"
     ],
@@ -1929,7 +1929,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata sifat-na membutuhkan な saat diletakkan sebelum kata benda, tetapi tidak memakai な saat sebelum です.",
-    "contentHash": "7e96e73371749f0ff1899ba70c627a1f7176b72e0aafb4a4b3b7cea809e4795f"
+    "contentHash": "1f3f97be75f3a10189636723226e7e3fa8ad2c305d0f6d15155bba44ad871b46"
   },
   {
     "contentKey": "QST-GRA-0073",
@@ -1959,9 +1959,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 部屋がきれいになりました。",
     "options": [
-      "Kamarnya menjadi bersih.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
+      "Kamarnya menjadi bersih.",
       "Saya membeli buku baru di stasiun."
     ],
     "context": null,
@@ -1974,7 +1974,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "部屋がきれいになりました。 (へや が きれい に なりました。; Heya ga kirei ni narimashita.) = Kamarnya menjadi bersih.",
-    "contentHash": "4858642007ca10da59575080cfa442d4bc54a093eb4e9f00c7c3cd9d404eb709"
+    "contentHash": "ad509e3df290954617a5f063c61827375a866b73e8bda8c773df4756002dbf82"
   },
   {
     "contentKey": "QST-GRA-0075",
@@ -1984,10 +1984,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Menghubungkan kata sifat & 〜く/〜になります\": （　）(Kamarnya menjadi bersih.)",
     "options": [
-      "A-くて / A-で / A-く・A-に なります",
       "N1 の N2",
       "V-ません",
-      "A-くないです"
+      "A-くないです",
+      "A-くて / A-で / A-く・A-に なります"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1999,7 +1999,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata sifat-i disambung dengan くて (atau く + なります untuk perubahan), kata sifat-na dengan で (atau に + なります).",
-    "contentHash": "07dd5dc28cba6a30cc49eb85b754f418bd5f71cc283dcb88e71d55e8b68afc1d"
+    "contentHash": "9e87ab8edb82a80bb94e408fa80dfab7ffffd203b49decc7c2c5be32eadde21f"
   },
   {
     "contentKey": "QST-GRA-0076",
@@ -2120,8 +2120,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 毎日二時間勉強します。",
     "options": [
-      "Setiap hari saya belajar dua jam.",
       "Kemarin saya tidak pergi ke sekolah.",
+      "Setiap hari saya belajar dua jam.",
       "Apakah besok cuacanya hujan?",
       "Saya membeli buku baru di stasiun."
     ],
@@ -2135,7 +2135,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "毎日二時間勉強します。 (まいにち にじかん べんきょう します。; Mainichi nijikan benkyō shimasu.) = Setiap hari saya belajar dua jam.",
-    "contentHash": "d3f9e8bf8f7a54c52537728c6c4795e5b41fe177bc796d39702529eed64cba30"
+    "contentHash": "76582d4b129a580ad5404b2a250ebbddbe73547b6183024ca92954ee3a70bf44"
   },
   {
     "contentKey": "QST-GRA-0081",
@@ -2145,9 +2145,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Menyatakan waktu dan durasi/jumlah\": （　）(Setiap hari saya belajar dua jam.)",
     "options": [
-      "Durasi / Jumlah + Kata kerja",
       "N1 の N2",
       "V-ません",
+      "Durasi / Jumlah + Kata kerja",
       "A-くないです"
     ],
     "context": null,
@@ -2160,7 +2160,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Penanda jumlah atau durasi (mis. 二時間, 三つ) biasanya muncul tanpa partikel に sebelum kata kerja.",
-    "contentHash": "9c88665acdd03190f79a7d7d64db4905e6b2b6f3d6dadfee20d80aa26d7981d9"
+    "contentHash": "0ff3f5b073bdc3a9cae8c8cf8d7cb844758d4cf35d08bdc0aa70ee6627e48372"
   },
   {
     "contentKey": "QST-GRA-0082",
@@ -2236,10 +2236,10 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Menyatakan waktu dan durasi/jumlah\" (Durasi / Jumlah + Kata kerja) adalah...",
     "options": [
-      "Menyebut lama waktu atau kuantitas objek",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "Mengubah kata benda menjadi katakana",
+      "Menyebut lama waktu atau kuantitas objek"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2251,7 +2251,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Penanda jumlah atau durasi (mis. 二時間, 三つ) biasanya muncul tanpa partikel に sebelum kata kerja.",
-    "contentHash": "88944a1429224d8368195d791588ccfe8853a230184aae5a4c72238bb04cfc6f"
+    "contentHash": "339f8ad3db5f56b262b7097accbbfebb86c5be41c3a7ee0fabe509a7e2d46268"
   },
   {
     "contentKey": "QST-GRA-0085",
@@ -2306,8 +2306,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Ajakan dan keinginan: 〜ましょう / 〜たいです\": （　）(Saya ingin pergi ke Jepang.)",
     "options": [
-      "V-ましょう / V-たいです",
       "N1 の N2",
+      "V-ましょう / V-たいです",
       "V-ません",
       "A-くないです"
     ],
@@ -2321,7 +2321,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Akar ます + ましょう berarti mari; akar ます + たい berarti ingin (untuk keinginan pembicara sendiri).",
-    "contentHash": "c98797fd86864a87611ebf21b3c611ab720ad1b4e3400d510f8cc7efe1f067e9"
+    "contentHash": "c98e2193cf9b6f7f4eff7a952f1a26e7755031ea8331df7d1f6e7c856fc24a6a"
   },
   {
     "contentKey": "QST-GRA-0088",
@@ -2397,9 +2397,9 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Ajakan dan keinginan: 〜ましょう / 〜たいです\" (V-ましょう / V-たいです) adalah...",
     "options": [
-      "Mengajak bersama atau menyatakan keinginan pembicara",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
+      "Mengajak bersama atau menyatakan keinginan pembicara",
       "Mengubah kata benda menjadi katakana"
     ],
     "context": null,
@@ -2412,7 +2412,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Akar ます + ましょう berarti mari; akar ます + たい berarti ingin (untuk keinginan pembicara sendiri).",
-    "contentHash": "b6059f78f7ff24ca314b8c92af5e4531194c7dc0d3c3986418f48fe2e835bc34"
+    "contentHash": "4c50d6109351ecf995ce1fdf9b4b282961b73297528498f48677292ed8350555"
   },
   {
     "contentKey": "QST-GRA-0091",
@@ -2442,10 +2442,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 私は音楽が好きです。",
     "options": [
-      "Saya suka musik.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
-      "Saya membeli buku baru di stasiun."
+      "Saya membeli buku baru di stasiun.",
+      "Saya suka musik."
     ],
     "context": null,
     "difficulty": "easy",
@@ -2457,7 +2457,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私は音楽が好きです。 (わたし は おんがく が すき です。; Watashi wa ongaku ga suki desu.) = Saya suka musik.",
-    "contentHash": "d6d928c3f39796c241e8e55e20817e7014fc545b451179d672ae7651c10c88d8"
+    "contentHash": "20ead036a1d27db7f28033dc94e5369a2ca8448af9993df0a9932c0227e315f2"
   },
   {
     "contentKey": "QST-GRA-0093",
@@ -2558,8 +2558,8 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Kesukaan dan kemampuan: 好き・上手・わかります\" (N が 好き / 上手 / わかります) adalah...",
     "options": [
-      "Menyatakan rasa suka, kemahiran, dan pemahaman",
       "Menghubungkan dua angka secara berurutan",
+      "Menyatakan rasa suka, kemahiran, dan pemahaman",
       "Menunjukkan arah mata angin saja",
       "Mengubah kata benda menjadi katakana"
     ],
@@ -2573,7 +2573,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Objek dari 好き, 嫌い, 上手, 下手, dan わかります ditandai dengan partikel が, bukan を.",
-    "contentHash": "0f1c239e6e105f7e15e63708286c28072c6c2c222a9b7051e1fde46f8c7dc869"
+    "contentHash": "bf6267f7675af54e8e36e539ae1c5c067e93ecc6ada55c244d2b3e3d063e2db3"
   },
   {
     "contentKey": "QST-GRA-0097",
@@ -2603,9 +2603,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 朝起きて、顔を洗います。",
     "options": [
-      "Pagi bangun lalu mencuci muka.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
+      "Pagi bangun lalu mencuci muka.",
       "Saya membeli buku baru di stasiun."
     ],
     "context": null,
@@ -2618,7 +2618,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "朝起きて、顔を洗います。 (あさ おきて、 かお を あらいます。; Asa okite, kao o araimasu.) = Pagi bangun lalu mencuci muka.",
-    "contentHash": "917d72d488bd5bb1b7dd01fe957f3ce9d50e495de58a5357689d3fd46836f1e1"
+    "contentHash": "84cd19f7215744eb9e1d92f35b350ecb5d3abe0e9851eb2bf4fd0bef544fae6a"
   },
   {
     "contentKey": "QST-GRA-0099",
@@ -2628,10 +2628,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Kata kerja bentuk て\": （　）(Pagi bangun lalu mencuci muka.)",
     "options": [
-      "V-て (Grup 1, 2, 3)",
       "N1 の N2",
       "V-ません",
-      "A-くないです"
+      "A-くないです",
+      "V-て (Grup 1, 2, 3)"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2643,7 +2643,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Grup 2 cukup ganti ます menjadi て; Grup 1 mengikuti pola akhir kata kerja (い・ち・り→って, み・び・に→んで, き→いて, ぎ→いで, し→して). Pengecualian: 行く→行って.",
-    "contentHash": "1b449fef3f5f25ea0b9b193450d0fc0a1950cbe1fe70c1d7ccb8757154cb3fd1"
+    "contentHash": "ecee3a680cb159681d12eb73f1ed3481455e393ecac6ee99c0406258787babcf"
   },
   {
     "contentKey": "QST-GRA-0100",
@@ -2764,8 +2764,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? ここに名前を書いてください。",
     "options": [
-      "Tolong tulis nama di sini.",
       "Kemarin saya tidak pergi ke sekolah.",
+      "Tolong tulis nama di sini.",
       "Apakah besok cuacanya hujan?",
       "Saya membeli buku baru di stasiun."
     ],
@@ -2779,7 +2779,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ここに名前を書いてください。 (ここ に なまえ を かいて ください。; Koko ni namae o kaite kudasai.) = Tolong tulis nama di sini.",
-    "contentHash": "985dcfe42af7fc51fea46069ffd4e3d1c277aab621b238b6e9e033531c61a02d"
+    "contentHash": "48fbbccc4f4159565b055c8e3b6b4b86fb721bc08799f63b4a89e78486afb054"
   },
   {
     "contentKey": "QST-GRA-0105",
@@ -2789,9 +2789,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Permintaan dan keadaan: 〜てください / 〜ています\": （　）(Tolong tulis nama di sini.)",
     "options": [
-      "V-て ください / V-て います",
       "N1 の N2",
       "V-ません",
+      "V-て ください / V-て います",
       "A-くないです"
     ],
     "context": null,
@@ -2804,7 +2804,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "V-てください berarti tolong lakukan; V-ています menyatakan aktivitas sedang berlangsung atau keadaan yang berlanjut.",
-    "contentHash": "44962f5b615e3db954523c321d3a881fbad2edf9687e64cd3ada5ad94a8ed200"
+    "contentHash": "e1d983b28897377eb9e218fab4f9434cdeb666044e1ab426029d27ad190e7a19"
   },
   {
     "contentKey": "QST-GRA-0106",
@@ -2880,10 +2880,10 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Permintaan dan keadaan: 〜てください / 〜ています\" (V-て ください / V-て います) adalah...",
     "options": [
-      "Meminta dengan sopan atau menyatakan aksi sedang berlangsung",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "Mengubah kata benda menjadi katakana",
+      "Meminta dengan sopan atau menyatakan aksi sedang berlangsung"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2895,7 +2895,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "V-てください berarti tolong lakukan; V-ています menyatakan aktivitas sedang berlangsung atau keadaan yang berlanjut.",
-    "contentHash": "fff067a502a90c2abc43a4867c868ed0baad95dd318f01671518a9a97bead22e"
+    "contentHash": "f1c9bfc8376629a05d97222f6f19aa4e71ff79b357dd00753b2bb056dbe990a3"
   },
   {
     "contentKey": "QST-GRA-0109",
@@ -2950,8 +2950,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Izin, larangan, dan bentuk ない\": （　）(Di sini boleh mengambil foto.)",
     "options": [
-      "V-てもいいです / V-てはいけません / V-ないでください",
       "N1 の N2",
+      "V-てもいいです / V-てはいけません / V-ないでください",
       "V-ません",
       "A-くないです"
     ],
@@ -2965,7 +2965,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "〜てもいいです untuk izin (boleh); 〜てはいけません untuk larangan; 〜ないでください untuk meminta jangan melakukan sesuatu.",
-    "contentHash": "1405d2253b2b063a8d9bceb8e661d49aa0c01b3b63c218de0f6f5a483c9151fc"
+    "contentHash": "2522f0a27ae9e4b88174e3b01a1aff5d1c86841d7ba07524c7a498a70dedce0c"
   },
   {
     "contentKey": "QST-GRA-0112",
@@ -3041,9 +3041,9 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Izin, larangan, dan bentuk ない\" (V-てもいいです / V-てはいけません / V-ないでください) adalah...",
     "options": [
-      "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
+      "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan",
       "Mengubah kata benda menjadi katakana"
     ],
     "context": null,
@@ -3056,7 +3056,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "〜てもいいです untuk izin (boleh); 〜てはいけません untuk larangan; 〜ないでください untuk meminta jangan melakukan sesuatu.",
-    "contentHash": "0837fd902b99f4d39b8e9d711fc2e9f42d4f5f3ea7c0f8b1cb7626a71b2f40e8"
+    "contentHash": "bf8fec175b3ee753d3240a57e790c3d8f6826fc49ddcfe0335eb5699e4806144"
   },
   {
     "contentKey": "QST-GRA-0115",
@@ -3086,10 +3086,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 電車はバスより速いです。",
     "options": [
-      "Kereta lebih cepat daripada bus.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
-      "Saya membeli buku baru di stasiun."
+      "Saya membeli buku baru di stasiun.",
+      "Kereta lebih cepat daripada bus."
     ],
     "context": null,
     "difficulty": "easy",
@@ -3101,7 +3101,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "電車はバスより速いです。 (でんしゃ は バス より はやい です。; Densha wa basu yori hayai desu.) = Kereta lebih cepat daripada bus.",
-    "contentHash": "5e5606c10e751eaf0ff9ad23e5af7b6fdb62d38cf05b7ea6e62fac42601a95fe"
+    "contentHash": "617e0877c12e1d0d4265ff6693dc15a07ce8eddeb6f70dcd150b37b6d6ade55f"
   },
   {
     "contentKey": "QST-GRA-0117",
@@ -3202,8 +3202,8 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Perbandingan: 〜より / どちらが\" (A は B より Adj です / A と B と どちらが Adj ですか) adalah...",
     "options": [
-      "Membandingkan dua hal atau menanyakan pilihan terbaik",
       "Menghubungkan dua angka secara berurutan",
+      "Membandingkan dua hal atau menanyakan pilihan terbaik",
       "Menunjukkan arah mata angin saja",
       "Mengubah kata benda menjadi katakana"
     ],
@@ -3217,7 +3217,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "〜より berarti daripada 〜; どちらが menanyakan mana di antara dua hal.",
-    "contentHash": "884ed713ebcbf90094227fb86c092098114b66fd3a286b7e140fb71c1f3aaafc"
+    "contentHash": "4a5655a292dec22b5ae93d5b496200a34d0f4222607154a07e968a610a3069c7"
   },
   {
     "contentKey": "QST-GRA-0121",
@@ -3247,9 +3247,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 時間がないから、タクシーで行きます。",
     "options": [
-      "Karena tidak ada waktu, saya naik taksi.",
       "Kemarin saya tidak pergi ke sekolah.",
       "Apakah besok cuacanya hujan?",
+      "Karena tidak ada waktu, saya naik taksi.",
       "Saya membeli buku baru di stasiun."
     ],
     "context": null,
@@ -3262,7 +3262,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "時間がないから、タクシーで行きます。 (じかん が ない から、 タクシー で いきます。; Jikan ga nai kara, takushī de ikimasu.) = Karena tidak ada waktu, saya naik taksi.",
-    "contentHash": "c016986a676e8954a928dfcce0d274ddb7ca06bab7256105f3721ea39c33454d"
+    "contentHash": "3b72b4b2a577a2b93a8cfa240b722c4dddd3551459c1a36d451199e6c2a62dd0"
   },
   {
     "contentKey": "QST-GRA-0123",
@@ -3272,10 +3272,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Alasan dan kontras: 〜から / 〜が\": （　）(Karena tidak ada waktu, saya naik taksi.)",
     "options": [
-      "Alasan から、Hasil / Kalimat1 が、Kalimat2",
       "N1 の N2",
       "V-ません",
-      "A-くないです"
+      "A-くないです",
+      "Alasan から、Hasil / Kalimat1 が、Kalimat2"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3287,7 +3287,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "から diletakkan setelah alasan (karena ...); が di akhir klausa pertama menyatakan kontras (tetapi ...).",
-    "contentHash": "cb73b69f8f483546aebb90914ffbe37999ecbd74812b18c0d6cf641b043d75c5"
+    "contentHash": "473754da9367f589a431e2702b9ceabdfea67c231fb7349188d628c5d0054702"
   },
   {
     "contentKey": "QST-GRA-0124",
@@ -3408,8 +3408,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Apa arti kalimat berikut? 今日はいい天気ですね。",
     "options": [
-      "Hari ini cuacanya cerah ya.",
       "Kemarin saya tidak pergi ke sekolah.",
+      "Hari ini cuacanya cerah ya.",
       "Apakah besok cuacanya hujan?",
       "Saya membeli buku baru di stasiun."
     ],
@@ -3423,7 +3423,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "今日はいい天気ですね。 (きょう は いい てんき です ね。; Kyō wa ii tenki desu ne.) = Hari ini cuacanya cerah ya.",
-    "contentHash": "e62ce7f93e79cd068150b731be51f590b3933118b135bc58825f9407d7ef0b48"
+    "contentHash": "1d3f2aefc70152110b55b9cb63658685cb9b1595ad5772568e0c079848858391"
   },
   {
     "contentKey": "QST-GRA-0129",
@@ -3433,9 +3433,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih partikel/bentuk yang tepat untuk pola \"Partikel akhir ね・よ dan pola sehari-hari\": （　）(Hari ini cuacanya cerah ya.)",
     "options": [
-      "Kalimat ね / Kalimat よ",
       "N1 の N2",
       "V-ません",
+      "Kalimat ね / Kalimat よ",
       "A-くないです"
     ],
     "context": null,
@@ -3448,7 +3448,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ね dipakai untuk mencari persetujuan pendengar (\"ya kan?\"); よ dipakai untuk menyampaikan informasi baru yang belum diketahui pendengar.",
-    "contentHash": "248db24507dcff4b39af4822fddc4be715a583bb5d689e366bb4ee38d65a10e2"
+    "contentHash": "5f19c40ba45b23daee56d6d59024770fd2754462a74b15587dd1f34632fa72c9"
   },
   {
     "contentKey": "QST-GRA-0130",
@@ -3524,10 +3524,10 @@
     "questionType": "multiple_choice",
     "prompt": "Fungsi utama pola \"Partikel akhir ね・よ dan pola sehari-hari\" (Kalimat ね / Kalimat よ) adalah...",
     "options": [
-      "Menegaskan persetujuan (ね) atau memberi informasi baru (よ)",
       "Menghubungkan dua angka secara berurutan",
       "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "Mengubah kata benda menjadi katakana",
+      "Menegaskan persetujuan (ね) atau memberi informasi baru (よ)"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3539,6 +3539,6 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ね dipakai untuk mencari persetujuan pendengar (\"ya kan?\"); よ dipakai untuk menyampaikan informasi baru yang belum diketahui pendengar.",
-    "contentHash": "7b33f35e635ee2f063a78f5fc85f3f144827635c24baef8cf1ac17cab46b84d8"
+    "contentHash": "ddc935039d12d582addb7e24896086f7e0d95e5573d58344d3401fa3ada7e55d"
   }
 ]

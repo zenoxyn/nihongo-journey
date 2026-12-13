@@ -153,4 +153,7 @@ export const ExportDataSchema = z.object({
   personalVocab: z.array(PersonalVocabularySchema),
   xpEvents: z.array(XpEventSchema),
   achievements: z.array(UserAchievementSchema),
+  appTheme: z.enum(['default', 'rpg', 'travel']).optional(),
+  appThemeMode: z.enum(['light', 'dark']).optional(),
+  themeMode: z.enum(['light', 'dark']).optional(),
 });

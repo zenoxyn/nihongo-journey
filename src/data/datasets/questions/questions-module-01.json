@@ -132,8 +132,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
     "options": [
-      "い",
       "え",
+      "い",
       "お",
       "か"
     ],
@@ -147,7 +147,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "7a68b1e7b94fcc3b93bd740dd73d212ef23ad437d2ea05bca26cbba7d04da7d1"
+    "contentHash": "d8bbc9b2ac8323afbbfbe2b3c307b361ee58b37608fc8bd69341cb4f92ce50df"
   },
   {
     "contentKey": "QST-WS-0008",
@@ -188,12 +188,11 @@
     "status": "published",
     "correctAnswer": "e",
     "acceptedAnswers": [
-      "e",
       "e"
     ],
     "acceptedOrders": null,
     "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "2a5225682d806b5b0d758ff24361ec26b4cc4610d307823ea181b2a5bb99a992"
+    "contentHash": "37bcc2ee01fbace0d4b8f2b9556b0affc3b17ca6ff2b788b36e1bb8caa7b6645"
   },
   {
     "contentKey": "QST-WS-0010",
@@ -338,9 +337,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: あ",
     "options": [
-      "a",
       "i",
       "u",
+      "a",
       "e"
     ],
     "context": null,
@@ -353,7 +352,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter あ (hiragana) dibaca \"a\".",
-    "contentHash": "27b18e2f352b3e883eb0a6250feb03f5d14597d07b21ffb7d069a97792720f91"
+    "contentHash": "a5cfb18d5644a4ada3d26d1dc11bbcd0c5a6eb4fb565810b7d6f926c81601335"
   },
   {
     "contentKey": "QST-WS-0017",
@@ -363,10 +362,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
     "options": [
-      "い",
       "え",
       "お",
-      "か"
+      "か",
+      "い"
     ],
     "context": null,
     "difficulty": "easy",
@@ -378,7 +377,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "898090c8e478184c79c19ee8e2162b5567c8549cd333fa81eff83f8bc0016c4e"
+    "contentHash": "2888fe2e4850ac2c935fa0b3d7539c108628b3e777a9f7065aaec4c9d41d7f96"
   },
   {
     "contentKey": "QST-WS-0018",
@@ -419,12 +418,11 @@
     "status": "published",
     "correctAnswer": "e",
     "acceptedAnswers": [
-      "e",
       "e"
     ],
     "acceptedOrders": null,
     "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "771cbb8ecd39619d706de6ab7ff3386704eeec49beb8d4309eae757b35b4688f"
+    "contentHash": "7b21ac3c56060742850caaa28e6a2d332d9fb4de5015d86c96e4978badd28ca6"
   },
   {
     "contentKey": "QST-WS-0020",
@@ -440,9 +438,9 @@
         "う"
       ],
       "right": [
-        "u",
         "i",
-        "a"
+        "a",
+        "u"
       ]
     },
     "context": null,
@@ -459,7 +457,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "あ = a, い = i, う = u",
-    "contentHash": "2ccba1d7157c97c1607337ffafa9fae8edc3771b7bdcd74940c5390f5201fd2f"
+    "contentHash": "17dd51d5602dab34bc7179fea19031aaa87658b521c97aee2768ab79150506db"
   },
   {
     "contentKey": "QST-WS-0021",
@@ -594,8 +592,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"ki\"?",
     "options": [
-      "き",
       "う",
+      "き",
       "え",
       "お"
     ],
@@ -609,7 +607,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"ki\" ditulis dengan き.",
-    "contentHash": "5dc0d43d57de9bf821428c92d7607f267c799e68425ccef7648bfa415efdc513"
+    "contentHash": "81e336269c04fef6c0515077233de2e6df524307a2d5442ae48e699bc0a8dc81"
   },
   {
     "contentKey": "QST-WS-0028",
@@ -650,12 +648,11 @@
     "status": "published",
     "correctAnswer": "ke",
     "acceptedAnswers": [
-      "ke",
       "ke"
     ],
     "acceptedOrders": null,
     "explanation": "け dalam romaji Hepburn adalah \"ke\".",
-    "contentHash": "ff6dd80b7f683f6ca49885ea5bee43b873d0409da19aee95555c85b0f20fe0d4"
+    "contentHash": "e4c06ab2597d20af1a0c07f5521c0f1dc432d2f7a9d557a276c2f3db27b79541"
   },
   {
     "contentKey": "QST-WS-0030",
@@ -671,9 +668,9 @@
         "く"
       ],
       "right": [
+        "ka",
         "ku",
-        "ki",
-        "ka"
+        "ki"
       ]
     },
     "context": null,
@@ -690,7 +687,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "か = ka, き = ki, く = ku",
-    "contentHash": "9e6df9b7e459948cb2230640b4d06a90e5041db71fdf70cd01e32d84288000bf"
+    "contentHash": "9c37f22a500ee6e3b6a47e340f50ce81e7d87d3bba7f4a53397118391aeb1903"
   },
   {
     "contentKey": "QST-WS-0031",
@@ -800,9 +797,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: さ",
     "options": [
-      "sa",
       "a",
       "i",
+      "sa",
       "u"
     ],
     "context": null,
@@ -815,7 +812,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter さ (hiragana) dibaca \"sa\".",
-    "contentHash": "8fda6d7f98a49b351ec2c57fb90def5853c9297bfe5bc442e0f6e96629d0c578"
+    "contentHash": "e5882bc06a890b1be635ff66eaec790b1095263b9108f31b12453c99f04d7bd9"
   },
   {
     "contentKey": "QST-WS-0037",
@@ -825,10 +822,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"shi\"?",
     "options": [
-      "し",
       "う",
       "え",
-      "お"
+      "お",
+      "し"
     ],
     "context": null,
     "difficulty": "easy",
@@ -840,7 +837,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"shi\" ditulis dengan し.",
-    "contentHash": "371f756905d78107759dadd26770d77cf5f10180a1a4384a905770162b6cf7bf"
+    "contentHash": "fe93a0972381a11a0185951127edf98e17f566d7d5f3b7e7c5083266cd58238a"
   },
   {
     "contentKey": "QST-WS-0038",
@@ -881,12 +878,11 @@
     "status": "published",
     "correctAnswer": "se",
     "acceptedAnswers": [
-      "se",
       "se"
     ],
     "acceptedOrders": null,
     "explanation": "せ dalam romaji Hepburn adalah \"se\".",
-    "contentHash": "ee0368abe1f9d98c5bd1be780440310927960b654d3046a83271cf315a8a8a81"
+    "contentHash": "f27bf270f26b17ba81c5ee29d829e6b319604025b1356f0a331ae25b85b44e4a"
   },
   {
     "contentKey": "QST-WS-0040",
@@ -1056,8 +1052,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"chi\"?",
     "options": [
-      "ち",
       "う",
+      "ち",
       "え",
       "お"
     ],
@@ -1071,7 +1067,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"chi\" ditulis dengan ち.",
-    "contentHash": "b510d7757f017708481deaea32baf3fd035d12b145da0f886ae469c138fa7e62"
+    "contentHash": "785722dd9c7e46dcdb5fbaac749178d735d50fbd120a40ca1765a76521dbdbbf"
   },
   {
     "contentKey": "QST-WS-0048",
@@ -1112,12 +1108,11 @@
     "status": "published",
     "correctAnswer": "te",
     "acceptedAnswers": [
-      "te",
       "te"
     ],
     "acceptedOrders": null,
     "explanation": "て dalam romaji Hepburn adalah \"te\".",
-    "contentHash": "bf626186005c8522afa560941cf9438148e44eebbba9303669f25e3c5f10ba96"
+    "contentHash": "043faa02f39fcb83c8e5429dc99bb76ec63acb54234b58fa87c67066f1a29231"
   },
   {
     "contentKey": "QST-WS-0050",
@@ -1133,9 +1128,9 @@
         "つ"
       ],
       "right": [
-        "tsu",
         "chi",
-        "ta"
+        "ta",
+        "tsu"
       ]
     },
     "context": null,
@@ -1152,7 +1147,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "た = ta, ち = chi, つ = tsu",
-    "contentHash": "1928c1644d041cefd9fda93b0dfb8ef8556a191b0cf5a4548c4a99a0d1d8e00d"
+    "contentHash": "342e4fbdb6de4f979b9f7606ec344a38e75d4aa3bd37da5a770eb014a8d5dea3"
   },
   {
     "contentKey": "QST-WS-0051",
@@ -1262,9 +1257,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: な",
     "options": [
-      "na",
       "a",
       "i",
+      "na",
       "u"
     ],
     "context": null,
@@ -1277,7 +1272,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter な (hiragana) dibaca \"na\".",
-    "contentHash": "f2acb6ac5def1bfbfdd4ef82e99350d6de8a1be268c81ee72a9f5343788a1da8"
+    "contentHash": "cb592b10a552c753f70a6d1f2c25c08a7e16f4dda4904f43545fda081e78cc22"
   },
   {
     "contentKey": "QST-WS-0057",
@@ -1287,10 +1282,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"ni\"?",
     "options": [
-      "に",
       "う",
       "え",
-      "お"
+      "お",
+      "に"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1302,7 +1297,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"ni\" ditulis dengan に.",
-    "contentHash": "905984157c68a1d41b206ad8ccdafbe379c17468addecb36c12194f89e53d801"
+    "contentHash": "82347c1026e62546777d6aca3ac0c581cfcfea8f4e8940b505f6437cb6f77cfb"
   },
   {
     "contentKey": "QST-WS-0058",
@@ -1343,12 +1338,11 @@
     "status": "published",
     "correctAnswer": "ne",
     "acceptedAnswers": [
-      "ne",
       "ne"
     ],
     "acceptedOrders": null,
     "explanation": "ね dalam romaji Hepburn adalah \"ne\".",
-    "contentHash": "0f64b11f1db7b5f79252fd8091b2664d8f84de91c4fa752a07ca09c1606839e2"
+    "contentHash": "def43eabb5dd0f54a8f31ce9d1182ecc5900df8cddd49f3fb8cf8abdf9030edc"
   },
   {
     "contentKey": "QST-WS-0060",
@@ -1364,9 +1358,9 @@
         "ぬ"
       ],
       "right": [
+        "na",
         "nu",
-        "ni",
-        "na"
+        "ni"
       ]
     },
     "context": null,
@@ -1383,7 +1377,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "な = na, に = ni, ぬ = nu",
-    "contentHash": "44785cb783cc36198a0c5c22bbbf6806578366c2c9db866dd32aa3c228eb3e94"
+    "contentHash": "cd7a6e52e359731e3757dc3becf446fdf5feedc433511aba172937634d6193ee"
   },
   {
     "contentKey": "QST-WS-0061",
@@ -1518,8 +1512,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"hi\"?",
     "options": [
-      "ひ",
       "う",
+      "ひ",
       "え",
       "お"
     ],
@@ -1533,7 +1527,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"hi\" ditulis dengan ひ.",
-    "contentHash": "1687bc969374ec54818ae41d763ce6f454e7088df2ab3efb5fc9b3def69f71dd"
+    "contentHash": "5bfad78bf530f3909a3d573d3c8431732aa236d5d42afb8ce74284d2a6a97d17"
   },
   {
     "contentKey": "QST-WS-0068",
@@ -1574,12 +1568,11 @@
     "status": "published",
     "correctAnswer": "he",
     "acceptedAnswers": [
-      "he",
       "he"
     ],
     "acceptedOrders": null,
     "explanation": "へ dalam romaji Hepburn adalah \"he\".",
-    "contentHash": "180a743b1058c17c8bcd7163227c41d297c6b3629bedb3476308a7a962a5479e"
+    "contentHash": "646b5e45d2ae80e912a5b497bcc3049a6dca3fb3391bd1781e0a5530cb98b495"
   },
   {
     "contentKey": "QST-WS-0070",
@@ -1724,9 +1717,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: ま",
     "options": [
-      "ma",
       "a",
       "i",
+      "ma",
       "u"
     ],
     "context": null,
@@ -1739,7 +1732,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter ま (hiragana) dibaca \"ma\".",
-    "contentHash": "74cc0e7355b7995a1c113f6de1807450e022545121787dcf80671bb1016fd920"
+    "contentHash": "8b157b14dac5bb08976fd4a9171f62f28e22a129189956030a051f080e2b52c4"
   },
   {
     "contentKey": "QST-WS-0077",
@@ -1749,10 +1742,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"mi\"?",
     "options": [
-      "み",
       "う",
       "え",
-      "お"
+      "お",
+      "み"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1764,7 +1757,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"mi\" ditulis dengan み.",
-    "contentHash": "569d6f7837c7b5c76062d16de3243657f445c7fe7cbbca7743f8f6f5713746eb"
+    "contentHash": "7b80b3e6326e96e9b68175deaef14b864cbc61992c81985ec8109c9219f7e52b"
   },
   {
     "contentKey": "QST-WS-0078",
@@ -1805,12 +1798,11 @@
     "status": "published",
     "correctAnswer": "me",
     "acceptedAnswers": [
-      "me",
       "me"
     ],
     "acceptedOrders": null,
     "explanation": "め dalam romaji Hepburn adalah \"me\".",
-    "contentHash": "a920201077b1c3dbfcbf12403e1d426dcf9f67a65e3ab86f9a47b3fea0020138"
+    "contentHash": "21122ac533a37d5bce67d6f5802f2ed4c3a73c868a89cdbe2c15425a3da923ef"
   },
   {
     "contentKey": "QST-WS-0080",
@@ -1826,9 +1818,9 @@
         "む"
       ],
       "right": [
-        "mu",
         "mi",
-        "ma"
+        "ma",
+        "mu"
       ]
     },
     "context": null,
@@ -1845,7 +1837,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ま = ma, み = mi, む = mu",
-    "contentHash": "54775da97c6188449cbedc447c9e082af03277d3f492c5195acfa0521c865551"
+    "contentHash": "ed4b8c5424d489c616263f52abd5032b98a285d6ac47f5bd3bc163a8baed4e3d"
   },
   {
     "contentKey": "QST-WS-0081",
@@ -1980,8 +1972,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"yu\"?",
     "options": [
-      "ゆ",
       "う",
+      "ゆ",
       "え",
       "お"
     ],
@@ -1995,7 +1987,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"yu\" ditulis dengan ゆ.",
-    "contentHash": "797648240c405781f73cdeded0b096a01191b533e9fac02fd0ffb447b696b2bd"
+    "contentHash": "4fdf0ab0d66d47326e23126f5b773e762a957a338b70279e6f4a1f08b54962d9"
   },
   {
     "contentKey": "QST-WS-0088",
@@ -2036,12 +2028,11 @@
     "status": "published",
     "correctAnswer": "ra",
     "acceptedAnswers": [
-      "ra",
       "ra"
     ],
     "acceptedOrders": null,
     "explanation": "ら dalam romaji Hepburn adalah \"ra\".",
-    "contentHash": "fb45b05511f1226687004ce34907511d8cdb7085895819761c1b9613c4f4e208"
+    "contentHash": "444c5d100e60df4605c7e47a886943da2fa34739260cfd1291ff34fc1d9357cb"
   },
   {
     "contentKey": "QST-WS-0090",
@@ -2057,9 +2048,9 @@
         "よ"
       ],
       "right": [
+        "ya",
         "yo",
-        "yu",
-        "ya"
+        "yu"
       ]
     },
     "context": null,
@@ -2076,7 +2067,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "や = ya, ゆ = yu, よ = yo",
-    "contentHash": "74b6ae6c162c9f12f33de7395a47e2909a751d7046c54fa8a6fca637fe16dcce"
+    "contentHash": "94893c8c1ea2abd989115437efa7032ef15d181213fac22959a42e5639c63778"
   },
   {
     "contentKey": "QST-WS-0091",
@@ -2146,9 +2137,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: わ",
     "options": [
-      "wa",
       "a",
       "i",
+      "wa",
       "u"
     ],
     "context": null,
@@ -2161,7 +2152,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter わ (hiragana) dibaca \"wa\".",
-    "contentHash": "a0d2a0a1fd39731648029c6b80a0c8c2278a4ea7344fd0cd0b81f754408fe247"
+    "contentHash": "7c76bacb505a776f18270120d2cd9d4d741d5dd475967383e055b03a1d018ed7"
   },
   {
     "contentKey": "QST-WS-0095",
@@ -2171,10 +2162,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"o\"?",
     "options": [
-      "を",
       "う",
       "え",
-      "お"
+      "お",
+      "を"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2186,7 +2177,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"o\" ditulis dengan を.",
-    "contentHash": "00b2ebefde5cefe9c35cb14ae1daf822d7e945eedcb33cf0d7df843ef54f49e9"
+    "contentHash": "dd17f676864839e7194428c86ae0b149c8a344f27cb4d540c9ae6c17107797d4"
   },
   {
     "contentKey": "QST-WS-0096",
@@ -2227,12 +2218,11 @@
     "status": "published",
     "correctAnswer": "wa",
     "acceptedAnswers": [
-      "wa",
       "wa"
     ],
     "acceptedOrders": null,
     "explanation": "わ dalam romaji Hepburn adalah \"wa\".",
-    "contentHash": "455c8c24eb61098867a2773b891fd33233a342023bf8a4a9e09162d99277d07e"
+    "contentHash": "214ba37431a2187470113c7e89d28a20dec474e8d7f8dd73b249f6a83e85fa97"
   },
   {
     "contentKey": "QST-WS-0098",
@@ -2402,8 +2392,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"gi\"?",
     "options": [
-      "ぎ",
       "う",
+      "ぎ",
       "え",
       "お"
     ],
@@ -2417,7 +2407,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"gi\" ditulis dengan ぎ.",
-    "contentHash": "cd393c9b1d02cdc49e5aed04e5e23893d3f217bbab0b3f9ca41010e34e8ef1e7"
+    "contentHash": "6355e811e8fc9778a661b588e4f5782379fdd352ff51fd2c571820e094563851"
   },
   {
     "contentKey": "QST-WS-0106",
@@ -2458,12 +2448,11 @@
     "status": "published",
     "correctAnswer": "ge",
     "acceptedAnswers": [
-      "ge",
       "ge"
     ],
     "acceptedOrders": null,
     "explanation": "げ dalam romaji Hepburn adalah \"ge\".",
-    "contentHash": "2abc4265a23f25cb63b40b4b0bdb4962f29ef3d5e797a2f69165ff7940da18ff"
+    "contentHash": "2c58c6db371967aee3668e73ecabb9f61d49d997910183977efc591918a512fb"
   },
   {
     "contentKey": "QST-WS-0108",
@@ -2479,9 +2468,9 @@
         "ぐ"
       ],
       "right": [
-        "gu",
         "gi",
-        "ga"
+        "ga",
+        "gu"
       ]
     },
     "context": null,
@@ -2498,7 +2487,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "が = ga, ぎ = gi, ぐ = gu",
-    "contentHash": "84a2d69c5c1eef87d2a8afe909df8be8b3dfb84d948608b40aba1ece3af2a73d"
+    "contentHash": "7cb3fa8312afdfd3f8f75b0d5b49af550909de98fa89f7cc337dedabbc3a043c"
   },
   {
     "contentKey": "QST-WS-0109",
@@ -2608,9 +2597,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: ぱ",
     "options": [
-      "pa",
       "a",
       "i",
+      "pa",
       "u"
     ],
     "context": null,
@@ -2623,7 +2612,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter ぱ (hiragana) dibaca \"pa\".",
-    "contentHash": "1c0e142f6f38561ca000eaddf75e495d2ffe84c444bf6d496d6c2a4d69120b96"
+    "contentHash": "3e11a2f69cc9cccef9a95735c6eb6410fe7066dc9ea0759f602acc53a9c56f89"
   },
   {
     "contentKey": "QST-WS-0115",
@@ -2633,10 +2622,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"pi\"?",
     "options": [
-      "ぴ",
       "う",
       "え",
-      "お"
+      "お",
+      "ぴ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2648,7 +2637,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"pi\" ditulis dengan ぴ.",
-    "contentHash": "ae18b34173838194e4e5dd5626b2f9744e2c75928fe71f8e2fcbd8b6b62ca75b"
+    "contentHash": "5a5bb552e6673128010a4be3c9172fd9bcd84ca9f5f62b97886cab122e87fc3c"
   },
   {
     "contentKey": "QST-WS-0116",
@@ -2689,12 +2678,11 @@
     "status": "published",
     "correctAnswer": "pe",
     "acceptedAnswers": [
-      "pe",
       "pe"
     ],
     "acceptedOrders": null,
     "explanation": "ぺ dalam romaji Hepburn adalah \"pe\".",
-    "contentHash": "4302bd8bb25b57129bd9762f351703d009a07d189887d83f97f069d655801a6d"
+    "contentHash": "a9d20f4082dbf084a815ec85b09b34cf5c505f8a4a66f0818ed36bec9c577399"
   },
   {
     "contentKey": "QST-WS-0118",
@@ -2710,9 +2698,9 @@
         "ぷ"
       ],
       "right": [
+        "pa",
         "pu",
-        "pi",
-        "pa"
+        "pi"
       ]
     },
     "context": null,
@@ -2729,7 +2717,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ぱ = pa, ぴ = pi, ぷ = pu",
-    "contentHash": "5b80ddf8f7a76119545f1e76fd8326707a3d81411fca09377a2e7e46987c4d6f"
+    "contentHash": "e9e29b3661d678faec0e234fa34a4c52fbf629ee603ae2356b016b1cb757e0ac"
   },
   {
     "contentKey": "QST-WS-0119",
@@ -2864,8 +2852,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
     "options": [
-      "い",
       "え",
+      "い",
       "お",
       "か"
     ],
@@ -2879,7 +2867,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "075ef6726961b5bb858e23dec030b9ee01de3fd0db12b1beefba58a7eee6b294"
+    "contentHash": "f3e676eaf32605893a7b45318255c7c10e41b8c46fec274718a22c341e2ddc79"
   },
   {
     "contentKey": "QST-WS-0126",
@@ -2920,12 +2908,11 @@
     "status": "published",
     "correctAnswer": "e",
     "acceptedAnswers": [
-      "e",
       "e"
     ],
     "acceptedOrders": null,
     "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "d5c4f6b29513f631a16164db7bfa0b2010f9f342ef17ca02bc256d4575c338ac"
+    "contentHash": "09e7ee2777af7afbc4a00388e597ad3d6ffab466127c68c20c9dbf90cf235c17"
   },
   {
     "contentKey": "QST-WS-0128",
@@ -3070,9 +3057,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: きゃ",
     "options": [
-      "kya",
       "a",
       "i",
+      "kya",
       "u"
     ],
     "context": null,
@@ -3085,7 +3072,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter きゃ (hiragana) dibaca \"kya\".",
-    "contentHash": "322e1c2f7008356c39f8669da307c073e8c4c71466639b97839c358c246b27ec"
+    "contentHash": "8b4f76fd75ee9935496cd0aa5b00e9302a1fb3f67296f040abc349a80bd57c24"
   },
   {
     "contentKey": "QST-WS-0135",
@@ -3095,10 +3082,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"kyu\"?",
     "options": [
-      "きゅ",
       "う",
       "え",
-      "お"
+      "お",
+      "きゅ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3110,7 +3097,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"kyu\" ditulis dengan きゅ.",
-    "contentHash": "a52002f161cecea81109723cc0dbd7c8bef28ed9f950fd270f3ef7d6a3a0c2a4"
+    "contentHash": "971a6d7f74830e07e48be17e06f5fc0ead66d17bae4d6168713aa7dfeb000058"
   },
   {
     "contentKey": "QST-WS-0136",
@@ -3151,12 +3138,11 @@
     "status": "published",
     "correctAnswer": "sha",
     "acceptedAnswers": [
-      "sha",
       "sha"
     ],
     "acceptedOrders": null,
     "explanation": "しゃ dalam romaji Hepburn adalah \"sha\".",
-    "contentHash": "2e20bfeea09cd3e68cf79286b94cf3b2573bbcf6e094ce6b99a6bbb781c59fad"
+    "contentHash": "5669ec2522354405e2db7312a3ba4ba38ea1db2988e89ded1c5d7287d53bf4bc"
   },
   {
     "contentKey": "QST-WS-0138",
@@ -3172,9 +3158,9 @@
         "きょ"
       ],
       "right": [
-        "kyo",
         "kyu",
-        "kya"
+        "kya",
+        "kyo"
       ]
     },
     "context": null,
@@ -3191,7 +3177,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "きゃ = kya, きゅ = kyu, きょ = kyo",
-    "contentHash": "c453be0d771ead490198deb48b6b9bda87fab733292ed9cb799c23e202021f4d"
+    "contentHash": "d76da8838041a55fe1672962a4a8f45ee4d2bd1001cabba21aec5f9526d7a5ef"
   },
   {
     "contentKey": "QST-WS-0139",
@@ -3326,8 +3312,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
     "options": [
-      "い",
       "え",
+      "い",
       "お",
       "か"
     ],
@@ -3341,7 +3327,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "1ae08d7678f1bf6f73f0364bebef0f74dd4d4bbfd557b3ac36032b620a6533c4"
+    "contentHash": "6f2b3e64436d74535811adfd4971688d5aa7207490c8bac5db1ef3fc8f6d6531"
   },
   {
     "contentKey": "QST-WS-0146",
@@ -3382,12 +3368,11 @@
     "status": "published",
     "correctAnswer": "e",
     "acceptedAnswers": [
-      "e",
       "e"
     ],
     "acceptedOrders": null,
     "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "1ba8e40d3deacb49abf1ac65e99e741b0244d0caa32f7473edfbd811b0410816"
+    "contentHash": "0a669967760513563c07dbc4f10f64970f3caa4abb0f9e06e3e3ff07c4d30bfe"
   },
   {
     "contentKey": "QST-WS-0148",
@@ -3403,9 +3388,9 @@
         "う"
       ],
       "right": [
+        "a",
         "u",
-        "i",
-        "a"
+        "i"
       ]
     },
     "context": null,
@@ -3422,7 +3407,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "あ = a, い = i, う = u",
-    "contentHash": "035ba5f164bd1356c89e434207162ee4dffb23df767131c5fdac0b5605ce5e32"
+    "contentHash": "129f7e25912d2284b61091478e9d2c0462c2a1b6059c35e09d43c128e19b97be"
   },
   {
     "contentKey": "QST-WS-0149",
@@ -3532,9 +3517,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana berikut: ア",
     "options": [
-      "a",
       "i",
       "u",
+      "a",
       "e"
     ],
     "context": null,
@@ -3547,7 +3532,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter ア (katakana) dibaca \"a\".",
-    "contentHash": "9bb83e1c2fb384a84f20e375d7ade146dd9716bfa55df2c35a3349f969b4bc9d"
+    "contentHash": "487d7b08c13c001fe85b12f94118424588c78da525d10029528ce3451d75f55e"
   },
   {
     "contentKey": "QST-WS-0155",
@@ -3557,10 +3542,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter katakana untuk bunyi \"i\"?",
     "options": [
-      "イ",
       "エ",
       "オ",
-      "カ"
+      "カ",
+      "イ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3572,7 +3557,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"i\" ditulis dengan イ.",
-    "contentHash": "230cc791f05fa9699b68ea1a4025cac719c00945fbaac071ddb22e305f3702bb"
+    "contentHash": "493dc7f3c82ea1da30b4573d20376f5cac41010ad1751597d7c1af60d9050b90"
   },
   {
     "contentKey": "QST-WS-0156",
@@ -3613,12 +3598,11 @@
     "status": "published",
     "correctAnswer": "e",
     "acceptedAnswers": [
-      "e",
       "e"
     ],
     "acceptedOrders": null,
     "explanation": "エ dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "63dd0e473d6e39986f5cadae979886e18c3e3cd6d345af602d441e87bec2c912"
+    "contentHash": "589b92c7dc5f0f05c830bde400a2cf33ad1768b0e0ba5182917b05bfa94c3d5f"
   },
   {
     "contentKey": "QST-WS-0158",
@@ -3788,8 +3772,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter katakana untuk bunyi \"shi\"?",
     "options": [
-      "シ",
       "ウ",
+      "シ",
       "エ",
       "オ"
     ],
@@ -3803,7 +3787,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"shi\" ditulis dengan シ.",
-    "contentHash": "ea7b104e95532dfc2b061049d4e3fa8b5ba26694250af64063c4fb04115e349a"
+    "contentHash": "380f4b3e2b1d33563c288343562f56c6869e89b5f130b5f70c27813ddb54fe1b"
   },
   {
     "contentKey": "QST-WS-0166",
@@ -3844,12 +3828,11 @@
     "status": "published",
     "correctAnswer": "se",
     "acceptedAnswers": [
-      "se",
       "se"
     ],
     "acceptedOrders": null,
     "explanation": "セ dalam romaji Hepburn adalah \"se\".",
-    "contentHash": "6e1b72d7500d6cff58af688f130fb6893faaccd44bd9f13377021dace7d776c3"
+    "contentHash": "e05821391a1a4b7ef87a7ff2e495b3c0a4e44d765b7973baed394feb3c307a27"
   },
   {
     "contentKey": "QST-WS-0168",
@@ -3865,9 +3848,9 @@
         "ス"
       ],
       "right": [
-        "su",
         "shi",
-        "sa"
+        "sa",
+        "su"
       ]
     },
     "context": null,
@@ -3884,7 +3867,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "サ = sa, シ = shi, ス = su",
-    "contentHash": "fc71976f8b8e2d9d795c5751ff9cad19f29361f96981ddc0901a4cc4d568a305"
+    "contentHash": "8e7b79e6bb752ce01f7f67f33ae5ed9aa7a108570d1d4bbec20e946340c2746f"
   },
   {
     "contentKey": "QST-WS-0169",
@@ -3994,9 +3977,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana berikut: ハ",
     "options": [
-      "ha",
       "a",
       "i",
+      "ha",
       "u"
     ],
     "context": null,
@@ -4009,7 +3992,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter ハ (katakana) dibaca \"ha\".",
-    "contentHash": "2ceb172055313219d1bccd2e586e0d443bb86e0bb01a5daba93ed46417540a92"
+    "contentHash": "b971312175de30ebd95e0dab87e4018d6556d03ef9714c3ea0301bae632f13bb"
   },
   {
     "contentKey": "QST-WS-0175",
@@ -4019,10 +4002,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter katakana untuk bunyi \"hi\"?",
     "options": [
-      "ヒ",
       "ウ",
       "エ",
-      "オ"
+      "オ",
+      "ヒ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4034,7 +4017,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"hi\" ditulis dengan ヒ.",
-    "contentHash": "7ce16b26668dd80908e4826e2b60462d38ceec32424063aa23696684085fc240"
+    "contentHash": "da864b85f8d6ce3eff1fb8087d6fb22b9836c22e5e333635bbfba7d544670efd"
   },
   {
     "contentKey": "QST-WS-0176",
@@ -4075,12 +4058,11 @@
     "status": "published",
     "correctAnswer": "he",
     "acceptedAnswers": [
-      "he",
       "he"
     ],
     "acceptedOrders": null,
     "explanation": "ヘ dalam romaji Hepburn adalah \"he\".",
-    "contentHash": "2c9113ce8089c65a049c5fb5b13388c4ed3e88a85025d334b0d92e3baf5ddbde"
+    "contentHash": "4720b010a37bce0756c5fefe03fc4e1b1ebc20f815732d1f33e8b11d807fa366"
   },
   {
     "contentKey": "QST-WS-0178",
@@ -4096,9 +4078,9 @@
         "フ"
       ],
       "right": [
+        "ha",
         "fu",
-        "hi",
-        "ha"
+        "hi"
       ]
     },
     "context": null,
@@ -4115,7 +4097,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ハ = ha, ヒ = hi, フ = fu",
-    "contentHash": "dbff0c410b1a79e62df38043d62a0715657f7459844e7b4dc446c7800865a3de"
+    "contentHash": "933d9a7e0d8a8408a705636f73a715d02ed484bce96a90bf8c189cb90c146692"
   },
   {
     "contentKey": "QST-WS-0179",
@@ -4250,8 +4232,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter katakana untuk bunyi \"yu\"?",
     "options": [
-      "ユ",
       "ウ",
+      "ユ",
       "エ",
       "オ"
     ],
@@ -4265,7 +4247,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"yu\" ditulis dengan ユ.",
-    "contentHash": "a273a1d35471a7f1a0bc1636048fc209c6b2c1e9ecfc1742ff99761a272d0ee7"
+    "contentHash": "28a5161549d7e726afaca8025b0917b1ef3fe4f61b53564410e11b12378f7d6b"
   },
   {
     "contentKey": "QST-WS-0186",
@@ -4306,12 +4288,11 @@
     "status": "published",
     "correctAnswer": "ra",
     "acceptedAnswers": [
-      "ra",
       "ra"
     ],
     "acceptedOrders": null,
     "explanation": "ラ dalam romaji Hepburn adalah \"ra\".",
-    "contentHash": "ad321d7cacee08f8873385db4ee70301098e9796698431bbe6d82d4e585dab62"
+    "contentHash": "717e90c5461c1eb5a829de7bc7b14fa9fa106287817960fca4144281899e18cd"
   },
   {
     "contentKey": "QST-WS-0188",
@@ -4456,9 +4437,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana berikut: ガ",
     "options": [
-      "ga",
       "a",
       "i",
+      "ga",
       "u"
     ],
     "context": null,
@@ -4471,7 +4452,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter ガ (katakana) dibaca \"ga\".",
-    "contentHash": "35e015afebebf53c9ec48f0b0c1db9fce0353628194ae0c4a24755b9c450c378"
+    "contentHash": "08b25c6f29d1dfb74d13cf8482ba5a7cec4b183b02f0a50764e0e36c73509e4f"
   },
   {
     "contentKey": "QST-WS-0195",
@@ -4481,10 +4462,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter katakana untuk bunyi \"gi\"?",
     "options": [
-      "ギ",
       "ウ",
       "エ",
-      "オ"
+      "オ",
+      "ギ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4496,7 +4477,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"gi\" ditulis dengan ギ.",
-    "contentHash": "b26bfe47447e411cfa1c72e5ffe0a6237d679bff3f664ec396b4b9b70f0922c0"
+    "contentHash": "68429e41f1a31ac8b75ec8aea459b06ed82366d84b4de00fe0f76a8ec094383a"
   },
   {
     "contentKey": "QST-WS-0196",
@@ -4537,12 +4518,11 @@
     "status": "published",
     "correctAnswer": "ge",
     "acceptedAnswers": [
-      "ge",
       "ge"
     ],
     "acceptedOrders": null,
     "explanation": "ゲ dalam romaji Hepburn adalah \"ge\".",
-    "contentHash": "2aa0a192cdffa1c7102e66feab5978e9f234bf457904d193718d3207346290a8"
+    "contentHash": "a7be844546618361ee933e02289e5450a2a484263a923cb12980c3794cf1cdee"
   },
   {
     "contentKey": "QST-WS-0198",
@@ -4558,9 +4538,9 @@
         "グ"
       ],
       "right": [
-        "gu",
         "gi",
-        "ga"
+        "ga",
+        "gu"
       ]
     },
     "context": null,
@@ -4577,7 +4557,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ガ = ga, ギ = gi, グ = gu",
-    "contentHash": "cc2205c83594efa6ee79ecfe7ab2421564877e23109dc3458732629177a28f46"
+    "contentHash": "9a587da444a02c5fd310fc803a6150a7488704ddc7b4dbd787290c1ef042ba76"
   },
   {
     "contentKey": "QST-WS-0199",
@@ -4712,8 +4692,8 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter katakana untuk bunyi \"fi\"?",
     "options": [
-      "フィ",
       "ウ",
+      "フィ",
       "エ",
       "オ"
     ],
@@ -4727,7 +4707,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"fi\" ditulis dengan フィ.",
-    "contentHash": "5d5eab4ca9b5ae8edc7561f61992e4a4fab3666a5015bc97c3f64145cc447dde"
+    "contentHash": "907621c3c60dd93ff190dda87bb6e95d77142a21ffda7089d3032c910a156455"
   },
   {
     "contentKey": "QST-WS-0206",
@@ -4768,12 +4748,11 @@
     "status": "published",
     "correctAnswer": "fo",
     "acceptedAnswers": [
-      "fo",
       "fo"
     ],
     "acceptedOrders": null,
     "explanation": "フォ dalam romaji Hepburn adalah \"fo\".",
-    "contentHash": "5c860689ab5431ca6a08fc362f82f6d665939af6968d81e66a297aa71aadabd5"
+    "contentHash": "3bf29058c8abde4c1c912ebda50dac4a73e091506cf566313c565a2e05283ae0"
   },
   {
     "contentKey": "QST-WS-0208",
@@ -4789,9 +4768,9 @@
         "フェ"
       ],
       "right": [
+        "fa",
         "fe",
-        "fi",
-        "fa"
+        "fi"
       ]
     },
     "context": null,
@@ -4808,7 +4787,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ファ = fa, フィ = fi, フェ = fe",
-    "contentHash": "cc7d51ac2a1e6419bc2855858669b2e83d09cce907a7ae616cee6a7bf77e668a"
+    "contentHash": "ec522b9dc477bb0a0672846b41da0c32c99f663694336371e12fa2cfde45ca9b"
   },
   {
     "contentKey": "QST-WS-0209",
@@ -4918,9 +4897,9 @@
     "questionType": "character_recognition",
     "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: あ",
     "options": [
-      "a",
       "i",
       "u",
+      "a",
       "e"
     ],
     "context": null,
@@ -4933,7 +4912,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Karakter あ (hiragana) dibaca \"a\".",
-    "contentHash": "f4cab000d49c78966da7cb6b4d610032a37decfe364085fe4e5d1325beacf5d8"
+    "contentHash": "8ea7b408a227fbc01dd6c230e1101e5d6afe8247d6f05a67b131796a85a44ff5"
   },
   {
     "contentKey": "QST-WS-0215",
@@ -4943,10 +4922,10 @@
     "questionType": "multiple_choice",
     "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
     "options": [
-      "い",
       "え",
       "お",
-      "か"
+      "か",
+      "い"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4958,7 +4937,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "bb4ab4cb91d7bb44f3f2c9ec589c1525124f9c903187f7e97ab9b25d2fe87906"
+    "contentHash": "43e29e206aa2187876be911a96b6931bf1e6c4f6623f899cb98f26bbe739424e"
   },
   {
     "contentKey": "QST-WS-0216",
@@ -4999,12 +4978,11 @@
     "status": "published",
     "correctAnswer": "e",
     "acceptedAnswers": [
-      "e",
       "e"
     ],
     "acceptedOrders": null,
     "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "c82a545dbb3458c18ede30790dd90747b6dc0d5cedda006cbcee73fc02a9f5f7"
+    "contentHash": "420aa765f4e5c7014fea7dbf70648232ec366dff4c34b120d8219de389fff9b0"
   },
   {
     "contentKey": "QST-WS-0218",

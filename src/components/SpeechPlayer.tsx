@@ -42,7 +42,7 @@ export function SpeechButton({
   size = 'sm',
   className = '',
 }: SpeechButtonProps) {
-  const { status, activeId, supported, speakText, stop } = useSpeechPlayer();
+  const { status, activeId, supported, hasJapaneseVoice, speakText, stop } = useSpeechPlayer();
   const isThisPlaying = status === 'playing' && activeId === speechId;
   const trimmed = text.trim();
 
@@ -66,7 +66,9 @@ export function SpeechButton({
           ? 'Browser ini tidak mendukung Text-to-Speech'
           : isThisPlaying
             ? 'Hentikan audio'
-            : 'Putar pelafalan (Text-to-Speech)'
+            : !hasJapaneseVoice
+              ? 'Suara bahasa Jepang tidak ditemukan di perangkat ini — pelafalan mungkin tidak akurat'
+              : 'Putar pelafalan (Text-to-Speech)'
       }
       data-testid={`tts-btn-${speechId}`}
       onClick={(e) => {
@@ -120,6 +122,7 @@ export function ListeningAudioPlayer({
     totalSegments,
     rate,
     supported,
+    hasJapaneseVoice,
     speakSegments,
     setRate,
     stop,
@@ -154,6 +157,15 @@ export function ListeningAudioPlayer({
       } space-y-2.5`}
       data-testid={`listening-player-${speechId}`}
     >
+      {!hasJapaneseVoice && (
+        <div className="flex flex-wrap items-center gap-2 p-2.5 theme-banner-warning text-xs">
+          <VolumeX className="w-4 h-4 shrink-0" aria-hidden="true" />
+          <span>
+            Suara bahasa Jepang tidak ditemukan di perangkat ini. Audio dapat terdengar dengan
+            suara lain — gunakan naskah untuk teks persisnya.
+          </span>
+        </div>
+      )}
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex flex-wrap items-center gap-2">
           <button

@@ -20,16 +20,16 @@
     --color-accent: #2563EB;
     --color-text: #0F172A;
     --color-text-secondary: #475569;
-    --color-muted: #64748B;
+    --color-muted: #5A6B7D;
     --color-border: #E2E8F0;
     --color-border-strong: #CBD5E1;
-    --color-success: #16A34A;
+    --color-success: #15803D;
     --color-success-bg: #F0FDF4;
     --color-success-border: #BBF7D0;
-    --color-warning: #D97706;
+    --color-warning: #B45309;
     --color-warning-bg: #FFFBEB;
     --color-warning-border: #FDE68A;
-    --color-danger: #DC2626;
+    --color-danger: #B91C1C;
     --color-danger-bg: #FEF2F2;
     --color-danger-border: #FECACA;
     --color-danger-btn: #DC2626;
@@ -101,13 +101,13 @@
     --color-accent: #B8422E;
     --color-text: #1D2432;
     --color-text-secondary: #434E61;
-    --color-muted: #5F6D80;
+    --color-muted: #4B5A6B;
     --color-border: #DECFA9;
     --color-border-strong: #B8934A;
     --color-success: #266041;
     --color-success-bg: #E7F3EC;
     --color-success-border: #A3CBB3;
-    --color-warning: #A16207;
+    --color-warning: #8A5A06;
     --color-warning-bg: #FEF4DB;
     --color-warning-border: #E5C170;
     --color-danger: #B8422E;
@@ -184,16 +184,16 @@
     --color-accent: #C74E38;
     --color-text: #1E2B24;
     --color-text-secondary: #48584F;
-    --color-muted: #667970;
+    --color-muted: #52665A;
     --color-border: #D8CBB1;
     --color-border-strong: #B5A482;
     --color-success: #263D32;
     --color-success-bg: #E6EFE9;
     --color-success-border: #A8C2B1;
-    --color-warning: #B45309;
+    --color-warning: #92400E;
     --color-warning-bg: #FBF1DC;
     --color-warning-border: #E0BD7D;
-    --color-danger: #C74E38;
+    --color-danger: #A83A2A;
     --color-danger-bg: #FCECE8;
     --color-danger-border: #E5A79B;
     --color-danger-btn: #C74E38;
@@ -380,6 +380,12 @@
 
 .theme-input:focus {
   outline: none;
+  border-color: var(--color-primary);
+}
+
+.theme-input:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
   border-color: var(--color-primary);
 }
 

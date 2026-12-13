@@ -306,7 +306,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
 
         {!isFinal && (
           <div className="pt-2 border-t theme-divider flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--color-text-secondary)] tabular-nums">
-            <span>
+            <span aria-live="polite" aria-atomic="true">
               Terjawab: {answeredCount}/{scorableResponses.length} · Ditandai: {flaggedIds.length}
             </span>
             {!confirmAbandon ? (

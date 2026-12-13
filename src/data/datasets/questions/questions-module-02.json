@@ -52,8 +52,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"selamat pagi (akrab)\" adalah...",
     "options": [
-      "おはよう",
       "おはようございます",
+      "おはよう",
       "こんにちは",
       "こんばんは"
     ],
@@ -67,7 +67,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "selamat pagi (akrab) = おはよう (おはよう).",
-    "contentHash": "c5e5461d27cd75d123c43228c94712c1811635c74cb6714e35b9bb38738b5909"
+    "contentHash": "58a6b00cea00627e0163cd79a203318226f965e022329fbff78cd3613d719056"
   },
   {
     "contentKey": "QST-VOC-0004",
@@ -124,9 +124,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Selamat pagi, Yamada.) → （　　）、山田さん。",
     "options": [
-      "おはよう",
       "おはようございます",
       "こんにちは",
+      "おはよう",
       "こんばんは"
     ],
     "context": null,
@@ -139,7 +139,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "おはよう、山田さん。 = Selamat pagi, Yamada..",
-    "contentHash": "6964015ce10e3b2033bd7063867da87673639dac2884bc7375f97bcf580781eb"
+    "contentHash": "d36b1cfbba8af141ef4f91340e06fb0aa7d855992cdbf529619968d22f73bd61"
   },
   {
     "contentKey": "QST-VOC-0007",
@@ -169,10 +169,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata こんばんは?",
     "options": [
-      "selamat malam",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "selamat malam"
     ],
     "context": null,
     "difficulty": "easy",
@@ -184,7 +184,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "こんばんは (こんばんは / konbanwa) = selamat malam.",
-    "contentHash": "3660f31811f721bd0ea90d3a6f42628e474bfa0591e63946bd46fbfe2017e5e6"
+    "contentHash": "c4a1980fe04eedb8743167dc6a2bd51dd77cc110327370ba2a298e00e63c67b6"
   },
   {
     "contentKey": "QST-VOC-0009",
@@ -251,12 +251,11 @@
     "correctAnswer": "こんばんは",
     "acceptedAnswers": [
       "こんばんは",
-      "konbanwa",
       "konbanwa"
     ],
     "acceptedOrders": null,
     "explanation": "こんばんは dibaca こんばんは (konbanwa).",
-    "contentHash": "de3c545761508b68d2982e63bd5726913de4447f59d5b41fa7842cd41a9cec88"
+    "contentHash": "dc01c53fc3e4bc3f391d05d95ffcba1a3d33ebba4e6d8175f91a183237cc278d"
   },
   {
     "contentKey": "QST-VOC-0012",
@@ -266,8 +265,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Selamat malam, Tanaka.) → （　　）、田中さん。",
     "options": [
-      "こんばんは",
       "おはよう",
+      "こんばんは",
       "おはようございます",
       "こんにちは"
     ],
@@ -281,7 +280,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "こんばんは、田中さん。 = Selamat malam, Tanaka..",
-    "contentHash": "f7a4b528e3297c6d67e8cf94e1f2d4ec6f11a1e04f1065909b2990ab5c5a3d1a"
+    "contentHash": "725f4a6d24049e8121dad57d6ff63f367461d093a6fa8ecd81bd877286737c85"
   },
   {
     "contentKey": "QST-VOC-0013",
@@ -311,9 +310,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 私?",
     "options": [
-      "saya",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "saya",
       "selamat siang / halo"
     ],
     "context": null,
@@ -326,7 +325,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私 (わたし / watashi) = saya.",
-    "contentHash": "8f3bc30a3ccdb57048edfcb0e9159ff27f405fad8473171cccd8e3def499da20"
+    "contentHash": "bd03470fe3c99299642996659bcaadb0394c7614776ce6d047c0caf26d4f17fd"
   },
   {
     "contentKey": "QST-VOC-0015",
@@ -336,10 +335,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"saya\" adalah...",
     "options": [
-      "私",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "私"
     ],
     "context": null,
     "difficulty": "easy",
@@ -351,7 +350,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "saya = 私 (わたし).",
-    "contentHash": "6425dad8c776f6e68c5e10583f65748613440be9dfaa110596b3c17a65826077"
+    "contentHash": "f90c643d7a05530ee33be161f35aed22778d6cd1f9dee8eb75f7aa7b322fdc89"
   },
   {
     "contentKey": "QST-VOC-0016",
@@ -393,12 +392,11 @@
     "correctAnswer": "わたし",
     "acceptedAnswers": [
       "わたし",
-      "watashi",
       "watashi"
     ],
     "acceptedOrders": null,
     "explanation": "私 dibaca わたし (watashi).",
-    "contentHash": "650efa1c989c9fe83c0f1a3af693366493da4052766d669d4ed6f18c9f859c3f"
+    "contentHash": "c2cf4fc68a53f78afde5e083ef6dbdea3124aa2e3dab6fd0517569e1bfd2cd15"
   },
   {
     "contentKey": "QST-VOC-0018",
@@ -453,8 +451,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 一?",
     "options": [
-      "satu",
       "selamat pagi (akrab)",
+      "satu",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -468,7 +466,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一 (いち / ichi) = satu.",
-    "contentHash": "6bbadb81f54d8feff51ce98808fccfab1703f38daa59290fc99ec5abe6216b84"
+    "contentHash": "273959238e523e9d3a7b821452118c00a7024b2bf3d1262a20042a257731b64e"
   },
   {
     "contentKey": "QST-VOC-0021",
@@ -478,9 +476,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"satu\" adalah...",
     "options": [
-      "一",
       "おはよう",
       "おはようございます",
+      "一",
       "こんにちは"
     ],
     "context": null,
@@ -493,7 +491,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "satu = 一 (いち).",
-    "contentHash": "d0fd481c94b1f91383776836763cd84b736a8e3d7b61482f89d165388ab95c5e"
+    "contentHash": "faab05cbd8c4419d439fa9f14fa2ee022a3b96f93aa67a2217ce6ea1c3505a0c"
   },
   {
     "contentKey": "QST-VOC-0022",
@@ -535,12 +533,11 @@
     "correctAnswer": "いち",
     "acceptedAnswers": [
       "いち",
-      "ichi",
       "ichi"
     ],
     "acceptedOrders": null,
     "explanation": "一 dibaca いち (ichi).",
-    "contentHash": "07de62627d95437c260e5784d915c2fa0a5e5e5673e38792a750343a0ab6c755"
+    "contentHash": "4a496faebccb03de505d8ce2fead7cfaeeb22e6a7bc57633d232f95efc1e5315"
   },
   {
     "contentKey": "QST-VOC-0024",
@@ -550,10 +547,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Mari bertemu jam satu.) → （　　）時に会いましょう。",
     "options": [
-      "一",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "一"
     ],
     "context": null,
     "difficulty": "medium",
@@ -565,7 +562,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一時に会いましょう。 = Mari bertemu jam satu..",
-    "contentHash": "413f41093f907ccaf92311f01666fe72f86df80c18a7c37ace4e906b14845757"
+    "contentHash": "2f51836c94f8a7b92b21bf20beddaf9c82533499b1f041706a62dc4035844c71"
   },
   {
     "contentKey": "QST-VOC-0025",
@@ -620,8 +617,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"hari ini\" adalah...",
     "options": [
-      "今日",
       "おはよう",
+      "今日",
       "おはようございます",
       "こんにちは"
     ],
@@ -635,7 +632,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "hari ini = 今日 (きょう).",
-    "contentHash": "f7599d9f495f0a2099a65bcaae3272f581d23361906db77bca9715f51dd49710"
+    "contentHash": "bd739b73ef0c0039fdb48e50fc46a491e160eea4c6f6e4395457c27ec43e1a77"
   },
   {
     "contentKey": "QST-VOC-0028",
@@ -692,9 +689,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Hari ini panas.) → （　　）は暑いです。",
     "options": [
-      "今日",
       "おはよう",
       "おはようございます",
+      "今日",
       "こんにちは"
     ],
     "context": null,
@@ -707,7 +704,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "今日は暑いです。 = Hari ini panas..",
-    "contentHash": "90aab82b18f700a09b2e9887dca377571ee73ccbb9ac0ffb9fe4bd47cee41bf8"
+    "contentHash": "8b07b24bdf47ff316b165b0c443bb0aeecbc4b3a6a2b71ceed0f053b6f9797a7"
   },
   {
     "contentKey": "QST-VOC-0031",
@@ -737,10 +734,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 明日?",
     "options": [
-      "besok",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "besok"
     ],
     "context": null,
     "difficulty": "easy",
@@ -752,7 +749,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "明日 (あした / ashita) = besok.",
-    "contentHash": "d057d46fc83b5a67e24e8edb23b2a0f424be4282d156ef05addec110b049d7e2"
+    "contentHash": "7cd845b08b32eb431944ee8fb9b8ba5fdf73857ff4ce4ed137bb43ad05563825"
   },
   {
     "contentKey": "QST-VOC-0033",
@@ -819,12 +816,11 @@
     "correctAnswer": "あした",
     "acceptedAnswers": [
       "あした",
-      "ashita",
       "ashita"
     ],
     "acceptedOrders": null,
     "explanation": "明日 dibaca あした (ashita).",
-    "contentHash": "7df1a9f169bcefa45e948ee23ca29bf4f007b662e6db49faf3c9b58b06932386"
+    "contentHash": "77b03cfd90374777b17c7b4809704236712ab189152260166bbc31dd41cb8792"
   },
   {
     "contentKey": "QST-VOC-0036",
@@ -834,8 +830,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Besok saya pergi ke sekolah.) → （　　）学校へ行きます。",
     "options": [
-      "明日",
       "おはよう",
+      "明日",
       "おはようございます",
       "こんにちは"
     ],
@@ -849,7 +845,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "明日学校へ行きます。 = Besok saya pergi ke sekolah..",
-    "contentHash": "77309d3c9cfa1ce912f97c88603c4c17714f73e1328e350b43f2316218f6b206"
+    "contentHash": "5d3248e7bc93c975effa77ae40b43fe28a302b685ed3e52557b792b958a251bb"
   },
   {
     "contentKey": "QST-VOC-0037",
@@ -879,9 +875,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 昨日?",
     "options": [
-      "kemarin",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "kemarin",
       "selamat siang / halo"
     ],
     "context": null,
@@ -894,7 +890,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "昨日 (きのう / kinō) = kemarin.",
-    "contentHash": "a45ecc9a63fa30ee5bb297cf9c988450ad02c9a5b5f8faa1335526c1ce0cdc20"
+    "contentHash": "54afe2dfaac1bde51864287083a6d4295384e0b31d291b4f05051c6fde6dea60"
   },
   {
     "contentKey": "QST-VOC-0039",
@@ -904,10 +900,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"kemarin\" adalah...",
     "options": [
-      "昨日",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "昨日"
     ],
     "context": null,
     "difficulty": "easy",
@@ -919,7 +915,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "kemarin = 昨日 (きのう).",
-    "contentHash": "9c5fe3bfea931773c2f7ea26ddcddb601488fdefbf433e7a34c5e3be5881b1bc"
+    "contentHash": "8e2cb6f4bb38d6754c920ba93c51e94f0e1f91be50245dba4e9be07f7fa35f00"
   },
   {
     "contentKey": "QST-VOC-0040",
@@ -1021,8 +1017,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 家族?",
     "options": [
-      "keluarga",
       "selamat pagi (akrab)",
+      "keluarga",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -1036,7 +1032,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "家族 (かぞく / kazoku) = keluarga.",
-    "contentHash": "38736f85fb42e378c00de5f17cf20517280857fe9ec97b3ec93afdf73c5853d9"
+    "contentHash": "98fde5708a5b1057d218966c81f883f8d51ac7921b1c6bbf0ec7183d5cf43fc7"
   },
   {
     "contentKey": "QST-VOC-0045",
@@ -1046,9 +1042,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"keluarga\" adalah...",
     "options": [
-      "家族",
       "おはよう",
       "おはようございます",
+      "家族",
       "こんにちは"
     ],
     "context": null,
@@ -1061,7 +1057,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "keluarga = 家族 (かぞく).",
-    "contentHash": "78d901fa8738bd3705b22ae62ddb10b4a77f8bc38aea2012ef30ecdc861cebdd"
+    "contentHash": "713894c946bb4e7675b8610549dc5afe672908891aba18b9eb6c6951aee7251c"
   },
   {
     "contentKey": "QST-VOC-0046",
@@ -1103,12 +1099,11 @@
     "correctAnswer": "かぞく",
     "acceptedAnswers": [
       "かぞく",
-      "kazoku",
       "kazoku"
     ],
     "acceptedOrders": null,
     "explanation": "家族 dibaca かぞく (kazoku).",
-    "contentHash": "0e2760a26acf455a34fa7b410e68d060ee45eded5250e1e41531a59771e9e189"
+    "contentHash": "9abbad55b51eeb09abaecc4ddebd760fd0e4b4a5c1b5fdb29e9c12da765e5575"
   },
   {
     "contentKey": "QST-VOC-0048",
@@ -1118,10 +1113,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Keluarga saya empat orang.) → 私の（　　）は四人です。",
     "options": [
-      "家族",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "家族"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1133,7 +1128,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私の家族は四人です。 = Keluarga saya empat orang..",
-    "contentHash": "2cff88b5cf7fb819a6161c43431e0b3eda6b7cd1de959a75ad64634d6aece297"
+    "contentHash": "8b22d7490acb7500797649768863a29252ccc9cfc16e5875841cb0ffa6ebae7d"
   },
   {
     "contentKey": "QST-VOC-0049",
@@ -1188,8 +1183,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"ibu (sendiri)\" adalah...",
     "options": [
-      "母",
       "おはよう",
+      "母",
       "おはようございます",
       "こんにちは"
     ],
@@ -1203,7 +1198,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ibu (sendiri) = 母 (はは).",
-    "contentHash": "5f1d1c68b294b587aabedffe49ac8571b08c5e1d69ab1a9cdb8596ffea4b3f48"
+    "contentHash": "9b412b5ffd3aadec7f4e8ac059de63be9dec30df4978322c23079db4dfe3b0f4"
   },
   {
     "contentKey": "QST-VOC-0052",
@@ -1245,12 +1240,11 @@
     "correctAnswer": "はは",
     "acceptedAnswers": [
       "はは",
-      "haha",
       "haha"
     ],
     "acceptedOrders": null,
     "explanation": "母 dibaca はは (haha).",
-    "contentHash": "354177a98cee9178a2811d95d25d970868bf0f35b616f2dbb98a476a22248b00"
+    "contentHash": "531fc98e4d9e1e6ef808a95e0ee06c13e9915f07206e59fb727b318a6042ecd7"
   },
   {
     "contentKey": "QST-VOC-0054",
@@ -1260,9 +1254,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Ibu saya pandai memasak.) → （　　）は料理が上手です。",
     "options": [
-      "母",
       "おはよう",
       "おはようございます",
+      "母",
       "こんにちは"
     ],
     "context": null,
@@ -1275,7 +1269,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "母は料理が上手です。 = Ibu saya pandai memasak..",
-    "contentHash": "4640a78729730955ffeb4a602c41a8df27b0137063534739d25e3c20c4af77a5"
+    "contentHash": "1377aed4bbe68a337147cd33f8216d269004b8d7d9cd00bc793ace89afa4e830"
   },
   {
     "contentKey": "QST-VOC-0055",
@@ -1305,10 +1299,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 先生?",
     "options": [
-      "guru / dosen",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "guru / dosen"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1320,7 +1314,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "先生 (せんせい / sensei) = guru / dosen.",
-    "contentHash": "93d846418a197c6e72ea5aeb44e9d12dfbfc58c455e6cd877119530cd3c2c1ad"
+    "contentHash": "27f3eb5a334d10db0a2f38fbbe665c10da183f5f3501b0949232a69e83f67e8e"
   },
   {
     "contentKey": "QST-VOC-0057",
@@ -1387,12 +1381,11 @@
     "correctAnswer": "せんせい",
     "acceptedAnswers": [
       "せんせい",
-      "sensei",
       "sensei"
     ],
     "acceptedOrders": null,
     "explanation": "先生 dibaca せんせい (sensei).",
-    "contentHash": "424e19a99f94092ed3e64359ffffe22968b9fad0863250c375df7b6cd36ef2fb"
+    "contentHash": "01cdf869efb918a5caca4e762139dc4de711b3a01fcfc18e6693bd08af523477"
   },
   {
     "contentKey": "QST-VOC-0060",
@@ -1402,8 +1395,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Tanaka adalah guru.) → 田中さんは（　　）です。",
     "options": [
-      "先生",
       "おはよう",
+      "先生",
       "おはようございます",
       "こんにちは"
     ],
@@ -1417,7 +1410,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "田中さんは先生です。 = Tanaka adalah guru..",
-    "contentHash": "c746e1e4782a527e4e50360369f6422054f476e7070f5e15fd232b4a3ba107ef"
+    "contentHash": "e22312a2717c0fdd78d27f3a027019175dd48ed93cf4683458329c6d752351c6"
   },
   {
     "contentKey": "QST-VOC-0061",
@@ -1447,9 +1440,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 会社員?",
     "options": [
-      "pegawai perusahaan",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "pegawai perusahaan",
       "selamat siang / halo"
     ],
     "context": null,
@@ -1462,7 +1455,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "会社員 (かいしゃいん / kaishain) = pegawai perusahaan.",
-    "contentHash": "24ef242e4c6971a1dd5f436d30f07cb9abaf1a2c640a6a853a7be3d01ecc4797"
+    "contentHash": "533508af08ad1eb55f74dbef69553b94ca5c0eff4273325db35624207d6261ca"
   },
   {
     "contentKey": "QST-VOC-0063",
@@ -1472,10 +1465,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"pegawai perusahaan\" adalah...",
     "options": [
-      "会社員",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "会社員"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1487,7 +1480,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "pegawai perusahaan = 会社員 (かいしゃいん).",
-    "contentHash": "a06c2f0f7910e69408b93e216ab2826785dff2386b8149448d96d1badce50ecf"
+    "contentHash": "e474c2af0b20ebc20b5c2cb1ad434182452695012f90536f21d05932e113a47a"
   },
   {
     "contentKey": "QST-VOC-0064",
@@ -1529,12 +1522,11 @@
     "correctAnswer": "かいしゃいん",
     "acceptedAnswers": [
       "かいしゃいん",
-      "kaishain",
       "kaishain"
     ],
     "acceptedOrders": null,
     "explanation": "会社員 dibaca かいしゃいん (kaishain).",
-    "contentHash": "2b8cb616c4070d2f014f8018c66d5875414abc8ad251db3b21e6524211ce7beb"
+    "contentHash": "8eb73ca5b53f0de83b81106c596c50bb26db4c1e219882ad7df061cefb979f14"
   },
   {
     "contentKey": "QST-VOC-0066",
@@ -1589,8 +1581,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 学校?",
     "options": [
-      "sekolah",
       "selamat pagi (akrab)",
+      "sekolah",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -1604,7 +1596,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学校 (がっこう / gakkō) = sekolah.",
-    "contentHash": "ec4a811ee1a0650b6bea50756a5c544c3ef7c8d7fd6f7a3c5347d4fac1a2026b"
+    "contentHash": "7d44d0bc5127137c568348103c7d826b613011db139550a3944884fc078369e0"
   },
   {
     "contentKey": "QST-VOC-0069",
@@ -1614,9 +1606,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"sekolah\" adalah...",
     "options": [
-      "学校",
       "おはよう",
       "おはようございます",
+      "学校",
       "こんにちは"
     ],
     "context": null,
@@ -1629,7 +1621,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "sekolah = 学校 (がっこう).",
-    "contentHash": "a36e9188ac39cfba1ce0c365f007f23f3ec8475d727ef154a443d6143212ba29"
+    "contentHash": "8a0c8b50c0603422bbb4da22af4979bc5c7758c326a26e1fc9bb2852417a461c"
   },
   {
     "contentKey": "QST-VOC-0070",
@@ -1686,10 +1678,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Sekolah mulai dari jam delapan.) → （　　）は八時からです。",
     "options": [
-      "学校",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "学校"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1701,7 +1693,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学校は八時からです。 = Sekolah mulai dari jam delapan..",
-    "contentHash": "753210f29375be7275b23d80108135206753ffc152fa32823a7224aad95eb2d9"
+    "contentHash": "18a2597707b0da42bc0a9f74900bd32236c644ab03bb5d3a4d842b6ce818de32"
   },
   {
     "contentKey": "QST-VOC-0073",
@@ -1756,8 +1748,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"kamar\" adalah...",
     "options": [
-      "部屋",
       "おはよう",
+      "部屋",
       "おはようございます",
       "こんにちは"
     ],
@@ -1771,7 +1763,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "kamar = 部屋 (へや).",
-    "contentHash": "4a4fda8c74564cb77afb29b791eb296edf0deea4df8b344424dfdda61d62b2b6"
+    "contentHash": "5da04b27e3d55a022ef64f903688d7eda80e4a2dabab025f46f5cd33b6514c57"
   },
   {
     "contentKey": "QST-VOC-0076",
@@ -1813,12 +1805,11 @@
     "correctAnswer": "へや",
     "acceptedAnswers": [
       "へや",
-      "heya",
       "heya"
     ],
     "acceptedOrders": null,
     "explanation": "部屋 dibaca へや (heya).",
-    "contentHash": "2dfd25ede8826daaf787bd29945a3c66795ec25cb0d4d1331a1f29b515f56021"
+    "contentHash": "1e59e0d84c5bc76297956920fb6d6d54439d3bc3be175143f58b9fc7f434e5ef"
   },
   {
     "contentKey": "QST-VOC-0078",
@@ -1828,9 +1819,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Di kamar ada meja.) → （　　）に机があります。",
     "options": [
-      "部屋",
       "おはよう",
       "おはようございます",
+      "部屋",
       "こんにちは"
     ],
     "context": null,
@@ -1843,7 +1834,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "部屋に机があります。 = Di kamar ada meja..",
-    "contentHash": "9010bc6b9ce71950bb8b08f3a9790bf3873ae5f0faf1c7a4742fa6d5cad9c8c1"
+    "contentHash": "03a6265f11ba3ec22047e21072168358e0ad6cac1ceaf68c0f455374b796e0f3"
   },
   {
     "contentKey": "QST-VOC-0079",
@@ -1873,10 +1864,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 台所?",
     "options": [
-      "dapur",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "dapur"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1888,7 +1879,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "台所 (だいどころ / daidokoro) = dapur.",
-    "contentHash": "4198f4184a7caaafb19db72584e999f5ceab26ad79ba2b6277c1ca5bdd33f23e"
+    "contentHash": "8589801b33d64eae1f4bb0303887665d50a8bb5736665dbe9a4493d73062d2a3"
   },
   {
     "contentKey": "QST-VOC-0081",
@@ -1955,12 +1946,11 @@
     "correctAnswer": "だいどころ",
     "acceptedAnswers": [
       "だいどころ",
-      "daidokoro",
       "daidokoro"
     ],
     "acceptedOrders": null,
     "explanation": "台所 dibaca だいどころ (daidokoro).",
-    "contentHash": "b3c237b80d56c72d52f8ca6f0b238b023edaf9cfbaa84f565914d82fa7d101a0"
+    "contentHash": "79c269a2398683726d2a81988ba4c2c086db960baec986a711b282a8a8f571c9"
   },
   {
     "contentKey": "QST-VOC-0084",
@@ -1970,8 +1960,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Ibu ada di dapur.) → 母は（　　）にいます。",
     "options": [
-      "台所",
       "おはよう",
+      "台所",
       "おはようございます",
       "こんにちは"
     ],
@@ -1985,7 +1975,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "母は台所にいます。 = Ibu ada di dapur..",
-    "contentHash": "ecb7ae1eb9e5f2bb8bbf43f22b508e38941c7c8a87ee753e26511b9f3b438cbc"
+    "contentHash": "ed9e469daeb9747ee17f9f7edb3c2656ff30c41a75f9e596be07601d5cf4dc95"
   },
   {
     "contentKey": "QST-VOC-0085",
@@ -2015,9 +2005,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 本?",
     "options": [
-      "buku",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "buku",
       "selamat siang / halo"
     ],
     "context": null,
@@ -2030,7 +2020,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 (ほん / hon) = buku.",
-    "contentHash": "27df6629d1e59ea1c4adc4c2f8ae79a2ef003f2467e743f09871d9a0f5e8da66"
+    "contentHash": "8dcdd12fe27aaaa9a254acb1f4aaeb1738b6e9c07f97e748e42af450d615c46b"
   },
   {
     "contentKey": "QST-VOC-0087",
@@ -2040,10 +2030,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"buku\" adalah...",
     "options": [
-      "本",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "本"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2055,7 +2045,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "buku = 本 (ほん).",
-    "contentHash": "50612a1a0c132eb7dc41a93a6815b990c3d65ba2756a64c7d57fce6a643de12e"
+    "contentHash": "783228e20ab69b2833d6e88d66f8fb4bffc1b052fe2913aa66e31809089adb34"
   },
   {
     "contentKey": "QST-VOC-0088",
@@ -2097,12 +2087,11 @@
     "correctAnswer": "ほん",
     "acceptedAnswers": [
       "ほん",
-      "hon",
       "hon"
     ],
     "acceptedOrders": null,
     "explanation": "本 dibaca ほん (hon).",
-    "contentHash": "39b50974eba28ff5cea310c1fda393350e6fe84c0ae69ccdaa60474b91b88b02"
+    "contentHash": "a04931945cf3c5cdf106892e9f0947370ce0cb49c6db91aaf8a05e6390a4d2fa"
   },
   {
     "contentKey": "QST-VOC-0090",
@@ -2157,8 +2146,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 傘?",
     "options": [
-      "payung",
       "selamat pagi (akrab)",
+      "payung",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -2172,7 +2161,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "傘 (かさ / kasa) = payung.",
-    "contentHash": "2b13abdbac859d1d2256aaf59408fa5d76a63184ee413e845b627df42d3bf46c"
+    "contentHash": "efe05c6df55fc5ea20a47493d29674847b2863189f243b55adaec750da7acab5"
   },
   {
     "contentKey": "QST-VOC-0093",
@@ -2182,9 +2171,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"payung\" adalah...",
     "options": [
-      "傘",
       "おはよう",
       "おはようございます",
+      "傘",
       "こんにちは"
     ],
     "context": null,
@@ -2197,7 +2186,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "payung = 傘 (かさ).",
-    "contentHash": "f9e7a2ce56af6a41992bc2465ae4a74e8bb4657fb4ad3d97676a693be3b4705d"
+    "contentHash": "0cb3b785461ef014d451c32cfd3246efafe524b468dc642bb5be3d0b257cbdb8"
   },
   {
     "contentKey": "QST-VOC-0094",
@@ -2239,12 +2228,11 @@
     "correctAnswer": "かさ",
     "acceptedAnswers": [
       "かさ",
-      "kasa",
       "kasa"
     ],
     "acceptedOrders": null,
     "explanation": "傘 dibaca かさ (kasa).",
-    "contentHash": "8245685fb3d7fb2ef83bc52a13427277cf5cab4c7991271b333caa098b4d740f"
+    "contentHash": "aa7d52ec6559bfbc1015e5669f8677d272fc670f95a9c183492f08baf21f8489"
   },
   {
     "contentKey": "QST-VOC-0096",
@@ -2254,10 +2242,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Ini payung saya.) → これは私の（　　）です。",
     "options": [
-      "傘",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "傘"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2269,7 +2257,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "これは私の傘です。 = Ini payung saya..",
-    "contentHash": "362819571624e6752c3229db21afe5816aa366d39842596a765f8e9ede4cec7b"
+    "contentHash": "f739eb09b333c22cc5e1ffe1eda8959271285c63e8caee3ac5f4409490c5670c"
   },
   {
     "contentKey": "QST-VOC-0097",
@@ -2324,8 +2312,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"roti\" adalah...",
     "options": [
-      "パン",
       "おはよう",
+      "パン",
       "おはようございます",
       "こんにちは"
     ],
@@ -2339,7 +2327,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "roti = パン (パン).",
-    "contentHash": "b4b60dff3a35f3a3c1f832e9131cc21a1e863d599c0ed16b50ea255fe8f66377"
+    "contentHash": "bc94c5efbdc4157abfd9c6b1d51c2ce0842cf06f288c90e86efd6a796c8ce590"
   },
   {
     "contentKey": "QST-VOC-0100",
@@ -2381,12 +2369,11 @@
     "correctAnswer": "パン",
     "acceptedAnswers": [
       "パン",
-      "pan",
       "pan"
     ],
     "acceptedOrders": null,
     "explanation": "パン dibaca パン (pan).",
-    "contentHash": "5f2efbca2bf8a92b4db91f8ef77c3696a05eb1dff8d91ac06a5c33714942947b"
+    "contentHash": "9d317888afb037859a2dcc5ce7c07c8a48640f2f6f7b98f9ced40e173f9dfc05"
   },
   {
     "contentKey": "QST-VOC-0102",
@@ -2396,9 +2383,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Setiap pagi saya makan roti.) → 毎朝（　　）を食べます。",
     "options": [
-      "パン",
       "おはよう",
       "おはようございます",
+      "パン",
       "こんにちは"
     ],
     "context": null,
@@ -2411,7 +2398,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "毎朝パンを食べます。 = Setiap pagi saya makan roti..",
-    "contentHash": "7d7848b6512b596f6ff65faff8357809460a0d0f363ec2a56fa3982a020a7862"
+    "contentHash": "b314969fc5516bf8bf35631a0df045844150d77a09f203305c395ea36cf0f153"
   },
   {
     "contentKey": "QST-VOC-0103",
@@ -2441,10 +2428,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata コーヒー?",
     "options": [
-      "kopi",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "kopi"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2456,7 +2443,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "コーヒー (コーヒー / kōhī) = kopi.",
-    "contentHash": "89c2fda22303fbd8242a73d1fbee167543274f5733d6b4f0c6628a3c337a231a"
+    "contentHash": "03ef99762511b61a06ec83928c796b50ace16c07ecdf1b12182f73b8e92630dd"
   },
   {
     "contentKey": "QST-VOC-0105",
@@ -2538,8 +2525,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Pagi hari saya minum kopi.) → 朝（　　）を飲みます。",
     "options": [
-      "コーヒー",
       "おはよう",
+      "コーヒー",
       "おはようございます",
       "こんにちは"
     ],
@@ -2553,7 +2540,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "朝コーヒーを飲みます。 = Pagi hari saya minum kopi..",
-    "contentHash": "f394c607d85d2b2312859dc77834fe1e3c000d3bd9e0d0ee46b6a7cf85c20751"
+    "contentHash": "81309c8675e8bab56e726bd777c8d1a4cc796b95a747e93039dc2e08dc279e08"
   },
   {
     "contentKey": "QST-VOC-0109",
@@ -2583,9 +2570,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 駅?",
     "options": [
-      "stasiun",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "stasiun",
       "selamat siang / halo"
     ],
     "context": null,
@@ -2598,7 +2585,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "駅 (えき / eki) = stasiun.",
-    "contentHash": "39c7d76fcaaff9fbdcbc37a8705a8a2368e9e3eee20d1b290de8d0a82ad90784"
+    "contentHash": "13fc9d379d9c7dcee120daad02a81c1897818ac6c657c87387fef9d3ee434ebd"
   },
   {
     "contentKey": "QST-VOC-0111",
@@ -2608,10 +2595,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"stasiun\" adalah...",
     "options": [
-      "駅",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "駅"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2623,7 +2610,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "stasiun = 駅 (えき).",
-    "contentHash": "045118b9df24119449ee83b051ea8dfaa80ab14d0ddce4817e049b10ef32a98d"
+    "contentHash": "cd5dc8c3cf3b7a06177133f57dc370aa43e0501f68e02d43076a277d7032e368"
   },
   {
     "contentKey": "QST-VOC-0112",
@@ -2665,12 +2652,11 @@
     "correctAnswer": "えき",
     "acceptedAnswers": [
       "えき",
-      "eki",
       "eki"
     ],
     "acceptedOrders": null,
     "explanation": "駅 dibaca えき (eki).",
-    "contentHash": "a5594f09b20b75362fec50d64f534c603be4eab416c511ce7e921b64e9b2fbc9"
+    "contentHash": "9495a008af68803983d093fee41794032c2e24cb27c2e373e25467398450d01c"
   },
   {
     "contentKey": "QST-VOC-0114",
@@ -2725,8 +2711,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 図書館?",
     "options": [
-      "perpustakaan",
       "selamat pagi (akrab)",
+      "perpustakaan",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -2740,7 +2726,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "図書館 (としょかん / toshokan) = perpustakaan.",
-    "contentHash": "1c74606c26ce1a8bd0df74731f72aad598c00e8dfa69c84cceed1363e1393801"
+    "contentHash": "cf889a58dddda31883989b6a6b22f44ed876fc4c7f5e93f2f8fa35cc6db8e2d8"
   },
   {
     "contentKey": "QST-VOC-0117",
@@ -2750,9 +2736,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"perpustakaan\" adalah...",
     "options": [
-      "図書館",
       "おはよう",
       "おはようございます",
+      "図書館",
       "こんにちは"
     ],
     "context": null,
@@ -2765,7 +2751,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "perpustakaan = 図書館 (としょかん).",
-    "contentHash": "14b31cdd6d935441bdcb176fa5a3fa60cfa73721b2f80916947be55bf013a25b"
+    "contentHash": "623af7d09aa3c4e186c36c61a1894515bd1aa0dcc1a3a9648269e556c1508284"
   },
   {
     "contentKey": "QST-VOC-0118",
@@ -2807,12 +2793,11 @@
     "correctAnswer": "としょかん",
     "acceptedAnswers": [
       "としょかん",
-      "toshokan",
       "toshokan"
     ],
     "acceptedOrders": null,
     "explanation": "図書館 dibaca としょかん (toshokan).",
-    "contentHash": "f0c6c44233ba0042dcd852cdbaffe82e280011a3cc5792a920a232297f01ff5c"
+    "contentHash": "0733703ec0822d4126457c3921d683d571978be0aa77767a32d4bfd15ff48581"
   },
   {
     "contentKey": "QST-VOC-0120",
@@ -2822,10 +2807,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Teman belajar di perpustakaan.) → 友達は（　　）で勉強します。",
     "options": [
-      "図書館",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "図書館"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2837,7 +2822,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "友達は図書館で勉強します。 = Teman belajar di perpustakaan..",
-    "contentHash": "ec46cf9bd4e7617f7dc99064b1f98d14187b28310a3dd86f770c2c096fa60bbd"
+    "contentHash": "3e2e337df2876a79f28b8a871060f66ef4ff203ab55e111f94462f4152cd1bcd"
   },
   {
     "contentKey": "QST-VOC-0121",
@@ -2892,8 +2877,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"kereta listrik\" adalah...",
     "options": [
-      "電車",
       "おはよう",
+      "電車",
       "おはようございます",
       "こんにちは"
     ],
@@ -2907,7 +2892,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "kereta listrik = 電車 (でんしゃ).",
-    "contentHash": "5107a7dbfd93a77e7edb5e674bca1b9b0f043aa8d5d835719eab6eb36ae88554"
+    "contentHash": "8e6d5c38f9acae72dbb5532672f5e6793db48eb6fe38467f41aaa9d2ddbd3c79"
   },
   {
     "contentKey": "QST-VOC-0124",
@@ -2949,12 +2934,11 @@
     "correctAnswer": "でんしゃ",
     "acceptedAnswers": [
       "でんしゃ",
-      "densha",
       "densha"
     ],
     "acceptedOrders": null,
     "explanation": "電車 dibaca でんしゃ (densha).",
-    "contentHash": "07f79186a5d2916f144a6efa16090bffea02d4af25d4b293e32ef5cc3a59c8e5"
+    "contentHash": "20b58bec283b755a93d8660390a54e25cf478c319d49f03b840cdfda4c9f89f3"
   },
   {
     "contentKey": "QST-VOC-0126",
@@ -2964,9 +2948,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Saya pergi ke kantor naik kereta.) → （　　）で会社へ行きます。",
     "options": [
-      "電車",
       "おはよう",
       "おはようございます",
+      "電車",
       "こんにちは"
     ],
     "context": null,
@@ -2979,7 +2963,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "電車で会社へ行きます。 = Saya pergi ke kantor naik kereta..",
-    "contentHash": "857df2a8b1cb695a8e335c8b67190f6fd955752d7cafa04825e7407a9b1b8be0"
+    "contentHash": "e2b4af8636c74d9620b0e6171644e9b2d1163636c30bbd7e945e10cc7a42b4ff"
   },
   {
     "contentKey": "QST-VOC-0127",
@@ -3009,10 +2993,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 天気?",
     "options": [
-      "cuaca",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "cuaca"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3024,7 +3008,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "天気 (てんき / tenki) = cuaca.",
-    "contentHash": "bcfe9efacc9ff8a8081ff61ffe7661e950151f6fdb2eb17c4721957a9be418bc"
+    "contentHash": "ee7d4423364d868b6c75ee5d251c90cacf2aa2201e9ac5f4ce4d7b4408962dd4"
   },
   {
     "contentKey": "QST-VOC-0129",
@@ -3091,12 +3075,11 @@
     "correctAnswer": "てんき",
     "acceptedAnswers": [
       "てんき",
-      "tenki",
       "tenki"
     ],
     "acceptedOrders": null,
     "explanation": "天気 dibaca てんき (tenki).",
-    "contentHash": "73afee083929bf91ab8ba189a59a8d6311e51ba5559084ee85f58869047365fb"
+    "contentHash": "a9b9fedb725b6395f17a13c242e2391c8a7b1a85e36ad89cdf676e5e2d411e73"
   },
   {
     "contentKey": "QST-VOC-0132",
@@ -3106,8 +3089,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Hari ini cuacanya bagus ya.) → 今日はいい（　　）ですね。",
     "options": [
-      "天気",
       "おはよう",
+      "天気",
       "おはようございます",
       "こんにちは"
     ],
@@ -3121,7 +3104,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "今日はいい天気ですね。 = Hari ini cuacanya bagus ya..",
-    "contentHash": "e2639f53c0a0f1faa91f46735223e530419e84b723e39424fa513f61fed8ba91"
+    "contentHash": "e28df15c5281bcefec2915e01f5d85dd5802e51f5996324c4d7e408d65d8bc1a"
   },
   {
     "contentKey": "QST-VOC-0133",
@@ -3151,9 +3134,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 白い?",
     "options": [
-      "putih",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "putih",
       "selamat siang / halo"
     ],
     "context": null,
@@ -3166,7 +3149,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "白い (しろい / shiroi) = putih.",
-    "contentHash": "cf32e6c67113d11e9d0f4dca6cedc19bb21ad31b3bd20d09c6701c48ea20fea8"
+    "contentHash": "4e4d0a594a1a6484cee0dc4bc60df17aa3d7b862e5262c6663ad68d93a8027af"
   },
   {
     "contentKey": "QST-VOC-0135",
@@ -3176,10 +3159,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"putih\" adalah...",
     "options": [
-      "白い",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "白い"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3191,7 +3174,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "putih = 白い (しろい).",
-    "contentHash": "400d4052aec26ad41c9453091c2d3e573f2ef81146cbbe125c2ada3ea47623eb"
+    "contentHash": "3a837c5bdd2d972037c23ea27d7ab4c7b42ca516975c5c0f34ae08a374c75591"
   },
   {
     "contentKey": "QST-VOC-0136",
@@ -3233,12 +3216,11 @@
     "correctAnswer": "しろい",
     "acceptedAnswers": [
       "しろい",
-      "shiroi",
       "shiroi"
     ],
     "acceptedOrders": null,
     "explanation": "白い dibaca しろい (shiroi).",
-    "contentHash": "e208761265a55e8159ae967f7021ec089f5454ee4b09b7a4a30085c40aa2f38d"
+    "contentHash": "03a67ac75d0173629de030169c127faedb4c38a0e517827fa4060aa25b209e2b"
   },
   {
     "contentKey": "QST-VOC-0138",
@@ -3293,8 +3275,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 猫?",
     "options": [
-      "kucing",
       "selamat pagi (akrab)",
+      "kucing",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -3308,7 +3290,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "猫 (ねこ / neko) = kucing.",
-    "contentHash": "400a9d23ba3f0532bc07d04077e84f87f24f0f38f1e068fb6aec951c51c35faa"
+    "contentHash": "6995fdf1f6ca027eb72e35fbee6b59c7d81171240ab641f18f99e1df203ab5c3"
   },
   {
     "contentKey": "QST-VOC-0141",
@@ -3318,9 +3300,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"kucing\" adalah...",
     "options": [
-      "猫",
       "おはよう",
       "おはようございます",
+      "猫",
       "こんにちは"
     ],
     "context": null,
@@ -3333,7 +3315,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "kucing = 猫 (ねこ).",
-    "contentHash": "285e04efdabf88297ed5a78ee9537553f8b8a191bdb5d040629db13c35bee8cc"
+    "contentHash": "4bf341e1559a5c58c12fa470906fe88911068629842c69b1e54eb01b80db4130"
   },
   {
     "contentKey": "QST-VOC-0142",
@@ -3375,12 +3357,11 @@
     "correctAnswer": "ねこ",
     "acceptedAnswers": [
       "ねこ",
-      "neko",
       "neko"
     ],
     "acceptedOrders": null,
     "explanation": "猫 dibaca ねこ (neko).",
-    "contentHash": "75bf5161f25d763becf1e077232c07a2ed5d111f7aff796348415d8f9327822d"
+    "contentHash": "467cdad2ba6877724aadf55d684f0bc88c2dcdb0d638cfba2e58d7ee9fb6300d"
   },
   {
     "contentKey": "QST-VOC-0144",
@@ -3390,10 +3371,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Ada kucing di bawah kursi.) → いすの下に（　　）がいます。",
     "options": [
-      "猫",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "猫"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3405,7 +3386,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "いすの下に猫がいます。 = Ada kucing di bawah kursi..",
-    "contentHash": "c14c274aef73daefcb9841f2f3f0bc7df94ec88fd400a848a0343c38870e87a5"
+    "contentHash": "b6b7f2902fa5a45225bee9b234ebbd5053a14d94abef13ded0df5bcc9bb167b8"
   },
   {
     "contentKey": "QST-VOC-0145",
@@ -3460,8 +3441,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"mata\" adalah...",
     "options": [
-      "目",
       "おはよう",
+      "目",
       "おはようございます",
       "こんにちは"
     ],
@@ -3475,7 +3456,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "mata = 目 (め).",
-    "contentHash": "20de1ee0c684ff51d7361bb7d39567f174ea5e4a4fbdb67f28055b009701e995"
+    "contentHash": "201ec0a06b3cf7f899d67ad4ddebdee0e0d104a6bf2effa3fbde400fcb016e9b"
   },
   {
     "contentKey": "QST-VOC-0148",
@@ -3517,12 +3498,11 @@
     "correctAnswer": "め",
     "acceptedAnswers": [
       "め",
-      "me",
       "me"
     ],
     "acceptedOrders": null,
     "explanation": "目 dibaca め (me).",
-    "contentHash": "10a03002566f89cb4a7ef451b2c4fea064d23e74b1b5ca88372e4c23d1a9641a"
+    "contentHash": "96f39289b275a648241d194c3091a394ac4bf14ae81d584cdbe9d231b2e73413"
   },
   {
     "contentKey": "QST-VOC-0150",
@@ -3532,9 +3512,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Mata saya lelah.) → （　　）が疲れました。",
     "options": [
-      "目",
       "おはよう",
       "おはようございます",
+      "目",
       "こんにちは"
     ],
     "context": null,
@@ -3547,7 +3527,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "目が疲れました。 = Mata saya lelah..",
-    "contentHash": "aa641331be6227fdb5b875402263d62db87dca2102af46ab30dbf529d5672930"
+    "contentHash": "1e1cfdb8feb004f231f071b1e4b16b75635bc6dbf25eb19398160b78925ef28c"
   },
   {
     "contentKey": "QST-VOC-0151",
@@ -3577,10 +3557,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 行く?",
     "options": [
-      "pergi",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "pergi"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3592,7 +3572,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "行く (いく / iku) = pergi.",
-    "contentHash": "d3ad442ca172b64f1b5adfa4f62f83f832398ef9f527dbb07aba456216e8b10d"
+    "contentHash": "34120647570ab3297cec9d0195fadcff308a1de0fd6353d7cbaa2711f8060297"
   },
   {
     "contentKey": "QST-VOC-0153",
@@ -3659,12 +3639,11 @@
     "correctAnswer": "いく",
     "acceptedAnswers": [
       "いく",
-      "iku",
       "iku"
     ],
     "acceptedOrders": null,
     "explanation": "行く dibaca いく (iku).",
-    "contentHash": "bfae271eed1642f606eb226e88d4b9133a2de60b8fd45f4cf3b109d58bf90c42"
+    "contentHash": "df802b10cf1d25860a021acec977ef9f7d44280d4cddddac8f133722cbb46dcd"
   },
   {
     "contentKey": "QST-VOC-0156",
@@ -3674,8 +3653,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Saya pergi ke Jepang.) → 日本へ行きます。",
     "options": [
-      "行く",
       "おはよう",
+      "行く",
       "おはようございます",
       "こんにちは"
     ],
@@ -3689,7 +3668,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "日本へ行きます。 = Saya pergi ke Jepang..",
-    "contentHash": "ed10a84a7680936c6bf18a5962f90953c1a2ffd7db27796a3f9266407142689b"
+    "contentHash": "a3610c03851578868e482a294059f0c4e6189eca107e7cfbfc1cce777f9372e7"
   },
   {
     "contentKey": "QST-VOC-0157",
@@ -3719,9 +3698,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 食べる?",
     "options": [
-      "makan",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "makan",
       "selamat siang / halo"
     ],
     "context": null,
@@ -3734,7 +3713,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "食べる (たべる / taberu) = makan.",
-    "contentHash": "f12461dfd09622e72ae98b419de0c0bce1414af2d3d44c0e2607585af6b7f755"
+    "contentHash": "01c99f80a06c3a15301cba9c6f0655db077d8bd7960eaf8c3e8c48e88d64b384"
   },
   {
     "contentKey": "QST-VOC-0159",
@@ -3744,10 +3723,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"makan\" adalah...",
     "options": [
-      "食べる",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "食べる"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3759,7 +3738,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "makan = 食べる (たべる).",
-    "contentHash": "33508feb61cdd91fe5e0e62d00501dbf013a7cbd165856ce22155e80e7d5cd58"
+    "contentHash": "95d58504ce2497ed5f82dd49427829d3debb86183c34d0a1d298f484e58c817c"
   },
   {
     "contentKey": "QST-VOC-0160",
@@ -3801,12 +3780,11 @@
     "correctAnswer": "たべる",
     "acceptedAnswers": [
       "たべる",
-      "taberu",
       "taberu"
     ],
     "acceptedOrders": null,
     "explanation": "食べる dibaca たべる (taberu).",
-    "contentHash": "f34962cc626240fd683fb87c7dcbae521a589016aebf605006ab2a38002feec6"
+    "contentHash": "bd8ea6a3496fc9947ccbb065c6d324c43ca85f3f115402455ae7dc0a2be2de66"
   },
   {
     "contentKey": "QST-VOC-0162",
@@ -3861,8 +3839,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 飲む?",
     "options": [
-      "minum",
       "selamat pagi (akrab)",
+      "minum",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -3876,7 +3854,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "飲む (のむ / nomu) = minum.",
-    "contentHash": "9e0aa2e92006fd9bb5393f68d1c4e060d6fbcc5252cfc3479f735bbfa4692cb9"
+    "contentHash": "3aead54c41d4f489a469e642c42eb5c07d83dffd9029823e19b276be6505d763"
   },
   {
     "contentKey": "QST-VOC-0165",
@@ -3886,9 +3864,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"minum\" adalah...",
     "options": [
-      "飲む",
       "おはよう",
       "おはようございます",
+      "飲む",
       "こんにちは"
     ],
     "context": null,
@@ -3901,7 +3879,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "minum = 飲む (のむ).",
-    "contentHash": "71cedafa1e00d8c3430e599be70adf4198954d8de2cd2212f45314bc13479c1a"
+    "contentHash": "f02b7d67a3580508da743eae3773c75d24b779c684dbfba56f7cf3dc5789fae4"
   },
   {
     "contentKey": "QST-VOC-0166",
@@ -3943,12 +3921,11 @@
     "correctAnswer": "のむ",
     "acceptedAnswers": [
       "のむ",
-      "nomu",
       "nomu"
     ],
     "acceptedOrders": null,
     "explanation": "飲む dibaca のむ (nomu).",
-    "contentHash": "08e9ea3a341e62d095c8ff5c08d5e986aa9f83618197e6ca44599d69ae6a82c4"
+    "contentHash": "715ac0bcf10d87d3ce071161fb1e01847463aa4de5c75e9e963d62ebeee46140"
   },
   {
     "contentKey": "QST-VOC-0168",
@@ -3958,10 +3935,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Saya minum air.) → 水を飲みます。",
     "options": [
-      "飲む",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "飲む"
     ],
     "context": null,
     "difficulty": "medium",
@@ -3973,7 +3950,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "水を飲みます。 = Saya minum air..",
-    "contentHash": "d6e1cd494e36998228bd3d112411cbce09ffed62ec668cf00bc17d5dadbaf669"
+    "contentHash": "691029af613539bdb1c0c32d7ac23ecdee801e2639ec6c0ed6962a043e4f089c"
   },
   {
     "contentKey": "QST-VOC-0169",
@@ -4028,8 +4005,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"belajar\" adalah...",
     "options": [
-      "勉強する",
       "おはよう",
+      "勉強する",
       "おはようございます",
       "こんにちは"
     ],
@@ -4043,7 +4020,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "belajar = 勉強する (べんきょうする).",
-    "contentHash": "ee9f18e030a4009cdad60b18f6b1709b4bbe5da0bdc5a4c6f04305e771f17f06"
+    "contentHash": "af59d385be550a04e7819973b8c4223739ecb4cabbea32c0d4ca70b23285c3b7"
   },
   {
     "contentKey": "QST-VOC-0172",
@@ -4100,9 +4077,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Setiap hari saya belajar bahasa Jepang.) → 毎日日本語を勉強します。",
     "options": [
-      "勉強する",
       "おはよう",
       "おはようございます",
+      "勉強する",
       "こんにちは"
     ],
     "context": null,
@@ -4115,7 +4092,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "毎日日本語を勉強します。 = Setiap hari saya belajar bahasa Jepang..",
-    "contentHash": "c56aff0c6ef84c294b3e639681b9d375ab84594186cc33336713c3acaee2cd75"
+    "contentHash": "65ebb8e68c0e47a6f7e5121cb1837b526717094cc07e7df45047521a272bd9ee"
   },
   {
     "contentKey": "QST-VOC-0175",
@@ -4145,10 +4122,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 音楽?",
     "options": [
-      "musik",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "musik"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4160,7 +4137,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "音楽 (おんがく / ongaku) = musik.",
-    "contentHash": "235a14bd36559e7799b5754cebd4f198232e62e08f8d2b9e0cb102758d582d77"
+    "contentHash": "a4c83ce1f512c371f05cd193de061706b017e60428b4758eac11a9a9125aeca5"
   },
   {
     "contentKey": "QST-VOC-0177",
@@ -4227,12 +4204,11 @@
     "correctAnswer": "おんがく",
     "acceptedAnswers": [
       "おんがく",
-      "ongaku",
       "ongaku"
     ],
     "acceptedOrders": null,
     "explanation": "音楽 dibaca おんがく (ongaku).",
-    "contentHash": "61c2777b7b382b4801071a4c8c22139a4f595a356aa438342874d148230049b0"
+    "contentHash": "279c768c54395bad5f9a01a13560662e0bd30bf5a87468e79da21b957aaf0a20"
   },
   {
     "contentKey": "QST-VOC-0180",
@@ -4242,8 +4218,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Hobi saya mendengarkan musik.) → 趣味は（　　）を聞くことです。",
     "options": [
-      "音楽",
       "おはよう",
+      "音楽",
       "おはようございます",
       "こんにちは"
     ],
@@ -4257,7 +4233,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "趣味は音楽を聞くことです。 = Hobi saya mendengarkan musik..",
-    "contentHash": "42165b38ea0d71a68e38528bbc7adec565afa04704174fdb104e7d9ac9ca92a9"
+    "contentHash": "2ba334b02e15dce6cacd8dd351213bd39b5aca9dcf05369fc3df0f4ec91f25d4"
   },
   {
     "contentKey": "QST-VOC-0181",
@@ -4287,9 +4263,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 大きい?",
     "options": [
-      "besar",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "besar",
       "selamat siang / halo"
     ],
     "context": null,
@@ -4302,7 +4278,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "大きい (おおきい / ōkii) = besar.",
-    "contentHash": "07549271601ddb0ec32297e8a160be5c9ed13b7aa73b0c33e6ee7ac577059bb7"
+    "contentHash": "cbdacad38169fe305ac901ec146ba0f1f93da4acc94dd2b72db326779cba3785"
   },
   {
     "contentKey": "QST-VOC-0183",
@@ -4312,10 +4288,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"besar\" adalah...",
     "options": [
-      "大きい",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "大きい"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4327,7 +4303,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "besar = 大きい (おおきい).",
-    "contentHash": "37571a8228bd5a3f5ac19d587b1b7a41103a933791a739dcb18fe7a64f2ad250"
+    "contentHash": "aa05d51c27f7b7e84e4bd76c7416fd76ead8895ab0265ce1d06a61a0debfdc7d"
   },
   {
     "contentKey": "QST-VOC-0184",
@@ -4429,8 +4405,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 新しい?",
     "options": [
-      "baru",
       "selamat pagi (akrab)",
+      "baru",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -4444,7 +4420,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "新しい (あたらしい / atarashii) = baru.",
-    "contentHash": "332ca5d879edd47931168bb6e8ae3f15b5876ab92ce418b3ebc1220ec8ae5912"
+    "contentHash": "c90c0b475f67bc99ddba1865fe59c4af7e351be493a2ca23bc996ceae420fa73"
   },
   {
     "contentKey": "QST-VOC-0189",
@@ -4454,9 +4430,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"baru\" adalah...",
     "options": [
-      "新しい",
       "おはよう",
       "おはようございます",
+      "新しい",
       "こんにちは"
     ],
     "context": null,
@@ -4469,7 +4445,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "baru = 新しい (あたらしい).",
-    "contentHash": "bcd172c2111ad45a593141eca309da3142f33e46986ed988b8bf6cf58ad5cf2f"
+    "contentHash": "37ef8c70c4cddb3de7af58476baf2661892f7cef1e571c3ffa78c921fb49970f"
   },
   {
     "contentKey": "QST-VOC-0190",
@@ -4511,12 +4487,11 @@
     "correctAnswer": "あたらしい",
     "acceptedAnswers": [
       "あたらしい",
-      "atarashii",
       "atarashii"
     ],
     "acceptedOrders": null,
     "explanation": "新しい dibaca あたらしい (atarashii).",
-    "contentHash": "e2b8e3d09799b3bf183088caf153882ee7ab026292923dffc20aa24f9f660a13"
+    "contentHash": "25db18208324f56138a198c047faeee95110774123ce77250b0a336423cc3c80"
   },
   {
     "contentKey": "QST-VOC-0192",
@@ -4526,10 +4501,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Saya membeli sepatu baru.) → （　　）靴を買いました。",
     "options": [
-      "新しい",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "新しい"
     ],
     "context": null,
     "difficulty": "medium",
@@ -4541,7 +4516,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "新しい靴を買いました。 = Saya membeli sepatu baru..",
-    "contentHash": "a4c7a62ee61854f8f6ad6c4c2842fa6468458f243a2d95d4dff8f9540aa370d7"
+    "contentHash": "09845818754b51b11cd7964db737a5eb09cd71ca9e0ec0d4cc2f8d15bedbc250"
   },
   {
     "contentKey": "QST-VOC-0193",
@@ -4596,8 +4571,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"tinggi / mahal\" adalah...",
     "options": [
-      "高い",
       "おはよう",
+      "高い",
       "おはようございます",
       "こんにちは"
     ],
@@ -4611,7 +4586,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "tinggi / mahal = 高い (たかい).",
-    "contentHash": "612a0077dfc24a5d28b2b5266dbc2886c638e0b0d0a3fb6a1121154cab9e6693"
+    "contentHash": "223ae857d5de49b93a02a1b3635686dfc36f42548ca5bff8644bc63feba329f1"
   },
   {
     "contentKey": "QST-VOC-0196",
@@ -4653,12 +4628,11 @@
     "correctAnswer": "たかい",
     "acceptedAnswers": [
       "たかい",
-      "takai",
       "takai"
     ],
     "acceptedOrders": null,
     "explanation": "高い dibaca たかい (takai).",
-    "contentHash": "9535e2f64ed980efbff7d87f1dec2822de5877cb1ba48ad860c5cf08fe8580c6"
+    "contentHash": "0e8700db0d4e8b5f6c9721855e0ed04fa6f1d6a6cfd914b0b2c854073488c2f7"
   },
   {
     "contentKey": "QST-VOC-0198",
@@ -4668,9 +4642,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Jam tangan ini mahal.) → この時計は（　　）です。",
     "options": [
-      "高い",
       "おはよう",
       "おはようございます",
+      "高い",
       "こんにちは"
     ],
     "context": null,
@@ -4683,7 +4657,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "この時計は高いです。 = Jam tangan ini mahal..",
-    "contentHash": "4845a99420fd696f1fe807d8fac9c5703bfed8755e6b8073e2659dac68e242be"
+    "contentHash": "4c73e9756787a5213319a0e4c47f2b25fd59d2ec35660006dc73ac3dd8d1b26a"
   },
   {
     "contentKey": "QST-VOC-0199",
@@ -4713,10 +4687,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 静か?",
     "options": [
-      "tenang / sepi",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "tenang / sepi"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4728,7 +4702,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "静か (しずか / shizuka) = tenang / sepi.",
-    "contentHash": "a5cfc7dee5c99421b05f53f1b289335548fa316cc6b8f37a7f9bd64fba69ee28"
+    "contentHash": "e3ecb7dee6c11571b44f16e62f4ccf3f0867eb9a5dd6fc6bfb10f7e1329fd793"
   },
   {
     "contentKey": "QST-VOC-0201",
@@ -4795,12 +4769,11 @@
     "correctAnswer": "しずか",
     "acceptedAnswers": [
       "しずか",
-      "shizuka",
       "shizuka"
     ],
     "acceptedOrders": null,
     "explanation": "静か dibaca しずか (shizuka).",
-    "contentHash": "6ae5441055735d21912ed8efa8361bfe38704cce7303d941ccb93a685760c5ac"
+    "contentHash": "d51267af74212a3a8279db06bb18b99a21e69528f28dd8f35ebd3aeefec8ed24"
   },
   {
     "contentKey": "QST-VOC-0204",
@@ -4810,8 +4783,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Perpustakaan itu tenang.) → 図書館は（　　）です。",
     "options": [
-      "静か",
       "おはよう",
+      "静か",
       "おはようございます",
       "こんにちは"
     ],
@@ -4825,7 +4798,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "図書館は静かです。 = Perpustakaan itu tenang..",
-    "contentHash": "235b9aa7f17e847e5425e8e8f4ff517d285b0ab9b104e91abdb7ae2e11893733"
+    "contentHash": "3cee2c622e2b648ec9e4f234a8355e22fe0c09f8bd1bbb79ab0eb62936781110"
   },
   {
     "contentKey": "QST-VOC-0205",
@@ -4855,9 +4828,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata いつも?",
     "options": [
-      "selalu",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "selalu",
       "selamat siang / halo"
     ],
     "context": null,
@@ -4870,7 +4843,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "いつも (いつも / itsumo) = selalu.",
-    "contentHash": "4c4308cab0a2bed9a29cd9ba68b3ba9d167241a03c1ac4b5efd35fc6526c7e5e"
+    "contentHash": "01302e58b8cc89e8454c71e20c16836a88134be1883fe60f4993a297e38c2853"
   },
   {
     "contentKey": "QST-VOC-0207",
@@ -4880,10 +4853,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"selalu\" adalah...",
     "options": [
-      "いつも",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "いつも"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4895,7 +4868,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "selalu = いつも (いつも).",
-    "contentHash": "4d149c434191902a767479df3faf78bff36088c86c6600844881adcc5b78ddd1"
+    "contentHash": "66d5eaaf4e776596823e6ce90a07ea4802ca3a5369f3ca560513061d0577c40b"
   },
   {
     "contentKey": "QST-VOC-0208",
@@ -4937,12 +4910,11 @@
     "correctAnswer": "いつも",
     "acceptedAnswers": [
       "いつも",
-      "itsumo",
       "itsumo"
     ],
     "acceptedOrders": null,
     "explanation": "いつも dibaca いつも (itsumo).",
-    "contentHash": "82ff767c9e93364b181aaaa13502bc6e4a273545e6073478f57f4d7cdb13fa79"
+    "contentHash": "41cad0d2ff8b12c75e0af9ff163a54653150f46530c1e872ac0cacc146173a90"
   },
   {
     "contentKey": "QST-VOC-0210",
@@ -4997,8 +4969,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata とても?",
     "options": [
-      "sangat",
       "selamat pagi (akrab)",
+      "sangat",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -5012,7 +4984,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "とても (とても / totemo) = sangat.",
-    "contentHash": "bde3e914a0b24cfa1bc8c02190ff12a6809a400764d41bca5572ea1766ed8da0"
+    "contentHash": "8b6f9d3a70dab9d472d83ef464da1483e07eeb690fe16d008382bc61dd240be3"
   },
   {
     "contentKey": "QST-VOC-0213",
@@ -5022,9 +4994,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"sangat\" adalah...",
     "options": [
-      "とても",
       "おはよう",
       "おはようございます",
+      "とても",
       "こんにちは"
     ],
     "context": null,
@@ -5037,7 +5009,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "sangat = とても (とても).",
-    "contentHash": "f91d629bfea88812d7324dd61ead9d43587f3432735eaeabf68f8366abf4f143"
+    "contentHash": "3c2086c656c0caa7b5232e83a21919d186d703422fe1a6f4b6e82f1a4a34f056"
   },
   {
     "contentKey": "QST-VOC-0214",
@@ -5079,12 +5051,11 @@
     "correctAnswer": "とても",
     "acceptedAnswers": [
       "とても",
-      "totemo",
       "totemo"
     ],
     "acceptedOrders": null,
     "explanation": "とても dibaca とても (totemo).",
-    "contentHash": "120894fc5e318bc9c1e230b944c1cb28a3111bb8235f8d4b24afbfc5000e112a"
+    "contentHash": "d36a5701c3c6b6246d7828621cf0313f909426d39f8163a18732ec8dbb0adcdb"
   },
   {
     "contentKey": "QST-VOC-0216",
@@ -5094,10 +5065,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Bahasa Jepang sangat menarik.) → 日本語は（　　）面白いです。",
     "options": [
-      "とても",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "とても"
     ],
     "context": null,
     "difficulty": "medium",
@@ -5109,7 +5080,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "日本語はとても面白いです。 = Bahasa Jepang sangat menarik..",
-    "contentHash": "96e21b435a72fb2d897fea2d81b1f06a897baaf6a13125333b3c4316cfa53942"
+    "contentHash": "d59d3be7808102d2166539cbf5ef8884b71e6c0a18cf409efc937607cddc158e"
   },
   {
     "contentKey": "QST-VOC-0217",
@@ -5164,8 +5135,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"ini (benda dekat pembicara)\" adalah...",
     "options": [
-      "これ",
       "おはよう",
+      "これ",
       "おはようございます",
       "こんにちは"
     ],
@@ -5179,7 +5150,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ini (benda dekat pembicara) = これ (これ).",
-    "contentHash": "90cb6e0382b10aedd330bc210a42dde7cfa5e6de2b988f4aff32fca5ea86a4ad"
+    "contentHash": "655a04c70218333fa1c11ec423825a31c7c7bdd9dc5c0d880d4884d46ce1765d"
   },
   {
     "contentKey": "QST-VOC-0220",
@@ -5221,12 +5192,11 @@
     "correctAnswer": "これ",
     "acceptedAnswers": [
       "これ",
-      "kore",
       "kore"
     ],
     "acceptedOrders": null,
     "explanation": "これ dibaca これ (kore).",
-    "contentHash": "f624635247c1db37e433928098c95e94fe843255d7448a636824bdaaacf0e24c"
+    "contentHash": "514c3d2af6802ea4d715b0caeec13e08508130d3ec07083ecf9ed231a4ac3e83"
   },
   {
     "contentKey": "QST-VOC-0222",
@@ -5236,9 +5206,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Ini adalah kamus.) → （　　）は辞書です。",
     "options": [
-      "これ",
       "おはよう",
       "おはようございます",
+      "これ",
       "こんにちは"
     ],
     "context": null,
@@ -5251,7 +5221,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "これは辞書です。 = Ini adalah kamus..",
-    "contentHash": "ce7258f6947e6bf15dbc0e6ac3e289b1004af64d2fa615a6e440c77c129dc716"
+    "contentHash": "8a6cc138a2fbfb1d8566165f015d30dbe9678a6f8a578268aeaa3da6dddf73fb"
   },
   {
     "contentKey": "QST-VOC-0223",
@@ -5281,10 +5251,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata ここ?",
     "options": [
-      "di sini",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "di sini"
     ],
     "context": null,
     "difficulty": "easy",
@@ -5296,7 +5266,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ここ (ここ / koko) = di sini.",
-    "contentHash": "141d6e6b87a4c9f8d9b760e9c31bf7415f34c13b42b26cdf380615ccbee7ca52"
+    "contentHash": "32b654fc46ce7841b3ffe1cb31603a54f90aa64a4b9787d2511952ea9a30a7c2"
   },
   {
     "contentKey": "QST-VOC-0225",
@@ -5363,12 +5333,11 @@
     "correctAnswer": "ここ",
     "acceptedAnswers": [
       "ここ",
-      "koko",
       "koko"
     ],
     "acceptedOrders": null,
     "explanation": "ここ dibaca ここ (koko).",
-    "contentHash": "ef8fee4a8ba62e7fa42078f11bbbd23b9bb55506d4822311131b626ec0058460"
+    "contentHash": "53355a59c3bfc60eff4fe3fee2be47cc1cd594bb16430eec9a79d41a068d5e4e"
   },
   {
     "contentKey": "QST-VOC-0228",
@@ -5378,8 +5347,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Di sini adalah ruang kelas.) → （　　）は教室です。",
     "options": [
-      "ここ",
       "おはよう",
+      "ここ",
       "おはようございます",
       "こんにちは"
     ],
@@ -5393,7 +5362,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ここは教室です。 = Di sini adalah ruang kelas..",
-    "contentHash": "e1e93c8e4271fd151a3e85e8110d535775ee7f958173c4bc5d40dea50e60f118"
+    "contentHash": "e0639edc9debdc17cfef0ebe04fd1f38d2aa5a6188f5334c98cfcb807051bcb3"
   },
   {
     "contentKey": "QST-VOC-0229",
@@ -5423,9 +5392,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata どこ?",
     "options": [
-      "di mana",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
+      "di mana",
       "selamat siang / halo"
     ],
     "context": null,
@@ -5438,7 +5407,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "どこ (どこ / doko) = di mana.",
-    "contentHash": "4021d0e79fc458f6c86a0f526665188b2c392a5532dfeac90fda991346152193"
+    "contentHash": "2e613e996a286424a68758bdab735deacf55864c2f92ecc19950c1fd9be76a36"
   },
   {
     "contentKey": "QST-VOC-0231",
@@ -5448,10 +5417,10 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"di mana\" adalah...",
     "options": [
-      "どこ",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "どこ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -5463,7 +5432,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "di mana = どこ (どこ).",
-    "contentHash": "8cba9a0a59eeea5d94aedff51c1d9375d951f1f1140db47676a84e6fd31459da"
+    "contentHash": "3ad3cecb52e588dabbdb7b4d7a9435e080e4eab5c2acd483f10039ffde6c4e2e"
   },
   {
     "contentKey": "QST-VOC-0232",
@@ -5505,12 +5474,11 @@
     "correctAnswer": "どこ",
     "acceptedAnswers": [
       "どこ",
-      "doko",
       "doko"
     ],
     "acceptedOrders": null,
     "explanation": "どこ dibaca どこ (doko).",
-    "contentHash": "d5c811adab57b065d48fbbfdb4b05c02204682efd072b10884634c854c96edb4"
+    "contentHash": "c131316fb7eaa9835cee607ded25cab9e78b4a5d587b4288674cb7f81a646625"
   },
   {
     "contentKey": "QST-VOC-0234",
@@ -5565,8 +5533,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 一つ?",
     "options": [
-      "satu buah",
       "selamat pagi (akrab)",
+      "satu buah",
       "selamat pagi (sopan)",
       "selamat siang / halo"
     ],
@@ -5580,7 +5548,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一つ (ひとつ / hitotsu) = satu buah.",
-    "contentHash": "ae3014522038cb4cc5077f7a277380f1cfb6c6dec80cfa7c9ada78fefcd51c53"
+    "contentHash": "7fe9a562f3e1f55b7bff940d3a6de39281c2f13463d93bd1091d8bcdacb90e60"
   },
   {
     "contentKey": "QST-VOC-0237",
@@ -5590,9 +5558,9 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"satu buah\" adalah...",
     "options": [
-      "一つ",
       "おはよう",
       "おはようございます",
+      "一つ",
       "こんにちは"
     ],
     "context": null,
@@ -5605,7 +5573,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "satu buah = 一つ (ひとつ).",
-    "contentHash": "b1f35b66c0c1f3bbb9900469401824c9b2e9a8a5c24b5e0d34bdc6a9085c459c"
+    "contentHash": "184139f8a08f3fcc238ba4e68d03a2ba00e181ac508fbcc9d379dd06a47b4007"
   },
   {
     "contentKey": "QST-VOC-0238",
@@ -5647,12 +5615,11 @@
     "correctAnswer": "ひとつ",
     "acceptedAnswers": [
       "ひとつ",
-      "hitotsu",
       "hitotsu"
     ],
     "acceptedOrders": null,
     "explanation": "一つ dibaca ひとつ (hitotsu).",
-    "contentHash": "bae03f4c00eec0db6a1a5319d9d26b208186a5629aaf2f1d412973b59234d176"
+    "contentHash": "a5c443431bd06b3e7fd458b68ae26be7591468b733d9b8e2ca895000336b84a8"
   },
   {
     "contentKey": "QST-VOC-0240",
@@ -5662,10 +5629,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Tolong satu apel.) → りんごを（　　）ください。",
     "options": [
-      "一つ",
       "おはよう",
       "おはようございます",
-      "こんにちは"
+      "こんにちは",
+      "一つ"
     ],
     "context": null,
     "difficulty": "medium",
@@ -5677,7 +5644,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "りんごを一つください。 = Tolong satu apel..",
-    "contentHash": "eb22f8d8a9ab5fea93b6bf52a64a20717be06e107c55e0ed198d8db6c34f442e"
+    "contentHash": "0f112a2d54427658814e381184bc6c5fda6474d616e9da768fc312ca0b5b04ec"
   },
   {
     "contentKey": "QST-VOC-0241",
@@ -5732,8 +5699,8 @@
     "questionType": "multiple_choice",
     "prompt": "Kata Jepang untuk \"satu orang / sendirian\" adalah...",
     "options": [
-      "一人",
       "おはよう",
+      "一人",
       "おはようございます",
       "こんにちは"
     ],
@@ -5747,7 +5714,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "satu orang / sendirian = 一人 (ひとり).",
-    "contentHash": "854fa091b4eac6638de4d345b1de6b7fb0e5bef596d49dd7ce0d993c0c75b4ff"
+    "contentHash": "73a8df07723313d6e378535208c819ea4536328db64f5c55beb3d222bdaacba3"
   },
   {
     "contentKey": "QST-VOC-0244",
@@ -5789,12 +5756,11 @@
     "correctAnswer": "ひとり",
     "acceptedAnswers": [
       "ひとり",
-      "hitori",
       "hitori"
     ],
     "acceptedOrders": null,
     "explanation": "一人 dibaca ひとり (hitori).",
-    "contentHash": "64e488defef73d85b4da1493d0dccb28b22884838ed5c98e3caa583956970fe4"
+    "contentHash": "36c3f1a462ebccba9f4ade7d7fe882c9396d931c45c55b59f9de899e9a096654"
   },
   {
     "contentKey": "QST-VOC-0246",
@@ -5804,9 +5770,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Saya pergi ke Jepang sendirian.) → （　　）で日本へ行きました。",
     "options": [
-      "一人",
       "おはよう",
       "おはようございます",
+      "一人",
       "こんにちは"
     ],
     "context": null,
@@ -5819,7 +5785,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一人で日本へ行きました。 = Saya pergi ke Jepang sendirian..",
-    "contentHash": "c945339787bd5cca420c16286995c96709006deb4f987d2b275f582412ee50b0"
+    "contentHash": "e108b84ea6741a8fd4c15805ca935830a1a9b8404c8ff24e9e5f65a5fb9512d0"
   },
   {
     "contentKey": "QST-VOC-0247",
@@ -5849,10 +5815,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata そして?",
     "options": [
-      "lalu / kemudian / dan",
       "selamat pagi (akrab)",
       "selamat pagi (sopan)",
-      "selamat siang / halo"
+      "selamat siang / halo",
+      "lalu / kemudian / dan"
     ],
     "context": null,
     "difficulty": "easy",
@@ -5864,7 +5830,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "そして (そして / soshite) = lalu / kemudian / dan.",
-    "contentHash": "073ba9314594b5c039619ca4e1e58905ad0b1c9bc7a3a8e68c75433c4a58b645"
+    "contentHash": "cbac642c4810aef6027addf122562444ca87f8ce5ae757906a7980f452e1e61d"
   },
   {
     "contentKey": "QST-VOC-0249",
@@ -5931,12 +5897,11 @@
     "correctAnswer": "そして",
     "acceptedAnswers": [
       "そして",
-      "soshite",
       "soshite"
     ],
     "acceptedOrders": null,
     "explanation": "そして dibaca そして (soshite).",
-    "contentHash": "10e899e81585c63526a1b5a7f3d753fa95ae7b5a2e541dd8dfbc9095c02feee9"
+    "contentHash": "2487ef49f0a602623865f8bb4031c4114b5622e47903edab1eb451382282e494"
   },
   {
     "contentKey": "QST-VOC-0252",
@@ -5946,8 +5911,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Lengkapi kalimat: (Saya makan sarapan. Lalu pergi ke sekolah.) → 朝ごはんを食べました。（　　）、学校へ行きました。",
     "options": [
-      "そして",
       "おはよう",
+      "そして",
       "おはようございます",
       "こんにちは"
     ],
@@ -5961,6 +5926,6 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "朝ごはんを食べました。そして、学校へ行きました。 = Saya makan sarapan. Lalu pergi ke sekolah..",
-    "contentHash": "c05fdebbbd0da2475cb392f0ba5d6a4c646fcb5bcd4a934ca00ce8410d835255"
+    "contentHash": "3f68771270222a3486294fb55e93fbb8cb4748c2f72923853750863eb50265c8"
   }
 ]

@@ -225,7 +225,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Yōon dibentuk dari karakter berakhiran i (き, し, ち, に, ひ, み, り, ぎ, じ, び, ぴ) dan ゃ/ゅ/ょ kecil. Keduanya dibaca sebagai satu ketukan. Mis. きゃく = kyaku, しゅみ = shumi, ちょっと = chotto. Kombinasi ぢゃ/ぢゅ/ぢょ sangat jarang dan bunyinya sama dengan じゃ/じゅ/じょ sehingga tidak dimasukkan dalam dataset."
+      "payload": "Yōon dibentuk dari karakter berakhiran i (き, し, ち, に, ひ, み, り, ぎ, じ, び, ぴ) dan ゃ/ゅ/ょ kecil. Keduanya dibaca sebagai satu ketukan. Mis. きゃく = kyaku, しゅみ = shumi, ちょっと = chotto. Kombinasi ぢゃ/ぢゅ/ぢょ sangat jarang dan bunyinya sama dengan じゃ/じゅ/じょ sehingga tidak dimasukkan dalam dataset. Diagram urutan goresan hanya tersedia untuk karakter satu huruf; semua kombinasi yōon pada lesson ini terdiri dari dua huruf sehingga dipelajari dari huruf dasarnya."
     },
     {
       "blockType": "examples",
@@ -643,5 +643,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "a46814a9d364ec9af0950d4159aa004758c2172e14e2c9d4bd7a9c12b630f53f"
+  "contentHash": "88d389b51fe65e9bd48377e98d45b0c8d6c1b53d49a4665da6e8b7dabc609504"
 }

@@ -32,8 +32,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【こんにちは】 (こんにちは)?",
     "options": [
-      "selamat siang / halo",
       "saya",
+      "selamat siang / halo",
       "hari ini",
       "ibu (sendiri)"
     ],
@@ -47,7 +47,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "こんにちは dibaca こんにちは (konnichiwa) dan berarti \"selamat siang / halo\".",
-    "contentHash": "091a04e3a272737d39c654bda01a6284a81f75b2e102bc10ecd22b7cbb244fbd"
+    "contentHash": "3878aaca5776c2121e24cf489db6454cf269da509607a9f98669fcbd24ade27c"
   },
   {
     "contentKey": "QST-JLP-0003",
@@ -57,9 +57,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【二】 (dua):",
     "options": [
-      "に",
       "わたし",
       "あした",
+      "に",
       "せんせい"
     ],
     "context": null,
@@ -72,7 +72,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "二 dibaca に (ni) dan berarti \"dua\".",
-    "contentHash": "94759a2a5bce60786ae840fc17385b60adeccf5998c90a0eda7fa269dfd70292"
+    "contentHash": "57e14c5d83856834aeb2eb12f07ff47f95f09570decd49654b88127a49371ca9"
   },
   {
     "contentKey": "QST-JLP-0004",
@@ -82,10 +82,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【ありがとうございます】 (ありがとうございます)?",
     "options": [
-      "terima kasih (sopan)",
       "satu",
       "kemarin",
-      "pegawai perusahaan"
+      "pegawai perusahaan",
+      "terima kasih (sopan)"
     ],
     "context": null,
     "difficulty": "easy",
@@ -97,7 +97,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "ありがとうございます dibaca ありがとうございます (arigatō gozaimasu) dan berarti \"terima kasih (sopan)\".",
-    "contentHash": "75b16e6720701de3a56b89d723e864f9e5587eae8b35c31035f50765108c22f4"
+    "contentHash": "74ec2f2407ef5ea8cb941445653240cc79a9c41e4ef168ea6ddc713b0ad70aec"
   },
   {
     "contentKey": "QST-JLP-0005",
@@ -132,8 +132,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【私】 (わたし)?",
     "options": [
-      "saya",
       "hari ini",
+      "saya",
       "ibu (sendiri)",
       "pelajar / mahasiswa"
     ],
@@ -147,7 +147,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私 dibaca わたし (watashi) dan berarti \"saya\".",
-    "contentHash": "cddfc93784268b8e2a7f784a0c11220319e0db041ba9f85fd0c87f4e06e1f150"
+    "contentHash": "f3c5e4f009444b9e56e5d2a72806a62e683d9d1de0b21a410c8cad572b9459fe"
   },
   {
     "contentKey": "QST-JLP-0007",
@@ -157,9 +157,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【家族】 (keluarga):",
     "options": [
-      "かぞく",
       "きょう",
       "せんせい",
+      "かぞく",
       "へや"
     ],
     "context": null,
@@ -172,7 +172,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "家族 dibaca かぞく (kazoku) dan berarti \"keluarga\".",
-    "contentHash": "810dda4b0fdc9c1a65d01826097afef3797108a817f9112f773ca5b5fec55c80"
+    "contentHash": "7abe8b6bf9202cc17651b0832040d7ccf6ef92a0d07adbda287b2b8a94ac9944"
   },
   {
     "contentKey": "QST-JLP-0008",
@@ -182,10 +182,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【一】 (いち)?",
     "options": [
-      "satu",
       "kemarin",
       "pegawai perusahaan",
-      "dapur"
+      "dapur",
+      "satu"
     ],
     "context": null,
     "difficulty": "easy",
@@ -197,7 +197,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一 dibaca いち (ichi) dan berarti \"satu\".",
-    "contentHash": "a1a8612c112a4154433d55a0a669d69960aa846170f3fd036124b4b6664e4616"
+    "contentHash": "3eb3700933193eacff2a0dbeb1b6402f98202a9978cc137525e70a889c57826d"
   },
   {
     "contentKey": "QST-JLP-0009",
@@ -232,8 +232,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【今日】 (きょう)?",
     "options": [
-      "hari ini",
       "ibu (sendiri)",
+      "hari ini",
       "pelajar / mahasiswa",
       "payung"
     ],
@@ -247,7 +247,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "今日 dibaca きょう (kyō) dan berarti \"hari ini\".",
-    "contentHash": "10206596e37829eccbb14bd26a05655a6ea2b2f030480fd2384485100a1500e5"
+    "contentHash": "a1c7b07a137f28bb71e4a14e9a91cf98462947bf074350690f17e1b2660175e0"
   },
   {
     "contentKey": "QST-JLP-0011",
@@ -257,9 +257,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【学校】 (sekolah):",
     "options": [
-      "がっこう",
       "はは",
       "へや",
+      "がっこう",
       "パン"
     ],
     "context": null,
@@ -272,7 +272,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学校 dibaca がっこう (gakkō) dan berarti \"sekolah\".",
-    "contentHash": "b593e52bfeb6ce0e5bf99e600865a5df22f02e701921efe08f45552e25d5d8c6"
+    "contentHash": "eff2b3383c36b1dda49e2db0fa4fce6d6beefb1d57f3e0c02dc46077a6007ef3"
   },
   {
     "contentKey": "QST-JLP-0012",
@@ -282,10 +282,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【昨日】 (きのう)?",
     "options": [
-      "kemarin",
       "pegawai perusahaan",
       "dapur",
-      "kopi"
+      "kopi",
+      "kemarin"
     ],
     "context": null,
     "difficulty": "medium",
@@ -297,7 +297,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "昨日 dibaca きのう (kinō) dan berarti \"kemarin\".",
-    "contentHash": "80975dbe3a13ca31276517296a67bd3158433525847453589a60f95249bf32eb"
+    "contentHash": "f3c15e599ee9df163016f56026bdae6dc6d17b975182cfaf8cf96e435065de09"
   },
   {
     "contentKey": "QST-JLP-0013",
@@ -332,8 +332,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【母】 (はは)?",
     "options": [
-      "ibu (sendiri)",
       "pelajar / mahasiswa",
+      "ibu (sendiri)",
       "payung",
       "perpustakaan"
     ],
@@ -347,7 +347,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "母 dibaca はは (haha) dan berarti \"ibu (sendiri)\".",
-    "contentHash": "e3608e6a395fb84ad543b80949cf965f9a25829655dde051dbb313707933540e"
+    "contentHash": "4568d8a14075dd98dd9424da54c04633f3ecadb7609ad2dc14451fa9f98222bd"
   },
   {
     "contentKey": "QST-JLP-0015",
@@ -357,9 +357,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【本】 (buku):",
     "options": [
-      "ほん",
       "がくせい",
       "パン",
+      "ほん",
       "でんしゃ"
     ],
     "context": null,
@@ -372,7 +372,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 dibaca ほん (hon) dan berarti \"buku\".",
-    "contentHash": "e09584295682a33fd5a1aff176509e25ac58d39eaa6e9552717cc30709af8c83"
+    "contentHash": "9b4618383e1940df76002dda2127e745c25e53379e5b7080b2c9b620832307f1"
   },
   {
     "contentKey": "QST-JLP-0016",
@@ -382,10 +382,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【会社員】 (かいしゃいん)?",
     "options": [
-      "pegawai perusahaan",
       "dapur",
       "kopi",
-      "cuaca"
+      "cuaca",
+      "pegawai perusahaan"
     ],
     "context": null,
     "difficulty": "medium",
@@ -397,7 +397,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "会社員 dibaca かいしゃいん (kaishain) dan berarti \"pegawai perusahaan\".",
-    "contentHash": "e1560ff3c928c559ee22fafaf8a4134f37d40bc1aa317862162466abeaf4a805"
+    "contentHash": "088a9231039598579b6d2f44c43ffc7bf8ba50f439cc4ab2f5ff0d34700c298f"
   },
   {
     "contentKey": "QST-JLP-0017",
@@ -432,8 +432,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【学生】 (がくせい)?",
     "options": [
-      "pelajar / mahasiswa",
       "payung",
+      "pelajar / mahasiswa",
       "perpustakaan",
       "kucing"
     ],
@@ -447,7 +447,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学生 dibaca がくせい (gakusei) dan berarti \"pelajar / mahasiswa\".",
-    "contentHash": "ab9191329491179cb72f0ab553fdbc97879fbccba0674a876400de16951172c1"
+    "contentHash": "f3082ba4be99ca08cee29b7d6283c779aea3f8e694e7d234e3c5df0f83fe5445"
   },
   {
     "contentKey": "QST-JLP-0019",
@@ -457,9 +457,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【電車】 (kereta listrik):",
     "options": [
-      "でんしゃ",
       "かさ",
       "としょかん",
+      "でんしゃ",
       "め"
     ],
     "context": null,
@@ -472,7 +472,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "電車 dibaca でんしゃ (densha) dan berarti \"kereta listrik\".",
-    "contentHash": "0064f9d43a87d4dd22d37c37256561b2943f72a64afd83d492e8e6afe480c67b"
+    "contentHash": "680a72e2976f089a01520e08f2a5c83674488a22859a084a14ec74445edb53cb"
   },
   {
     "contentKey": "QST-JLP-0020",
@@ -482,10 +482,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【台所】 (だいどころ)?",
     "options": [
-      "dapur",
       "kopi",
       "cuaca",
-      "pergi"
+      "pergi",
+      "dapur"
     ],
     "context": null,
     "difficulty": "medium",
@@ -497,7 +497,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "台所 dibaca だいどころ (daidokoro) dan berarti \"dapur\".",
-    "contentHash": "2f8e407688968d281e1781fa4344a40f7ecca84ce19c9a1ac1b1ca972e3ebb0a"
+    "contentHash": "2bcb7b25597559934529088969bd5ad8da70bde70fe53def982b7974e3675c6a"
   },
   {
     "contentKey": "QST-JLP-0021",
@@ -532,8 +532,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan 'bukan'\" (Saya bukan guru.):",
     "options": [
-      "N1 は N2 じゃ ありません / では ありません",
       "N1 の N2",
+      "N1 は N2 じゃ ありません / では ありません",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -547,7 +547,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "N1 は N2 じゃありません (bentuk negatif): 私は先生じゃありません。 (Saya bukan guru.).",
-    "contentHash": "0eabb8a688d0d7f398b8f68b9092adcd29e521d679e4e8e7b535a249b748fed7"
+    "contentHash": "98b9fba1f44718df88062deaf52cc70f510ebe255a2d08fe01260ba0d327f1e1"
   },
   {
     "contentKey": "QST-JLP-0023",
@@ -557,9 +557,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan lampau atau kalimat tanya\" (Kemarin hari Minggu.):",
     "options": [
-      "N1 は N2 でした / N1 は N2 ですか",
       "N1 の N2",
       "V-てはいけません",
+      "N1 は N2 でした / N1 は N2 ですか",
       "A-くないです"
     ],
     "context": null,
@@ -572,7 +572,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bentuk lampau & tanya: でした / ですか: 昨日は日曜日でした。 (Kemarin hari Minggu.).",
-    "contentHash": "19c36f41d31c9e0003c14a2c719c6517e18c6a8db549273cac13542ade01e3f6"
+    "contentHash": "d8dffba9c3626d8ef398440a88a4afdfe7db9a5c1cb5562513b01e5e6941c0d0"
   },
   {
     "contentKey": "QST-JLP-0024",
@@ -582,10 +582,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menunjuk benda berdasarkan jarak\" (Ini adalah buku.):",
     "options": [
-      "これ / それ / あれ / どれ は N です",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "これ / それ / あれ / どれ は N です"
     ],
     "context": null,
     "difficulty": "medium",
@@ -597,7 +597,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata tunjuk benda: これ・それ・あれ・どれ: これは本です。 (Ini adalah buku.).",
-    "contentHash": "3a0628d581aa20965338cf20e48efb224a2ba8bbf7fc39676e118b7aa9be5feb"
+    "contentHash": "404e9b4f00413e5ee1404b0b32380036f58ec909f64205df7af1fcddda3a8550"
   },
   {
     "contentKey": "QST-JLP-0025",
@@ -632,8 +632,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Kepemilikan, kesamaan, topik vs fokus\" (Ini buku saya.):",
     "options": [
-      "N1 の N2 / N も / Topik は Subjek が",
       "N1 の N2",
+      "N1 の N2 / N も / Topik は Subjek が",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -647,7 +647,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel の, も, dan は/が: これは私の本です。 (Ini buku saya.).",
-    "contentHash": "1e667d3250bd6f5b58213ad2bf1229098c09d1185add864c51017371811cc3ec"
+    "contentHash": "b0b3bdcd7f8bad286e460cacdd77da7771b4cee667123c3f1d36a1551e70b269"
   },
   {
     "contentKey": "QST-JLP-0027",
@@ -657,9 +657,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan aksi sopan (kini, masa depan, lampau)\" (Setiap hari saya belajar bahasa Jepang.):",
     "options": [
-      "V-ます / V-ません / V-ました / V-ませんでした",
       "N1 の N2",
       "V-てはいけません",
+      "V-ます / V-ません / V-ました / V-ませんでした",
       "A-くないです"
     ],
     "context": null,
@@ -672,7 +672,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata kerja bentuk ます, ません, ました: 毎日日本語を勉強します。 (Setiap hari saya belajar bahasa Jepang.).",
-    "contentHash": "63306d8db6e0750a4ec05537d33b1a3412484406df6cbf953b5477ae8a2c5802"
+    "contentHash": "a2904946b2c1ddf171301040498e9f40b0a59053a3392ecb4c0ed8a51ca909a7"
   },
   {
     "contentKey": "QST-JLP-0028",
@@ -682,10 +682,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menandai objek langsung dan daftar kata benda\" (Saya minum air.):",
     "options": [
-      "N を V / N1 と N2 / N1 や N2",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "N を V / N1 と N2 / N1 や N2"
     ],
     "context": null,
     "difficulty": "hard",
@@ -697,7 +697,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel を, と, dan や: 水を飲みます。 (Saya minum air.).",
-    "contentHash": "dad365a25b66747ecc86f7b13f0a03b7093837c2a41d7b6e181dfad9222641d7"
+    "contentHash": "3960f3f2bbbd82f1620362fcaed72c3c1a3bcf45a194e9a3b53615b2c1c3a396"
   },
   {
     "contentKey": "QST-JLP-0029",
@@ -732,8 +732,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan rentang waktu atau tempat (dari ... sampai ...)\" (Sekolah dari jam delapan sampai jam tiga.):",
     "options": [
-      "Titik awal から Titik akhir まで",
       "N1 の N2",
+      "Titik awal から Titik akhir まで",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -747,7 +747,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel から dan まで: 学校は八時から三時までです。 (Sekolah dari jam delapan sampai jam tiga.).",
-    "contentHash": "27532ca901c298d4777bb81e00b71e203da16da57ba22f488cd2a29d5e160a4a"
+    "contentHash": "cc3654cd34fb5f695dd3a30f917b238099e61f9222318f06aa0eb2e2c7e1c017"
   },
   {
     "contentKey": "QST-JLP-0031",
@@ -757,9 +757,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan keberadaan benda mati dan makhluk hidup\" (Ada kucing di bawah kursi.):",
     "options": [
-      "Tempat に Benda が あります / Makhluk hidup が います",
       "N1 の N2",
       "V-てはいけません",
+      "Tempat に Benda が あります / Makhluk hidup が います",
       "A-くないです"
     ],
     "context": null,
@@ -772,7 +772,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "あります・います dan kata lokasi: いすの下に猫がいます。 (Ada kucing di bawah kursi.).",
-    "contentHash": "e772ccb41bb450f451ecf100ad75495f7a886c98e8f88f4f3072ecd753c1db9d"
+    "contentHash": "38fde9bd0b9e8cd5b1c341985a1aedc32f0a1b0368211b25de23301f579b3f8e"
   },
   {
     "contentKey": "QST-JLP-0032",
@@ -782,10 +782,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Pintu masuk / Pintu keluar / Loket tiket",
       "Penulis tidak menyukai kegiatan tersebut.",
       "Acara dilaksanakan tahun depan.",
-      "Toko tutup sepanjang minggu."
+      "Toko tutup sepanjang minggu.",
+      "Pintu masuk / Pintu keluar / Loket tiket"
     ],
     "context": {
       "title": "Tanda di stasiun (2)",
@@ -802,7 +802,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Pintu masuk / Pintu keluar / Loket tiket.",
-    "contentHash": "802bdc25ca4067e77f6db13a6c8c68b054d10b42da5187bca0619488c6aa9a08"
+    "contentHash": "afb3340a0b73d70653d486c5e9e1da7fdaafc6f116283389f9889c71d40109b1"
   },
   {
     "contentKey": "QST-JLP-0033",
@@ -842,8 +842,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Acara dilaksanakan tahun depan.",
       "Toko tutup sepanjang minggu."
     ],
@@ -862,7 +862,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "17e037b69602a3dcb4524a383990e6fa0d626e18c4d0a86df4934cfceb61dcec"
+    "contentHash": "11cc8b4ac0772e73b6bea9498e90e64a6601957ba100406e4393d935988a648f"
   },
   {
     "contentKey": "QST-JLP-0035",
@@ -872,9 +872,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
       "Acara dilaksanakan tahun depan.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Toko tutup sepanjang minggu."
     ],
     "context": {
@@ -892,7 +892,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "0adb1838aadc557c47339af8863d1092c8869289ab609a16ed7169b39636de93"
+    "contentHash": "643233e52bd0abe5be425dbff366232943113547de3c0163293ed9b6047e4e5a"
   },
   {
     "contentKey": "QST-JLP-0036",
@@ -902,10 +902,10 @@
     "questionType": "listening_comprehension",
     "prompt": "[Naskah Menyimak — Audio belum tersedia] Apa inti dari percakapan/kalimat ini?",
     "options": [
-      "nenek",
       "Pembicara membatalkan perjalanan kereta.",
       "Pembicara mencari payung di kelas.",
-      "Pembicara minum teh panas."
+      "Pembicara minum teh panas.",
+      "nenek"
     ],
     "context": {
       "audioStatus": "script_only",
@@ -922,7 +922,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Naskah: おばあさん = nenek.",
-    "contentHash": "8ac929b91dfd8d8bebfa2f618e01731c45d7598978580f3b6d26d221fed366ca"
+    "contentHash": "36907a6abcb6cf67cce29a2c4e87368976886ad8d2b096f54efc31c2ed253280"
   },
   {
     "contentKey": "QST-JLP-0037",
@@ -962,8 +962,8 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【私】 (saya):",
     "options": [
-      "わたし",
       "とても",
+      "わたし",
       "ひとつ",
       "せんしゅう"
     ],
@@ -977,7 +977,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "私 dibaca わたし (watashi) dan berarti \"saya\".",
-    "contentHash": "48d2cbf658d26cb3b03eb6fef777b0473be1d90312f179d8e0fb8101ce4a4f17"
+    "contentHash": "088a2be676a9edbd4f9f27e666958b7641d9ac5281bc5cc64c723fc3d29fcf4d"
   },
   {
     "contentKey": "QST-JLP-0039",
@@ -987,9 +987,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【高い】 (たかい)?",
     "options": [
-      "tinggi / mahal",
       "ini (benda dekat pembicara)",
       "satu orang / sendirian",
+      "tinggi / mahal",
       "air"
     ],
     "context": null,
@@ -1002,7 +1002,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "高い dibaca たかい (takai) dan berarti \"tinggi / mahal\".",
-    "contentHash": "14512c9ead800c22cbaf879cceb78ad8310ad4eccde61637020dcf5c0294c51a"
+    "contentHash": "ce83f479b5df93b61378455c68201ff80f38a6b1a6b0849a0230032a2cdfb103"
   },
   {
     "contentKey": "QST-JLP-0040",
@@ -1012,10 +1012,10 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【一】 (satu):",
     "options": [
-      "いち",
       "ここ",
       "そして",
-      "おはよう"
+      "おはよう",
+      "いち"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1027,7 +1027,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一 dibaca いち (ichi) dan berarti \"satu\".",
-    "contentHash": "4d10bd6e4a77ffd2aa2e25f7184ee5f37a78708c84d2967ea4c83ba7ff0d4986"
+    "contentHash": "0520b5cff20f8e5fbf47056b54e9ef851bb4423f643c6a8cb37d8bdf1f1a1d7b"
   },
   {
     "contentKey": "QST-JLP-0041",
@@ -1062,8 +1062,8 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【今日】 (hari ini):",
     "options": [
-      "きょう",
       "ひとつ",
+      "きょう",
       "せんしゅう",
       "こんにちは"
     ],
@@ -1077,7 +1077,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "今日 dibaca きょう (kyō) dan berarti \"hari ini\".",
-    "contentHash": "c12e3143901da18d14ad0959b2dd189f883b69e431720bdd43a60fa8894f7442"
+    "contentHash": "f8751fcac4730f980a21a28c0b1660cb400147ada5f8903df19185ee8658a631"
   },
   {
     "contentKey": "QST-JLP-0043",
@@ -1087,9 +1087,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【これ】 (これ)?",
     "options": [
-      "ini (benda dekat pembicara)",
       "satu orang / sendirian",
       "air",
+      "ini (benda dekat pembicara)",
       "selamat malam"
     ],
     "context": null,
@@ -1102,7 +1102,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "これ dibaca これ (kore) dan berarti \"ini (benda dekat pembicara)\".",
-    "contentHash": "51154fd7e87140c7dc3eb3173b66e486429977cd9ba7f088edcaec7757fc3374"
+    "contentHash": "f301cd11f97c30aa109cd0eb186be760c16807abb777ff5ecd036878aadc278c"
   },
   {
     "contentKey": "QST-JLP-0044",
@@ -1112,10 +1112,10 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【昨日】 (kemarin):",
     "options": [
-      "きのう",
       "そして",
       "おはよう",
-      "ありがとうございます"
+      "ありがとうございます",
+      "きのう"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1127,7 +1127,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "昨日 dibaca きのう (kinō) dan berarti \"kemarin\".",
-    "contentHash": "2d13d6c6983c471e28b50d3ba6044d0844b4f4f250c2d2b6950437fb17e6bc2c"
+    "contentHash": "5cb10dc33db9026ac725e364304fe5b35ed99057bd907e26803612a92bda75a4"
   },
   {
     "contentKey": "QST-JLP-0045",
@@ -1162,8 +1162,8 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【母】 (ibu (sendiri)):",
     "options": [
-      "はは",
       "せんしゅう",
+      "はは",
       "こんにちは",
       "わたし"
     ],
@@ -1177,7 +1177,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "母 dibaca はは (haha) dan berarti \"ibu (sendiri)\".",
-    "contentHash": "3349a3bb235ffc22132c8346b7bc62a9e2ffaa19fcddafb4e003caa333b4d7ef"
+    "contentHash": "f30c143e29b7cf3a67f7cdefd7fab260a391e645869d34bcf33bdbc1876a7890"
   },
   {
     "contentKey": "QST-JLP-0047",
@@ -1187,9 +1187,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【一人】 (ひとり)?",
     "options": [
-      "satu orang / sendirian",
       "air",
       "selamat malam",
+      "satu orang / sendirian",
       "nama"
     ],
     "context": null,
@@ -1202,7 +1202,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "一人 dibaca ひとり (hitori) dan berarti \"satu orang / sendirian\".",
-    "contentHash": "f777d2fbddbafa5b8982e3164df1f90b1396fa4422c32c0813edd3c6206e637a"
+    "contentHash": "442ebe0d90ca65c505659b395801443902788c5178b2edb541569e2fed69cab2"
   },
   {
     "contentKey": "QST-JLP-0048",
@@ -1212,10 +1212,10 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【会社員】 (pegawai perusahaan):",
     "options": [
-      "かいしゃいん",
       "おはよう",
       "ありがとうございます",
-      "いち"
+      "いち",
+      "かいしゃいん"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1227,7 +1227,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "会社員 dibaca かいしゃいん (kaishain) dan berarti \"pegawai perusahaan\".",
-    "contentHash": "9b3d3a4199a4757b26a246924a40d9d2ed4259e4e2b103e4e3172d487cf7be9e"
+    "contentHash": "c21a6f82c0ca72e2ffc43a073728dd395949d5b5f4cf0bdf98b5d674046de560"
   },
   {
     "contentKey": "QST-JLP-0049",
@@ -1262,8 +1262,8 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【学生】 (pelajar / mahasiswa):",
     "options": [
-      "がくせい",
       "こんにちは",
+      "がくせい",
       "わたし",
       "きょう"
     ],
@@ -1277,7 +1277,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学生 dibaca がくせい (gakusei) dan berarti \"pelajar / mahasiswa\".",
-    "contentHash": "2a0049287988437246979f78049c94858df0834b2bac440c6e562c84374a50ac"
+    "contentHash": "99fbf7687588f57c7ceafb2934dc07daa45164e19c5fc9a74984bc141bb2783e"
   },
   {
     "contentKey": "QST-JLP-0051",
@@ -1287,9 +1287,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【水】 (みず)?",
     "options": [
-      "air",
       "selamat malam",
       "nama",
+      "air",
       "besok"
     ],
     "context": null,
@@ -1302,7 +1302,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "水 dibaca みず (mizu) dan berarti \"air\".",
-    "contentHash": "949afa2ef817fd6bdf53d798475af98bf0b90e287ff7a86d1716218f04c84a1a"
+    "contentHash": "6437439beb0baee22215f49dff978736583b33d1a9f68a4d747a761d7d6a9558"
   },
   {
     "contentKey": "QST-JLP-0052",
@@ -1312,10 +1312,10 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【台所】 (dapur):",
     "options": [
-      "だいどころ",
       "ありがとうございます",
       "いち",
-      "きのう"
+      "きのう",
+      "だいどころ"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1327,7 +1327,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "台所 dibaca だいどころ (daidokoro) dan berarti \"dapur\".",
-    "contentHash": "7f623031f9af2d7ab8a39194ba65cffe586c5e12e13126830c79cecbb43ac6ab"
+    "contentHash": "48376c6669a6a78b13c2ee4317506b0053b56b7a40731efbfe70424b7fa1be7d"
   },
   {
     "contentKey": "QST-JLP-0053",
@@ -1362,8 +1362,8 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【傘】 (payung):",
     "options": [
-      "かさ",
       "わたし",
+      "かさ",
       "きょう",
       "はは"
     ],
@@ -1377,7 +1377,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "傘 dibaca かさ (kasa) dan berarti \"payung\".",
-    "contentHash": "c9447b69d4af9fcab16092984bd911cad6ed3bafaff409504322b8a945a8a69b"
+    "contentHash": "63aeed2384a129492a3e06590b9252fe071f0c0be5279b85860ff57f4d4a2bd0"
   },
   {
     "contentKey": "QST-JLP-0055",
@@ -1387,9 +1387,9 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【こんばんは】 (こんばんは)?",
     "options": [
-      "selamat malam",
       "satu",
       "kemarin",
+      "selamat malam",
       "pegawai perusahaan"
     ],
     "context": null,
@@ -1402,7 +1402,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "こんばんは dibaca こんばんは (konbanwa) dan berarti \"selamat malam\".",
-    "contentHash": "f73a8e3bd3f1d7caf08740aab34b635b9161a6576f8a80631a556828577bf9b6"
+    "contentHash": "ebde58417f5127064868df694bf79015c11e692578daa37a3b84d0b5ef693463"
   },
   {
     "contentKey": "QST-JLP-0056",
@@ -1412,10 +1412,10 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【図書館】 (perpustakaan):",
     "options": [
-      "としょかん",
       "いち",
       "きのう",
-      "かいしゃいん"
+      "かいしゃいん",
+      "としょかん"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1427,7 +1427,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "図書館 dibaca としょかん (toshokan) dan berarti \"perpustakaan\".",
-    "contentHash": "a9b75aacc411c5f7c519c93aa1309fa035200afd3e0b34193cb0978174328f59"
+    "contentHash": "0913cffbd32321110f5506395262dabc449087e104d396b7f2088187bbb89833"
   },
   {
     "contentKey": "QST-JLP-0057",
@@ -1462,8 +1462,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menggabungkan beberapa sifat atau menyatakan perubahan\" (Kamarnya menjadi bersih.):",
     "options": [
-      "A-くて / A-で / A-く・A-に なります",
       "N1 の N2",
+      "A-くて / A-で / A-く・A-に なります",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -1477,7 +1477,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Menghubungkan kata sifat & 〜く/〜になります: 部屋がきれいになりました。 (Kamarnya menjadi bersih.).",
-    "contentHash": "73a8d241dc4fec27bbe080d231f451edd5d5d179a74409f44a1425352524ccca"
+    "contentHash": "69a8f9d9f7959af3235f20c27ed210e98fcbdd516c3d2ae66ce38d0003701399"
   },
   {
     "contentKey": "QST-JLP-0059",
@@ -1487,9 +1487,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyebut lama waktu atau kuantitas objek\" (Setiap hari saya belajar dua jam.):",
     "options": [
-      "Durasi / Jumlah + Kata kerja",
       "N1 の N2",
       "V-てはいけません",
+      "Durasi / Jumlah + Kata kerja",
       "A-くないです"
     ],
     "context": null,
@@ -1502,7 +1502,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Menyatakan waktu dan durasi/jumlah: 毎日二時間勉強します。 (Setiap hari saya belajar dua jam.).",
-    "contentHash": "8d7e2276355f7fb88763f256ab5924758efc6ca004b3039eb7845b88c24460b3"
+    "contentHash": "777ea8284a4f26a4708c3fa35ce40e3f09fe9f9ebf24bc755022f980335ebe2d"
   },
   {
     "contentKey": "QST-JLP-0060",
@@ -1512,10 +1512,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Mengajak bersama atau menyatakan keinginan pembicara\" (Saya ingin pergi ke Jepang.):",
     "options": [
-      "V-ましょう / V-たいです",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "V-ましょう / V-たいです"
     ],
     "context": null,
     "difficulty": "medium",
@@ -1527,7 +1527,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Ajakan dan keinginan: 〜ましょう / 〜たいです: 日本へ行きたいです。 (Saya ingin pergi ke Jepang.).",
-    "contentHash": "19c0bab53dfc7c80db64c453e4fe38ef713c653d70d136bd165cd4275fbcd3eb"
+    "contentHash": "2e8364cbb848892aa57fdb86ea722b8804e3814c7348cd4271eb1eba6496b67a"
   },
   {
     "contentKey": "QST-JLP-0061",
@@ -1562,8 +1562,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Membentuk dasar penghubung kalimat, permintaan, dan progresif\" (Pagi bangun lalu mencuci muka.):",
     "options": [
-      "V-て (Grup 1, 2, 3)",
       "N1 の N2",
+      "V-て (Grup 1, 2, 3)",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -1577,7 +1577,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata kerja bentuk て: 朝起きて、顔を洗います。 (Pagi bangun lalu mencuci muka.).",
-    "contentHash": "58b384a60a128a121cce126e2bc4277bff2534e2c1dff3b2ae8b06c4a268d8ef"
+    "contentHash": "5720ca91b50456eefb44d24698db68037d6f09d293d1180097633d274b965215"
   },
   {
     "contentKey": "QST-JLP-0063",
@@ -1587,9 +1587,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Meminta dengan sopan atau menyatakan aksi sedang berlangsung\" (Tolong tulis nama di sini.):",
     "options": [
-      "V-て ください / V-て います",
       "N1 の N2",
       "V-てはいけません",
+      "V-て ください / V-て います",
       "A-くないです"
     ],
     "context": null,
@@ -1602,7 +1602,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Permintaan dan keadaan: 〜てください / 〜ています: ここに名前を書いてください。 (Tolong tulis nama di sini.).",
-    "contentHash": "4329231c94808f381b2e215dd3805f5df31d60e5cff89ab92803995a45c0a20b"
+    "contentHash": "d3b22715866b03f6a758a4add4d684a527233baba7e78b6d5faa2ddf5d0b9ea2"
   },
   {
     "contentKey": "QST-JLP-0064",
@@ -1612,10 +1612,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan\" (Di sini boleh mengambil foto.):",
     "options": [
-      "V-てもいいです / V-てはいけません / V-ないでください",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "V-てもいいです / V-てはいけません / V-ないでください"
     ],
     "context": null,
     "difficulty": "hard",
@@ -1627,7 +1627,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Izin, larangan, dan bentuk ない: ここで写真を撮ってもいいです。 (Di sini boleh mengambil foto.).",
-    "contentHash": "b1706d7862e6848dfefd1d7daf1d91e5a21075c063f304d7603ce246ec7b36e4"
+    "contentHash": "bd780ffdc3bc3bdfe07bf7e1d776bcc2e6d3c317a24284f8ecba9091defdeb17"
   },
   {
     "contentKey": "QST-JLP-0065",
@@ -1662,8 +1662,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan sebab-akibat atau pertentangan halus\" (Karena tidak ada waktu, saya naik taksi.):",
     "options": [
-      "Alasan から、Hasil / Kalimat1 が、Kalimat2",
       "N1 の N2",
+      "Alasan から、Hasil / Kalimat1 が、Kalimat2",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -1677,7 +1677,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Alasan dan kontras: 〜から / 〜が: 時間がないから、タクシーで行きます。 (Karena tidak ada waktu, saya naik taksi.).",
-    "contentHash": "67b046043962c1434f874dbb20b18c0d0f86d2b7dbceb8221515fec87d1f0f25"
+    "contentHash": "f333cf15131add34b416a9b36d0e6464032c9beae6d85643e1c7e327af873479"
   },
   {
     "contentKey": "QST-JLP-0067",
@@ -1687,9 +1687,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menegaskan persetujuan (ね) atau memberi informasi baru (よ)\" (Hari ini cuacanya cerah ya.):",
     "options": [
-      "Kalimat ね / Kalimat よ",
       "N1 の N2",
       "V-てはいけません",
+      "Kalimat ね / Kalimat よ",
       "A-くないです"
     ],
     "context": null,
@@ -1702,7 +1702,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel akhir ね・よ dan pola sehari-hari: 今日はいい天気ですね。 (Hari ini cuacanya cerah ya.).",
-    "contentHash": "f02524c7e6cd564656be2d27ee4b3534c3571b4a8a49c329bae31cb54f7008b8"
+    "contentHash": "ddda378b66f49ebd50b5973e71ed295d2bbe6309cf0545f32bbc5ebefd83f422"
   },
   {
     "contentKey": "QST-JLP-0068",
@@ -1712,10 +1712,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Memahami urutan kata dan peran partikel\" (Saya makan roti setiap pagi.):",
     "options": [
-      "Topik は (keterangan) (objek を) Predikat。",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "Topik は (keterangan) (objek を) Predikat。"
     ],
     "context": null,
     "difficulty": "hard",
@@ -1727,7 +1727,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Struktur kalimat dasar bahasa Jepang: 私は毎朝パンを食べます。 (Saya makan roti setiap pagi.).",
-    "contentHash": "2ef3d0fe06f3c7a4fd734cfbc70449cc3957a1470d750e988708976d81abe6f5"
+    "contentHash": "d895c2a65b1bcde8f050960d7598ca0c6f7723a7b406dd1fe7653c939894d616"
   },
   {
     "contentKey": "QST-JLP-0069",
@@ -1767,8 +1767,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Acara dilaksanakan tahun depan.",
       "Toko tutup sepanjang minggu."
     ],
@@ -1787,7 +1787,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "a74509ff6b00e29161f7b7a795a481b0887a6899919603fcf69d988447b2e3f9"
+    "contentHash": "97dcc3415ac2dab2b1e766bf6ff22e03d296e69a447d5c088ec9cb7eb65cd947"
   },
   {
     "contentKey": "QST-JLP-0071",
@@ -1797,9 +1797,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
       "Acara dilaksanakan tahun depan.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Toko tutup sepanjang minggu."
     ],
     "context": {
@@ -1817,7 +1817,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "c04bf8a4e249038ed096822aa0d64199b594d54373661ace609cd52f0a8be05a"
+    "contentHash": "a7bf9278db97f89a72de4cd1642410af41c7717749468bae8953e610bdccd67d"
   },
   {
     "contentKey": "QST-JLP-0072",
@@ -1827,10 +1827,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
       "Acara dilaksanakan tahun depan.",
-      "Toko tutup sepanjang minggu."
+      "Toko tutup sepanjang minggu.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
     ],
     "context": {
       "title": "Kalimat jadwal harian (3)",
@@ -1847,7 +1847,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "418cbdb36ea75e8d7769ce6c5358f25d126c66d0a3475c9ab51d2a074c881808"
+    "contentHash": "a7df9bdaca7fb43a6df6e62de0df0e3ca1e36bdc68d5addbaec823f99966800b"
   },
   {
     "contentKey": "QST-JLP-0073",
@@ -1887,8 +1887,8 @@
     "questionType": "listening_comprehension",
     "prompt": "[Naskah Menyimak — Audio belum tersedia] Apa inti dari percakapan/kalimat ini?",
     "options": [
-      "A: Sekarang jam berapa? B: Jam tiga sore.",
       "Pembicara membatalkan perjalanan kereta.",
+      "A: Sekarang jam berapa? B: Jam tiga sore.",
       "Pembicara mencari payung di kelas.",
       "Pembicara minum teh panas."
     ],
@@ -1907,7 +1907,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Naskah: A：今、何時ですか。B：午後三時です。 = A: Sekarang jam berapa? B: Jam tiga sore..",
-    "contentHash": "0454f643177974544806a6fadf94f63aa54c24f6ca49957f47f6436a2accb153"
+    "contentHash": "42cb8e0da34155dc11d576441dedca216232dc2c84e2a3a91d4ffa09f7f9f74e"
   },
   {
     "contentKey": "QST-JLP-0075",
@@ -1917,9 +1917,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【水】 (air):",
     "options": [
-      "みず",
       "でんしゃ",
       "め",
+      "みず",
       "べんきょうする"
     ],
     "context": null,
@@ -1932,7 +1932,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "水 dibaca みず (mizu) dan berarti \"air\".",
-    "contentHash": "5df91ff6e06a279d00562ac0461b4bd5091bd2d83e85190a2b7dd1b2290d66a9"
+    "contentHash": "6a8e7c521f17780be34c4a95c23f83eab7f2c9096ed6a08948d76f2540df70c5"
   },
   {
     "contentKey": "QST-JLP-0076",
@@ -1942,10 +1942,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【コーヒー】 (コーヒー)?",
     "options": [
-      "kopi",
       "putih",
       "makan",
-      "besar"
+      "besar",
+      "kopi"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1957,7 +1957,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "コーヒー dibaca コーヒー (kōhī) dan berarti \"kopi\".",
-    "contentHash": "4d58e7eaac0c354f111581eb6cc2ebb6f32a2caceecce1c54ee4fc9976cac9df"
+    "contentHash": "9d7cb7a81293f63d7c7eb3f04e33b0519443ee0369f063f3c27455453cb9a4b4"
   },
   {
     "contentKey": "QST-JLP-0077",
@@ -1992,8 +1992,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【図書館】 (としょかん)?",
     "options": [
-      "perpustakaan",
       "mata",
+      "perpustakaan",
       "belajar",
       "tinggi / mahal"
     ],
@@ -2007,7 +2007,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "図書館 dibaca としょかん (toshokan) dan berarti \"perpustakaan\".",
-    "contentHash": "0e1fdb59840f0d8582afe28b44f94e98cd6a87f622f216c8a686d6dd71be43b2"
+    "contentHash": "826b18c4a98a56958311e0d02fa4a819c8d2d6fa8d53cf404b29dd7c80189829"
   },
   {
     "contentKey": "QST-JLP-0079",
@@ -2017,9 +2017,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【二】 (dua):",
     "options": [
-      "に",
       "いく",
       "おんがく",
+      "に",
       "しずか"
     ],
     "context": null,
@@ -2032,7 +2032,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "二 dibaca に (ni) dan berarti \"dua\".",
-    "contentHash": "87a994e852642617395da2deff167c66113eb8bb21747321d40ffcc96648d8e9"
+    "contentHash": "2fd3567c145396003a490a3799de78fd07c1a12adc036ba946839d653e98a350"
   },
   {
     "contentKey": "QST-JLP-0080",
@@ -2042,10 +2042,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【天気】 (てんき)?",
     "options": [
-      "cuaca",
       "makan",
       "besar",
-      "selalu"
+      "selalu",
+      "cuaca"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2057,7 +2057,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "天気 dibaca てんき (tenki) dan berarti \"cuaca\".",
-    "contentHash": "d2c046320db8685afa2afe52f00ae2820d1ea9f70dcb3ad42e4c3b39cb4f655d"
+    "contentHash": "7289710c1c83c3ee44d5b3e0df7b799ff80a485b850e52bae483d2c5d19166df"
   },
   {
     "contentKey": "QST-JLP-0081",
@@ -2092,8 +2092,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【猫】 (ねこ)?",
     "options": [
-      "kucing",
       "belajar",
+      "kucing",
       "tinggi / mahal",
       "ini (benda dekat pembicara)"
     ],
@@ -2107,7 +2107,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "猫 dibaca ねこ (neko) dan berarti \"kucing\".",
-    "contentHash": "2ee03cd83c37e0c7cb6f391c13984339fcc37d3653a886937241642fdb29ec80"
+    "contentHash": "8cf0474ce750443a6748a98ad3073eaab3e58e6a94865093d09cd23d9ecdb685"
   },
   {
     "contentKey": "QST-JLP-0083",
@@ -2117,9 +2117,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【家族】 (keluarga):",
     "options": [
-      "かぞく",
       "おんがく",
       "しずか",
+      "かぞく",
       "ここ"
     ],
     "context": null,
@@ -2132,7 +2132,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "家族 dibaca かぞく (kazoku) dan berarti \"keluarga\".",
-    "contentHash": "fa079c0a5e1d835ae6904fd273accb7a2b72ea474dc10120e2b81ce5c0e8e3ad"
+    "contentHash": "b9c33227d6bb31f7da2d05b8505442286ff1bce220035e209c09cf4116dc9ea9"
   },
   {
     "contentKey": "QST-JLP-0084",
@@ -2142,10 +2142,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【行く】 (いく)?",
     "options": [
-      "pergi",
       "besar",
       "selalu",
-      "di mana"
+      "di mana",
+      "pergi"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2157,7 +2157,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "行く dibaca いく (iku) dan berarti \"pergi\".",
-    "contentHash": "9af050bb34a55f3a40fe0b182bc16ba68fdfc70368d79bc715298db7e6a05bc7"
+    "contentHash": "71d9176bafd4659127f9073915042ec0087a7a637dcfeb05b64ca6c3ba6672b1"
   },
   {
     "contentKey": "QST-JLP-0085",
@@ -2192,8 +2192,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【飲む】 (のむ)?",
     "options": [
-      "minum",
       "tinggi / mahal",
+      "minum",
       "ini (benda dekat pembicara)",
       "satu orang / sendirian"
     ],
@@ -2207,7 +2207,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "飲む dibaca のむ (nomu) dan berarti \"minum\".",
-    "contentHash": "2f4446564e07a7d1f2a8b39c72cf4a654f89dc59b36d849c413e1b9c37f8d6df"
+    "contentHash": "e9b3e269ffe30ed7bc7e09e6c9f864d3c89a37bdc9fce15186b583cb4cae2a03"
   },
   {
     "contentKey": "QST-JLP-0087",
@@ -2217,9 +2217,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【学校】 (sekolah):",
     "options": [
-      "がっこう",
       "しずか",
       "ここ",
+      "がっこう",
       "そして"
     ],
     "context": null,
@@ -2232,7 +2232,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "学校 dibaca がっこう (gakkō) dan berarti \"sekolah\".",
-    "contentHash": "d68bb09ff41ee95e44d88d5b41897b78ccedd07a4bf1b75cc7d313d03cf120b9"
+    "contentHash": "984d6087b1a151f86bfbf7c4fa5e6cc949ca33731a030060afe384913a934cd6"
   },
   {
     "contentKey": "QST-JLP-0088",
@@ -2242,10 +2242,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【音楽】 (おんがく)?",
     "options": [
-      "musik",
       "selalu",
       "di mana",
-      "sehat / bersemangat"
+      "sehat / bersemangat",
+      "musik"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2257,7 +2257,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "音楽 dibaca おんがく (ongaku) dan berarti \"musik\".",
-    "contentHash": "f967458f19e3ca8be0511f8fe4d1926952096b6a00a2b644eeb2b11fe673bb09"
+    "contentHash": "fc0eab689464a08edae5072749fc126cd3dea530d16e977cf96a2e8b031dace8"
   },
   {
     "contentKey": "QST-JLP-0089",
@@ -2292,8 +2292,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【新しい】 (あたらしい)?",
     "options": [
-      "baru",
       "ini (benda dekat pembicara)",
+      "baru",
       "satu orang / sendirian",
       "air"
     ],
@@ -2307,7 +2307,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "新しい dibaca あたらしい (atarashii) dan berarti \"baru\".",
-    "contentHash": "af5214f0fb2c8982b56825eb882db3fb04388b40addb8d59a031455ed6fa9549"
+    "contentHash": "435191a437aaf90af06fadbb511f5726ea4e065fce3ad7109e7834d01c878296"
   },
   {
     "contentKey": "QST-JLP-0091",
@@ -2317,9 +2317,9 @@
     "questionType": "reading",
     "prompt": "Pilih bacaan yang benar untuk kata 【本】 (buku):",
     "options": [
-      "ほん",
       "ここ",
       "そして",
+      "ほん",
       "おはよう"
     ],
     "context": null,
@@ -2332,7 +2332,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "本 dibaca ほん (hon) dan berarti \"buku\".",
-    "contentHash": "00393d103c2ded9ba9e1d4143784b6afe528423160607d2e1178c58daf81de83"
+    "contentHash": "1330343bc3fd04f20eb61a4151b122e3fb999a4f9db862ce01f5aaf6381dc901"
   },
   {
     "contentKey": "QST-JLP-0092",
@@ -2342,10 +2342,10 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【静か】 (しずか)?",
     "options": [
-      "tenang / sepi",
       "di mana",
       "sehat / bersemangat",
-      "selamat pagi (sopan)"
+      "selamat pagi (sopan)",
+      "tenang / sepi"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2357,7 +2357,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "静か dibaca しずか (shizuka) dan berarti \"tenang / sepi\".",
-    "contentHash": "b23cc33689014bd65d05a94c536093305cf5075b876f3fbae65a2951ba7f8b85"
+    "contentHash": "f25ae11d7acc60c1e56b80ca9813ba6e6a413738b932011fd546dfd5331f09c6"
   },
   {
     "contentKey": "QST-JLP-0093",
@@ -2392,8 +2392,8 @@
     "questionType": "vocabulary_recall",
     "prompt": "Apa arti kata 【とても】 (とても)?",
     "options": [
-      "sangat",
       "satu orang / sendirian",
+      "sangat",
       "air",
       "selamat malam"
     ],
@@ -2407,7 +2407,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "とても dibaca とても (totemo) dan berarti \"sangat\".",
-    "contentHash": "57938d54dc85d04c2761e35767bea0404f1be2a10ce156a611f299aee74354bc"
+    "contentHash": "ea55c2dfc3a20bcb39b4f778cafdc1e5ea62de8ea9ba707ef8f6348132ab57f2"
   },
   {
     "contentKey": "QST-JLP-0095",
@@ -2417,9 +2417,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan lampau atau kalimat tanya\" (Kemarin hari Minggu.):",
     "options": [
-      "N1 は N2 でした / N1 は N2 ですか",
       "N1 の N2",
       "V-てはいけません",
+      "N1 は N2 でした / N1 は N2 ですか",
       "A-くないです"
     ],
     "context": null,
@@ -2432,7 +2432,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Bentuk lampau & tanya: でした / ですか: 昨日は日曜日でした。 (Kemarin hari Minggu.).",
-    "contentHash": "387e2b5d6b765b018a15331ff0e6dcf5035befec55f875f4b9686e1977c6359f"
+    "contentHash": "a291e643f69a3341b43fe45ddaff85fd90d21d6aac816ae1b71b04e46b769b12"
   },
   {
     "contentKey": "QST-JLP-0096",
@@ -2442,10 +2442,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menunjuk benda berdasarkan jarak\" (Ini adalah buku.):",
     "options": [
-      "これ / それ / あれ / どれ は N です",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "これ / それ / あれ / どれ は N です"
     ],
     "context": null,
     "difficulty": "medium",
@@ -2457,7 +2457,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata tunjuk benda: これ・それ・あれ・どれ: これは本です。 (Ini adalah buku.).",
-    "contentHash": "777c3c1d606426496632307701d53334bc9be7c916e03b6191fec96a5c76da7d"
+    "contentHash": "27a19161fa93c3aed9245368fa24740ba1376412cdadb44e97bad4978a66e9dd"
   },
   {
     "contentKey": "QST-JLP-0097",
@@ -2492,8 +2492,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Kepemilikan, kesamaan, topik vs fokus\" (Ini buku saya.):",
     "options": [
-      "N1 の N2 / N も / Topik は Subjek が",
       "N1 の N2",
+      "N1 の N2 / N も / Topik は Subjek が",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -2507,7 +2507,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel の, も, dan は/が: これは私の本です。 (Ini buku saya.).",
-    "contentHash": "e097425255284604f83daa28ad1393aaeee0b26f6c4d5f267076b3a7ace9f420"
+    "contentHash": "3fd5c7c4f619861230f947d27970048fda041d9cec8307d456590ab4e00fe945"
   },
   {
     "contentKey": "QST-JLP-0099",
@@ -2517,9 +2517,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan aksi sopan (kini, masa depan, lampau)\" (Setiap hari saya belajar bahasa Jepang.):",
     "options": [
-      "V-ます / V-ません / V-ました / V-ませんでした",
       "N1 の N2",
       "V-てはいけません",
+      "V-ます / V-ません / V-ました / V-ませんでした",
       "A-くないです"
     ],
     "context": null,
@@ -2532,7 +2532,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata kerja bentuk ます, ません, ました: 毎日日本語を勉強します。 (Setiap hari saya belajar bahasa Jepang.).",
-    "contentHash": "55597b2c2c77d9984c07e0661949b0a52ee27789da2e9f451e7d9b2fe74b8f3b"
+    "contentHash": "a2a8358307f0f65506349175ddf9dfaebbc3f76c93ffad3b82a4ae45d19ab41e"
   },
   {
     "contentKey": "QST-JLP-0100",
@@ -2542,10 +2542,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menandai objek langsung dan daftar kata benda\" (Saya minum air.):",
     "options": [
-      "N を V / N1 と N2 / N1 や N2",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "N を V / N1 と N2 / N1 や N2"
     ],
     "context": null,
     "difficulty": "hard",
@@ -2557,7 +2557,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel を, と, dan や: 水を飲みます。 (Saya minum air.).",
-    "contentHash": "aa5ed016e26c97f098467692d7fbccc6680a18afb2544e9e795187902fa9c9d1"
+    "contentHash": "068bd52c9f395808d6d940e478e3290d7b0dd627e80401d2f0242f67df49b96c"
   },
   {
     "contentKey": "QST-JLP-0101",
@@ -2592,8 +2592,8 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan rentang waktu atau tempat (dari ... sampai ...)\" (Sekolah dari jam delapan sampai jam tiga.):",
     "options": [
-      "Titik awal から Titik akhir まで",
       "N1 の N2",
+      "Titik awal から Titik akhir まで",
       "V-てはいけません",
       "A-くないです"
     ],
@@ -2607,7 +2607,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Partikel から dan まで: 学校は八時から三時までです。 (Sekolah dari jam delapan sampai jam tiga.).",
-    "contentHash": "5e2ede3f65be687caf669f53762711bc53438321772e7e6d952d4735e1a35a0f"
+    "contentHash": "2f069abfb5e3892207d203dc037b9004d16160e0c0e45d81b6de06fa3803afab"
   },
   {
     "contentKey": "QST-JLP-0103",
@@ -2617,9 +2617,9 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menyatakan keberadaan benda mati dan makhluk hidup\" (Ada kucing di bawah kursi.):",
     "options": [
-      "Tempat に Benda が あります / Makhluk hidup が います",
       "N1 の N2",
       "V-てはいけません",
+      "Tempat に Benda が あります / Makhluk hidup が います",
       "A-くないです"
     ],
     "context": null,
@@ -2632,7 +2632,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "あります・います dan kata lokasi: いすの下に猫がいます。 (Ada kucing di bawah kursi.).",
-    "contentHash": "e7ae989a90567c0dda9a45b1c581169e1deefa32b7052ba921df459d2bb811d4"
+    "contentHash": "a77a30acb911f074d4c30bb135522c9a179934e37f0b9beb488827043396cca4"
   },
   {
     "contentKey": "QST-JLP-0104",
@@ -2642,10 +2642,10 @@
     "questionType": "fill_in_blank",
     "prompt": "Pilih pola atau ungkapan yang tepat untuk fungsi \"Menggambarkan sifat dan keadaan benda/situasi\" (Hari ini panas.):",
     "options": [
-      "A-い です / A-くない です / A-かった です",
       "N1 の N2",
       "V-てはいけません",
-      "A-くないです"
+      "A-くないです",
+      "A-い です / A-くない です / A-かった です"
     ],
     "context": null,
     "difficulty": "hard",
@@ -2657,7 +2657,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata sifat-i dan konjugasinya: 今日は暑いです。 (Hari ini panas.).",
-    "contentHash": "92eeb295a91f2053ffb86f0ca8e8c80035cc4d6764806a3c3134515236b98976"
+    "contentHash": "f9771d5dfc3d8273822cd975f762f52574ac4b64c25e986f901a571b06906dff"
   },
   {
     "contentKey": "QST-JLP-0105",
@@ -2692,8 +2692,8 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Acara dilaksanakan tahun depan.",
       "Toko tutup sepanjang minggu."
     ],
@@ -2712,7 +2712,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "e42a350a05887ef69eb258a678585c72c1373aaa3f338a65bf42b7d1ce988f35"
+    "contentHash": "e27f08eb40909d14a8764a1248029fe8574785ac0ca8a7682f8534edc4f182e8"
   },
   {
     "contentKey": "QST-JLP-0107",
@@ -2722,9 +2722,9 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
       "Acara dilaksanakan tahun depan.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Toko tutup sepanjang minggu."
     ],
     "context": {
@@ -2742,7 +2742,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "76cdbc4b0a852a7c5cc234d88f3277fe2ed0de13d188b7ade51b6206198143a6"
+    "contentHash": "fa2b73ccf27f57bbf0cdbf60c71bd9bd4e6dd8c96d06633a2cd5051f4090e069"
   },
   {
     "contentKey": "QST-JLP-0108",
@@ -2752,10 +2752,10 @@
     "questionType": "reading_comprehension",
     "prompt": "Baca teks berikut lalu pilih pernyataan yang benar.",
     "options": [
-      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8.",
       "Penulis tidak menyukai kegiatan tersebut.",
       "Acara dilaksanakan tahun depan.",
-      "Toko tutup sepanjang minggu."
+      "Toko tutup sepanjang minggu.",
+      "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
     ],
     "context": {
       "title": "Kalimat jadwal harian (3)",
@@ -2772,7 +2772,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Arti teks: Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8..",
-    "contentHash": "683ee41d303e69f715c0b3fcdffdafccdb2fe452265e220312fa4f84830cd9b8"
+    "contentHash": "02f4cbe98b97e30bd9ee79c56b400a517bbc10182b5d3bf4c07c5e6adfc28bf1"
   },
   {
     "contentKey": "QST-JLP-0109",
@@ -2812,8 +2812,8 @@
     "questionType": "listening_comprehension",
     "prompt": "[Naskah Menyimak — Audio belum tersedia] Apa inti dari percakapan/kalimat ini?",
     "options": [
-      "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3.",
       "Pembicara membatalkan perjalanan kereta.",
+      "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3.",
       "Pembicara mencari payung di kelas.",
       "Pembicara minum teh panas."
     ],
@@ -2832,7 +2832,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Naskah: 次の電車は東京行きです。三番線から出ます。 = Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3..",
-    "contentHash": "a3ef8fbd0d9f27ecf205373213364bed2493a5bbd5b167dbb18bcb32343a7396"
+    "contentHash": "727a5098858300fec11591dd9952be8fd0949af7c7b47a4245db60d3bde073fe"
   },
   {
     "contentKey": "QST-JLP-0111",
@@ -2842,9 +2842,9 @@
     "questionType": "listening_comprehension",
     "prompt": "[Naskah Menyimak — Audio belum tersedia] Apa inti dari percakapan/kalimat ini?",
     "options": [
-      "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3.",
       "Pembicara membatalkan perjalanan kereta.",
       "Pembicara mencari payung di kelas.",
+      "Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3.",
       "Pembicara minum teh panas."
     ],
     "context": {
@@ -2862,6 +2862,6 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Naskah: 次の電車は東京行きです。三番線から出ます。 = Kereta berikutnya tujuan Tokyo. Berangkat dari peron 3..",
-    "contentHash": "f7bf926ad853493da7f81185836693f7ea180f98ea269e19d216c867da3bbbb1"
+    "contentHash": "3ae4e503234d051652df6f88ab26f76b0e2104cc6bde98f482fd6a27eae81598"
   }
 ]

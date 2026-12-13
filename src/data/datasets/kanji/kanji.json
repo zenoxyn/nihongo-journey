@@ -18,7 +18,6 @@
       "hitotsu"
     ],
     "strokeCount": 1,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "一人",
@@ -45,7 +44,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "一 satu イチ イツ ひと.つ ichi itsu hitotsu ichi itsu hitotsu angka dan satuan",
     "status": "published",
-    "contentHash": "78e80cffed034e512cd43fa4de325adeeade971960064b6deed17665dfecdae4"
+    "contentHash": "060b837fb003e01a66c5a96141766108416e1478dc613f0cf6a4967ee91aefff"
   },
   {
     "contentKey": "KAN-002",
@@ -64,7 +63,6 @@
       "futatsu"
     ],
     "strokeCount": 2,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "二人",
@@ -91,7 +89,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "二 dua ニ ふた.つ ni futatsu ni futatsu angka dan satuan",
     "status": "published",
-    "contentHash": "50d4633f636ae30eeb1206b28478dffe79029c793a796d21c68c8d5e9b318fb2"
+    "contentHash": "5ece16a049f01edc3e6bcd347dd90f4d5a1409188f8a68e7437432c31a7a7752"
   },
   {
     "contentKey": "KAN-003",
@@ -110,7 +108,6 @@
       "mittsu"
     ],
     "strokeCount": 3,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "三月",
@@ -131,7 +128,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "三 tiga サン みっ.つ san mittsu san mittsu angka dan satuan",
     "status": "published",
-    "contentHash": "fa649ce8688fd251e2919462ffeeee5dc22eaf1f846f3762d2e8b7bc772890c0"
+    "contentHash": "f96ac99edcdd9d00b30f1d442bc91ffadfa503278eb32bd40daae1c89b41ff41"
   },
   {
     "contentKey": "KAN-004",
@@ -150,7 +147,6 @@
       "tō"
     ],
     "strokeCount": 2,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "十月",
@@ -171,7 +167,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "十 sepuluh ジュウ とお jū tō ju to angka dan satuan",
     "status": "published",
-    "contentHash": "9c111127d027c9605bb54dc839c0b7b62296b07b3ae32421fa128f70aad95a6b"
+    "contentHash": "59aa1e9af8719680bd4cb07a270a83028530e23fe4173f63daf9d05d466787d1"
   },
   {
     "contentKey": "KAN-005",
@@ -194,7 +190,6 @@
       "ka"
     ],
     "strokeCount": 4,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "日本",
@@ -221,7 +216,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "日 hari / matahari ニチ ジツ ひ か nichi jitsu hi ka nichi jitsu hi ka hari dan unsur alam",
     "status": "published",
-    "contentHash": "c90ebefc69ba76eab6952b62dfcc0a532e3c43aca507dc315fc90023f8fb3074"
+    "contentHash": "95a3fc4e87cfae342dd6229900f88aa94e3d120075ec229f75009c50b95b6fbd"
   },
   {
     "contentKey": "KAN-006",
@@ -240,7 +235,6 @@
       "mizu"
     ],
     "strokeCount": 4,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "水曜日",
@@ -261,7 +255,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "水 air スイ みず sui mizu sui mizu hari dan unsur alam",
     "status": "published",
-    "contentHash": "6503914e5882e9875a779019118acbcffb38b00f4808d5ef588f76173366c4a1"
+    "contentHash": "218fb0103efdd22c8cb51f699ea383ad5102065e2ba1f56c8e742dbdcf31beee"
   },
   {
     "contentKey": "KAN-007",
@@ -282,7 +276,6 @@
       "hito"
     ],
     "strokeCount": 2,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "日本人",
@@ -303,7 +296,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "人 orang ジン ニン ひと jin nin hito jin nin hito manusia dan keluarga",
     "status": "published",
-    "contentHash": "e2c3fdcd5a6e6386bd6c35edd78bee6608724aa03ca8be5d9b0f5e671a9f5c45"
+    "contentHash": "670a49d1090ca612a264bea82c8b61a4e215c19a5ddb97eb6a73f8bb60fefc51"
   },
   {
     "contentKey": "KAN-008",
@@ -322,7 +315,6 @@
       "me"
     ],
     "strokeCount": 5,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "目的",
@@ -343,7 +335,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "目 mata モク め moku me moku me bagian tubuh",
     "status": "published",
-    "contentHash": "352662fe4c85ab0dba7abe406dda70381fb0dc9f5a5e6c185cc75987efbe4ca5"
+    "contentHash": "66bbb440704ec1482a511370d423908169deaac03e8ac506b5e4c17289df9206"
   },
   {
     "contentKey": "KAN-009",
@@ -364,7 +356,6 @@
       "ōkii"
     ],
     "strokeCount": 3,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "大学",
@@ -385,7 +376,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "大 besar ダイ タイ おお.きい dai tai ōkii dai tai okii posisi dan ukuran",
     "status": "published",
-    "contentHash": "9cb085acfb764df4407e32bac5af7a9c3c30eb4a455489f08660b2e5bdf14c26"
+    "contentHash": "9428c344ab0770ba817ba99597215503b84711e88bc1a8da4af1147581e9f56a"
   },
   {
     "contentKey": "KAN-010",
@@ -404,7 +395,6 @@
       "manabu"
     ],
     "strokeCount": 8,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "学生",
@@ -431,7 +421,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "学 belajar / ilmu ガク まな.ぶ gaku manabu gaku manabu sekolah dan bahasa",
     "status": "published",
-    "contentHash": "665bdee6684288e24be5074ce505c4b0c5b76ff800c6e8726fd85f6867849b0a"
+    "contentHash": "1c52f112a800a48d19d0720d4dea6d1a1c3ada7125bb868ba03afd2f2dddcb5b"
   },
   {
     "contentKey": "KAN-011",
@@ -450,7 +440,6 @@
       "toki"
     ],
     "strokeCount": 10,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "時間",
@@ -471,7 +460,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "時 waktu / jam ジ とき ji toki ji toki waktu",
     "status": "published",
-    "contentHash": "3a8942507921aaf3c39b78547f016d8d347729eb7d9dcdecf55edbda73f91df1"
+    "contentHash": "093c88c7a1ee4b9865ad5efa6ac13a43681a2e208c13298538e96b0488fccc92"
   },
   {
     "contentKey": "KAN-012",
@@ -486,7 +475,6 @@
     ],
     "kunyomiRomaji": [],
     "strokeCount": 11,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "今週",
@@ -513,7 +501,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "週 minggu (pekan) シュウ shū shu waktu",
     "status": "published",
-    "contentHash": "1fd5fae447ef3af6e4746a4bead44c6c519bb0b279d18d92e92fa36888cd9801"
+    "contentHash": "3271b8150babfd88a459b0f93649ceb5907d5b647d44a71c38c689d0b8ee87ba"
   },
   {
     "contentKey": "KAN-013",
@@ -528,7 +516,6 @@
     ],
     "kunyomiRomaji": [],
     "strokeCount": 14,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "駅前",
@@ -549,7 +536,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "駅 stasiun エキ eki eki tempat dan arah",
     "status": "published",
-    "contentHash": "f8da12a24900faacb355e564421f0e4c7593c9216d88251786283bf299bade02"
+    "contentHash": "d09c104dcf0f518f729891725ef9461c128aaacc577e04a12af9bc3b2094c3c1"
   },
   {
     "contentKey": "KAN-014",
@@ -568,7 +555,6 @@
       "higashi"
     ],
     "strokeCount": 8,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "東京",
@@ -589,7 +575,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "東 timur トウ ひがし tō higashi to higashi tempat dan arah",
     "status": "published",
-    "contentHash": "af1ff5f505674368810d2921ef37f816e714305169d1bcf41488e05c5bfcea54"
+    "contentHash": "3406f96dd981fc0f2baec3385a756207c51f1ce1f211e444fd5e1f9271b3e4d7"
   },
   {
     "contentKey": "KAN-015",
@@ -610,7 +596,6 @@
       "iku"
     ],
     "strokeCount": 6,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "銀行",
@@ -631,7 +616,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "行 pergi コウ ギョウ い.く kō gyō iku ko gyo iku kata kerja",
     "status": "published",
-    "contentHash": "43f1a65607f371d5845bba1f675468d70b77a2858abe85a22e49807e62aceaf5"
+    "contentHash": "ff143a9f929f7acb8e2f580c42c4011c53f95e9e95a03368903db8906bd01b17"
   },
   {
     "contentKey": "KAN-016",
@@ -650,7 +635,6 @@
       "taberu"
     ],
     "strokeCount": 9,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "食事",
@@ -671,7 +655,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "食 makan ショク た.べる shoku taberu shoku taberu kata kerja",
     "status": "published",
-    "contentHash": "2e59bab314c0401934f7e4d11a75ad383f4a0c0a028fe1e667f8afdde7e88fe4"
+    "contentHash": "94e876dde736bc982d394464df6abee140dc8219aa6a937539fa8a914dc4b373"
   },
   {
     "contentKey": "KAN-017",
@@ -690,7 +674,6 @@
       "atarashii"
     ],
     "strokeCount": 13,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "新聞",
@@ -711,7 +694,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "新 baru シン あたら.しい shin atarashii shin atarashii kata sifat dan benda umum",
     "status": "published",
-    "contentHash": "ef2efbd061d4e44c7abe56215ac5b5c573444d9a3984e702670f0e5f6fe5082a"
+    "contentHash": "9d68886b6491a2791a84ba11b6dc9f79b845e0df24a0ac6c1c9cf973b2c4ee1a"
   },
   {
     "contentKey": "KAN-018",
@@ -730,7 +713,6 @@
       "moto"
     ],
     "strokeCount": 5,
-    "strokeOrder": null,
     "exampleWords": [
       {
         "word": "本",
@@ -757,6 +739,6 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "本 buku / asal ホン もと hon moto hon moto kata sifat dan benda umum",
     "status": "published",
-    "contentHash": "48e15ce1226f125703515b16219206bf25b468b5378bea809ec701e91c5e18ab"
+    "contentHash": "59950d7cc1b419b1a7781428da279a18fffea8a89ffcde7f706ea7b9f01d4aa2"
   }
 ]

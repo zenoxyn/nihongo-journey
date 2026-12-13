@@ -20,7 +20,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "src" / "data"
 OUTPUT = DATA / "datasets" / "writing-system" / "stroke-order.json"
-BASE_URL = "https://raw.githubusercontent.com/KanjiVG/kanjivg/master/kanji/{code:05x}.svg"
+# Pinned to KanjiVG HEAD (git ls-remote https://github.com/KanjiVG/kanjivg.git HEAD).
+# Update this pin deliberately when regenerating, e.g. after verifying stroke counts; do not float on master.
+BASE_URL = "https://raw.githubusercontent.com/KanjiVG/kanjivg/9b39713b8901dbd8ac7fc69d27935168e3e44553/kanji/{code:05x}.svg"
 SVG_NS = {"svg": "http://www.w3.org/2000/svg"}
 
 

@@ -1,5 +1,11 @@
 import { clearIndexedDB, LocalStorageAdapter } from '@/src/persistence';
 import { ExportDataSchema } from '@/src/schemas/user';
+import {
+  readStoredTheme,
+  readStoredThemeMode,
+  saveStoredTheme,
+  saveStoredThemeMode,
+} from '@/src/theme/themeStorage';
 import { CURRENT_SCHEMA_VERSION, type ExportData } from '@/src/types/user';
 
 export const MAX_IMPORT_BYTES = 5_000_000;
@@ -11,6 +17,49 @@ export interface ImportSummary {
   reviewCardsCount: number;
   personalVocabCount: number;
   xpEventsCount: number;
+  appTheme?: 'default' | 'rpg' | 'travel';
+  appThemeMode?: 'light' | 'dark';
+  themeMode?: 'light' | 'dark';
+}
+
+function parseTimestampMs(value: unknown): number | null {
+  if (typeof value !== 'string' || value.trim() === '') return null;
+  const ms = Date.parse(value);
+  return Number.isFinite(ms) ? ms : null;
+}
+
+function mergeByKey<T>(existing: T[], added: T[], keyFn: (item: T) => string): T[] {
+  const map = new Map<string, T>();
+  for (const e of existing) map.set(keyFn(e), e);
+  for (const a of added) {
+    const k = keyFn(a);
+    if (!map.has(k)) map.set(k, a);
+  }
+  return [...map.values()];
+}
+
+function mergeByTimestamp<T>(
+  existing: T[],
+  added: T[],
+  keyFn: (item: T) => string,
+  tsFn: (item: T) => unknown
+): T[] {
+  const map = new Map<string, T>();
+  for (const e of existing) map.set(keyFn(e), e);
+  for (const a of added) {
+    const k = keyFn(a);
+    if (!map.has(k)) {
+      map.set(k, a);
+      continue;
+    }
+    const incomingMs = parseTimestampMs(tsFn(a));
+    const existingMs = parseTimestampMs(tsFn(map.get(k)!));
+    // Invalid/empty incoming timestamp -> existing wins; newer incoming wins.
+    if (incomingMs !== null && (existingMs === null || incomingMs > existingMs)) {
+      map.set(k, a);
+    }
+  }
+  return [...map.values()];
 }
 
 export class ExportImportService {
@@ -29,6 +78,8 @@ export class ExportImportService {
       personalVocab: this.storage.getPersonalVocab(),
       xpEvents: this.storage.getXpEvents(),
       achievements: this.storage.getAchievements(),
+      appTheme: readStoredTheme(),
+      appThemeMode: readStoredThemeMode(),
     };
     return ExportDataSchema.parse(data);
   }
@@ -79,6 +130,44 @@ export class ExportImportService {
       achievements: this.storage.getAchievements(),
     };
 
+    // Referential integrity within the combined payload, before any write.
+    const attemptIdsForRefs = new Set<string>(
+      mode === 'replace'
+        ? incoming.attempts.map((a) => a.id)
+        : [...snapshot.attempts.map((a) => a.id), ...incoming.attempts.map((a) => a.id)]
+    );
+    for (const r of incoming.responses) {
+      if (!attemptIdsForRefs.has(r.attemptId)) {
+        throw new Error(
+          `Impor ditolak: terdapat referensi yatim — response "${r.id}" merujuk attemptId "${r.attemptId}" yang tidak ada.`
+        );
+      }
+    }
+    const cardIdsForRefs = new Set<string>(
+      mode === 'replace'
+        ? incoming.reviewCards.map((c) => c.id)
+        : [...snapshot.reviewCards.map((c) => c.id), ...incoming.reviewCards.map((c) => c.id)]
+    );
+    for (const l of incoming.reviewLogs) {
+      if (!cardIdsForRefs.has(l.reviewCardId)) {
+        throw new Error(
+          `Impor ditolak: terdapat referensi yatim — reviewLog "${l.id}" merujuk reviewCardId "${l.reviewCardId}" yang tidak ada.`
+        );
+      }
+    }
+
+    // Import journal: persist the pre-import raw snapshot before touching
+    // any user data so a hard kill mid-import can be recovered at next boot.
+    try {
+      const rawSnapshot = this.storage.captureUserDataSnapshot();
+      this.storage.saveImportBackup(rawSnapshot);
+    } catch (err) {
+      const cause = err instanceof Error ? err.message : String(err);
+      throw new Error(
+        `Impor dibatalkan sebelum perubahan apa pun karena jurnal impor gagal disimpan. Penyebab: ${cause}`
+      );
+    }
+
     const rollback = (): boolean => {
       let allRestored = true;
       const steps: Array<() => void> = [
@@ -102,6 +191,7 @@ export class ExportImportService {
       return allRestored;
     };
 
+    let summary: ImportSummary;
     try {
       if (mode === 'replace') {
         this.storage.saveSettings(incoming.settings);
@@ -113,7 +203,7 @@ export class ExportImportService {
         this.storage.savePersonalVocab(incoming.personalVocab);
         this.storage.saveXpEvents(incoming.xpEvents);
         this.storage.saveAchievements(incoming.achievements);
-        return {
+        summary = {
           mode,
           progressCount: incoming.progress.length,
           attemptsCount: incoming.attempts.length,
@@ -121,62 +211,89 @@ export class ExportImportService {
           personalVocabCount: incoming.personalVocab.length,
           xpEventsCount: incoming.xpEvents.length,
         };
+      } else {
+        // Merge mode: timestamped collections are newer-wins; immutable
+        // collections keep existing-wins deduplication.
+        const mergedProgress = mergeByTimestamp(
+          snapshot.progress,
+          incoming.progress,
+          (p) => p.lessonId,
+          (p) => p.lastOpenedAt
+        );
+        const mergedAttempts = mergeByKey(snapshot.attempts, incoming.attempts, (a) => a.id);
+        const mergedResponses = mergeByKey(snapshot.responses, incoming.responses, (r) => r.id);
+        const mergedCards = mergeByTimestamp(
+          snapshot.reviewCards,
+          incoming.reviewCards,
+          (c) => `${c.targetType}:${c.targetId}`,
+          (c) => {
+            const extra = (c as unknown as Record<string, unknown>)['updatedAt'];
+            return typeof extra === 'string' && extra !== '' ? extra : c.lastReviewedAt;
+          }
+        );
+        const mergedLogs = mergeByKey(snapshot.reviewLogs, incoming.reviewLogs, (l) => l.id);
+        const mergedVocab = mergeByTimestamp(
+          snapshot.personalVocab,
+          incoming.personalVocab,
+          (v) => v.id,
+          (v) => v.updatedAt
+        );
+        const mergedXp = mergeByKey(snapshot.xpEvents, incoming.xpEvents, (x) => x.idempotencyKey);
+        const mergedAch = mergeByKey(
+          snapshot.achievements,
+          incoming.achievements,
+          (a) => a.achievementKey
+        );
+
+        this.storage.saveProgress(mergedProgress);
+        this.storage.saveAttempts(mergedAttempts);
+        this.storage.saveResponses(mergedResponses);
+        this.storage.saveReviewCards(mergedCards);
+        this.storage.saveReviewLogs(mergedLogs);
+        this.storage.savePersonalVocab(mergedVocab);
+        this.storage.saveXpEvents(mergedXp);
+        this.storage.saveAchievements(mergedAch);
+
+        summary = {
+          mode,
+          progressCount: mergedProgress.length,
+          attemptsCount: mergedAttempts.length,
+          reviewCardsCount: mergedCards.length,
+          personalVocabCount: mergedVocab.length,
+          xpEventsCount: mergedXp.length,
+        };
       }
 
-      // Merge mode: combine deduplicating by primary/idempotency keys
-      const mergeByKey = <T>(existing: T[], added: T[], keyFn: (item: T) => string): T[] => {
-        const map = new Map<string, T>();
-        for (const e of existing) map.set(keyFn(e), e);
-        for (const a of added) {
-          const k = keyFn(a);
-          if (!map.has(k)) map.set(k, a);
-        }
-        return [...map.values()];
-      };
+      if (incoming.appTheme !== undefined) {
+        saveStoredTheme(incoming.appTheme);
+        summary.appTheme = incoming.appTheme;
+      }
+      const effectiveThemeMode = incoming.appThemeMode ?? incoming.themeMode;
+      if (effectiveThemeMode !== undefined) {
+        saveStoredThemeMode(effectiveThemeMode);
+        summary.appThemeMode = effectiveThemeMode;
+        summary.themeMode = effectiveThemeMode;
+      }
 
-      const mergedProgress = mergeByKey(snapshot.progress, incoming.progress, (p) => p.lessonId);
-      const mergedAttempts = mergeByKey(snapshot.attempts, incoming.attempts, (a) => a.id);
-      const mergedResponses = mergeByKey(snapshot.responses, incoming.responses, (r) => r.id);
-      const mergedCards = mergeByKey(
-        snapshot.reviewCards,
-        incoming.reviewCards,
-        (c) => `${c.targetType}:${c.targetId}`
-      );
-      const mergedLogs = mergeByKey(snapshot.reviewLogs, incoming.reviewLogs, (l) => l.id);
-      const mergedVocab = mergeByKey(snapshot.personalVocab, incoming.personalVocab, (v) => v.id);
-      const mergedXp = mergeByKey(snapshot.xpEvents, incoming.xpEvents, (x) => x.idempotencyKey);
-      const mergedAch = mergeByKey(
-        snapshot.achievements,
-        incoming.achievements,
-        (a) => a.achievementKey
-      );
-
-      this.storage.saveProgress(mergedProgress);
-      this.storage.saveAttempts(mergedAttempts);
-      this.storage.saveResponses(mergedResponses);
-      this.storage.saveReviewCards(mergedCards);
-      this.storage.saveReviewLogs(mergedLogs);
-      this.storage.savePersonalVocab(mergedVocab);
-      this.storage.saveXpEvents(mergedXp);
-      this.storage.saveAchievements(mergedAch);
-
-      return {
-        mode,
-        progressCount: mergedProgress.length,
-        attemptsCount: mergedAttempts.length,
-        reviewCardsCount: mergedCards.length,
-        personalVocabCount: mergedVocab.length,
-        xpEventsCount: mergedXp.length,
-      };
+      this.storage.clearImportBackup();
     } catch (err) {
       const restored = rollback();
       const cause = err instanceof Error ? err.message : String(err);
+      if (restored) {
+        try {
+          this.storage.clearImportBackup();
+        } catch {
+          // Best-effort: in-process rollback already succeeded.
+        }
+        throw new Error(
+          `Impor gagal dan data sebelumnya berhasil dipulihkan. Penyebab: ${cause}`
+        );
+      }
       throw new Error(
-        restored
-          ? `Impor gagal dan data sebelumnya berhasil dipulihkan. Penyebab: ${cause}`
-          : `Impor gagal dan data sebelumnya gagal dipulihkan sebagian. Penyebab: ${cause}`
+        `Impor gagal dan data sebelumnya gagal dipulihkan sebagian. Jurnal impor tersimpan dan akan dipulihkan otomatis pada pemuatan aplikasi berikutnya. Penyebab: ${cause}`
       );
     }
+    return summary;
   }
 
   async resetAllData(): Promise<void> {

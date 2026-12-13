@@ -99,7 +99,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Pada katakana, vokal panjang ditulis dengan tanda ー (contoh: コーヒー kōhī, ケーキ kēki, ノート nōto). ッ kecil menggandakan konsonan berikutnya (ロボット robotto, ホッチキス). Kombinasi khusus muncul untuk meniru bunyi asing: ファ (fa), ティ (ti), ウィ (wi), チェ (che), dst."
+      "payload": "Pada katakana, vokal panjang ditulis dengan tanda ー (contoh: コーヒー kōhī, ケーキ kēki, ノート nōto). ッ kecil menggandakan konsonan berikutnya (ロボット robotto, ホッチキス). Kombinasi khusus muncul untuk meniru bunyi asing: ファ (fa), ティ (ti), ウィ (wi), チェ (che), dst. Diagram urutan goresan hanya tersedia untuk karakter satu huruf; semua kombinasi khusus pada lesson ini terdiri dari dua huruf sehingga dipelajari dari huruf dasarnya."
     },
     {
       "blockType": "examples",
@@ -282,5 +282,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "ee380cbc81da2f708ebccc29dc02a0e87b6ab5b090334bbdb343c6a57b6258cc"
+  "contentHash": "08557b83f6511d2d5151bfa9627b8c0bac485959a2164800b096a84356e62cb7"
 }

@@ -1,5 +1,5 @@
 import { CheckCircle2, Eye, RotateCcw, XCircle } from 'lucide-react';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { ListeningAudioPlayer, useSpeechPlayer } from '@/src/components/SpeechPlayer';
 import { getPassageById } from '@/src/content/contentRegistry';
@@ -61,6 +61,13 @@ export function QuestionPresenter({
       : Array.isArray(snap.options)
         ? snap.options.map(String)
         : [];
+
+  // Keep the radiogroup label concise; very long prompts are already rendered
+  // as visible text immediately above the choices.
+  const choiceGroupLabel =
+    snap.prompt && snap.prompt.length <= 200
+      ? `Pilihan jawaban: ${snap.prompt}`
+      : 'Pilihan jawaban';
 
   return (
     <div className="theme-card p-3.5 sm:p-6 space-y-3.5 sm:space-y-5">
@@ -176,6 +183,8 @@ export function QuestionPresenter({
               <button
                 key={opt.value}
                 type="button"
+                role="radio"
+                aria-checked={selected}
                 disabled={disabled}
                 onClick={() => onAnswer(opt.value)}
                 className={`p-3.5 rounded-lg border text-sm font-medium text-center transition-colors ${
@@ -221,6 +230,7 @@ export function QuestionPresenter({
                 }
               }}
               placeholder="Ketik jawaban Anda di sini..."
+              aria-label="Ketik jawaban Anda"
               className="flex-1 px-3.5 py-2.5 theme-input text-base"
             />
             {!disabled && (
@@ -302,7 +312,7 @@ export function QuestionPresenter({
         'matching',
         'sentence_arrangement',
       ].includes(snap.questionType) && (
-        <div className="space-y-2.5" role="radiogroup" aria-label="Pilihan jawaban">
+        <div className="space-y-2.5" role="radiogroup" aria-label={choiceGroupLabel}>
           {choiceList.map((opt, idx) => {
             const selected = item.response === opt;
             const isAnswerKey = revealFeedback && String(snap.correctAnswer) === opt;
@@ -310,6 +320,8 @@ export function QuestionPresenter({
               <button
                 key={`${opt}-${idx}`}
                 type="button"
+                role="radio"
+                aria-checked={selected}
                 disabled={disabled}
                 onClick={() => onAnswer(opt)}
                 className={`w-full flex items-center gap-2.5 sm:gap-3 p-2.5 sm:p-3.5 rounded-lg border text-left transition-colors ${
@@ -386,12 +398,35 @@ function MatchingWidget({
   const pairedCount = leftItems.filter((l) => Boolean(value[l])).length;
   const totalPairs = leftItems.length;
 
+  const leftButtonRefs = useRef(new Map<string, HTMLButtonElement | null>());
+  const summaryRef = useRef<HTMLSpanElement | null>(null);
+
+  // After a pair is placed the right-hand button stays in the DOM, so move
+  // keyboard focus on to the next unpaired left item; when none remain,
+  // focus the "Terpasang x / y" summary (a live region) instead.
+  const focusNextUnpaired = (next: Record<string, string>) => {
+    requestAnimationFrame(() => {
+      const nextLeft = leftItems.find((l) => !next[l]);
+      if (nextLeft) {
+        leftButtonRefs.current.get(nextLeft)?.focus();
+      } else {
+        summaryRef.current?.focus();
+      }
+    });
+  };
+
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--color-muted)]">
         <span>Pilih satu item di kolom kiri, lalu klik pasangannya di kolom kanan.</span>
         {totalPairs > 0 && (
-          <span className="font-medium tabular-nums text-[var(--color-text-secondary)]">
+          <span
+            ref={summaryRef}
+            tabIndex={-1}
+            aria-live="polite"
+            aria-atomic="true"
+            className="font-medium tabular-nums text-[var(--color-text-secondary)]"
+          >
             Terpasang {pairedCount} / {totalPairs}
           </span>
         )}
@@ -404,8 +439,16 @@ function MatchingWidget({
             return (
               <button
                 key={l}
+                ref={(el) => {
+                  if (el) leftButtonRefs.current.set(l, el);
+                  else leftButtonRefs.current.delete(l);
+                }}
                 type="button"
                 disabled={disabled}
+                aria-pressed={isSelected}
+                aria-label={
+                  paired ? `${l}, sudah terpasang dengan ${paired}` : `${l}, belum terpasang`
+                }
                 onClick={() => setSelectedLeft(isSelected ? null : l)}
                 className={`w-full flex items-center justify-between p-3 rounded-lg border text-sm ${
                   isSelected
@@ -433,11 +476,13 @@ function MatchingWidget({
                 key={r}
                 type="button"
                 disabled={disabled || !selectedLeft}
+                aria-label={isUsed ? `${r}, sudah terpasang` : undefined}
                 onClick={() => {
                   if (!selectedLeft) return;
                   const next = { ...value, [selectedLeft]: r };
                   onChange(next);
                   setSelectedLeft(null);
+                  focusNextUnpaired(next);
                 }}
                 className={`w-full p-3 rounded-lg border text-sm text-left ${
                   selectedLeft
@@ -465,6 +510,9 @@ function MatchingWidget({
             onClick={() => {
               onChange({});
               setSelectedLeft(null);
+              // The reset button unmounts once the value is empty; move
+              // focus to the first (now unpaired) left item.
+              focusNextUnpaired({});
             }}
             className="inline-flex items-center gap-1.5 text-xs text-[var(--color-text-secondary)] hover:text-[var(--color-text)]"
           >
@@ -494,9 +542,39 @@ function SentenceArrangementWidget({
     if (idx !== -1) remaining.splice(idx, 1);
   }
 
+  const answerAreaRef = useRef<HTMLDivElement | null>(null);
+  const remainingRefs = useRef(new Map<number, HTMLButtonElement | null>());
+
+  const focusAnswerArea = () => {
+    requestAnimationFrame(() => answerAreaRef.current?.focus());
+  };
+
+  // The clicked token leaves the remaining list, so move focus to the token
+  // that takes its place (or the previous one / the answer area if it was last).
+  const focusNextRemaining = (clickedIndex: number) => {
+    requestAnimationFrame(() => {
+      const target =
+        remainingRefs.current.get(clickedIndex) ??
+        remainingRefs.current.get(clickedIndex - 1) ??
+        remainingRefs.current.get(0);
+      if (target) target.focus();
+      else answerAreaRef.current?.focus();
+    });
+  };
+
   return (
     <div className="space-y-3">
-      <div className="min-h-[56px] p-3 rounded-lg border border-dashed border-[var(--color-border-strong)] bg-[var(--color-surface-subtle)] flex flex-wrap gap-2 items-center">
+      <span className="sr-only" aria-live="polite" aria-atomic="true">
+        {value.length === 0
+          ? 'Belum ada token yang disusun.'
+          : `Susunan saat ini, ${value.length} token: ${value.join(' ')}`}
+      </span>
+      <div
+        ref={answerAreaRef}
+        tabIndex={-1}
+        aria-label="Area susunan jawaban"
+        className="min-h-[56px] p-3 rounded-lg border border-dashed border-[var(--color-border-strong)] bg-[var(--color-surface-subtle)] flex flex-wrap gap-2 items-center"
+      >
         {value.length === 0 ? (
           <span className="text-xs text-[var(--color-muted)]">
             Klik potongan kata di bawah sesuai urutan kalimat yang benar.
@@ -507,7 +585,12 @@ function SentenceArrangementWidget({
               key={`${tok}-${i}`}
               type="button"
               disabled={disabled}
-              onClick={() => onChange(value.filter((_, idx) => idx !== i))}
+              aria-label={`Hapus token ${tok} dari posisi ${i + 1}`}
+              onClick={() => {
+                onChange(value.filter((_, idx) => idx !== i));
+                // This button unmounts on removal; focus the answer area.
+                focusAnswerArea();
+              }}
               lang="ja"
               className="px-3 py-1.5 theme-btn-primary text-base font-medium disabled:opacity-90"
             >
@@ -521,9 +604,17 @@ function SentenceArrangementWidget({
         {remaining.map((tok, i) => (
           <button
             key={`${tok}-${i}`}
+            ref={(el) => {
+              if (el) remainingRefs.current.set(i, el);
+              else remainingRefs.current.delete(i);
+            }}
             type="button"
             disabled={disabled}
-            onClick={() => onChange([...value, tok])}
+            aria-label={`Tambahkan token ${tok} ke susunan`}
+            onClick={() => {
+              onChange([...value, tok]);
+              focusNextRemaining(i);
+            }}
             lang="ja"
             className="px-3 py-1.5 theme-btn-secondary text-base disabled:opacity-50"
           >
@@ -535,7 +626,11 @@ function SentenceArrangementWidget({
       {!disabled && value.length > 0 && (
         <button
           type="button"
-          onClick={() => onChange([])}
+          onClick={() => {
+            onChange([]);
+            // This button unmounts once the answer is empty.
+            focusAnswerArea();
+          }}
           className="inline-flex items-center gap-1.5 text-xs text-[var(--color-text-secondary)] hover:text-[var(--color-text)]"
         >
           <RotateCcw className="w-3.5 h-3.5" />

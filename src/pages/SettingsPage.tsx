@@ -1,8 +1,26 @@
 import { AlertTriangle, Download, Moon, Palette, RotateCcw, Sun, Upload } from 'lucide-react';
 import { useRef, useState } from 'react';
 import { ThemePreviewCard } from '@/src/components/ThemePreviewCard';
+import {
+  getExamplesByGrammar,
+  getGrammarById,
+  getKanaById,
+  getKanjiById,
+  getVocabularyById,
+} from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { isValidTimezone } from '@/src/schemas/user';
+import {
+  buildAnkiRows,
+  createAnkiResolvers,
+  serializeAnkiCsv,
+} from '@/src/services/AnkiExportService';
+import {
+  getTargetExamDate,
+  isValidTargetExamDate,
+  setTargetExamDate,
+} from '@/src/services/GoalStorage';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { type AppThemeId, THEME_LIST, type ThemeMode, useTheme } from '@/src/theme';
 
 const COMMON_TIMEZONES = [
@@ -20,6 +38,7 @@ export default function SettingsPage() {
 
   const [thresholdInput, setThresholdInput] = useState(String(settings.masteryThresholdPercent));
   const [timezoneInput, setTimezoneInput] = useState(settings.timezone);
+  const [targetDateInput, setTargetDateInput] = useState<string>(() => getTargetExamDate() ?? '');
   const [importMode, setImportMode] = useState<'replace' | 'merge'>('merge');
   const [confirmReset, setConfirmReset] = useState(false);
 
@@ -57,6 +76,55 @@ export default function SettingsPage() {
     const applied = updateSettings({ timezone: tz });
     if (applied.timezone !== tz) return;
     showToast(`Zona waktu diperbarui ke ${tz}.`, 'success');
+  };
+
+  const handleSaveTargetDate = () => {
+    const trimmed = targetDateInput.trim();
+    if (trimmed !== '' && !isValidTargetExamDate(trimmed)) {
+      showToast('Format tanggal tidak valid. Gunakan format yyyy-mm-dd.', 'error');
+      return;
+    }
+    try {
+      const saved = setTargetExamDate(trimmed === '' ? null : trimmed);
+      setTargetDateInput(saved ?? '');
+      showToast(
+        saved ? `Tanggal target ujian disimpan: ${saved}.` : 'Tanggal target ujian dihapus.',
+        'success'
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+    }
+  };
+
+  const handleExportAnki = () => {
+    const cards = services.review.getActiveCards();
+    const resolvers = createAnkiResolvers({
+      getVocabularyById,
+      getKanaById,
+      getKanjiById,
+      getGrammarById,
+      getExamplesByGrammar,
+      getPersonalVocabularyById: (id) => services.personalVocab.getById(id),
+    });
+    const rows = buildAnkiRows(cards, resolvers);
+    const csv = serializeAnkiCsv(rows);
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `nihongo-anki-${new Date().toISOString().slice(0, 10).replace(/-/g, '')}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+    if (rows.length === 0) {
+      showToast(
+        cards.length === 0
+          ? 'Belum ada kartu review. File CSV berisi header saja.'
+          : 'Tidak ada kartu review yang bisa diekspor. File CSV berisi header saja.',
+        'info'
+      );
+    } else {
+      showToast(`CSV Anki berhasil diunduh (${rows.length} kartu).`, 'success');
+    }
   };
 
   const handleExport = () => {
@@ -331,6 +399,38 @@ export default function SettingsPage() {
             </div>
           </div>
         </div>
+        <div className="space-y-2 pt-4 border-t theme-divider">
+          <label
+            htmlFor="target-exam-date-input"
+            className="block text-sm font-medium text-[var(--color-text)]"
+          >
+            Tanggal target ujian JLPT
+          </label>
+          <p className="text-xs text-[var(--color-text-secondary)]">
+            Dipakai untuk hitung mundur pada kartu Target N5 di beranda. Kosongkan lalu Simpan untuk
+            menghapus tanggal target.
+          </p>
+          <div className="flex items-center gap-2">
+            <input
+              id="target-exam-date-input"
+              type="date"
+              value={targetDateInput}
+              onChange={(e) => setTargetDateInput(e.target.value)}
+              className="px-3 py-2.5 sm:py-2 theme-input text-sm"
+            />
+            <button
+              type="button"
+              data-testid="target-date-save"
+              onClick={handleSaveTargetDate}
+              className="px-4 py-2.5 sm:py-2 theme-btn-primary text-xs font-medium"
+            >
+              Simpan
+            </button>
+          </div>
+          <p className="text-xs text-[var(--color-muted)]">
+            Catatan: tanggal target disimpan terpisah di browser ini dan tidak ikut ekspor/impor JSON.
+          </p>
+        </div>
       </section>
 
       {/* Export / Import JSON */}
@@ -341,7 +441,8 @@ export default function SettingsPage() {
         <p className="text-xs text-[var(--color-text-secondary)]">
           Seluruh progres, riwayat asesmen, kartu review SRS, kosakata pribadi, XP, dan pencapaian
           disimpan lokal di browser Anda. Unduh cadangan secara berkala untuk memindahkan data antar
-          perangkat.
+          perangkat. Kartu review SRS yang aktif juga dapat diunduh sebagai CSV untuk Anki (kolom
+          Front, Back, Tags).
         </p>
 
         <div className="flex flex-wrap gap-3">
@@ -352,6 +453,14 @@ export default function SettingsPage() {
           >
             <Download className="w-4 h-4" />
             Ekspor Semua Data (JSON)
+          </button>
+          <button
+            type="button"
+            onClick={handleExportAnki}
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 theme-btn-secondary text-xs font-medium"
+          >
+            <Download className="w-4 h-4" />
+            Unduh Anki (CSV)
           </button>
         </div>
 

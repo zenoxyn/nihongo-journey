@@ -64,9 +64,9 @@ All content is stored as structured JSON in `src/data/`.
 | Vocabulary entries | 220 |
 | Kanji entries | 100 |
 | Grammar patterns | 24 |
-| Questions | 875 |
+| Questions | 923 |
 | Assessment questions | 268 |
-| Reading texts | 18 |
+| Reading texts | 30 |
 | Listening scripts | 27 |
 
 Content is validated automatically on `prebuild` and in the CI workflow (`.github/workflows/ci.yml`). Expected counts are stored in `audit/build-expectations.json`.

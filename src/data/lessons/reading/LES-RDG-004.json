@@ -3,7 +3,7 @@
   "unitId": "UNIT-061",
   "area": "reading",
   "title": "Reading: Paragraf pendek",
-  "description": "Latihan reading bertema paragraf pendek dengan 3 materi.",
+  "description": "Latihan reading bertema paragraf pendek dengan 5 materi.",
   "sequence": 4,
   "levelCode": "L2",
   "pathPosition": 101,
@@ -112,6 +112,80 @@
       "blockType": "summary",
       "title": "Ringkasan",
       "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-025",
+          "title": "Cuaca hari ini",
+          "type": "paragraph",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日の天気は晴れです。空は青くて、風も気持ちいいです。",
+              "reading": "きょう の てんき は はれ です。そら は あおくて、 かぜ も きもちいい です。",
+              "romaji": "Kyō no tenki wa hare desu. Sora wa aokute, kaze mo kimochi ii desu.",
+              "translationId": "Cuaca hari ini cerah. Langit biru, dan anginnya juga menyenangkan."
+            },
+            {
+              "speaker": null,
+              "japanese": "明日は雨の予報です。明日の朝、傘を持って学校へ行きます。",
+              "reading": "あした は あめ の よほう です。あした の あさ、 かさ を もって がっこう へ いきます。",
+              "romaji": "Ashita wa ame no yohō desu. Ashita no asa, kasa o motte gakkō e ikimasu.",
+              "translationId": "Besok diperkirakan hujan. Besok pagi, saya membawa payung pergi ke sekolah."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "天気",
+              "reading": "てんき",
+              "meaningId": "cuaca"
+            },
+            {
+              "word": "明日",
+              "reading": "あした",
+              "meaningId": "besok"
+            }
+          ]
+        },
+        {
+          "id": "RDG-026",
+          "title": "Rencana akhir pekan",
+          "type": "paragraph",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "来週の土曜日、家族と海へ行きます。電車で二時間かかります。",
+              "reading": "らいしゅう の どようび、 かぞく と うみ へ いきます。でんしゃ で にじかん かかります。",
+              "romaji": "Raishū no doyōbi, kazoku to umi e ikimasu. Densha de nijikan kakarimasu.",
+              "translationId": "Hari Sabtu minggu depan, saya pergi ke laut bersama keluarga. Naik kereta makan waktu dua jam."
+            },
+            {
+              "speaker": null,
+              "japanese": "海で魚を見て、午後は新しいカメラで写真を撮ります。",
+              "reading": "うみ で さかな を みて、 ごご は あたらしい カメラ で しゃしん を とります。",
+              "romaji": "Umi de sakana o mite, gogo wa atarashii kamera de shashin o torimasu.",
+              "translationId": "Di laut saya melihat ikan, sore hari saya memotret dengan kamera baru."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "家族",
+              "reading": "かぞく",
+              "meaningId": "keluarga"
+            },
+            {
+              "word": "海",
+              "reading": "うみ",
+              "meaningId": "laut"
+            }
+          ]
+        }
+      ]
     }
   ],
   "contentLinks": [],
@@ -122,5 +196,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "769d572e5e07c828cc6862b24d47cff489c8a9d53b8d08088c0b28254b6199fc"
+  "contentHash": "9eb57ad0f2cecc1452830ecafa3ae90e69c60f76b1a9b23d96df618f7f351cd3"
 }

@@ -29,6 +29,8 @@ interface SpeechButtonProps {
   speechId: string;
   text: string;
   label?: string;
+  /** Overrides the default aria-label (which speaks the text) — for dictation-style prompts where the answer must not leak to assistive tech. */
+  accessibleLabel?: string;
   stopPropagation?: boolean;
   size?: 'xs' | 'sm' | 'md';
   className?: string;
@@ -38,6 +40,7 @@ export function SpeechButton({
   speechId,
   text,
   label,
+  accessibleLabel,
   stopPropagation = false,
   size = 'sm',
   className = '',
@@ -59,7 +62,9 @@ export function SpeechButton({
     <button
       type="button"
       disabled={!supported}
-      aria-label={isThisPlaying ? 'Hentikan audio' : `Dengarkan pelafalan: ${trimmed}`}
+      aria-label={
+        isThisPlaying ? 'Hentikan audio' : (accessibleLabel ?? `Dengarkan pelafalan: ${trimmed}`)
+      }
       aria-pressed={isThisPlaying}
       title={
         !supported

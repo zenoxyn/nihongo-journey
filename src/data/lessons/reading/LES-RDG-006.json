@@ -3,7 +3,7 @@
   "unitId": "UNIT-061",
   "area": "reading",
   "title": "Reading: Teks informasi sederhana",
-  "description": "Latihan reading bertema teks informasi sederhana dengan 3 materi.",
+  "description": "Latihan reading bertema teks informasi sederhana dengan 5 materi.",
   "sequence": 6,
   "levelCode": "L3",
   "pathPosition": 114,
@@ -112,6 +112,80 @@
       "blockType": "summary",
       "title": "Ringkasan",
       "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-029",
+          "title": "Pengumuman perpustakaan",
+          "type": "notice",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "図書館からのお知らせです。来月の月曜日から、図書館は午前八時から午後六時まで開きます。",
+              "reading": "としょかん から の おしらせ です。らいげつ の げつようび から、 としょかん は ごぜん はちじ から ごご ろくじ まで あきます。",
+              "romaji": "Toshokan kara no oshirase desu. Raigetsu no getsuyōbi kara, toshokan wa gozen hachiji kara gogo rokuji made akimasu.",
+              "translationId": "Pengumuman dari perpustakaan. Mulai Senin bulan depan, perpustakaan buka dari pukul 8 pagi sampai pukul 6 sore."
+            },
+            {
+              "speaker": null,
+              "japanese": "新しい本を三冊買いました。テストの前に、静かな部屋で勉強してください。",
+              "reading": "あたらしい ほん を さんさつ かいました。テスト の まえ に、 しずか な へや で べんきょう して ください。",
+              "romaji": "Atarashii hon o sansatsu kaimashita. Tesuto no mae ni, shizuka na heya de benkyō shite kudasai.",
+              "translationId": "Kami membeli tiga buku baru. Sebelum ujian, tolong belajar di ruangan yang tenang."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            },
+            {
+              "word": "来月",
+              "reading": "らいげつ",
+              "meaningId": "bulan depan"
+            }
+          ]
+        },
+        {
+          "id": "RDG-030",
+          "title": "Pengumuman acara sekolah",
+          "type": "notice",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "学校のお知らせです。今週の金曜日、午前十時から体育館で映画を見ます。",
+              "reading": "がっこう の おしらせ です。こんしゅう の きんようび、 ごぜん じゅうじ から たいいくかん で えいが を みます。",
+              "romaji": "Gakkō no oshirase desu. Konshū no kinyōbi, gozen jūji kara taiikukan de eiga o mimasu.",
+              "translationId": "Pengumuman sekolah. Hari Jumat minggu ini, mulai pukul 10 pagi kami menonton film di gimnasium."
+            },
+            {
+              "speaker": null,
+              "japanese": "映画の後、教室でお弁当を食べます。おにぎりとお茶を持ってきてください。",
+              "reading": "えいが の あと、 きょうしつ で おべんとう を たべます。おにぎり と おちゃ を もってきて ください。",
+              "romaji": "Eiga no ato, kyōshitsu de obentō o tabemasu. Onigiri to ocha o motte kite kudasai.",
+              "translationId": "Setelah film, kami makan bento di ruang kelas. Tolong bawa onigiri dan teh."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "学校",
+              "reading": "がっこう",
+              "meaningId": "sekolah"
+            },
+            {
+              "word": "教室",
+              "reading": "きょうしつ",
+              "meaningId": "ruang kelas"
+            }
+          ]
+        }
+      ]
     }
   ],
   "contentLinks": [],
@@ -122,5 +196,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "b0703cd88fbc41593f1141d27d0428c745dcf0565abe5e9e282ae0cd0ed67cb5"
+  "contentHash": "be1c584868b134d9f60940d34329e807b962110a8cb6a626ae7030dfea496792"
 }

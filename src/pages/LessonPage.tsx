@@ -92,7 +92,8 @@ export default function LessonPage() {
   const nextLesson = getNextLessonById(lesson.contentKey);
   const isCompleted = Boolean(progress?.completedAt);
 
-  const reviewableLinks = lesson.contentLinks.filter((l) => l.targetType !== 'grammar');
+  // Grammar links are reviewable too (WS2): they enroll as 'grammar' cards.
+  const reviewableLinks = lesson.contentLinks;
 
   const handleCompleteContent = () => {
     const now = new Date().toISOString();

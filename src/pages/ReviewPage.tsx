@@ -5,6 +5,8 @@ import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { REVIEW_CONFIG } from '@/src/config/review';
 import {
+  getExamplesByGrammar,
+  getGrammarById,
   getKanaById,
   getKanjiById,
   getVocabularyById,
@@ -14,6 +16,38 @@ import { hasJapaneseText, shuffleItems } from '@/src/services';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { useTheme } from '@/src/theme';
 import type { ReviewCard, ReviewRating } from '@/src/types/user';
+
+interface CardDisplay {
+  badge: string;
+  front: string;
+  reading: string | null;
+  romaji: string | null;
+  meaning: string;
+  /** Grammar cards: pattern name shown above the (cloze) example on the front. */
+  frontTitle?: string;
+  /** Grammar cards: pattern structure shown under the example on the front. */
+  frontSub?: string;
+  /** Grammar cards: full example sentence shown on the back instead of the cloze front. */
+  backFront?: string;
+  /** Grammar cards: speaking the full reading aloud would reveal the blanked particle. */
+  hideSpeech?: boolean;
+  /** Grammar example sentences are long; render them smaller than a single character/word. */
+  frontLarge?: boolean;
+}
+
+/**
+ * Blank the pattern's focus particle in the example sentence, but only when
+ * that is mechanically safe: the particle occurs exactly once in the
+ * sentence and not at its very start. Otherwise the full sentence is shown
+ * as a clue and the pattern name/structure carry the question.
+ */
+function buildGrammarCloze(focusParticle: string | null, sentence: string): string {
+  if (!focusParticle || !sentence) return sentence;
+  const first = sentence.indexOf(focusParticle);
+  if (first <= 0) return sentence;
+  if (sentence.indexOf(focusParticle, first + focusParticle.length) !== -1) return sentence;
+  return `${sentence.slice(0, first)}（　）${sentence.slice(first + focusParticle.length)}`;
+}
 
 export default function ReviewPage() {
   const { settings, services, revision, bumpRevision, showToast } = useApp();
@@ -89,7 +123,7 @@ export default function ReviewPage() {
     }
   };
 
-  const resolveCardDisplay = (card: ReviewCard) => {
+  const resolveCardDisplay = (card: ReviewCard): CardDisplay => {
     if (card.targetType === 'kana') {
       const k = getKanaById(card.targetId);
       if (k) {
@@ -125,6 +159,36 @@ export default function ReviewPage() {
           reading: null,
           romaji: null,
           meaning: `${kj.meaningId} · On: ${kj.onyomi.join(', ') || '-'} · Kun: ${kj.kunyomi.join(', ') || '-'}`,
+        };
+      }
+    }
+    if (card.targetType === 'grammar') {
+      const pattern = getGrammarById(card.targetId);
+      const example = pattern ? getExamplesByGrammar(pattern.contentKey)[0] : undefined;
+      if (pattern && example) {
+        return {
+          badge: `Tata Bahasa · ${pattern.contentKey}`,
+          front: buildGrammarCloze(pattern.focusParticle, example.japanese),
+          frontTitle: pattern.name,
+          frontSub: pattern.structure,
+          backFront: example.japanese,
+          reading: example.reading,
+          romaji: example.romaji,
+          meaning: `${example.translationId} · Pola: ${pattern.structure} — ${pattern.functionText}`,
+          hideSpeech: true,
+          frontLarge: false,
+        };
+      }
+      if (pattern) {
+        return {
+          badge: `Tata Bahasa · ${pattern.contentKey}`,
+          front: pattern.structure,
+          frontTitle: pattern.name,
+          reading: null,
+          romaji: null,
+          meaning: `${pattern.functionText} — ${pattern.explanation}`,
+          hideSpeech: true,
+          frontLarge: false,
         };
       }
     }
@@ -223,7 +287,7 @@ export default function ReviewPage() {
             </h2>
             <p className="text-sm text-[var(--color-text-secondary)] max-w-md mx-auto">
               {dueCounts.totalActive === 0
-                ? 'Tambahkan karakter Kana, Kosakata, Kanji, atau Kosakata Pribadi ke Review SRS untuk mulai berlatih.'
+                ? 'Tambahkan karakter Kana, Kosakata, Kanji, Tata Bahasa, atau Kosakata Pribadi ke Review SRS untuk mulai berlatih.'
                 : 'Semua kartu terjadwal sudah ditinjau untuk saat ini. Cek lagi nanti atau tambah kosakata baru.'}
             </p>
           </div>
@@ -280,7 +344,7 @@ export default function ReviewPage() {
                       <div className="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-[var(--color-muted)]">
                         <span>{disp.badge}</span>
                         <div className="flex items-center gap-2">
-                          {hasJapaneseText(disp.front) && (
+                          {hasJapaneseText(disp.front) && !disp.hideSpeech && (
                             <SpeechButton
                               speechId={`review-${currentCard.id}`}
                               text={disp.reading ?? disp.front}
@@ -296,12 +360,26 @@ export default function ReviewPage() {
                       </div>
 
                       <div className="flex-1 flex flex-col items-center justify-center text-center px-2 overflow-y-auto">
+                        {disp.frontTitle && (
+                          <span className="text-sm sm:text-base font-semibold text-[var(--color-text)] leading-snug">
+                            {disp.frontTitle}
+                          </span>
+                        )}
                         <span
                           lang="ja"
-                          className="text-5xl sm:text-6xl font-medium text-[var(--color-primary)] leading-tight break-words"
+                          className={`font-medium text-[var(--color-primary)] leading-tight break-words ${
+                            disp.frontLarge === false
+                              ? 'text-3xl sm:text-4xl mt-2'
+                              : 'text-5xl sm:text-6xl'
+                          }`}
                         >
                           {disp.front}
                         </span>
+                        {disp.frontSub && (
+                          <span className="mt-2 text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed">
+                            {disp.frontSub}
+                          </span>
+                        )}
                       </div>
 
                       <div className="pt-3 border-t theme-divider flex items-center justify-center gap-1.5 text-xs font-medium text-[var(--color-primary)]">
@@ -319,12 +397,12 @@ export default function ReviewPage() {
 
                       <div className="flex-1 flex flex-col items-center justify-center text-center gap-3 px-2 overflow-y-auto">
                         <span lang="ja" className="text-2xl font-semibold text-[var(--color-primary)]">
-                          {disp.front}
+                          {disp.backFront ?? disp.front}
                         </span>
                         {(disp.reading || disp.romaji) && (
                           <div className="flex justify-center">
                             <JapaneseText
-                              text={disp.reading ?? disp.front}
+                              text={disp.reading ?? disp.backFront ?? disp.front}
                               romaji={disp.romaji}
                               className="text-base font-medium text-[var(--color-text)]"
                             />

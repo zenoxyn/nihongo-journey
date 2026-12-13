@@ -3,7 +3,7 @@
   "unitId": "UNIT-061",
   "area": "reading",
   "title": "Reading: Percakapan pendek",
-  "description": "Latihan reading bertema percakapan pendek dengan 3 materi.",
+  "description": "Latihan reading bertema percakapan pendek dengan 5 materi.",
   "sequence": 3,
   "levelCode": "L2",
   "pathPosition": 83,
@@ -112,6 +112,80 @@
       "blockType": "summary",
       "title": "Ringkasan",
       "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-023",
+          "title": "Percakapan di toko pakaian",
+          "type": "dialogue",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "店員：いらっしゃいませ。客：すみません、白いシャツはありますか。",
+              "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 しろい シャツ は あります か。",
+              "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, shiroi shatsu wa arimasu ka.",
+              "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kemeja putih?"
+            },
+            {
+              "speaker": null,
+              "japanese": "店員：はい、あちらに新しいシャツがあります。客：ありがとうございます。",
+              "reading": "てんいん：はい、 あちら に あたらしい シャツ が あります。きゃく：ありがとう ございます。",
+              "romaji": "Tenin: Hai, achira ni atarashii shatsu ga arimasu. Kyaku: Arigatō gozaimasu.",
+              "translationId": "Pelayan: Ya, di sana ada kemeja baru. Pembeli: Terima kasih."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "白い",
+              "reading": "しろい",
+              "meaningId": "putih"
+            },
+            {
+              "word": "新しい",
+              "reading": "あたらしい",
+              "meaningId": "baru"
+            }
+          ]
+        },
+        {
+          "id": "RDG-024",
+          "title": "Percakapan di pasar",
+          "type": "dialogue",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "客：りんごはいくらですか。店員：三つで三百円です。",
+              "reading": "きゃく：りんご は いくら です か。てんいん：みっつ で さんびゃくえん です。",
+              "romaji": "Kyaku: Ringo wa ikura desu ka. Tenin: Mittsu de sanbyakuen desu.",
+              "translationId": "Pembeli: Apel berapa harganya? Pelayan: Tiga buahnya 300 yen."
+            },
+            {
+              "speaker": null,
+              "japanese": "客：では、りんごを三つください。店員：はい、千円札でいいですか。",
+              "reading": "きゃく：では、 りんご を みっつ ください。てんいん：はい、 せんえんさつ で いい です か。",
+              "romaji": "Kyaku: Dewa, ringo o mittsu kudasai. Tenin: Hai, senensatsu de ii desu ka.",
+              "translationId": "Pembeli: Kalau begitu, tolong tiga apel. Pelayan: Baik, tidak apa-apa dengan uang kertas seribu yen?"
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "りんご",
+              "reading": "りんご",
+              "meaningId": "apel"
+            },
+            {
+              "word": "三百円",
+              "reading": "さんびゃくえん",
+              "meaningId": "tiga ratus yen"
+            }
+          ]
+        }
+      ]
     }
   ],
   "contentLinks": [],
@@ -122,5 +196,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "34c5ff59ded358e823f9b6e7ee75daa2673d9a09fc6afd7432053cbe99fd2154"
+  "contentHash": "0529759ee0d40033a72931ab8381a3612f3f968fd5a3e5bad7319ca972ae4920"
 }

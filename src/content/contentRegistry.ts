@@ -238,8 +238,11 @@ export function loadPassages(): Promise<void> {
 }
 
 function resolveAssessmentModuleIds(
-  assessment: Pick<Assessment, 'moduleId' | 'lessonId'>
+  assessment: Pick<Assessment, 'assessmentType' | 'moduleId' | 'lessonId'>
 ): string[] {
+  // Simulations draw questions across modules (their moduleId is only the
+  // nominal home module), so they always need every question dataset.
+  if (assessment.assessmentType === 'simulation') return [...ALL_QUESTION_MODULE_IDS];
   if (assessment.moduleId) return [assessment.moduleId];
   if (assessment.lessonId) {
     const lesson = getLessonById(assessment.lessonId);

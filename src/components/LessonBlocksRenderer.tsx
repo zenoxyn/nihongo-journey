@@ -1,5 +1,8 @@
+import { useState } from 'react';
 import { ArrowRight, BookOpen } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
+import { kanjiList, vocabularyList } from '@/src/content/contentRegistry';
+import { useApp } from '@/src/context/AppContext';
 import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
 import { ListeningAudioPlayer, SpeechButton } from '@/src/components/SpeechPlayer';
 import {
@@ -8,6 +11,13 @@ import {
   hasStrokeOrder,
 } from '@/src/components/StrokeOrderDiagram';
 import { parseListeningSegments } from '@/src/services';
+import {
+  buildGlossIndex,
+  segmentGloss,
+  type GlossDictEntry,
+  type GlossIndex,
+  type GlossSegment,
+} from '@/src/services/GlossService';
 import type { LessonBlock } from '@/src/types/content';
 
 function blocksContainStrokeDiagram(blocks: LessonBlock[]): boolean {
@@ -22,6 +32,35 @@ function blocksContainStrokeDiagram(blocks: LessonBlock[]): boolean {
     );
   });
 }
+
+function katakanaToHiragana(text: string): string {
+  return text.replace(/[ァ-ヶ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+}
+
+/**
+ * Gloss dictionary index, built once from the vocabulary + kanji datasets.
+ * Vocabulary surfaces come first so compound words win over single kanji.
+ * Kanji readings prefer the (hiragana) kun'yomi with okurigana dots removed.
+ */
+const glossIndex: GlossIndex = (() => {
+  const entries: GlossDictEntry[] = [];
+  for (const entry of vocabularyList) {
+    const surfaces = [...new Set([entry.kanjiForm, entry.word].filter(Boolean) as string[])];
+    for (const surface of surfaces) {
+      entries.push({ surface, reading: entry.kana, meaningId: entry.meaningId });
+    }
+  }
+  for (const entry of kanjiList) {
+    const kunyomi = entry.kunyomi.map((r) => r.replace(/\./g, '')).filter(Boolean);
+    const onyomi = entry.onyomi.map(katakanaToHiragana);
+    entries.push({
+      surface: entry.kanjiChar,
+      reading: kunyomi[0] ?? onyomi[0] ?? '',
+      meaningId: entry.meaningId,
+    });
+  }
+  return buildGlossIndex(entries);
+})();
 
 export function LessonBlocksRenderer({ blocks }: { blocks: LessonBlock[] }) {
   const showStrokeAttribution = blocksContainStrokeDiagram(blocks);
@@ -333,64 +372,9 @@ function BlockBody({ block }: { block: LessonBlock }) {
   if ('lines' in items[0]) {
     return (
       <div className="space-y-4">
-        {items.map((p, i) => {
-          const passageLines = (p.lines as Array<Record<string, string | null>>) ?? [];
-          const segments = parseListeningSegments({
-            ttsScript: p.tts_script,
-            lines: passageLines,
-          });
-          const passageKey = `lesson-passage-${String(p.id ?? i)}`;
-
-          return (
-            <div
-              key={i}
-              className="theme-card-subtle p-4 space-y-3"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h3 className="text-sm font-semibold text-[var(--color-text)] flex items-center gap-2">
-                  <BookOpen className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
-                  <span>{String(p.title)}</span>
-                </h3>
-                {p.audio_status !== 'script_only' && segments.length > 0 && (
-                  <SpeechButton
-                    speechId={passageKey}
-                    text={passageLines.map((l) => String(l.japanese ?? '')).join('。')}
-                    size="xs"
-                    label="Dengarkan Teks"
-                  />
-                )}
-              </div>
-
-              {p.audio_status === 'script_only' && segments.length > 0 && (
-                <ListeningAudioPlayer
-                  speechId={passageKey}
-                  segments={segments}
-                  compact
-                />
-              )}
-
-              <div className="space-y-2.5">
-                {passageLines.map((line, li) => (
-                  <div key={li} className="space-y-1">
-                    {line.speaker && (
-                      <span className="text-xs font-semibold text-[var(--color-primary)] mr-2">
-                        {line.speaker}:
-                      </span>
-                    )}
-                    <JapaneseText
-                      text={String(line.japanese ?? '')}
-                      reading={line.reading}
-                      romaji={line.romaji}
-                    />
-                    <p className="text-sm text-[var(--color-text-secondary)]">
-                      {String(line.translationId ?? '')}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          );
-        })}
+        {items.map((p, i) => (
+          <PassageCard key={i} passage={p} index={i} />
+        ))}
       </div>
     );
   }
@@ -411,6 +395,201 @@ function BlockBody({ block }: { block: LessonBlock }) {
           )}
         </div>
       ))}
+    </div>
+  );
+}
+
+interface ActiveGloss {
+  lineIndex: number;
+  segmentKey: string;
+  word: string;
+  reading: string;
+  meaningId: string;
+}
+
+/**
+ * JapaneseText layout (main text + optional reading/romaji subline) with
+ * dictionary-glossed runs rendered as text-styled buttons. Lines without
+ * any gloss keep using JapaneseText unchanged in the parent.
+ */
+function GlossedJapaneseText({
+  text,
+  reading,
+  romaji,
+  segments,
+  activeSegmentKey,
+  onToggleGloss,
+}: {
+  text: string;
+  reading?: string | null;
+  romaji?: string | null;
+  segments: GlossSegment[];
+  activeSegmentKey: string | null;
+  onToggleGloss: (segment: GlossSegment, segmentIndex: number) => void;
+}) {
+  const { settings } = useApp();
+  const showReading = settings.showReadingLine && Boolean(reading) && reading !== text;
+  const showRomajiLine = settings.showRomaji && Boolean(romaji);
+
+  return (
+    <span className="inline-flex flex-col gap-0.5">
+      <span lang="ja" className="text-lg font-medium text-[var(--color-text)]">
+        {segments.map((segment, si) => {
+          if (!segment.gloss) {
+            return <span key={si}>{segment.text}</span>;
+          }
+          const segmentKey = String(si);
+          const isActive = activeSegmentKey === segmentKey;
+          return (
+            <button
+              key={si}
+              type="button"
+              data-gloss-surface={segment.gloss.word}
+              aria-label={`Arti kata ${segment.gloss.word}`}
+              aria-expanded={isActive}
+              onClick={() => onToggleGloss(segment, si)}
+              className="bg-transparent p-0 font-[inherit] text-[inherit] cursor-pointer underline decoration-dotted decoration-[var(--color-muted)] underline-offset-4 hover:text-[var(--color-primary)]"
+            >
+              {segment.text}
+            </button>
+          );
+        })}
+      </span>
+      {(showReading || showRomajiLine) && (
+        <span className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+          {showReading && (
+            <span lang="ja" className="text-xs text-[var(--color-text-secondary)]">
+              {reading}
+            </span>
+          )}
+          {showReading && showRomajiLine && (
+            <span className="text-xs text-[var(--color-muted)]" aria-hidden="true">
+              ·
+            </span>
+          )}
+          {showRomajiLine && (
+            <span className="text-xs text-[var(--color-muted)]">{romaji}</span>
+          )}
+        </span>
+      )}
+    </span>
+  );
+}
+
+function PassageCard({
+  passage: p,
+  index,
+}: {
+  passage: Record<string, any>;
+  index: number;
+}) {
+  // One active gloss at a time within this passage block.
+  const [activeGloss, setActiveGloss] = useState<ActiveGloss | null>(null);
+
+  const passageLines = (p.lines as Array<Record<string, string | null>>) ?? [];
+  const segments = parseListeningSegments({
+    ttsScript: p.tts_script,
+    lines: passageLines,
+  });
+  const passageKey = `lesson-passage-${String(p.id ?? index)}`;
+  // Glossing applies to reading passages only; listening scripts render as before.
+  const glossEnabled = String(p.id ?? '').startsWith('RDG-');
+
+  const toggleGloss = (lineIndex: number, segment: GlossSegment, segmentIndex: number) => {
+    const gloss = segment.gloss;
+    if (!gloss) return;
+    const segmentKey = `${lineIndex}:${segmentIndex}`;
+    setActiveGloss((current) =>
+      current?.segmentKey === segmentKey
+        ? null
+        : {
+            lineIndex,
+            segmentKey,
+            word: gloss.word,
+            reading: gloss.reading,
+            meaningId: gloss.meaningId,
+          }
+    );
+  };
+
+  return (
+    <div className="theme-card-subtle p-4 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 className="text-sm font-semibold text-[var(--color-text)] flex items-center gap-2">
+          <BookOpen className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
+          <span>{String(p.title)}</span>
+        </h3>
+        {p.audio_status !== 'script_only' && segments.length > 0 && (
+          <SpeechButton
+            speechId={passageKey}
+            text={passageLines.map((l) => String(l.japanese ?? '')).join('。')}
+            size="xs"
+            label="Dengarkan Teks"
+          />
+        )}
+      </div>
+
+      {p.audio_status === 'script_only' && segments.length > 0 && (
+        <ListeningAudioPlayer speechId={passageKey} segments={segments} compact />
+      )}
+
+      <div className="space-y-2.5">
+        {passageLines.map((line, li) => {
+          const japanese = String(line.japanese ?? '');
+          const glossSegments = glossEnabled ? segmentGloss(japanese, glossIndex) : [];
+          const hasGloss = glossSegments.some((s) => s.gloss);
+          const lineActiveGloss =
+            activeGloss?.lineIndex === li ? activeGloss : null;
+
+          return (
+            <div key={li} className="space-y-1">
+              {line.speaker && (
+                <span className="text-xs font-semibold text-[var(--color-primary)] mr-2">
+                  {line.speaker}:
+                </span>
+              )}
+              {hasGloss ? (
+                <GlossedJapaneseText
+                  text={japanese}
+                  reading={line.reading}
+                  romaji={line.romaji}
+                  segments={glossSegments}
+                  activeSegmentKey={
+                    lineActiveGloss
+                      ? lineActiveGloss.segmentKey.slice(
+                          `${li}:`.length
+                        )
+                      : null
+                  }
+                  onToggleGloss={(segment, si) => toggleGloss(li, segment, si)}
+                />
+              ) : (
+                <JapaneseText
+                  text={japanese}
+                  reading={line.reading}
+                  romaji={line.romaji}
+                />
+              )}
+              {lineActiveGloss && (
+                <p
+                  data-gloss-panel="true"
+                  className="text-sm text-[var(--color-text-secondary)] border-l-2 border-[var(--color-primary)] pl-2"
+                >
+                  <span lang="ja">{lineActiveGloss.word}</span>
+                  {lineActiveGloss.reading && (
+                    <span lang="ja"> ({lineActiveGloss.reading})</span>
+                  )}
+                  {' — '}
+                  {lineActiveGloss.meaningId}
+                </p>
+              )}
+              <p className="text-sm text-[var(--color-text-secondary)]">
+                {String(line.translationId ?? '')}
+              </p>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }

@@ -85,7 +85,6 @@ export class ReviewScheduler {
     if (!lesson) return 0;
     let enrolledCount = 0;
     for (const link of lesson.contentLinks) {
-      if (link.targetType === 'grammar') continue;
       const existingAny = this.storage
         .getReviewCards()
         .some((c) => c.targetType === link.targetType && c.targetId === link.targetId);

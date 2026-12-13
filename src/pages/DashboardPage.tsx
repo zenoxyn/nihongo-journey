@@ -10,17 +10,21 @@ import {
   Sparkles,
   Stamp,
   Swords,
+  Target,
   TrainFront,
 } from 'lucide-react';
 import { Link } from 'react-router';
 import { LessonStatusText } from '@/src/components/StatusText';
 import { ThemeDashboardAccent } from '@/src/components/ThemeVisuals';
+import { getLessonsByModule, kanjiList, vocabularyList } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import {
   calculateStreak,
   getLessonDisplayState,
+  getLocalDateString,
   getRecommendedLessons,
 } from '@/src/services';
+import { getTargetExamDate } from '@/src/services/GoalStorage';
 import { useTheme } from '@/src/theme';
 
 export default function DashboardPage() {
@@ -48,6 +52,44 @@ export default function DashboardPage() {
     settings.timezone
   );
   const recent = services.progress.getRecentActivity(5);
+
+  const targetExamDate = getTargetExamDate();
+  const targetCountdownText = ((): string | null => {
+    if (!targetExamDate) return null;
+    const parseDate = (value: string): number => {
+      const [y, m, d] = value.split('-').map(Number);
+      return Date.UTC(y, m - 1, d);
+    };
+    const todayLocal = getLocalDateString(nowUtc, settings.timezone);
+    const daysRemaining = Math.round(
+      (parseDate(targetExamDate) - parseDate(todayLocal)) / 86_400_000
+    );
+    if (daysRemaining > 0)
+      return `${daysRemaining} hari lagi menuju ujian JLPT (${targetExamDate}).`;
+    if (daysRemaining === 0) return `Hari ini! Ujian JLPT adalah hari ini (${targetExamDate}).`;
+    return `Sudah lewat ${-daysRemaining} hari sejak tanggal target ujian (${targetExamDate}).`;
+  })();
+
+  const allReviewCards = services.review.getAllCards();
+  const enrolledVocabularyIds = new Set(
+    allReviewCards.filter((c) => c.targetType === 'vocabulary').map((c) => c.targetId)
+  );
+  const enrolledVocabularyCount = vocabularyList.filter((v) =>
+    enrolledVocabularyIds.has(v.contentKey)
+  ).length;
+  const enrolledKanjiIds = new Set(
+    allReviewCards.filter((c) => c.targetType === 'kanji').map((c) => c.targetId)
+  );
+  const enrolledKanjiCount = kanjiList.filter((k) => enrolledKanjiIds.has(k.contentKey)).length;
+  const grammarModuleLessons = getLessonsByModule('MOD-003');
+  const grammarCompletedCount = grammarModuleLessons.filter(
+    (l) => progressMap.get(l.contentKey)?.completedAt
+  ).length;
+  const coveragePercent = (done: number, total: number): number =>
+    total > 0 ? Math.round((done / total) * 100) : 0;
+  const unenrolledCount =
+    vocabularyList.length - enrolledVocabularyCount + (kanjiList.length - enrolledKanjiCount);
+  const newCardRecommendation = Math.min(unenrolledCount, 10);
   const primaryLesson = recommended[0];
   const rpgLevel = Math.floor(totalXp / 100) + 1;
 
@@ -206,6 +248,76 @@ export default function DashboardPage() {
           <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
             Ambang: {settings.masteryThresholdPercent}%
           </div>
+        </div>
+      </section>
+
+      {/* Target N5 */}
+      <section className="theme-card p-4 sm:p-6 space-y-3 sm:space-y-4">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display flex items-center gap-2">
+          <Target className="w-4 h-4 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
+          Target N5
+        </h2>
+
+        {targetCountdownText ? (
+          <p className="text-sm text-[var(--color-text-secondary)]">{targetCountdownText}</p>
+        ) : (
+          <p className="text-sm text-[var(--color-text-secondary)]">
+            Belum ada tanggal target ujian.{' '}
+            <Link
+              to="/settings"
+              className="font-medium text-[var(--color-primary)] hover:underline"
+            >
+              Tetapkan di Pengaturan →
+            </Link>
+          </p>
+        )}
+
+        <div className="space-y-2.5">
+          {[
+            {
+              label: 'Kosakata terdaftar',
+              done: enrolledVocabularyCount,
+              total: vocabularyList.length,
+            },
+            { label: 'Kanji terdaftar', done: enrolledKanjiCount, total: kanjiList.length },
+            {
+              label: 'Grammar (MOD-003)',
+              done: grammarCompletedCount,
+              total: grammarModuleLessons.length,
+            },
+          ].map((item) => (
+            <div key={item.label} className="space-y-1">
+              <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] sm:text-xs text-[var(--color-text-secondary)]">
+                <span>{item.label}</span>
+                <span className="font-medium text-[var(--color-text)] tabular-nums">
+                  {item.done}/{item.total} ({coveragePercent(item.done, item.total)}%)
+                </span>
+              </div>
+              <div className="h-1.5 w-full rounded-full theme-progress-track overflow-hidden">
+                <div
+                  className="h-full theme-progress-fill transition-all"
+                  style={{ width: `${coveragePercent(item.done, item.total)}%` }}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="pt-3 border-t theme-divider space-y-1 text-sm">
+          <p className="text-[var(--color-text-secondary)]">
+            <Link
+              to="/review"
+              className="font-medium text-[var(--color-primary)] hover:underline"
+            >
+              {dueCounts.dueNow} kartu jatuh tempo
+            </Link>{' '}
+            untuk direview hari ini.
+          </p>
+          <p className="text-[var(--color-text-secondary)]">
+            {unenrolledCount > 0
+              ? `Pelajari hingga ${newCardRecommendation} kartu baru (kosakata/kanji belum terdaftar) sebagai tambahan hari ini.`
+              : 'Semua kosakata dan kanji di kamus sudah terdaftar di review.'}
+          </p>
         </div>
       </section>
 

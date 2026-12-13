@@ -83,7 +83,7 @@ export const AttemptResponseSchema = z.object({
 
 export const ReviewCardSchema = z.object({
   id: z.string().min(1),
-  targetType: z.enum(['vocabulary', 'kanji', 'kana', 'personal']),
+  targetType: z.enum(['vocabulary', 'kanji', 'kana', 'personal', 'grammar']),
   targetId: z.string().min(1),
   state: z.enum(['new', 'learning', 'review']),
   dueAt: z.string().min(1),

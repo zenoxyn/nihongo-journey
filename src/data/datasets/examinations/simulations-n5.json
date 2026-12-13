@@ -18,12 +18,8 @@
         "assessmentId": "SIM-001",
         "title": "文字・語彙 (Aksara dan Kosakata)",
         "position": 1,
-        "suggestedMinutes": 15,
+        "suggestedMinutes": 11,
         "questionIds": [
-          "QST-JLP-0001",
-          "QST-JLP-0002",
-          "QST-JLP-0003",
-          "QST-JLP-0004",
           "QST-JLP-0005",
           "QST-JLP-0006",
           "QST-JLP-0007",
@@ -47,9 +43,8 @@
         "assessmentId": "SIM-001",
         "title": "文法 (Tata Bahasa)",
         "position": 2,
-        "suggestedMinutes": 15,
+        "suggestedMinutes": 13,
         "questionIds": [
-          "QST-JLP-0021",
           "QST-JLP-0022",
           "QST-JLP-0023",
           "QST-JLP-0024",
@@ -67,12 +62,15 @@
         "assessmentId": "SIM-001",
         "title": "読解 (Membaca)",
         "position": 3,
-        "suggestedMinutes": 10,
+        "suggestedMinutes": 16,
         "questionIds": [
           "QST-JLP-0032",
           "QST-JLP-0033",
           "QST-JLP-0034",
-          "QST-JLP-0035"
+          "QST-JLP-0035",
+          "QST-GRA-0002",
+          "QST-GRA-0008",
+          "QST-GRA-0014"
         ]
       },
       {
@@ -83,15 +81,16 @@
         "suggestedMinutes": 10,
         "questionIds": [
           "QST-JLP-0036",
-          "QST-JLP-0073"
+          "QST-JLP-0073",
+          "QST-JLP-0110",
+          "QST-RL-0001",
+          "QST-RL-0002",
+          "QST-RL-0003",
+          "QST-RL-0004"
         ]
       }
     ],
     "questionIds": [
-      "QST-JLP-0001",
-      "QST-JLP-0002",
-      "QST-JLP-0003",
-      "QST-JLP-0004",
       "QST-JLP-0005",
       "QST-JLP-0006",
       "QST-JLP-0007",
@@ -108,7 +107,6 @@
       "QST-JLP-0018",
       "QST-JLP-0019",
       "QST-JLP-0020",
-      "QST-JLP-0021",
       "QST-JLP-0022",
       "QST-JLP-0023",
       "QST-JLP-0024",
@@ -123,10 +121,18 @@
       "QST-JLP-0033",
       "QST-JLP-0034",
       "QST-JLP-0035",
+      "QST-GRA-0002",
+      "QST-GRA-0008",
+      "QST-GRA-0014",
       "QST-JLP-0036",
-      "QST-JLP-0073"
+      "QST-JLP-0073",
+      "QST-JLP-0110",
+      "QST-RL-0001",
+      "QST-RL-0002",
+      "QST-RL-0003",
+      "QST-RL-0004"
     ],
-    "contentHash": "43b8c9dbc8dafb9f1b290ddb063fc8eed7fde74e604dc3c8368eb2a312dfd0e7"
+    "contentHash": "2275e5613664919c7bd5b0e01d206da6a90018fdaab4dd80f6720b6abf9337b7"
   },
   {
     "contentKey": "SIM-002",
@@ -147,12 +153,8 @@
         "assessmentId": "SIM-002",
         "title": "文字・語彙 (Aksara dan Kosakata)",
         "position": 1,
-        "suggestedMinutes": 15,
+        "suggestedMinutes": 11,
         "questionIds": [
-          "QST-JLP-0038",
-          "QST-JLP-0039",
-          "QST-JLP-0040",
-          "QST-JLP-0041",
           "QST-JLP-0042",
           "QST-JLP-0043",
           "QST-JLP-0044",
@@ -176,9 +178,8 @@
         "assessmentId": "SIM-002",
         "title": "文法 (Tata Bahasa)",
         "position": 2,
-        "suggestedMinutes": 15,
+        "suggestedMinutes": 13,
         "questionIds": [
-          "QST-JLP-0058",
           "QST-JLP-0059",
           "QST-JLP-0060",
           "QST-JLP-0061",
@@ -196,12 +197,15 @@
         "assessmentId": "SIM-002",
         "title": "読解 (Membaca)",
         "position": 3,
-        "suggestedMinutes": 10,
+        "suggestedMinutes": 16,
         "questionIds": [
           "QST-JLP-0069",
           "QST-JLP-0070",
           "QST-JLP-0071",
-          "QST-JLP-0072"
+          "QST-JLP-0072",
+          "QST-GRA-0020",
+          "QST-GRA-0026",
+          "QST-GRA-0032"
         ]
       },
       {
@@ -212,15 +216,16 @@
         "suggestedMinutes": 10,
         "questionIds": [
           "QST-JLP-0073",
-          "QST-JLP-0036"
+          "QST-JLP-0036",
+          "QST-RL-0005",
+          "QST-RL-0012",
+          "QST-RL-0013",
+          "QST-RL-0014",
+          "QST-RL-0015"
         ]
       }
     ],
     "questionIds": [
-      "QST-JLP-0038",
-      "QST-JLP-0039",
-      "QST-JLP-0040",
-      "QST-JLP-0041",
       "QST-JLP-0042",
       "QST-JLP-0043",
       "QST-JLP-0044",
@@ -237,7 +242,6 @@
       "QST-JLP-0055",
       "QST-JLP-0056",
       "QST-JLP-0057",
-      "QST-JLP-0058",
       "QST-JLP-0059",
       "QST-JLP-0060",
       "QST-JLP-0061",
@@ -252,10 +256,18 @@
       "QST-JLP-0070",
       "QST-JLP-0071",
       "QST-JLP-0072",
+      "QST-GRA-0020",
+      "QST-GRA-0026",
+      "QST-GRA-0032",
       "QST-JLP-0073",
-      "QST-JLP-0036"
+      "QST-JLP-0036",
+      "QST-RL-0005",
+      "QST-RL-0012",
+      "QST-RL-0013",
+      "QST-RL-0014",
+      "QST-RL-0015"
     ],
-    "contentHash": "faec49d90687e9928fedf3c93d0eb2bfee62625bf55314c1a23360ed8d6db338"
+    "contentHash": "0b944aae4b69da9abb0506aa02f22223f844f81f43b7b306d40b7bfc5a3d3941"
   },
   {
     "contentKey": "SIM-003",
@@ -276,12 +288,8 @@
         "assessmentId": "SIM-003",
         "title": "文字・語彙 (Aksara dan Kosakata)",
         "position": 1,
-        "suggestedMinutes": 15,
+        "suggestedMinutes": 11,
         "questionIds": [
-          "QST-JLP-0075",
-          "QST-JLP-0076",
-          "QST-JLP-0077",
-          "QST-JLP-0078",
           "QST-JLP-0079",
           "QST-JLP-0080",
           "QST-JLP-0081",
@@ -305,9 +313,8 @@
         "assessmentId": "SIM-003",
         "title": "文法 (Tata Bahasa)",
         "position": 2,
-        "suggestedMinutes": 15,
+        "suggestedMinutes": 13,
         "questionIds": [
-          "QST-JLP-0095",
           "QST-JLP-0096",
           "QST-JLP-0097",
           "QST-JLP-0098",
@@ -325,12 +332,15 @@
         "assessmentId": "SIM-003",
         "title": "読解 (Membaca)",
         "position": 3,
-        "suggestedMinutes": 10,
+        "suggestedMinutes": 16,
         "questionIds": [
           "QST-JLP-0106",
           "QST-JLP-0107",
           "QST-JLP-0108",
-          "QST-JLP-0109"
+          "QST-JLP-0109",
+          "QST-GRA-0038",
+          "QST-GRA-0044",
+          "QST-GRA-0050"
         ]
       },
       {
@@ -341,15 +351,16 @@
         "suggestedMinutes": 10,
         "questionIds": [
           "QST-JLP-0110",
-          "QST-JLP-0036"
+          "QST-JLP-0036",
+          "QST-JLP-0073",
+          "QST-RL-0016",
+          "QST-RL-0023",
+          "QST-RL-0024",
+          "QST-RL-0025"
         ]
       }
     ],
     "questionIds": [
-      "QST-JLP-0075",
-      "QST-JLP-0076",
-      "QST-JLP-0077",
-      "QST-JLP-0078",
       "QST-JLP-0079",
       "QST-JLP-0080",
       "QST-JLP-0081",
@@ -366,7 +377,6 @@
       "QST-JLP-0092",
       "QST-JLP-0093",
       "QST-JLP-0094",
-      "QST-JLP-0095",
       "QST-JLP-0096",
       "QST-JLP-0097",
       "QST-JLP-0098",
@@ -381,9 +391,17 @@
       "QST-JLP-0107",
       "QST-JLP-0108",
       "QST-JLP-0109",
+      "QST-GRA-0038",
+      "QST-GRA-0044",
+      "QST-GRA-0050",
       "QST-JLP-0110",
-      "QST-JLP-0036"
+      "QST-JLP-0036",
+      "QST-JLP-0073",
+      "QST-RL-0016",
+      "QST-RL-0023",
+      "QST-RL-0024",
+      "QST-RL-0025"
     ],
-    "contentHash": "eb2de1ff0306fca32e4875bbbb8dd8c326172cb8cf1917cdee1038f37d25080b"
+    "contentHash": "792569d6c510c1512bafc14547c417e8129e05b477641c3de25e0d156a709c58"
   }
 ]

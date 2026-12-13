@@ -266,7 +266,7 @@ test('[3 SRS] kartu suspended tidak masuk antrean due', () => {
   assert.equal(counts.dueNow, 1);
 });
 
-test('[3 SRS] enrollFromLesson tidak mendaftarkan grammar', () => {
+test('[3 SRS] enrollFromLesson mendaftarkan grammar (WS2)', () => {
   const { review } = createServices();
   const t = '2026-11-20T10:00:00.000Z';
 
@@ -276,8 +276,10 @@ test('[3 SRS] enrollFromLesson tidak mendaftarkan grammar', () => {
   assert.ok(lesson.contentLinks.every((l) => l.targetType === 'grammar'));
 
   const enrolled = review.enrollFromLesson('LES-GRA-001', t);
-  assert.equal(enrolled, 0);
-  assert.equal(review.getAllCards().length, 0);
+  assert.equal(enrolled, lesson.contentLinks.length);
+  const cards = review.getAllCards();
+  assert.equal(cards.length, lesson.contentLinks.length);
+  assert.ok(cards.every((c) => c.targetType === 'grammar'));
 });
 
 // ---------------------------------------------------------------------------
@@ -344,8 +346,9 @@ test('[4 Abandon] abandonAttempt: in_progress -> abandoned, lalu startOrResume m
 // 5. XP simulasi expired berbatas.
 //    AttemptService.finalizeAttempt (AttemptService.ts:285-287,361-370):
 //    syarat XP simulasi adalah answeredScorableCount / scorableCount >= 0.5
-//    (TERJAWAB, bukan benar). SIM-001 punya 37 soal scorable, jadi minimum
-//    terjawab yang lolos adalah ceil(37/2) = 19 (19/37 >= 0.5), dan 18 gagal.
+//    (TERJAWAB, bukan benar). SIM-001 punya 40 soal scorable (setelah
+//    rebalance WS5), jadi minimum terjawab yang lolos adalah 40/2 = 20,
+//    dan 19 gagal.
 // ---------------------------------------------------------------------------
 
 function runExpiredSimulation(answeredCount: number, mode: 'correct' | 'wrong') {
@@ -370,12 +373,12 @@ function runExpiredSimulation(answeredCount: number, mode: 'correct' | 'wrong') 
   return { xp, expiredAttempt: expired.attempt, scorableCount: scorableResponses.length };
 }
 
-test('[5 XP simulasi expired] tepat di minimum terjawab (19/37, semua salah) -> XP 25 masuk', () => {
+test('[5 XP simulasi expired] tepat di minimum terjawab (20/40, semua salah) -> XP 25 masuk', () => {
   assert.equal(XP_CONFIG.SIMULATION_SUBMITTED, 25);
-  const minAnswered = Math.ceil(37 / 2); // 19
+  const minAnswered = Math.ceil(40 / 2); // 20
   const { xp, expiredAttempt, scorableCount } = runExpiredSimulation(minAnswered, 'wrong');
 
-  assert.equal(scorableCount, 37);
+  assert.equal(scorableCount, 40);
   assert.equal(expiredAttempt.status, 'expired');
   // Semua jawaban salah: correctCount=0 membuktikan syaratnya "terjawab", bukan "benar".
   assert.equal(expiredAttempt.correctCount, 0);
@@ -385,13 +388,13 @@ test('[5 XP simulasi expired] tepat di minimum terjawab (19/37, semua salah) -> 
   assert.equal(simEvents[0].xp, 25);
 });
 
-test('[5 XP simulasi expired] satu soal di bawah minimum terjawab (18/37, semua benar) -> XP tidak masuk', () => {
-  const belowMin = Math.ceil(37 / 2) - 1; // 18
+test('[5 XP simulasi expired] satu soal di bawah minimum terjawab (19/40, semua benar) -> XP tidak masuk', () => {
+  const belowMin = Math.ceil(40 / 2) - 1; // 19
   const { xp, expiredAttempt, scorableCount } = runExpiredSimulation(belowMin, 'correct');
 
-  assert.equal(scorableCount, 37);
+  assert.equal(scorableCount, 40);
   assert.equal(expiredAttempt.status, 'expired');
-  assert.equal(expiredAttempt.correctCount, 18);
+  assert.equal(expiredAttempt.correctCount, 19);
   assert.equal(xp.getTotalXp(), 0);
   assert.equal(xp.getEvents().filter((e) => e.eventType === 'attempt_submitted').length, 0);
 });

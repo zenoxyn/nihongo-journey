@@ -1,0 +1,749 @@
+[
+  {
+    "contentKey": "VERB-001",
+    "word": "食べる",
+    "reading": "たべる",
+    "meaningId": "makan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "3d16354b17f0e64e8c5aceddd72db6b935fe634be30c987923808731e19440a8"
+  },
+  {
+    "contentKey": "VERB-002",
+    "word": "見る",
+    "reading": "みる",
+    "meaningId": "melihat",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "24267b6d12c3044cd353bfbb7508004dea30d3c36c973b1179ef282b88314395"
+  },
+  {
+    "contentKey": "VERB-003",
+    "word": "起きる",
+    "reading": "おきる",
+    "meaningId": "bangun (tidur)",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "12fd1e035c3dee15320dc133333c40d04de5d7b621018e65617c72dc8e1d5853"
+  },
+  {
+    "contentKey": "VERB-004",
+    "word": "寝る",
+    "reading": "ねる",
+    "meaningId": "tidur",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "4ff8642d6c9f24abfa7bc397843dd2ad7afe3bd850cde00f958f406852db3350"
+  },
+  {
+    "contentKey": "VERB-005",
+    "word": "出る",
+    "reading": "でる",
+    "meaningId": "keluar",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "f7fff496284d5efd2db4c37060da5b0b3563cda547b0433a56835c18b8eb4e0a"
+  },
+  {
+    "contentKey": "VERB-006",
+    "word": "売る",
+    "reading": "うる",
+    "meaningId": "menjual",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "1e52755dcb9d5bb6812c762afa8043ff4e03625fdedf58835417d0f2d1084e6c"
+  },
+  {
+    "contentKey": "VERB-007",
+    "word": "教える",
+    "reading": "おしえる",
+    "meaningId": "mengajar",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "20dae0514da8e8a52ca6683197435b22f3243ab70fca8ec2a965317114a12327"
+  },
+  {
+    "contentKey": "VERB-008",
+    "word": "借りる",
+    "reading": "かりる",
+    "meaningId": "meminjam",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "3571fd229c41495e042ec6cf6b462dd19f609908711a2f16f3e7fdaaf5739b41"
+  },
+  {
+    "contentKey": "VERB-009",
+    "word": "着る",
+    "reading": "きる",
+    "meaningId": "memakai (pakaian)",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "38fc8b2c57f78d322b4501bfd170a8862a03c8a7f17b04686849dc83a9b5ca59"
+  },
+  {
+    "contentKey": "VERB-010",
+    "word": "開ける",
+    "reading": "あける",
+    "meaningId": "membuka",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "d825d7ff15e17c8e2571bb5fe05e292ae3a0db67653c9a3eb988b92be9b82cf8"
+  },
+  {
+    "contentKey": "VERB-011",
+    "word": "閉める",
+    "reading": "しめる",
+    "meaningId": "menutup",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "022887f791a317f1dd144c6ba32499293591bf36597b90120be6c632b8719e48"
+  },
+  {
+    "contentKey": "VERB-012",
+    "word": "見せる",
+    "reading": "みせる",
+    "meaningId": "menunjukkan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "87bb1ba9deea127f2d4f325f7fe42d85edd33d79585166c280665a6dd3935982"
+  },
+  {
+    "contentKey": "VERB-013",
+    "word": "忘れる",
+    "reading": "わすれる",
+    "meaningId": "lupa",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "e8bfd65a577e7b05f90d1f2bd8f4969b226b099e757fe9b0385b73288e53586b"
+  },
+  {
+    "contentKey": "VERB-014",
+    "word": "始める",
+    "reading": "はじめる",
+    "meaningId": "memulai",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "dbb023b5a50907660eda8fcfcc896d026eed379e0657ac0021c79fdab48d5e08"
+  },
+  {
+    "contentKey": "VERB-015",
+    "word": "増える",
+    "reading": "ふえる",
+    "meaningId": "bertambah",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "a61e77dbcd6205ecf14d073da37f4790339fc6630c30a722690f2e0dc7195a2d"
+  },
+  {
+    "contentKey": "VERB-016",
+    "word": "落ちる",
+    "reading": "おちる",
+    "meaningId": "jatuh",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "5a697b7ab1001d20502d56249e567b2f8fe1931fa65cca7496d77a9bcf11e46a"
+  },
+  {
+    "contentKey": "VERB-017",
+    "word": "受ける",
+    "reading": "うける",
+    "meaningId": "menerima",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "a8d5f1a97e2d080e91195bca512c1356037a064db02f768f3a6439c57e47677a"
+  },
+  {
+    "contentKey": "VERB-018",
+    "word": "答える",
+    "reading": "こたえる",
+    "meaningId": "menjawab",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "03991b9a0f04e5610a3e9f1a526b99086e5ec12d199ed7637e9761bb1c0c2932"
+  },
+  {
+    "contentKey": "VERB-019",
+    "word": "覚える",
+    "reading": "おぼえる",
+    "meaningId": "menghafal / mengingat",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "5023585d3f7c29fe6130203ec2497124714ff8b86feb8f95f313cba482b64631"
+  },
+  {
+    "contentKey": "VERB-020",
+    "word": "慣れる",
+    "reading": "なれる",
+    "meaningId": "terbiasa",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "533f163ffa09fa6ea5eafc7505e07ccc18edabbd5d43b5b33b972d570c3f855c"
+  },
+  {
+    "contentKey": "VERB-021",
+    "word": "逃げる",
+    "reading": "にげる",
+    "meaningId": "melarikan diri",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "df82072cd3072776850712fb5e2dbfcfb79f88ecca4d7420a446081c36a20a5f"
+  },
+  {
+    "contentKey": "VERB-022",
+    "word": "信じる",
+    "reading": "しんじる",
+    "meaningId": "percaya",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "39cdb086aaf4287c0aaa735437d2fca713bced5390f0321c88ad593fbd474382"
+  },
+  {
+    "contentKey": "VERB-023",
+    "word": "生まれる",
+    "reading": "うまれる",
+    "meaningId": "lahir",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "4cf06873c4cfbad239af6e6a9257c367fd932c641d23bd256168773292397c87"
+  },
+  {
+    "contentKey": "VERB-024",
+    "word": "数える",
+    "reading": "かぞえる",
+    "meaningId": "menghitung",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "d6d82b43a88a8adc814471569333ec0bf7848da5c32705e7cd1c2316d44af82f"
+  },
+  {
+    "contentKey": "VERB-025",
+    "word": "比べる",
+    "reading": "くらべる",
+    "meaningId": "membandingkan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "6f5855525ab4292cd68248cf4b6b996ffb0c47b08feaa8b488e8daa2a5ff7473"
+  },
+  {
+    "contentKey": "VERB-026",
+    "word": "越える",
+    "reading": "こえる",
+    "meaningId": "melewati",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "12b3925efae2cfb945b9d073cef0a2e98a619a895dcb6f52cbfe47b062ec4558"
+  },
+  {
+    "contentKey": "VERB-027",
+    "word": "決める",
+    "reading": "きめる",
+    "meaningId": "memutuskan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "c6e8d79b126143c4b5261ede93aa9dc20cee7d6cb0cec3ed932c9db3d0ffb17f"
+  },
+  {
+    "contentKey": "VERB-028",
+    "word": "浴びる",
+    "reading": "あびる",
+    "meaningId": "mandi (menguyur)",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "399c9e22c12c021016a0404e6eaa2affebf4511275fac61a734bb42416450223"
+  },
+  {
+    "contentKey": "VERB-029",
+    "word": "掛ける",
+    "reading": "かける",
+    "meaningId": "menggantung / menaruh",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "ee1c82e7481749ac1e44f86497e70581085c2fd0c81a820518176db6d51aaf39"
+  },
+  {
+    "contentKey": "VERB-030",
+    "word": "聞こえる",
+    "reading": "きこえる",
+    "meaningId": "terdengar",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "6e38cddfbb8b321638dd7b4ee6badaf0ac0ea3c705301721131feea5c9c8f4d9"
+  },
+  {
+    "contentKey": "VERB-031",
+    "word": "買う",
+    "reading": "かう",
+    "meaningId": "membeli",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "4b48a9cc9be9991a45da4bfbe609f8706999ea10b28b2ed08ef7f3dcd64f9fe8"
+  },
+  {
+    "contentKey": "VERB-032",
+    "word": "会う",
+    "reading": "あう",
+    "meaningId": "bertemu",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "e24a12d6da805b7daa41609ede6f069983aefa20c6d0a6bd39840815bada587d"
+  },
+  {
+    "contentKey": "VERB-033",
+    "word": "洗う",
+    "reading": "あらう",
+    "meaningId": "mencuci",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "98a6c630351ab1703146ab506a7edef037faf0cccc4bfafbecce914058ed5167"
+  },
+  {
+    "contentKey": "VERB-034",
+    "word": "思う",
+    "reading": "おもう",
+    "meaningId": "berpikir / merasa",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "cbf4b40a14d90aaf6728bb5875b2c7e582bbd18e73cdc3abc4e87efc6b28d1a8"
+  },
+  {
+    "contentKey": "VERB-035",
+    "word": "言う",
+    "reading": "いう",
+    "meaningId": "berkata",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "d5a7e7d52690e73fe656c434c773b7a0f674a1743facbe2a356770665315bfb8"
+  },
+  {
+    "contentKey": "VERB-036",
+    "word": "習う",
+    "reading": "ならう",
+    "meaningId": "mempelajari",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "1002bbdb14b31ff55110c47573324b3add5261b13f9895551c915ba5379a2c16"
+  },
+  {
+    "contentKey": "VERB-037",
+    "word": "使う",
+    "reading": "つかう",
+    "meaningId": "menggunakan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "1f2254a7384734938375675c25644e0b85e7b54a0cd06e665d94423bb9b82d98"
+  },
+  {
+    "contentKey": "VERB-038",
+    "word": "笑う",
+    "reading": "わらう",
+    "meaningId": "tertawa",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "f62c8730f970d654a882f02089e836ff53978229f9d887441e0d433f1545e84e"
+  },
+  {
+    "contentKey": "VERB-039",
+    "word": "願う",
+    "reading": "ねがう",
+    "meaningId": "berharap / meminta",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "02b20ddfef8efcc9249d4ad0d9f2ba976b7a1598af186e80be55ffc95bbda1d1"
+  },
+  {
+    "contentKey": "VERB-040",
+    "word": "もらう",
+    "reading": "もらう",
+    "meaningId": "menerima (dari orang lain)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "c2e695579c21336d71e17bd1e2a78bade9b2eb95bfb90c6d7eaa043c3e39f036"
+  },
+  {
+    "contentKey": "VERB-041",
+    "word": "書く",
+    "reading": "かく",
+    "meaningId": "menulis",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "8943d2046460bd806e9c3b7fea58cbe6919f82d2974d2e3fbf6f89c86f10104f"
+  },
+  {
+    "contentKey": "VERB-042",
+    "word": "聞く",
+    "reading": "きく",
+    "meaningId": "mendengar / mendengarkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "3ac20fc33585e8e6a479ef780d2a762a8e1c1572c7a82d5131ed5222579438dd"
+  },
+  {
+    "contentKey": "VERB-043",
+    "word": "行く",
+    "reading": "いく",
+    "meaningId": "pergi",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "4bcd1917767151795e919a3e2fd98b696d05035c1e7701b64dc17c0d50556430"
+  },
+  {
+    "contentKey": "VERB-044",
+    "word": "働く",
+    "reading": "はたらく",
+    "meaningId": "bekerja",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "6d2098a6c826b84c177dcbc815ab36cbcd51bbf10e9e16b916d62936195bdb92"
+  },
+  {
+    "contentKey": "VERB-045",
+    "word": "歩く",
+    "reading": "あるく",
+    "meaningId": "berjalan kaki",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "0c5026584fc41445ff20360359758fcf20789bea222c4a2c8ff7249f4f9b8bc1"
+  },
+  {
+    "contentKey": "VERB-046",
+    "word": "置く",
+    "reading": "おく",
+    "meaningId": "meletakkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "2bae6fa3d88300ded05333c344dbf9120683bc54c89fa09b4cdd2d0b9b921a4c"
+  },
+  {
+    "contentKey": "VERB-047",
+    "word": "届く",
+    "reading": "とどく",
+    "meaningId": "sampai (barang tiba)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "0d891caec30063da522f7100cb51280b6d09a140dbac43ecdef02252137a4127"
+  },
+  {
+    "contentKey": "VERB-048",
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "meaningId": "berenang",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "c5334ccb018d23f4b2ff1880f8a0da5ad3c80e236a09511718a6b0a86ef2aaed"
+  },
+  {
+    "contentKey": "VERB-049",
+    "word": "急ぐ",
+    "reading": "いそぐ",
+    "meaningId": "terburu-buru",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "f6892a4b3a27ec8e167e8b0235c95d0fd5fad1cad5c8aeaba4f26d3e9595bda6"
+  },
+  {
+    "contentKey": "VERB-050",
+    "word": "注ぐ",
+    "reading": "そそぐ",
+    "meaningId": "menuangkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "98260917b24364424ba2fa1095f7449b4bc4b2c6b1ed7577d1ec80f2d83c9987"
+  },
+  {
+    "contentKey": "VERB-051",
+    "word": "話す",
+    "reading": "はなす",
+    "meaningId": "berbicara",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "2a012a52ed19b3ba5cc67bc8431804d42d059a8b146346c29f74c3f52b03aeb9"
+  },
+  {
+    "contentKey": "VERB-052",
+    "word": "貸す",
+    "reading": "かす",
+    "meaningId": "meminjamkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "2d8012d48fb25342e75a557f0a9120188e5ea9e079af91066866f90c5fa51dd8"
+  },
+  {
+    "contentKey": "VERB-053",
+    "word": "出す",
+    "reading": "だす",
+    "meaningId": "mengeluarkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "05fb3bdfcd98c3ac3f5cb551f0a55d7fb476ba92b0a24462e03b155f7bcfeffa"
+  },
+  {
+    "contentKey": "VERB-054",
+    "word": "押す",
+    "reading": "おす",
+    "meaningId": "mendorong / menekan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "20099cc32abe4c31394ed61b95aa0171397104d2255d7d5088ee0ce183ac4ece"
+  },
+  {
+    "contentKey": "VERB-055",
+    "word": "返す",
+    "reading": "かえす",
+    "meaningId": "mengembalikan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "d3e0843e951976eb69c83d5e41257a8be9c32bf3b6ec19add0ab46f04addc40a"
+  },
+  {
+    "contentKey": "VERB-056",
+    "word": "探す",
+    "reading": "さがす",
+    "meaningId": "mencari",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "fae7c9689a4987d2f131429daf41f44d278eeddeb27d96952b12d256a3c00697"
+  },
+  {
+    "contentKey": "VERB-057",
+    "word": "消す",
+    "reading": "けす",
+    "meaningId": "memadamkan / menghapus",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "819f895115853ea60457286e964d293a89def496ac78e118ed3faad5d1bb408d"
+  },
+  {
+    "contentKey": "VERB-058",
+    "word": "直す",
+    "reading": "なおす",
+    "meaningId": "memperbaiki",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "b3aac8a504ffbd0a7c040cb20eeb67db50302f1300aedc1993debc209cfddd92"
+  },
+  {
+    "contentKey": "VERB-059",
+    "word": "立つ",
+    "reading": "たつ",
+    "meaningId": "berdiri",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "eb576028469bd04835061d92d5f0c35637a67339ad9ac578a0a95a28caa3efa1"
+  },
+  {
+    "contentKey": "VERB-060",
+    "word": "待つ",
+    "reading": "まつ",
+    "meaningId": "menunggu",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "3295386ed84efdf6edfa10f2090373aac0af41c1fcf8be3ed7d4c90eb152f900"
+  },
+  {
+    "contentKey": "VERB-061",
+    "word": "持つ",
+    "reading": "もつ",
+    "meaningId": "memegang / membawa",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "a9b37b1badd13bc56947016f5f9037b6863fda65cc7923004d3cdfbfe82712b5"
+  },
+  {
+    "contentKey": "VERB-062",
+    "word": "打つ",
+    "reading": "うつ",
+    "meaningId": "memukul",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "41117ae3288f2656571726957c93ef993ecd7fa6255e2d93aac8ac147f6c1261"
+  },
+  {
+    "contentKey": "VERB-063",
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "meaningId": "meninggal / mati",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "5c81ceb2e26d5653f4fd08b102dcd57d8eb4fcb1111c9801cc7de6acff189591"
+  },
+  {
+    "contentKey": "VERB-064",
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "meaningId": "bermain",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "dad5af6571b28a8559c83ed5090080d54a61f45052af9a3562a0a7181572ba57"
+  },
+  {
+    "contentKey": "VERB-065",
+    "word": "呼ぶ",
+    "reading": "よぶ",
+    "meaningId": "memanggil",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "79efa4af6cad3afa88ec2a604abd3df04096107369217bf55f72aee65b2c783f"
+  },
+  {
+    "contentKey": "VERB-066",
+    "word": "学ぶ",
+    "reading": "まなぶ",
+    "meaningId": "belajar / mempelajari",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "89b6777dcb1a68d60a2cc020a44146dd4a74970e8f6daf998e7d64bcf9ba1fa5"
+  },
+  {
+    "contentKey": "VERB-067",
+    "word": "読む",
+    "reading": "よむ",
+    "meaningId": "membaca",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "3dd113789242fdc4e506ee0de0d4da053126bbb91f3f3ed201720ff4f2b19081"
+  },
+  {
+    "contentKey": "VERB-068",
+    "word": "飲む",
+    "reading": "のむ",
+    "meaningId": "minum",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "44566769aef4550d140b9496e39eb43972c63b220f102d49dfc9c8ddb9db2ed8"
+  },
+  {
+    "contentKey": "VERB-069",
+    "word": "住む",
+    "reading": "すむ",
+    "meaningId": "tinggal",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "1803c7698a917e2c7ce188489714097cf0c3ef50760c14725589ef61debbf01d"
+  },
+  {
+    "contentKey": "VERB-070",
+    "word": "頼む",
+    "reading": "たのむ",
+    "meaningId": "meminta (tolong)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "ba6c52c4d2c4957ad39fb2aac902e8e04e3988078b9832b883574d4aacbc28bc"
+  },
+  {
+    "contentKey": "VERB-071",
+    "word": "進む",
+    "reading": "すすむ",
+    "meaningId": "maju",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "430428dc65d9b6827aaacfc67bee0110595e0ba7384ccd34d13223e20db86e00"
+  },
+  {
+    "contentKey": "VERB-072",
+    "word": "帰る",
+    "reading": "かえる",
+    "meaningId": "pulang",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "1a1ce8de0a2a1c6efc9f2456a629b4e45bd918c6e30ed202dc131d4139ab80cf"
+  },
+  {
+    "contentKey": "VERB-073",
+    "word": "入る",
+    "reading": "はいる",
+    "meaningId": "masuk",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "dc8084f9dbe4fd98637a2b5e54c67f058120ff658f9c2b376d8b54fc40f738b3"
+  },
+  {
+    "contentKey": "VERB-074",
+    "word": "知る",
+    "reading": "しる",
+    "meaningId": "tahu / mengenal",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "386740ee905cbfe4e9159673fde9f76d6d7a19201ee641d985eb4f4d4f05ac26"
+  },
+  {
+    "contentKey": "VERB-075",
+    "word": "走る",
+    "reading": "はしる",
+    "meaningId": "berlari",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "9384bc3adfaa27947dea37ed35c235fdcafaf23c9ae7eab7c1b2a9181b3e6358"
+  },
+  {
+    "contentKey": "VERB-076",
+    "word": "作る",
+    "reading": "つくる",
+    "meaningId": "membuat",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "e976d2b5a63b30bc42210615476d398ecf5a1f3acf7e2936c155f6d90ae2ab1e"
+  },
+  {
+    "contentKey": "VERB-077",
+    "word": "切る",
+    "reading": "きる",
+    "meaningId": "memotong",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "f75497bb6c4ea8b7dab36c59e259f8ee3eba10c34e83ac3e8ce79a65ff5d2a9d"
+  },
+  {
+    "contentKey": "VERB-078",
+    "word": "送る",
+    "reading": "おくる",
+    "meaningId": "mengirim",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "889222f69c4cd1fc7c7965df7a853a1a7be1b08219d8647a112c6456c4c8430a"
+  },
+  {
+    "contentKey": "VERB-079",
+    "word": "撮る",
+    "reading": "とる",
+    "meaningId": "memotret / mengambil (gambar)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "95a24f10944fe3f1c6a5e2cdbe7da795d976011da3d0eadd7f39e2b9a32a736a"
+  },
+  {
+    "contentKey": "VERB-080",
+    "word": "取る",
+    "reading": "とる",
+    "meaningId": "mengambil",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "22929112a876101f5a2e7bd46985bc8d9e1d21414a5292e54afb162ba84ee687"
+  },
+  {
+    "contentKey": "VERB-081",
+    "word": "する",
+    "reading": "する",
+    "meaningId": "melakukan",
+    "group": "irregular",
+    "status": "published",
+    "contentHash": "f257f19f037b51c877a25e43fdf45c10f89f070772f559eb5c972caedb41fd39"
+  },
+  {
+    "contentKey": "VERB-082",
+    "word": "来る",
+    "reading": "くる",
+    "meaningId": "datang",
+    "group": "irregular",
+    "status": "published",
+    "contentHash": "84f9a728e1b7f598168696062a7571bfb7493743dc89141b043b5ea9f4fca0d2"
+  },
+  {
+    "contentKey": "VERB-083",
+    "word": "ある",
+    "reading": "ある",
+    "meaningId": "ada (benda mati)",
+    "group": "irregular",
+    "status": "published",
+    "contentHash": "790d1e8bd41e6a9a3fe99454b1000b2614e0b488a07ab9544cf618c67493b142"
+  }
+]

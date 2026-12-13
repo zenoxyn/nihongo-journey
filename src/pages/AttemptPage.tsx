@@ -500,23 +500,80 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
           </div>
 
           {/* Simulation Section Breakdown */}
-          {attempt.sectionScores && assessment.sections.length > 0 && (
-            <div className="pt-4 border-t theme-divider space-y-2.5">
-              <h2 className="text-sm font-semibold text-[var(--color-text)]">Skor Per Bagian</h2>
-              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-                {assessment.sections.map((sec) => (
-                  <div key={sec.contentKey} className="p-3 theme-card-subtle">
-                    <div className="text-xs text-[var(--color-text-secondary)] line-clamp-1">
-                      {sec.title}
-                    </div>
-                    <div className="text-lg font-bold text-[var(--color-primary)] tabular-nums mt-0.5">
-                      {Math.round(attempt.sectionScores?.[sec.contentKey] ?? 0)}%
-                    </div>
-                  </div>
-                ))}
+          {attempt.sectionScores && assessment.sections.length > 0 && (() => {
+            // Per-section pass threshold mirrors JLPT (38/60 ≈ 63%).
+            const SECTION_PASS_PERCENT = 63;
+            const sectionScore = (contentKey: string) =>
+              attempt.sectionScores?.[contentKey] ?? 0;
+            const orderedSections = [...assessment.sections].sort(
+              (a, b) => a.position - b.position,
+            );
+            const weakestSection = orderedSections.reduce(
+              (weakest, sec) =>
+                sectionScore(sec.contentKey) < sectionScore(weakest.contentKey) ? sec : weakest,
+              orderedSections[0],
+            );
+            const weakestScore = sectionScore(weakestSection.contentKey);
+            const weakestPercent = Math.round(weakestScore);
+            const moduleForSection = (title: string) => {
+              if (title.includes('文字') || title.includes('語彙'))
+                return { id: 'MOD-002', label: 'Kosakata' };
+              if (title.includes('文法')) return { id: 'MOD-003', label: 'Tata Bahasa' };
+              return { id: 'MOD-005', label: 'Reading & Listening' };
+            };
+            const weakestModule = moduleForSection(weakestSection.title);
+            return (
+              <div className="pt-4 border-t theme-divider space-y-2.5">
+                <h2 className="text-sm font-semibold text-[var(--color-text)]">Skor Per Bagian</h2>
+                <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                  {assessment.sections.map((sec) => {
+                    const passed =
+                      sectionScore(sec.contentKey) >= SECTION_PASS_PERCENT;
+                    return (
+                      <div key={sec.contentKey} className="p-3 theme-card-subtle">
+                        <div className="text-xs text-[var(--color-text-secondary)] line-clamp-1">
+                          {sec.title}
+                        </div>
+                        <div className="text-lg font-bold text-[var(--color-primary)] tabular-nums mt-0.5">
+                          {Math.round(sectionScore(sec.contentKey))}%
+                        </div>
+                        <span
+                          data-testid={`section-status-${sec.contentKey}`}
+                          className={`inline-block mt-1.5 px-2 py-0.5 rounded-full border text-[11px] font-medium ${
+                            passed ? 'theme-banner-success' : 'theme-banner-danger'
+                          }`}
+                        >
+                          {passed ? 'Lulus bagian ini' : 'Belum lulus bagian ini'}
+                        </span>
+                      </div>
+                    );
+                  })}
+                </div>
+                {weakestScore < SECTION_PASS_PERCENT && (
+                  <p
+                    data-testid="section-recommendation"
+                    className="p-3 theme-card-subtle text-xs sm:text-sm text-[var(--color-text-secondary)]"
+                  >
+                    Rekomendasi: Bagian terlemah Anda adalah{' '}
+                    <span className="font-semibold text-[var(--color-text)]">
+                      {weakestSection.title}
+                    </span>{' '}
+                    ({weakestPercent}%). Pelajari kembali materi di modul{' '}
+                    <span className="font-semibold text-[var(--color-text)]">
+                      {weakestModule.label} ({weakestModule.id})
+                    </span>{' '}
+                    untuk memperkuat bagian ini.{' '}
+                    <Link
+                      to={`/modules/${weakestModule.id}`}
+                      className="font-medium text-[var(--color-primary)] hover:underline whitespace-nowrap"
+                    >
+                      Buka modul {weakestModule.label}
+                    </Link>
+                  </p>
+                )}
               </div>
-            </div>
-          )}
+            );
+          })()}
 
           {/* Review mode toggle */}
           <div className="pt-3 border-t theme-divider flex flex-wrap items-center justify-between gap-2.5">

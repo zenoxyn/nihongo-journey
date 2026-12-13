@@ -3,7 +3,7 @@
   "unitId": "UNIT-061",
   "area": "reading",
   "title": "Reading: Kata dan frasa",
-  "description": "Latihan reading bertema kata dan frasa dengan 3 materi.",
+  "description": "Latihan reading bertema kata dan frasa dengan 5 materi.",
   "sequence": 1,
   "levelCode": "L1",
   "pathPosition": 48,
@@ -127,6 +127,80 @@
       "blockType": "summary",
       "title": "Ringkasan",
       "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-019",
+          "title": "Tanda di sekolah",
+          "type": "words",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "教室 / 図書館 / 事務所",
+              "reading": "きょうしつ / としょかん / じむしょ",
+              "romaji": "kyōshitsu / toshokan / jimusho",
+              "translationId": "Ruang kelas / Perpustakaan / Kantor administrasi"
+            },
+            {
+              "speaker": null,
+              "japanese": "トイレ / 階段 / 窓口",
+              "reading": "トイレ / かいだん / まどぐち",
+              "romaji": "toire / kaidan / madoguchi",
+              "translationId": "Toilet / Tangga / Loket layanan"
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "教室",
+              "reading": "きょうしつ",
+              "meaningId": "ruang kelas"
+            },
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            }
+          ]
+        },
+        {
+          "id": "RDG-020",
+          "title": "Tanda di kota",
+          "type": "words",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "銀行 / 郵便局 / 交番",
+              "reading": "ぎんこう / ゆうびんきょく / こうばん",
+              "romaji": "ginkō / yūbinkyoku / kōban",
+              "translationId": "Bank / Kantor pos / Pos polisi"
+            },
+            {
+              "speaker": null,
+              "japanese": "出口 / 入口 / 駐車場",
+              "reading": "でぐち / いりぐち / ちゅうしゃじょう",
+              "romaji": "deguchi / iriguchi / chūshajō",
+              "translationId": "Pintu keluar / Pintu masuk / Tempat parkir"
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "銀行",
+              "reading": "ぎんこう",
+              "meaningId": "bank"
+            },
+            {
+              "word": "郵便局",
+              "reading": "ゆうびんきょく",
+              "meaningId": "kantor pos"
+            }
+          ]
+        }
+      ]
     }
   ],
   "contentLinks": [],
@@ -137,5 +211,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "1e408c8d98fe0d6053ed45bdf3d0ccb24031265dcaca4a45c85f59735efaa56a"
+  "contentHash": "528c268d6b0a3825d0b036269c98e0c652f797d1153cb0e6899aafc497f20539"
 }

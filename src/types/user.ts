@@ -82,7 +82,7 @@ export interface AttemptResponse {
   questionSnapshot: QuestionSnapshot;
 }
 
-export type ReviewTargetType = 'vocabulary' | 'kanji' | 'kana' | 'personal';
+export type ReviewTargetType = 'vocabulary' | 'kanji' | 'kana' | 'personal' | 'grammar';
 export type ReviewRating = 'again' | 'hard' | 'good' | 'easy';
 
 export interface ReviewCard {

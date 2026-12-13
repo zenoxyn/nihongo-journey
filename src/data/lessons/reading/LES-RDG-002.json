@@ -3,7 +3,7 @@
   "unitId": "UNIT-061",
   "area": "reading",
   "title": "Reading: Kalimat dasar",
-  "description": "Latihan reading bertema kalimat dasar dengan 3 materi.",
+  "description": "Latihan reading bertema kalimat dasar dengan 5 materi.",
   "sequence": 2,
   "levelCode": "L1",
   "pathPosition": 65,
@@ -127,6 +127,80 @@
       "blockType": "summary",
       "title": "Ringkasan",
       "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-021",
+          "title": "Jadwal pelajaran Senin",
+          "type": "sentences",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "月曜日は九時から日本語の授業があります。授業の前に、漢字を勉強します。",
+              "reading": "げつようび は くじ から にほんご の じゅぎょう が あります。じゅぎょう の まえ に、 かんじ を べんきょう します。",
+              "romaji": "Getsuyōbi wa kuji kara nihongo no jugyō ga arimasu. Jugyō no mae ni, kanji o benkyō shimasu.",
+              "translationId": "Hari Senin ada pelajaran bahasa Jepang dari jam 9. Sebelum pelajaran, saya belajar kanji."
+            },
+            {
+              "speaker": null,
+              "japanese": "授業は十時半までです。終わった後、友達と話します。",
+              "reading": "じゅぎょう は じゅうじはん まで です。おわった あと、 ともだち と はなします。",
+              "romaji": "Jugyō wa jūjihan made desu. Owatta ato, tomodachi to hanashimasu.",
+              "translationId": "Pelajaran sampai pukul setengah sebelas. Setelah selesai, saya berbicara dengan teman."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "授業",
+              "reading": "じゅぎょう",
+              "meaningId": "pelajaran di kelas"
+            },
+            {
+              "word": "漢字",
+              "reading": "かんじ",
+              "meaningId": "huruf Kanji"
+            }
+          ]
+        },
+        {
+          "id": "RDG-022",
+          "title": "Jadwal sore hari",
+          "type": "sentences",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "私は四時に学校から帰ります。家で宿題をして、五時に友達と公園へ行きます。",
+              "reading": "わたし は よじ に がっこう から かえります。いえ で しゅくだい を して、 ごじ に ともだち と こうえん へ いきます。",
+              "romaji": "Watashi wa yoji ni gakkō kara kaerimasu. Ie de shukudai o shite, goji ni tomodachi to kōen e ikimasu.",
+              "translationId": "Saya pulang dari sekolah pukul 4. Mengerjakan PR di rumah, pukul 5 pergi ke taman bersama teman."
+            },
+            {
+              "speaker": null,
+              "japanese": "公園でサッカーをします。六時半に家へ帰ります。",
+              "reading": "こうえん で サッカー を します。ろくじはん に いえ へ かえります。",
+              "romaji": "Kōen de sakkā o shimasu. Rokujihan ni ie e kaerimasu.",
+              "translationId": "Di taman saya bermain sepak bola. Pukul setengah tujuh saya pulang ke rumah."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "学校",
+              "reading": "がっこう",
+              "meaningId": "sekolah"
+            },
+            {
+              "word": "宿題",
+              "reading": "しゅくだい",
+              "meaningId": "pekerjaan rumah (dari sekolah)"
+            }
+          ]
+        }
+      ]
     }
   ],
   "contentLinks": [],
@@ -137,5 +211,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "226bf329b28ca62c72ab69b1ad8f4e17f74c11c0935cfb82a5446de4c3f41e65"
+  "contentHash": "a2660e160c7f24a9d78c9b168eb5ed918ae31d4c0b3512b68dc556d5fc9b1c8c"
 }

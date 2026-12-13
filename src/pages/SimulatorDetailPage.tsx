@@ -1,6 +1,12 @@
 import { ArrowLeft, ArrowRight, Clock, Info, Volume2 } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
-import { getAssessmentById } from '@/src/content/contentRegistry';
+import {
+  ALL_QUESTION_MODULE_IDS,
+  getAssessmentById,
+  loadPassages,
+  loadQuestionsForModules,
+} from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { useTheme } from '@/src/theme';
 
@@ -9,6 +15,25 @@ export default function SimulatorDetailPage() {
   const { services, revision } = useApp();
   void revision;
   const { labels } = useTheme();
+
+  // Simulations now draw questions from several modules (MOD-003 grammar,
+  // MOD-005 reading/listening, MOD-006 JLPT), while the attempt loader only
+  // loads the assessment's own module (MOD-006) and AttemptService refuses
+  // to start with unresolved questions. Preload every question module and
+  // the passages here so "Mulai Simulasi" can resolve all questionIds.
+  const [questionsReady, setQuestionsReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void Promise.allSettled([
+      loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]),
+      loadPassages(),
+    ]).then(() => {
+      if (!cancelled) setQuestionsReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const sim = getAssessmentById(simulationId);
   if (!sim || sim.assessmentType !== 'simulation') {
@@ -26,6 +51,12 @@ export default function SimulatorDetailPage() {
 
   const attempts = services.attempts.getAttemptsForAssessment(sim.contentKey);
   const inProg = attempts.find((a) => a.status === 'in_progress');
+  const latestFinalAttempt = attempts.find(
+    (a) =>
+      (a.status === 'submitted' || a.status === 'expired') &&
+      a.sectionScores !== null &&
+      sim.sections.length > 0,
+  );
 
   return (
     <div className="space-y-4 sm:space-y-6 max-w-3xl">
@@ -48,14 +79,24 @@ export default function SimulatorDetailPage() {
             </h1>
             <p className="text-xs sm:text-sm text-[var(--color-text-secondary)]">{sim.instructions}</p>
           </div>
-          <Link
-            to={`/assessments/${sim.contentKey}/attempt`}
-            state={{ from: `/simulator/${sim.contentKey}` }}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 theme-btn-primary text-sm font-medium whitespace-nowrap shrink-0"
-          >
-            {inProg ? 'Lanjutkan Simulasi' : 'Mulai Simulasi'}
-            <ArrowRight className="w-4 h-4" />
-          </Link>
+          {questionsReady ? (
+            <Link
+              to={`/assessments/${sim.contentKey}/attempt`}
+              state={{ from: `/simulator/${sim.contentKey}` }}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 theme-btn-primary text-sm font-medium whitespace-nowrap shrink-0"
+            >
+              {inProg ? 'Lanjutkan Simulasi' : 'Mulai Simulasi'}
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          ) : (
+            <button
+              type="button"
+              disabled
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 theme-btn-secondary text-sm font-medium whitespace-nowrap shrink-0 opacity-60"
+            >
+              Memuat soal…
+            </button>
+          )}
         </div>
 
         <div className="flex flex-wrap items-center gap-4 text-xs text-[var(--color-text-secondary)] tabular-nums pt-2 border-t theme-divider">
@@ -122,6 +163,19 @@ export default function SimulatorDetailPage() {
                   <div className="text-xs text-[var(--color-muted)] tabular-nums">
                     {new Date(a.startedAt).toLocaleString('id-ID')}
                   </div>
+                  {latestFinalAttempt && a.id === latestFinalAttempt.id && (
+                    <div
+                      data-testid="attempt-section-summary"
+                      className="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-xs text-[var(--color-text-secondary)] tabular-nums"
+                    >
+                      {sim.sections.map((sec) => (
+                        <span key={sec.contentKey}>
+                          {sec.title}:{' '}
+                          {Math.round(latestFinalAttempt.sectionScores?.[sec.contentKey] ?? 0)}%
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </div>
                 <div className="font-semibold tabular-nums">
                   {a.scorePercent !== null ? `${Math.round(a.scorePercent)}%` : 'Sedang berjalan →'}

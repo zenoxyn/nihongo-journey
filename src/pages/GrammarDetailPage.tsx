@@ -1,10 +1,14 @@
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Check, PlusCircle } from 'lucide-react';
 import { Link, useParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { getExamplesByGrammar, getGrammarById } from '@/src/content/contentRegistry';
+import { useApp } from '@/src/context/AppContext';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 
 export default function GrammarDetailPage() {
   const { grammarId = '' } = useParams();
+  const { services, bumpRevision, revision, showToast } = useApp();
+  void revision;
   const pattern = getGrammarById(grammarId);
 
   if (!pattern) {
@@ -19,6 +23,24 @@ export default function GrammarDetailPage() {
   }
 
   const examples = getExamplesByGrammar(pattern.contentKey);
+  const existingCard = services.review.findCardByTarget('grammar', pattern.contentKey);
+
+  const handleAddToSrs = () => {
+    let res: ReturnType<typeof services.review.enrollCard>;
+    try {
+      res = services.review.enrollCard('grammar', pattern.contentKey, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+    showToast(
+      res.created
+        ? `"${pattern.name}" ditambahkan ke antrean Review SRS.`
+        : `"${pattern.name}" sudah terdaftar di Review SRS.`,
+      'success'
+    );
+  };
 
   return (
     <div className="space-y-6 max-w-3xl">
@@ -45,6 +67,18 @@ export default function GrammarDetailPage() {
           {pattern.structure}
         </div>
         <p className="text-sm text-[var(--color-text-secondary)]">{pattern.functionText}</p>
+        <div>
+          <button
+            type="button"
+            onClick={handleAddToSrs}
+            className={`inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 text-xs font-medium ${
+              existingCard ? 'theme-banner-success rounded-lg' : 'theme-btn-primary'
+            }`}
+          >
+            {existingCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
+            {existingCard ? 'Terdaftar di Review SRS' : 'Tambahkan ke Review SRS'}
+          </button>
+        </div>
       </header>
 
       <section className="theme-card p-4 sm:p-6 space-y-3">

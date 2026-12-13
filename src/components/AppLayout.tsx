@@ -5,6 +5,7 @@ import {
   BookX,
   Compass,
   FileCheck2,
+  Headphones,
   Home,
   Layers,
   Map,
@@ -13,6 +14,7 @@ import {
   NotebookPen,
   Palette,
   RefreshCw,
+  Repeat,
   ScrollText,
   Settings,
   Shield,
@@ -164,6 +166,18 @@ export function AppLayout() {
       to: '/progress',
       label: labels.navProgress,
       icon: themeId === 'travel' ? Stamp : Award,
+    },
+    {
+      to: '/conjugation',
+      label: 'Konjugasi',
+      shortLabel: 'Konjugasi',
+      icon: Repeat,
+    },
+    {
+      to: '/dictation',
+      label: 'Latihan Dengar',
+      shortLabel: 'Latihan Dengar',
+      icon: Headphones,
     },
   ];
 

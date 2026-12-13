@@ -3,7 +3,7 @@
   "unitId": "UNIT-061",
   "area": "reading",
   "title": "Reading: Teks aktivitas sehari-hari",
-  "description": "Latihan reading bertema teks aktivitas sehari-hari dengan 3 materi.",
+  "description": "Latihan reading bertema teks aktivitas sehari-hari dengan 5 materi.",
   "sequence": 5,
   "levelCode": "L2",
   "pathPosition": 111,
@@ -112,6 +112,80 @@
       "blockType": "summary",
       "title": "Ringkasan",
       "payload": "Jawab soal pemahaman bacaan di bagian latihan dan evaluasi."
+    },
+    {
+      "blockType": "main_material",
+      "title": "Teks Bacaan",
+      "payload": [
+        {
+          "id": "RDG-027",
+          "title": "Catatan harian: memasak di rumah",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は初めて晩ごはんを作りました。台所で野菜を洗って、卵を一つ割りました。",
+              "reading": "きょう は はじめて ばんごはん を つくりました。だいどころ で やさい を あらって、 たまご を ひとつ わりました。",
+              "romaji": "Kyō wa hajimete bangohan o tsukurimashita. Daidokoro de yasai o aratte, tamago o hitotsu warimashita.",
+              "translationId": "Hari ini pertama kali saya membuat makan malam. Di dapur saya mencuci sayur dan memecahkan satu telur."
+            },
+            {
+              "speaker": null,
+              "japanese": "料理は簡単じゃなかったですが、とてもおいしかったです。",
+              "reading": "りょうり は かんたん じゃなかった です が、 とても おいしかった です。",
+              "romaji": "Ryōri wa kantan janakatta desu ga, totemo oishikatta desu.",
+              "translationId": "Memasaknya tidak mudah, tetapi sangat enak."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "晩ごはん",
+              "reading": "ばんごはん",
+              "meaningId": "makan malam"
+            },
+            {
+              "word": "野菜",
+              "reading": "やさい",
+              "meaningId": "sayur"
+            }
+          ]
+        },
+        {
+          "id": "RDG-028",
+          "title": "Catatan harian: sore yang tenang",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "夕方、部屋で音楽を聞きました。窓の外は静かで、猫が庭にいます。",
+              "reading": "ゆうがた、 へや で おんがく を ききました。まど の そと は しずか で、 ねこ が にわ に います。",
+              "romaji": "Yūgata, heya de ongaku o kikimashita. Mado no soto wa shizuka de, neko ga niwa ni imasu.",
+              "translationId": "Sore hari, saya mendengarkan musik di kamar. Di luar jendela tenang, ada kucing di kebun."
+            },
+            {
+              "speaker": null,
+              "japanese": "来週の試験の前に、漢字を少し復習しました。",
+              "reading": "らいしゅう の しけん の まえ に、 かんじ を すこし ふくしゅう しました。",
+              "romaji": "Raishū no shiken no mae ni, kanji o sukoshi fukushū shimashita.",
+              "translationId": "Sebelum ujian minggu depan, saya sedikit mengulang kanji."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "音楽",
+              "reading": "おんがく",
+              "meaningId": "musik"
+            },
+            {
+              "word": "試験",
+              "reading": "しけん",
+              "meaningId": "ujian"
+            }
+          ]
+        }
+      ]
     }
   ],
   "contentLinks": [],
@@ -122,5 +196,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "80015ab6bf2b66fd021ffe082b3235838019038e575393ef332503791693f443"
+  "contentHash": "723395b8bf6d1d8c6f00abfdf4f673f6d18748e762e293d42eabe93f7581d3a3"
 }

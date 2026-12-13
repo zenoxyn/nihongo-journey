@@ -38,7 +38,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 4 kanji kelompok kata sifat dan benda umum. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Diagram urutan goresan belum tersedia pada dataset ini."
+      "payload": "Mempelajari 4 kanji kelompok kata sifat dan benda umum. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -56,7 +56,7 @@
       "blockType": "important_notes",
       "title": "Catatan Penting",
       "payload": [
-        "Diagram urutan goresan belum tersedia; fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+        "Pelajari urutan goresan dari diagram bernomor pada tiap kartu kanji, lalu fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
       ]
     },
     {

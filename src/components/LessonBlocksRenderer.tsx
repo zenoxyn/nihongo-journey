@@ -2,6 +2,7 @@ import { ArrowRight, BookOpen } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
 import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
 import { ListeningAudioPlayer, SpeechButton } from '@/src/components/SpeechPlayer';
+import { StrokeOrderDiagram } from '@/src/components/StrokeOrderDiagram';
 import { parseListeningSegments } from '@/src/services';
 import type { LessonBlock } from '@/src/types/content';
 
@@ -190,6 +191,10 @@ function BlockBody({ block }: { block: LessonBlock }) {
             <div lang="ja" className="text-3xl font-medium text-[var(--color-primary)]">
               {String(ch.char)}
             </div>
+            <StrokeOrderDiagram
+              char={String(ch.char)}
+              className="w-16 h-16 sm:w-20 sm:h-20 mx-auto mt-1.5 text-[var(--color-text)]"
+            />
             <div className="mt-1 text-sm font-medium text-[var(--color-text)]">
               {String(ch.romaji)}
             </div>
@@ -217,6 +222,10 @@ function BlockBody({ block }: { block: LessonBlock }) {
             <span lang="ja" className="text-4xl font-medium text-[var(--color-primary)] shrink-0">
               {String(k.char)}
             </span>
+            <StrokeOrderDiagram
+              char={String(k.char)}
+              className="w-14 h-14 shrink-0 text-[var(--color-text)]"
+            />
             <div className="min-w-0 space-y-1">
               <div className="font-medium text-[var(--color-text)]">
                 {String(k.meaning_id)}

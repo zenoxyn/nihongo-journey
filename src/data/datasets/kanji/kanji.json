@@ -42,7 +42,7 @@
     "usageNote": "一日 dibaca ついたち (tanggal 1) dan 一人 ひとり.",
     "groupName": "Angka dan satuan",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "一 satu イチ イツ ひと.つ ichi itsu hitotsu ichi itsu hitotsu angka dan satuan",
     "status": "published",
     "contentHash": "c76da328f57a3cffecc2de3600777755b139ed8d779cb2dbbd2ad57a8dc98228"
@@ -88,7 +88,7 @@
     "usageNote": null,
     "groupName": "Angka dan satuan",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "二 dua ニ ふた.つ ni futatsu ni futatsu angka dan satuan",
     "status": "published",
     "contentHash": "e5f9dc6baefa72592ad7de07be8630e97e6089b4b1c7e03646102f8546cacbc1"
@@ -128,7 +128,7 @@
     "usageNote": null,
     "groupName": "Angka dan satuan",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "三 tiga サン みっ.つ san mittsu san mittsu angka dan satuan",
     "status": "published",
     "contentHash": "23a1c9ac8cb96dd500de022c36d2768510a0ff2d85ad8883ab4122f132aedfac"
@@ -168,7 +168,7 @@
     "usageNote": null,
     "groupName": "Angka dan satuan",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "十 sepuluh ジュウ とお jū tō ju to angka dan satuan",
     "status": "published",
     "contentHash": "7925957cd5f7fd3bdbc6e88156adaadcb4673f099d8396ef9b9aa99d6964c86b"
@@ -218,7 +218,7 @@
     "usageNote": null,
     "groupName": "Hari dan unsur alam",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "日 hari / matahari ニチ ジツ ひ か nichi jitsu hi ka nichi jitsu hi ka hari dan unsur alam",
     "status": "published",
     "contentHash": "1c7a2a0befa4f41abf05e758749e277e23d73a1fa7cb49c6f770819d6d12de7d"
@@ -258,7 +258,7 @@
     "usageNote": null,
     "groupName": "Hari dan unsur alam",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "水 air スイ みず sui mizu sui mizu hari dan unsur alam",
     "status": "published",
     "contentHash": "01099aee18f8bf9560674a3542756010a2e0987e361038e9fdfbdadebc7a28fc"
@@ -300,7 +300,7 @@
     "usageNote": null,
     "groupName": "Manusia dan keluarga",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "人 orang ジン ニン ひと jin nin hito jin nin hito manusia dan keluarga",
     "status": "published",
     "contentHash": "3ab5ab3008a9e70eddcef6b525bad57e72f634ac3726f10c397ade6837f85d17"
@@ -340,7 +340,7 @@
     "usageNote": null,
     "groupName": "Bagian tubuh",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "目 mata モク め moku me moku me bagian tubuh",
     "status": "published",
     "contentHash": "6bab2efbc693e9e56b878bba037d61fb911e1c07993caa97a2542764f7dd8b18"
@@ -382,7 +382,7 @@
     "usageNote": null,
     "groupName": "Posisi dan ukuran",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "大 besar ダイ タイ おお.きい dai tai ōkii dai tai okii posisi dan ukuran",
     "status": "published",
     "contentHash": "0a14fa193a4a8764c8c5d740dcc0273cb5beefa156de32282ebe2d2d5939df55"
@@ -428,7 +428,7 @@
     "usageNote": null,
     "groupName": "Sekolah dan bahasa",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "学 belajar / ilmu ガク まな.ぶ gaku manabu gaku manabu sekolah dan bahasa",
     "status": "published",
     "contentHash": "7a2bb67d800eb457a0a9cbe132ccdb25143c5695599bd8fbf0e2702a214328e8"
@@ -468,7 +468,7 @@
     "usageNote": null,
     "groupName": "Waktu",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "時 waktu / jam ジ とき ji toki ji toki waktu",
     "status": "published",
     "contentHash": "1d92f80c37c54d281a648f88bba02bce1e639972635be6bb951c1cb94ac118a2"
@@ -510,7 +510,7 @@
     "usageNote": null,
     "groupName": "Waktu",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "週 minggu (pekan) シュウ shū shu waktu",
     "status": "published",
     "contentHash": "bc4c75a719d867c1b34eb6115b83f996da9d4de945a91a9b0a3d45bf67f7f3a9"
@@ -546,7 +546,7 @@
     "usageNote": null,
     "groupName": "Tempat dan arah",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "駅 stasiun エキ eki eki tempat dan arah",
     "status": "published",
     "contentHash": "cbf4f44cc7dda4850c9c979ecbd8e2f001936078a6afae26b86a8fa79ecfc429"
@@ -586,7 +586,7 @@
     "usageNote": null,
     "groupName": "Tempat dan arah",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "東 timur トウ ひがし tō higashi to higashi tempat dan arah",
     "status": "published",
     "contentHash": "e4f0a73c77307c84b839bf8d7338c42e66261fdb57971d3ef4b57ebf75ca127d"
@@ -628,7 +628,7 @@
     "usageNote": null,
     "groupName": "Kata kerja",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "行 pergi コウ ギョウ い.く kō gyō iku ko gyo iku kata kerja",
     "status": "published",
     "contentHash": "a491264d6da7a014ffef31f2e40ec682b066b992cbc8812f5c16769a617bdbfc"
@@ -668,7 +668,7 @@
     "usageNote": null,
     "groupName": "Kata kerja",
     "levelCode": "L2",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "食 makan ショク た.べる shoku taberu shoku taberu kata kerja",
     "status": "published",
     "contentHash": "760295e383a43945fb73a0e761c992b606107e63ffd1b0d193d464388ccefdf3"
@@ -708,7 +708,7 @@
     "usageNote": null,
     "groupName": "Kata sifat dan benda umum",
     "levelCode": "L3",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "新 baru シン あたら.しい shin atarashii shin atarashii kata sifat dan benda umum",
     "status": "published",
     "contentHash": "e6d72ccf1f6b56360ed59fcf6b95fc341399bdca51dbb9933bd898090541c517"
@@ -754,7 +754,7 @@
     "usageNote": null,
     "groupName": "Kata sifat dan benda umum",
     "levelCode": "L1",
-    "reviewNote": "Jumlah goresan perlu verifikasi manual; urutan goresan belum tersedia.",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "本 buku / asal ホン もと hon moto hon moto kata sifat dan benda umum",
     "status": "published",
     "contentHash": "1a268c35902470cb1846bbf4a975968d39fc16047e7acfc2f51e8fe37851aa3a"

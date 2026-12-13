@@ -2,6 +2,11 @@ import { Check, PlusCircle, Search, X } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
+import {
+  StrokeOrderAttribution,
+  StrokeOrderDiagram,
+  hasStrokeOrder,
+} from '@/src/components/StrokeOrderDiagram';
 import { useApp } from '@/src/context/AppContext';
 import { filterKana } from '@/src/services';
 import type { KanaCharacter } from '@/src/types/content';
@@ -178,6 +183,19 @@ export default function KanaPage() {
                 />
               </div>
 
+              {hasStrokeOrder(selected.kanaChar) && (
+                <div className="space-y-1.5">
+                  <div className="text-xs text-[var(--color-muted)]">Urutan Goresan</div>
+                  <div className="theme-card-subtle p-2">
+                    <StrokeOrderDiagram
+                      char={selected.kanaChar}
+                      className="w-36 h-36 mx-auto text-[var(--color-text)]"
+                    />
+                  </div>
+                  <StrokeOrderAttribution className="text-[11px] text-[var(--color-muted)]" />
+                </div>
+              )}
+
               {selected.exampleWord && (
                 <div className="p-3 theme-card-subtle space-y-1">
                   <div className="flex items-center justify-between gap-2">
@@ -260,6 +278,16 @@ export default function KanaPage() {
               </button>
             </div>
           </div>
+
+          {hasStrokeOrder(selected.kanaChar) && (
+            <div className="theme-card-subtle p-2">
+              <StrokeOrderDiagram
+                char={selected.kanaChar}
+                className="w-24 h-24 mx-auto text-[var(--color-text)]"
+              />
+              <StrokeOrderAttribution className="text-[10px] text-[var(--color-muted)] text-center mt-1" />
+            </div>
+          )}
 
           {selected.exampleWord && (
             <div className="px-3 py-2 theme-card-subtle flex items-center justify-between gap-2 text-xs">

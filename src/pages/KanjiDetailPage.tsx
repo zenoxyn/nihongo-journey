@@ -1,4 +1,9 @@
 import { ArrowLeft, Check, Info, PlusCircle } from 'lucide-react';
+import {
+  StrokeOrderAttribution,
+  StrokeOrderDiagram,
+  hasStrokeOrder,
+} from '@/src/components/StrokeOrderDiagram';
 import { Link, useParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
@@ -80,10 +85,25 @@ export default function KanjiDetailPage() {
           </button>
         </div>
 
-        <div className="p-3.5 theme-card-subtle text-xs text-[var(--color-text-secondary)] flex items-center gap-2">
-          <Info className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
-          <span>Diagram urutan goresan belum tersedia</span>
-        </div>
+        {hasStrokeOrder(entry.kanjiChar) ? (
+          <div className="space-y-1.5">
+            <div className="text-xs text-[var(--color-muted)] uppercase tracking-wider">
+              Urutan Goresan
+            </div>
+            <div className="theme-card-subtle p-3">
+              <StrokeOrderDiagram
+                char={entry.kanjiChar}
+                className="w-44 h-44 sm:w-52 sm:h-52 mx-auto text-[var(--color-text)]"
+              />
+            </div>
+            <StrokeOrderAttribution className="text-[11px] text-[var(--color-muted)]" />
+          </div>
+        ) : (
+          <div className="p-3.5 theme-card-subtle text-xs text-[var(--color-text-secondary)] flex items-center gap-2">
+            <Info className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
+            <span>Diagram urutan goresan belum tersedia</span>
+          </div>
+        )}
 
         <div className="grid sm:grid-cols-2 gap-4 pt-2 border-t theme-divider">
           <div>

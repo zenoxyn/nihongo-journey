@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --port=3000 --host 0.0.0.0",
     "content:validate": "tsx scripts/validate-content.ts",
+    "content:manifest": "node scripts/update-manifest.mjs",
     "prebuild": "npm run content:validate",
     "build": "vite build",
     "preview": "vite preview",

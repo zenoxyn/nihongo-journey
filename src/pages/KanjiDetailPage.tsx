@@ -48,6 +48,21 @@ export default function KanjiDetailPage() {
   }
 
   const existingCard = services.review.findCardByTarget('kanji', entry.contentKey);
+  const writingLevel = services.writing.getLevel(entry.kanjiChar);
+
+  const handleWritingComplete = (skipped: number) => {
+    try {
+      services.writing.recordSessionResult(
+        entry.kanjiChar,
+        skipped === 0 ? 'clean-pass' : 'completed-with-skips',
+        new Date().toISOString(),
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+  };
 
   const handleAddToSrs = () => {
     let res: ReturnType<typeof services.review.enrollCard>;
@@ -142,6 +157,8 @@ export default function KanjiDetailPage() {
               <div className="theme-card-subtle p-3">
                 <StrokeTracer
                   char={entry.kanjiChar}
+                  level={writingLevel}
+                  onComplete={({ skipped }) => handleWritingComplete(skipped)}
                   className="w-44 h-44 sm:w-52 sm:h-52 mx-auto text-[var(--color-text)]"
                 />
               </div>

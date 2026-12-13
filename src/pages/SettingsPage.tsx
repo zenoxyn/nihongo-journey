@@ -16,8 +16,10 @@ import {
   serializeAnkiCsv,
 } from '@/src/services/AnkiExportService';
 import {
+  getLastExportAt,
   getTargetExamDate,
   isValidTargetExamDate,
+  setLastExportAt,
   setTargetExamDate,
 } from '@/src/services/GoalStorage';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
@@ -41,6 +43,7 @@ export default function SettingsPage() {
   const [targetDateInput, setTargetDateInput] = useState<string>(() => getTargetExamDate() ?? '');
   const [importMode, setImportMode] = useState<'replace' | 'merge'>('merge');
   const [confirmReset, setConfirmReset] = useState(false);
+  const [lastExportAt, setLastExportAtValue] = useState<string | null>(() => getLastExportAt());
 
   const handleSelectTheme = (nextTheme: AppThemeId) => {
     const applied = setTheme(nextTheme);
@@ -137,6 +140,13 @@ export default function SettingsPage() {
     a.click();
     URL.revokeObjectURL(url);
     showToast('File cadangan JSON berhasil diunduh.', 'success');
+    // WS14: catat waktu backup hanya untuk export JSON yang berhasil.
+    // Bila pencatatan tanggal gagal, export tetap dianggap berhasil.
+    try {
+      setLastExportAtValue(setLastExportAt(new Date().toISOString()));
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+    }
   };
 
   const handleImportFile = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -445,11 +455,21 @@ export default function SettingsPage() {
           Front, Back, Tags).
         </p>
 
+        <p className="text-xs text-[var(--color-muted)]" data-testid="last-backup-text">
+          Terakhir backup:{' '}
+          {lastExportAt
+            ? new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(
+                new Date(lastExportAt)
+              )
+            : 'Belum pernah'}
+        </p>
+
         <div className="flex flex-wrap gap-3">
           <button
             type="button"
+            data-testid="export-json"
             onClick={handleExport}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 theme-btn-primary text-xs font-medium"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 theme-btn-primary text-xs sm:text-sm font-semibold shadow-sm"
           >
             <Download className="w-4 h-4" />
             Ekspor Semua Data (JSON)

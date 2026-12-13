@@ -94,6 +94,23 @@ export default function KanaPage() {
     ? services.review.findCardByTarget('kana', selected.contentKey)
     : undefined;
 
+  const writingLevel = selected ? services.writing.getLevel(selected.kanaChar) : 1;
+
+  const handleWritingComplete = (skipped: number) => {
+    if (!selected) return;
+    try {
+      services.writing.recordSessionResult(
+        selected.kanaChar,
+        skipped === 0 ? 'clean-pass' : 'completed-with-skips',
+        new Date().toISOString(),
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+  };
+
   return (
     <div className="space-y-4 sm:space-y-6">
       <header className="space-y-0.5 sm:space-y-1">
@@ -112,6 +129,14 @@ export default function KanaPage() {
             ← Kembali ke lesson
           </Link>
         )}
+        <div className="pt-1.5">
+          <Link
+            to="/writing"
+            className="inline-block theme-btn-secondary px-3 py-1.5 text-xs font-medium"
+          >
+            Sesi latihan menulis
+          </Link>
+        </div>
       </header>
 
       {/* Script Tabs & Search */}
@@ -264,6 +289,8 @@ export default function KanaPage() {
                     <div className="theme-card-subtle p-2">
                       <StrokeTracer
                         char={selected.kanaChar}
+                        level={writingLevel}
+                        onComplete={({ skipped }) => handleWritingComplete(skipped)}
                         className="w-36 h-36 mx-auto text-[var(--color-text)]"
                       />
                     </div>
@@ -400,6 +427,8 @@ export default function KanaPage() {
               {showTrace && (
                 <StrokeTracer
                   char={selected.kanaChar}
+                  level={writingLevel}
+                  onComplete={({ skipped }) => handleWritingComplete(skipped)}
                   className="w-32 h-32 sm:w-36 sm:h-36 mx-auto text-[var(--color-text)]"
                 />
               )}

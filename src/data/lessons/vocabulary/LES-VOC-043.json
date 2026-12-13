@@ -1,0 +1,230 @@
+{
+  "contentKey": "LES-VOC-043",
+  "unitId": "UNIT-029",
+  "area": "vocabulary",
+  "title": "Kosakata: Angka & kata bantu bilangan lanjutan",
+  "description": "Mempelajari 12 kosakata bertema angka dan kata bantu bilangan lanjutan.",
+  "sequence": 42,
+  "levelCode": "L2",
+  "pathPosition": 119,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Angka dan kata bantu bilangan lanjutan."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-053",
+          "word": "三",
+          "reading": "さん",
+          "romaji": "san",
+          "meaning_id": "tiga",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-060",
+          "word": "十",
+          "reading": "じゅう",
+          "romaji": "jū",
+          "meaning_id": "sepuluh",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-063",
+          "word": "二十",
+          "reading": "にじゅう",
+          "romaji": "nijū",
+          "meaning_id": "dua puluh",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-067",
+          "word": "百",
+          "reading": "ひゃく",
+          "romaji": "hyaku",
+          "meaning_id": "seratus",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-068",
+          "word": "千",
+          "reading": "せん",
+          "romaji": "sen",
+          "meaning_id": "seribu",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-069",
+          "word": "万",
+          "reading": "まん",
+          "romaji": "man",
+          "meaning_id": "sepuluh ribu",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-071",
+          "word": "名",
+          "reading": "めい",
+          "romaji": "mei",
+          "meaning_id": "kata bantu bilangan untuk orang (sopan)",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-072",
+          "word": "枚",
+          "reading": "まい",
+          "romaji": "mai",
+          "meaning_id": "kata bantu bilangan untuk benda pipih / tipis",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-074",
+          "word": "階",
+          "reading": "かい",
+          "romaji": "kai",
+          "meaning_id": "kata bantu bilangan untuk lantai / tingkat",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-075",
+          "word": "分",
+          "reading": "ふん",
+          "romaji": "fun",
+          "meaning_id": "kata bantu bilangan untuk menit",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-078",
+          "word": "一本",
+          "reading": "いっぽん",
+          "romaji": "ippon",
+          "meaning_id": "satu benda panjang (kata bantu 本)",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-079",
+          "word": "二人",
+          "reading": "ふたり",
+          "romaji": "futari",
+          "meaning_id": "dua orang",
+          "pos": "kata bantu hitung"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Lesson ini melengkapi angka dasar satu sampai sepuluh dengan puluhan, ratusan, ribuan, dan puluh ribuan. Angka besar dibentuk dengan menggabungkan bilangan pokok dan satuan: 十 (jū, sepuluh), 百 (hyaku, seratus), 千 (sen, seribu), 万 (man, sepuluh ribu). Kata bantu bilangan diletakkan sesudah angka dan dipilih sesuai jenis benda: 名 untuk orang secara sopan, 枚 untuk benda pipih atau tipis, 階 untuk lantai atau tingkat, 分 untuk menit, dan 本 untuk benda panjang. Perhatikan bentuk tidak beraturan 一本 (ippon) dan 二人 (futari) yang wajib dihafal apa adanya."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "百円を持っています。",
+          "reading": "ひゃくえん を もっています。",
+          "romaji": "Hyakuen o motte imasu.",
+          "meaning_id": "Saya membawa seratus yen."
+        },
+        {
+          "japanese": "三名の学生が来ました。",
+          "reading": "さんめい の がくせい が きました。",
+          "romaji": "Sanmei no gakusei ga kimashita.",
+          "meaning_id": "Tiga siswa datang."
+        },
+        {
+          "japanese": "三階に住んでいます。",
+          "reading": "さんかい に すんで います。",
+          "romaji": "Sankai ni sunde imasu.",
+          "meaning_id": "Saya tinggal di lantai tiga."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kata bantu bilangan selalu diletakkan sesudah angka, misalnya 三名 (san-mei) dan 三階 (san-kai).",
+        "Bentuk 一本 (ippon) dan 二人 (futari) adalah bentuk khusus yang tidak mengikuti pola baca biasa."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membaca 一本 sebagai ichihon; bacaan yang benar adalah ippon.",
+        "Memakai kata bantu yang salah untuk jenis benda, misalnya 枚 untuk orang."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-053"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-060"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-063"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-067"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-068"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-069"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-071"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-072"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-074"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-075"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-078"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-079"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "f0e0348d8bfd893f71d3ad7f2b5bd4c7969e674c3bff3a2410d42ec20256c32e"
+}

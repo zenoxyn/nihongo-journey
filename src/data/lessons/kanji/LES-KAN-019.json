@@ -1,0 +1,265 @@
+{
+  "contentKey": "LES-KAN-019",
+  "unitId": "UNIT-043",
+  "area": "kanji",
+  "title": "Kanji: Tubuh & keluarga",
+  "description": "Mempelajari 11 kanji kelompok manusia, keluarga, dan bagian tubuh.",
+  "sequence": 6,
+  "levelCode": "L2",
+  "pathPosition": 125,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Tubuh & keluarga."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-054",
+          "char": "男",
+          "meaning_id": "laki-laki",
+          "onyomi": [
+            "ダン",
+            "ナン"
+          ],
+          "kunyomi": [
+            "おとこ"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-055",
+          "char": "女",
+          "meaning_id": "perempuan",
+          "onyomi": [
+            "ジョ",
+            "ニョ"
+          ],
+          "kunyomi": [
+            "おんな"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-056",
+          "char": "子",
+          "meaning_id": "anak",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "こ"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-057",
+          "char": "父",
+          "meaning_id": "ayah",
+          "onyomi": [
+            "フ"
+          ],
+          "kunyomi": [
+            "ちち",
+            "とう"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-058",
+          "char": "母",
+          "meaning_id": "ibu",
+          "onyomi": [
+            "ボ"
+          ],
+          "kunyomi": [
+            "はは",
+            "かか"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-059",
+          "char": "友",
+          "meaning_id": "teman",
+          "onyomi": [
+            "ユウ"
+          ],
+          "kunyomi": [
+            "とも"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-061",
+          "char": "体",
+          "meaning_id": "tubuh",
+          "onyomi": [
+            "タイ"
+          ],
+          "kunyomi": [
+            "からだ"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-062",
+          "char": "手",
+          "meaning_id": "tangan",
+          "onyomi": [
+            "シュ"
+          ],
+          "kunyomi": [
+            "て"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-063",
+          "char": "足",
+          "meaning_id": "kaki",
+          "onyomi": [
+            "ソク"
+          ],
+          "kunyomi": [
+            "あし"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-064",
+          "char": "頭",
+          "meaning_id": "kepala",
+          "onyomi": [
+            "トウ"
+          ],
+          "kunyomi": [
+            "あたま"
+          ],
+          "stroke_count": 16
+        },
+        {
+          "kanji_id": "KAN-065",
+          "char": "顔",
+          "meaning_id": "wajah",
+          "onyomi": [
+            "ガン"
+          ],
+          "kunyomi": [
+            "かお"
+          ],
+          "stroke_count": 18
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kanji orang dan keluarga: 男 (otoko/dan, laki-laki), 女 (onna/jo, perempuan), 子 (ko/shi, anak), 父 (chichi/tō, ayah), 母 (haha/kaka, ibu), dan 友 (tomo/yū, teman). Perhatikan pasangan bacaan sopan untuk orang lain: お父さん (otōsan) dan お母さん (okāsan) memakai bacaan とう/かか, sedangkan untuk keluarga sendiri memakai ちち/はは. Kanji tubuh: 体 (karada, tubuh), 手 (te, tangan), 足 (ashi, kaki), 頭 (atama, kepala), dan 顔 (kao, wajah); kebanyakan dibaca dengan kunyomi dalam kata sehari-hari."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "子供は公園で遊びます。",
+          "reading": "こども は こうえん で あそびます。",
+          "romaji": "Kodomo wa kōen de asobimasu.",
+          "meaning_id": "Anak bermain di taman."
+        },
+        {
+          "japanese": "父は会社員です。",
+          "reading": "ちち は かいしゃいん です。",
+          "romaji": "Chichi wa kaishain desu.",
+          "meaning_id": "Ayah saya pegawai perusahaan."
+        },
+        {
+          "japanese": "頭が痛いです。",
+          "reading": "あたま が いたい です。",
+          "romaji": "Atama ga itai desu.",
+          "meaning_id": "Kepala saya sakit."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Pelajari urutan goresan dari diagram bernomor pada tiap kartu kanji, lalu fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata.",
+        "Untuk ayah/ibu sendiri pakai 父 (chichi) dan 母 (haha); untuk ayah/ibu orang lain gunakan お父さん / お母さん."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara 父 (chichi, ayah sendiri) dan お父さん (otōsan, ayah orang lain).",
+        "Salah menulis 頭 dan 顔 karena jumlah goresannya banyak; ikuti diagram urutan goresan."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-054"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-055"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-056"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-057"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-058"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-059"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-061"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-062"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-063"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-064"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-065"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "442af88a85dadc7fe246c0bc6c86781178cdc1b2cd2abe3664a94f9a3f72027e"
+}

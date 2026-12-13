@@ -34,6 +34,10 @@ I built this because I wanted to learn Japanese myself, and most good learning m
 - **Reading and listening** based on scripts, with a built-in speech player
 - **Exercises and quizzes**, plus JLPT N5-style simulations
 - **Scheduled review and spaced repetition** to reinforce memorization
+- **Mistake notebook** that collects wrong answers and drills them back to correct
+- **Progressive writing practice** (guided tracing that fades to writing from memory) for kana and kanji
+- **Grammar SRS and verb-conjugation trainer**, plus **dictation and shadowing** listening practice
+- **Installable PWA** with offline shell, plus a printable grammar cheat sheet
 - **Gamification**: XP, streaks, and achievements to stay motivated
 - **Visual themes**: `default`, `rpg`, and `travel`, each with light and dark modes
 - **Local-first progress**: study data stored in IndexedDB (`idb`) with a LocalStorage fallback, plus data export and import
@@ -59,11 +63,11 @@ All content is stored as structured JSON in `src/data/`.
 | -------- | ----- |
 | Modules | 6 |
 | Units | 50 |
-| Lessons | 118 |
+| Lessons | 128 |
 | Kana characters | 220 |
 | Vocabulary entries | 220 |
 | Kanji entries | 100 |
-| Grammar patterns | 24 |
+| Grammar patterns | 39 |
 | Questions | 923 |
 | Assessment questions | 268 |
 | Reading texts | 30 |

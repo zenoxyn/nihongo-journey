@@ -150,6 +150,16 @@ export const MistakeProgressEntrySchema = z.object({
 
 export const MistakeProgressSchema = z.record(z.string(), MistakeProgressEntrySchema);
 
+export const WritingProgressEntrySchema = z.object({
+  level: z.number().int().min(1).max(4),
+  attempts: z.number().int().nonnegative(),
+  passes: z.number().int().nonnegative(),
+  consecutiveFails: z.number().int().nonnegative(),
+  lastPracticedAt: z.string().min(1).nullable(),
+});
+
+export const WritingProgressSchema = z.record(z.string(), WritingProgressEntrySchema);
+
 export const ExportDataSchema = z.object({
   version: z.number().int().positive(),
   exportedAt: z.string().min(1),
@@ -163,6 +173,7 @@ export const ExportDataSchema = z.object({
   xpEvents: z.array(XpEventSchema),
   achievements: z.array(UserAchievementSchema),
   mistakeProgress: MistakeProgressSchema.optional().default({}),
+  writingProgress: WritingProgressSchema.optional().default({}),
   appTheme: z.enum(['default', 'rpg', 'travel']).optional(),
   appThemeMode: z.enum(['light', 'dark']).optional(),
   themeMode: z.enum(['light', 'dark']).optional(),

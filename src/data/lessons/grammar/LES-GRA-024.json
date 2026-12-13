@@ -1,0 +1,172 @@
+{
+  "contentKey": "LES-GRA-024",
+  "unitId": "UNIT-037",
+  "area": "grammar",
+  "title": "Kondisional & Menyatakan Alasan Lanjutan",
+  "description": "Mempelajari pola: Kondisional 〜たら; Kondisional 〜と; Kondisional pengantar 〜ば; Berlebihan 〜すぎる; Contoh aksi bergantian 〜たり〜たり; Menghubungkan alasan 〜し; Konsesi 〜ても; Perubahan hasil pengantar 〜ようになります.",
+  "sequence": 23,
+  "levelCode": "L3",
+  "pathPosition": 128,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Kondisional 〜たら: bila/sesudah».",
+        "Memahami dan memakai pola «Kondisional 〜と: bila (fakta umum)».",
+        "Memahami dan memakai pola «Kondisional pengantar: 〜ば».",
+        "Memahami dan memakai pola «Berlebihan: 〜すぎる».",
+        "Memahami dan memakai pola «Contoh aksi bergantian: 〜たり〜たり».",
+        "Memahami dan memakai pola «Menghubungkan alasan: 〜し».",
+        "Memahami dan memakai pola «Konsesi: 〜ても (walau)».",
+        "Memahami dan memakai pola «Perubahan hasil pengantar: 〜ようになります»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-030",
+          "name": "Kondisional 〜たら: bila/sesudah",
+          "structure": "V-た形 ら、Hasil",
+          "function": "Menyatakan syarat atau kejadian yang terjadi setelah syarat terpenuhi"
+        },
+        {
+          "grammar_id": "GRA-031",
+          "name": "Kondisional 〜と: bila (fakta umum)",
+          "structure": "V-辞書形 と、Hasil",
+          "function": "Menyatakan hasil yang pasti terjadi bila syarat terpenuhi (umum)"
+        },
+        {
+          "grammar_id": "GRA-032",
+          "name": "Kondisional pengantar: 〜ば",
+          "structure": "V-ば形、Hasil",
+          "function": "Pengantar kondisional: bila syarat terpenuhi, maka hasil terjadi"
+        },
+        {
+          "grammar_id": "GRA-033",
+          "name": "Berlebihan: 〜すぎる",
+          "structure": "V-ます形 すぎる / A-い すぎる",
+          "function": "Menyatakan sesuatu yang berlebihan atau terlalu ..."
+        },
+        {
+          "grammar_id": "GRA-035",
+          "name": "Contoh aksi bergantian: 〜たり〜たり",
+          "structure": "V-たり V-たり します",
+          "function": "Menyebutkan contoh kegiatan yang dilakukan bergantian"
+        },
+        {
+          "grammar_id": "GRA-036",
+          "name": "Menghubungkan alasan: 〜し",
+          "structure": "Kalimat1 し、Kalimat2",
+          "function": "Menghubungkan dua hal atau alasan secara sejajar"
+        },
+        {
+          "grammar_id": "GRA-037",
+          "name": "Konsesi: 〜ても (walau)",
+          "structure": "V-て も、Hasil / A-くて も、Hasil",
+          "function": "Menyatakan \"meskipun ... tetap ...\""
+        },
+        {
+          "grammar_id": "GRA-038",
+          "name": "Perubahan hasil pengantar: 〜ようになります",
+          "structure": "V-辞書形 / V-ない形 ように なります",
+          "function": "Pengantar: menjadi bisa ... / berubah menjadi keadaan baru"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kondisional 〜たら: bila/sesudah: Bentuk lampau (〜た) kata kerja ditambah ら berarti \"kalau\" atau \"setelah\". Contoh: 雨が降ったら、傘を持って行きます = kalau hujan, saya membawa payung.\n\nKondisional 〜と: bila (fakta umum): Bentuk kamus ditambah と berarti \"kalau\" dan dipakai untuk fakta umum atau hasil yang pasti terjadi. Contoh: 春になると、花が咲きます = kalau menjadi musim semi, bunga mekar.\n\nKondisional pengantar: 〜ば: Pengantar pola kondisional level N5. Godan mengubah akhiran menjadi ba/bi/bu/be/bo (ある → あれば), ichidan hanya menambahkan ば (食べれば). Contoh: 時間があれば、日本へ行きます = kalau ada waktu, saya pergi ke Jepang.\n\nBerlebihan: 〜すぎる: すぎる berarti \"terlalu\" dan dilekatkan pada bentuk ます kata kerja atau batang kata sifat-i. Contoh: この荷物は重すぎます = koper ini terlalu berat; 食べすぎます = makan terlalu banyak.\n\nContoh aksi bergantian: 〜たり〜たり: Menyebutkan contoh kegiatan yang dilakukan bergantian dengan nuansa \"kadang ... kadang ...\". Bentuk たり berasal dari bentuk lampau (読んだ → 読んだり). Contoh: 休みの日は映画を見たり、本を読んだりします = pada hari libur saya kadang menonton film, kadang membaca buku.\n\nMenghubungkan alasan: 〜し: Partikel し menghubungkan dua klausa yang setara, sering untuk menyebutkan dua alasan. Contoh: この仕事は安いし、簡単です = pekerjaan ini murah dan juga mudah.\n\nKonsesi: 〜ても (walau): Bentuk て ditambah も berarti \"walaupun\". Hasil tetap terjadi meski kondisi tidak mendukung. Contoh: 雨が降っても、学校へ行きます = meskipun hujan, saya tetap pergi ke sekolah.\n\nPerubahan hasil pengantar: 〜ようになります: Pengantar perubahan keadaan \"menjadi ...\" atau \"jadi bisa ...\". Contoh: 練習したら、日本語が話せるようになりました = setelah berlatih, saya jadi bisa berbicara bahasa Jepang."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "雨が降ったら、傘を持って行きます。",
+          "reading": "あめ が ふったら、かさ を もって いきます。",
+          "romaji": "Ame ga futtara, kasa o motte ikimasu.",
+          "meaning_id": "Kalau hujan, saya membawa payung."
+        },
+        {
+          "japanese": "この荷物は重すぎます。",
+          "reading": "この にもつ は おもすぎます。",
+          "romaji": "Kono nimotsu wa omosugimasu.",
+          "meaning_id": "Koper ini terlalu berat."
+        },
+        {
+          "japanese": "雨が降っても、学校へ行きます。",
+          "reading": "あめ が ふっても、がっこう へ いきます。",
+          "romaji": "Ame ga futte mo, gakkō e ikimasu.",
+          "meaning_id": "Meskipun hujan, saya pergi ke sekolah."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Pilih kondisional sesuai situasi: 〜たら untuk syarat/sesudah, 〜と untuk fakta umum yang pasti, 〜ば sebagai pengantar kondisional."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Memakai 〜たら untuk kebiasaan umum yang selalu benar; untuk fakta umum gunakan 〜と.",
+        "Melekatkan すぎる langsung pada bentuk kamus kata kerja.",
+        "Menghilangkan も pada konsesi 〜ても sehingga makna berubah menjadi urutan biasa."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Kondisional & Menyatakan Alasan Lanjutan sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-030"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-031"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-032"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-033"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-035"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-036"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-037"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-038"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "08d874fdacee5c2fd2755177812f7c03b397642a4869ff20684ffa81a00b5261"
+}

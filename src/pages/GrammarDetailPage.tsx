@@ -1,4 +1,5 @@
-import { ArrowLeft, Check, PlusCircle } from 'lucide-react';
+import { ArrowLeft, BookmarkPlus, Check, PlusCircle } from 'lucide-react';
+import { useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { getExamplesByGrammar, getGrammarById } from '@/src/content/contentRegistry';
@@ -9,6 +10,7 @@ export default function GrammarDetailPage() {
   const { grammarId = '' } = useParams();
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
+  const [savedExamples, setSavedExamples] = useState<ReadonlySet<string>>(() => new Set());
   const pattern = getGrammarById(grammarId);
 
   if (!pattern) {
@@ -40,6 +42,41 @@ export default function GrammarDetailPage() {
         : `"${pattern.name}" sudah terdaftar di Review SRS.`,
       'success'
     );
+  };
+
+  const handleSaveExample = (exampleKey: string, japanese: string, reading: string, translationId: string) => {
+    const word = japanese.trim();
+    const meaningId = translationId.trim();
+    if (!word || !meaningId) return;
+
+    // PersonalVocabService.create does not dedupe, so check first and
+    // surface a duplicate as an info toast instead of creating a copy.
+    const duplicate = services.personalVocab
+      .listActive()
+      .some((item) => item.word.trim() === word);
+    if (duplicate) {
+      setSavedExamples((prev) => new Set(prev).add(exampleKey));
+      showToast('Sudah ada di kosakata pribadi.', 'info');
+      return;
+    }
+
+    try {
+      services.personalVocab.create(
+        {
+          word,
+          reading: reading.trim() ? reading : null,
+          meaningId,
+          notes: `Grammar ${pattern.contentKey}`,
+        },
+        new Date().toISOString()
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+    setSavedExamples((prev) => new Set(prev).add(exampleKey));
+    showToast('Kalimat tersimpan di kosakata pribadi.', 'success');
   };
 
   return (
@@ -100,12 +137,38 @@ export default function GrammarDetailPage() {
           Contoh Kalimat
         </h2>
         <div className="theme-divide">
-          {examples.map((ex) => (
-            <div key={ex.contentKey} className="py-3 first:pt-0 last:pb-0 space-y-1">
-              <JapaneseText text={ex.japanese} reading={ex.reading} romaji={ex.romaji} />
-              <p className="text-sm text-[var(--color-text-secondary)]">{ex.translationId}</p>
-            </div>
-          ))}
+          {examples.map((ex) => {
+            const saved = savedExamples.has(ex.contentKey);
+            return (
+              <div key={ex.contentKey} className="py-3 first:pt-0 last:pb-0 flex items-start justify-between gap-3">
+                <div className="space-y-1 min-w-0">
+                  <JapaneseText text={ex.japanese} reading={ex.reading} romaji={ex.romaji} />
+                  <p className="text-sm text-[var(--color-text-secondary)]">{ex.translationId}</p>
+                </div>
+                {ex.japanese.trim() && ex.translationId.trim() && (
+                  <button
+                    type="button"
+                    disabled={saved}
+                    onClick={() =>
+                      handleSaveExample(ex.contentKey, ex.japanese, ex.reading, ex.translationId)
+                    }
+                    className={`inline-flex items-center gap-1 px-2 py-1 rounded-md border text-[11px] font-medium shrink-0 ${
+                      saved
+                        ? 'theme-banner-success cursor-default'
+                        : 'border-[var(--color-border)] text-[var(--color-primary)] hover:bg-[var(--color-surface-subtle)]'
+                    }`}
+                  >
+                    {saved ? (
+                      <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                    ) : (
+                      <BookmarkPlus className="w-3.5 h-3.5" aria-hidden="true" />
+                    )}
+                    {saved ? 'Tersimpan' : 'Simpan kalimat'}
+                  </button>
+                )}
+              </div>
+            );
+          })}
         </div>
       </section>
 

@@ -24,14 +24,27 @@ type StrokeStatus = 'matched' | 'skipped';
  * drawn line and asks for a redraw. Keyboard users can always skip a
  * stroke with the real <button> controls — drawing is never required.
  * Renders nothing when no stroke data exists for `char`.
+ *
+ * Progressive levels (WS11), clamped to 1..4:
+ *   1 full trace guide (faint active path, as before)
+ *   2 start dot per pending stroke + small stroke numbers, no guide path
+ *   3 small stroke numbers only (no dot, no guide path)
+ *   4 blank (no guide path/dot/numbers; only progress text)
+ * Completed and in-progress user strokes render the same at every level.
+ * `onComplete` fires exactly once when every stroke is matched or skipped.
  */
 export function StrokeTracer({
   char,
   className,
+  level = 1,
+  onComplete,
 }: {
   char: string;
   className?: string;
+  level?: number;
+  onComplete?: (stats: { skipped: number }) => void;
 }) {
+  const effectiveLevel = Math.min(4, Math.max(1, Math.trunc(level) || 1));
   const glyph = GLYPHS[char];
   const svgRef = useRef<SVGSVGElement | null>(null);
   const [statuses, setStatuses] = useState<StrokeStatus[]>([]);
@@ -40,6 +53,11 @@ export function StrokeTracer({
   // lost between the last pointermove and pointerup.
   const drawingRef = useRef<Point[] | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const completedRef = useRef(false);
+  const onCompleteRef = useRef(onComplete);
+  useEffect(() => {
+    onCompleteRef.current = onComplete;
+  }, [onComplete]);
 
   const targetStrokes = useMemo(
     () => (glyph ? glyph.strokes.map((d) => flattenStrokePath(d)) : []),
@@ -62,7 +80,17 @@ export function StrokeTracer({
     drawingRef.current = null;
     setDrawing(null);
     setMessage(null);
+    completedRef.current = false;
   }, [char]);
+
+  // Fire onComplete exactly once when the last stroke resolves (matched or
+  // skipped). The guard persists across parent re-renders (e.g. a level
+  // change after recording the result) until redo or a character change.
+  useEffect(() => {
+    if (!done || completedRef.current) return;
+    completedRef.current = true;
+    onCompleteRef.current?.({ skipped: skippedCount });
+  }, [done, skippedCount]);
 
   if (!glyph) return null;
 
@@ -140,6 +168,7 @@ export function StrokeTracer({
   const handleRedo = () => {
     if (done) {
       setStatuses([]);
+      completedRef.current = false;
     }
     clearDrawing();
     setMessage(null);
@@ -193,7 +222,7 @@ export function StrokeTracer({
           if (status === 'skipped') {
             return null;
           }
-          if (i === currentIndex && !done) {
+          if (i === currentIndex && !done && effectiveLevel === 1) {
             return (
               <path
                 key={i}
@@ -209,6 +238,43 @@ export function StrokeTracer({
           }
           return null;
         })}
+        {effectiveLevel === 2 &&
+          glyph.strokes.map((_, i) => {
+            if (statuses[i]) return null;
+            const start = targetStrokes[i]?.[0];
+            if (!start) return null;
+            return (
+              <circle
+                key={`dot-${i}`}
+                cx={start.x}
+                cy={start.y}
+                r={2.4}
+                fill="currentColor"
+                opacity={0.75}
+              />
+            );
+          })}
+        {effectiveLevel >= 2 &&
+          effectiveLevel <= 3 &&
+          glyph.numbers.map(([x, y], i) => {
+            if (statuses[i]) return null;
+            return (
+              <text
+                key={`num-${i}`}
+                x={x}
+                y={y}
+                fontSize={10}
+                fontWeight={700}
+                stroke="var(--color-surface, #FFFFFF)"
+                strokeWidth={3}
+                strokeLinejoin="round"
+                paintOrder="stroke"
+                style={{ fill: 'var(--color-danger, #DC2626)' }}
+              >
+                {i + 1}
+              </text>
+            );
+          })}
         {drawingPoints && (
           <polyline
             points={drawingPoints}

@@ -1,4 +1,4 @@
-import { ArrowLeft, Search } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Printer, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { searchGrammar } from '@/src/services';
@@ -32,6 +32,24 @@ export default function GrammarPage() {
           Pola kalimat inti JLPT N5 lengkap dengan struktur, fungsi, kesalahan umum, dan contoh.
         </p>
       </header>
+
+      <Link
+        to="/grammar/cheat-sheet"
+        className="flex items-center justify-between gap-3 p-4 theme-card-interactive"
+      >
+        <span className="flex items-center gap-3 min-w-0">
+          <Printer className="w-5 h-5 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
+          <span className="min-w-0">
+            <span className="block font-semibold text-[var(--color-text)]">
+              Cheat Sheet Grammar
+            </span>
+            <span className="block text-xs text-[var(--color-text-secondary)]">
+              Ringkasan semua pola dalam satu halaman — siap dicetak.
+            </span>
+          </span>
+        </span>
+        <ArrowRight className="w-4 h-4 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
+      </Link>
 
       <div className="theme-card p-3.5 sm:p-4 flex flex-col sm:flex-row gap-2.5 sm:gap-3">
         <div className="relative flex-1">

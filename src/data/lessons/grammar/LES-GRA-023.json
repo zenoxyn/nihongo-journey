@@ -1,0 +1,167 @@
+{
+  "contentKey": "LES-GRA-023",
+  "unitId": "UNIT-037",
+  "area": "grammar",
+  "title": "Izin, Permintaan & Bentuk ない Lanjutan",
+  "description": "Mempelajari pola: Izin 〜てもいいです; Larangan sopan 〜ないでください; Larangan 〜てはいけません; Kewajiban pengantar 〜なければなりません; Urutan 〜てから; Keinginan benda 〜ほしい; Saran pengantar 〜ほうがいい.",
+  "sequence": 22,
+  "levelCode": "L3",
+  "pathPosition": 127,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Memahami dan memakai pola «Izin: 〜てもいいです».",
+        "Memahami dan memakai pola «Larangan sopan: 〜ないでください».",
+        "Memahami dan memakai pola «Larangan: 〜てはいけません».",
+        "Memahami dan memakai pola «Kewajiban pengantar: 〜なければなりません».",
+        "Memahami dan memakai pola «Urutan: 〜てから».",
+        "Memahami dan memakai pola «Keinginan benda: 〜ほしい».",
+        "Memahami dan memakai pola «Saran pengantar: 〜ほうがいい»."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Pola Tata Bahasa",
+      "payload": [
+        {
+          "grammar_id": "GRA-025",
+          "name": "Izin: 〜てもいいです",
+          "structure": "V-て もいいです",
+          "function": "Menyatakan izin: boleh melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-026",
+          "name": "Larangan sopan: 〜ないでください",
+          "structure": "V-ないで ください",
+          "function": "Meminta seseorang untuk tidak melakukan sesuatu secara sopan"
+        },
+        {
+          "grammar_id": "GRA-027",
+          "name": "Larangan: 〜てはいけません",
+          "structure": "V-て はいけません",
+          "function": "Menyatakan larangan yang tegas: tidak boleh melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-028",
+          "name": "Kewajiban pengantar: 〜なければなりません",
+          "structure": "V-ない なければ なりません",
+          "function": "Menyatakan kewajiban pengantar: harus melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-029",
+          "name": "Urutan: 〜てから",
+          "structure": "V-て から、V2",
+          "function": "Menyatakan urutan waktu: setelah melakukan V1, lakukan V2"
+        },
+        {
+          "grammar_id": "GRA-034",
+          "name": "Keinginan benda: 〜ほしい",
+          "structure": "N が ほしい / V-て ほしい",
+          "function": "Menyatakan keinginan akan benda atau meminta orang lain melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-039",
+          "name": "Saran pengantar: 〜ほうがいい",
+          "structure": "V-辞書形 / V-ない形 ほうがいい",
+          "function": "Pengantar saran: lebih baik ... / sebaiknya ..."
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Izin: 〜てもいいです: Bentuk て dari kata kerja ditambah もいいです berarti \"boleh\". Pola ini dipakai untuk meminta izin secara sopan atau memberi izin kepada orang lain. Contoh: 窓を開けてもいいです = boleh membuka jendela.\n\nLarangan sopan: 〜ないでください: Bentuk ない dari kata kerja ditambah でください berarti \"jangan ...\". Pola ini lebih sopan daripada perintah negatif biasa dan sering dipakai untuk aturan di kelas atau tempat umum. Contoh: 授業中に電話をしないでください = jangan menelepon saat pelajaran.\n\nLarangan: 〜てはいけません: Bentuk て dari kata kerja ditambah はいけません berarti \"tidak boleh\". Pola ini menyatakan larangan atau aturan yang tegas. Contoh: ここで写真を撮ってはいけません = tidak boleh mengambil foto di sini.\n\nKewajiban pengantar: 〜なければなりません: Bentuk ない kata kerja ditambah なければなりません berarti \"harus\". Ini pengenalan pola kewajiban level awal: 勉強しなければなりません artinya harus belajar. Kata kerja する berubah menjadi しなければなりません.\n\nUrutan: 〜てから: Bentuk て kata kerja ditambah から berarti \"setelah\". Berbeda dengan bentuk て biasa, 〜てから menegaskan urutan waktu: V1 selesai, baru V2 dilakukan. Contoh: 朝ごはんを食べてから、学校へ行きます = setelah makan sarapan, saya pergi ke sekolah.\n\nKeinginan benda: 〜ほしい: ほしい berarti \"ingin (benda)\". Untuk keinginan melakukan aksi sendiri gunakan 〜たいです; untuk meminta orang lain melakukan sesuatu gunakan bentuk て + ほしい. Contoh: 水がほしいです = saya ingin air.\n\nSaran pengantar: 〜ほうがいい: Pola ini memberi saran \"lebih baik ...\". Bentuk kamus dipakai untuk saran positif (寝るほうがいい), sedangkan bentuk lampau sering dipakai karena singkat (寝たほうがいいです). Contoh: 早く寝たほうがいいです = lebih baik tidur lebih awal."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "窓を開けてもいいです。",
+          "reading": "まど を あけても いい です。",
+          "romaji": "Mado o akete mo ii desu.",
+          "meaning_id": "Boleh membuka jendela."
+        },
+        {
+          "japanese": "ここで写真を撮ってはいけません。",
+          "reading": "ここ で しゃしん を とっては いけません。",
+          "romaji": "Koko de shashin o totte wa ikemasen.",
+          "meaning_id": "Tidak boleh mengambil foto di sini."
+        },
+        {
+          "japanese": "朝ごはんを食べてから、学校へ行きます。",
+          "reading": "あさごはん を たべてから、がっこう へ いきます。",
+          "romaji": "Asagohan o tabete kara, gakkō e ikimasu.",
+          "meaning_id": "Setelah makan sarapan, saya pergi ke sekolah."
+        },
+        {
+          "japanese": "早く寝たほうがいいです。",
+          "reading": "はやく ねた ほうが いい です。",
+          "romaji": "Hayaku neta hō ga ii desu.",
+          "meaning_id": "Lebih baik tidur lebih awal."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Pola izin dan larangan memakai bentuk て sebelum もいいです / はいけません; pola larangan sopan memakai bentuk ない sebelum でください."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Menghilangkan で pada 〜ないでください sehingga menjadi 〜ないください.",
+        "Mengatakan ほしい untuk aksi sendiri; aksi sendiri memakai 〜たいです.",
+        "Lupa mengubah する menjadi しなければなりません pada pola kewajiban."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Latih penyusunan kalimat dengan pola pada Izin, Permintaan & Bentuk ない Lanjutan sebelum melanjutkan ke lesson berikutnya."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-025"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-026"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-027"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-028"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-029"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-034"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-039"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-003",
+    "SRC-001"
+  ],
+  "contentHash": "62a75a13a61b552d5a2212228178f723bfcb5829cbdca8344aab797980ec86a6"
+}

@@ -1,7 +1,7 @@
 # Rencana Pengembangan Fitur Pembelajaran N5 — Nihongo Journey
 
 Tanggal: 13 Desember 2026
-Status: **WS1–WS10 sudah diimplementasikan dan ter-commit. WS11 dan WS12–WS17 (§14) belum dikerjakan.**
+Status: **WS1–WS17 selesai diimplementasikan dan ter-commit (lihat §16).**
 Konteks pemilik: aplikasi untuk belajar sendiri (bukan untuk dijual); review penutur
 asli **tidak** menjadi gate — kualitas konten dijaga lewat template dari pola/
 contoh yang sudah ada di data + validasi mekanis, dan dikoreksi alami selama
@@ -291,6 +291,16 @@ prompt install Chrome konsisten. Tanpa dependensi baru bila bisa.
 - Catatan saran lama "U7" dengan isi di atas **dicoret dari rencana ini**
   atas persetujuan pemilik. Verifikasi perangkat nyata oleh pemilik tetap
   hal personal yang berguna, tetapi bukan workstream pengembangan.
+
+## 16. Status implementasi (13 Desember 2026)
+
+WS11–WS17 **selesai dikerjakan** dalam dua batch paralel (agent A–E per §15)
+dan divalidasi supervisor: `content:validate` PASSED (128 lesson, 923 soal,
+39 pola grammar, hash `e3bd80e6…`), `lint` bersih, unit **156/156**,
+Playwright **48/48**, audit dedupe tetap 0. Bedanya dari desain awal yang
+layak dicatat: WS12 menambah 15 pola beserta 2 lesson grammar; WS13
+menampilkan cakupan menulis (WS11) di kartu Target; tanggal target tetap
+di storage terpisah (tidak ikut export) sesuai keputusan desain §15 C.
 
 ## 15. Rencana eksekusi WS11–WS17 (batch paralel + supervisor)
 

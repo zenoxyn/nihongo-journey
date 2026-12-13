@@ -1,8 +1,11 @@
 import {
+  Activity,
+  AlertTriangle,
   ArrowRight,
   Award,
   BookOpen,
   Compass,
+  Download,
   FileCheck2,
   Flame,
   RefreshCw,
@@ -13,10 +16,16 @@ import {
   Target,
   TrainFront,
 } from 'lucide-react';
+import { useState } from 'react';
 import { Link } from 'react-router';
 import { LessonStatusText } from '@/src/components/StatusText';
 import { ThemeDashboardAccent } from '@/src/components/ThemeVisuals';
-import { getLessonsByModule, kanjiList, vocabularyList } from '@/src/content/contentRegistry';
+import {
+  getLessonsByModule,
+  kanaList,
+  kanjiList,
+  vocabularyList,
+} from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import {
   calculateStreak,
@@ -24,13 +33,15 @@ import {
   getLocalDateString,
   getRecommendedLessons,
 } from '@/src/services';
-import { getTargetExamDate } from '@/src/services/GoalStorage';
+import { getLastExportAt, getTargetExamDate, isBackupStale } from '@/src/services/GoalStorage';
+import { buildDailySeries, summarizeDailySeries } from '@/src/services/StudyStatsService';
 import { useTheme } from '@/src/theme';
 
 export default function DashboardPage() {
   const { settings, services, storage, revision } = useApp();
   void revision;
   const { themeId, labels } = useTheme();
+  const [statsRangeDays, setStatsRangeDays] = useState<7 | 28>(7);
 
   const nowUtc = new Date().toISOString();
   const progressList = services.progress.getAllProgress();
@@ -92,6 +103,51 @@ export default function DashboardPage() {
   const newCardRecommendation = Math.min(unenrolledCount, 10);
   const primaryLesson = recommended[0];
   const rpgLevel = Math.floor(totalXp / 100) + 1;
+
+  // WS13: statistik harian (XP, review, menit belajar) per tanggal lokal timezone.
+  const todayLocalDate = getLocalDateString(nowUtc, settings.timezone);
+  const dailySeries = buildDailySeries(
+    {
+      xpEvents: services.xp.getEvents(),
+      reviewLogs: storage.getReviewLogs(),
+      responses: storage.getResponses(),
+    },
+    settings.timezone,
+    todayLocalDate,
+    statsRangeDays
+  );
+  const dailyTotals = summarizeDailySeries(dailySeries);
+  const maxDailyXp = dailySeries.reduce((max, point) => Math.max(max, point.xp), 0);
+  const dailyStudyMinutes = Math.round(dailyTotals.studyMs / 60_000);
+
+  // WS14: pengingat backup bila belum pernah export atau sudah >30 hari.
+  const lastExportAt = getLastExportAt();
+  const backupStale = isBackupStale(lastExportAt, nowUtc);
+
+  // Coverage menulis dari ingatan (WS11). `services.writing` ditambahkan agent
+  // paralel — akses defensif: bila belum ada / gagal, mastered jatuh ke 0.
+  const singleKanaChars = kanaList
+    .map((k) => k.kanaChar)
+    .filter((char) => [...char].length === 1);
+  const kanjiChars = kanjiList.map((k) => k.kanjiChar);
+  const writingSummary = (chars: string[]): { total: number; mastered: number } => {
+    try {
+      const writing = (
+        services as unknown as {
+          writing?: { getSummaryForChars?: (chars: string[]) => { total: number; mastered: number } };
+        }
+      ).writing;
+      const summary = writing?.getSummaryForChars?.(chars);
+      if (summary && Number.isFinite(summary.total) && Number.isFinite(summary.mastered)) {
+        return summary;
+      }
+    } catch {
+      // fallback 0 di bawah
+    }
+    return { total: chars.length, mastered: 0 };
+  };
+  const writingKana = writingSummary(singleKanaChars);
+  const writingKanji = writingSummary(kanjiChars);
 
   const heroTitle = primaryLesson
     ? themeId === 'rpg'
@@ -188,6 +244,31 @@ export default function DashboardPage() {
           </div>
         </div>
       </section>
+
+      {/* WS14: pengingat backup (hanya bila belum pernah / >30 hari) */}
+      {backupStale && (
+        <section
+          data-testid="backup-reminder"
+          className="theme-card p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4 border-[var(--color-warning-border)] bg-[var(--color-warning-bg)]"
+        >
+          <AlertTriangle
+            className="w-4 h-4 text-[var(--color-warning)] shrink-0"
+            aria-hidden="true"
+          />
+          <p className="flex-1 text-xs sm:text-sm text-[var(--color-text-secondary)]">
+            {lastExportAt
+              ? 'Backup terakhir sudah lebih dari 30 hari — export dari Pengaturan sekarang agar data belajar aman.'
+              : 'Backup terakhir belum tercatat — export dari Pengaturan agar data belajar aman.'}
+          </p>
+          <Link
+            to="/settings"
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 theme-btn-primary text-xs font-medium whitespace-nowrap shrink-0"
+          >
+            <Download className="w-3.5 h-3.5" aria-hidden="true" />
+            Export dari Pengaturan
+          </Link>
+        </section>
+      )}
 
       {/* 4 Compact Stat Cards */}
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4">
@@ -303,6 +384,11 @@ export default function DashboardPage() {
           ))}
         </div>
 
+        <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] tabular-nums">
+          Menulis dari ingatan: kana {writingKana.mastered}/{writingKana.total} · kanji{' '}
+          {writingKanji.mastered}/{writingKanji.total}
+        </p>
+
         <div className="pt-3 border-t theme-divider space-y-1 text-sm">
           <p className="text-[var(--color-text-secondary)]">
             <Link
@@ -319,6 +405,96 @@ export default function DashboardPage() {
               : 'Semua kosakata dan kanji di kamus sudah terdaftar di review.'}
           </p>
         </div>
+      </section>
+
+      {/* WS13: grafik statistik mingguan (div/CSS, tanpa library grafik) */}
+      <section data-testid="study-stats-card" className="theme-card p-4 sm:p-6 space-y-3 sm:space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-base font-semibold text-[var(--color-text)] theme-display flex items-center gap-2">
+            <Activity className="w-4 h-4 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
+            Statistik Belajar
+          </h2>
+          <div
+            role="group"
+            aria-label="Rentang statistik"
+            className="inline-flex items-center p-1 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface-subtle)] shrink-0"
+          >
+            {([7, 28] as const).map((days) => (
+              <button
+                key={days}
+                type="button"
+                data-testid={`study-stats-range-${days}`}
+                aria-pressed={statsRangeDays === days}
+                onClick={() => setStatsRangeDays(days)}
+                className={`px-3 py-1.5 rounded-md text-xs font-semibold transition-colors whitespace-nowrap ${
+                  statsRangeDays === days
+                    ? 'bg-[var(--color-primary)] text-[var(--color-primary-contrast)] shadow-xs'
+                    : 'text-[var(--color-text-secondary)] hover:text-[var(--color-text)]'
+                }`}
+              >
+                {days} hari
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] tabular-nums">
+          {statsRangeDays === 7
+            ? `XP minggu ini: ${dailyTotals.xp}`
+            : `XP ${statsRangeDays} hari terakhir: ${dailyTotals.xp}`}{' '}
+          · {dailyTotals.reviews} review · {dailyStudyMinutes} menit belajar
+        </p>
+
+        <div>
+          <div
+            className="flex items-end gap-1 h-32 sm:h-40 border-b theme-divider"
+            role="img"
+            aria-label={`Grafik XP harian ${statsRangeDays} hari terakhir, total ${dailyTotals.xp} XP`}
+          >
+            {dailySeries.map((point) => {
+              const barPercent =
+                maxDailyXp > 0
+                  ? Math.max(Math.round((point.xp / maxDailyXp) * 100), point.xp > 0 ? 4 : 0)
+                  : 0;
+              const pointMinutes = Math.round(point.studyMs / 60_000);
+              const pointLabel = `${point.dateLocal}: ${point.xp} XP · ${point.reviews} review · ${pointMinutes} menit`;
+              return (
+                <div
+                  key={point.dateLocal}
+                  data-testid="study-stats-bar"
+                  title={pointLabel}
+                  aria-label={pointLabel}
+                  className="flex-1 h-full flex items-end min-w-0"
+                >
+                  <div
+                    className="w-full rounded-t-sm theme-progress-fill"
+                    style={{
+                      height: `${barPercent}%`,
+                      minHeight: point.xp > 0 ? '4px' : '2px',
+                      opacity: point.xp > 0 ? 1 : 0.35,
+                    }}
+                  />
+                </div>
+              );
+            })}
+          </div>
+          <div className="flex gap-1 mt-1.5" aria-hidden="true">
+            {dailySeries.map((point) => (
+              <div
+                key={point.dateLocal}
+                className="flex-1 min-w-0 text-center text-[10px] text-[var(--color-muted)] tabular-nums truncate"
+              >
+                {statsRangeDays === 7 ? point.dateLocal.slice(8) : point.dateLocal.slice(5)}
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {dailyTotals.xp === 0 && dailyTotals.reviews === 0 && (
+          <p className="text-xs text-[var(--color-muted)]">
+            Belum ada XP atau review pada periode ini — batang nol tetap ditampilkan.
+          </p>
+        )}
       </section>
 
       {/* Recommended Next Lessons + Quick Links */}

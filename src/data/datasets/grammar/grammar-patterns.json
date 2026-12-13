@@ -383,5 +383,260 @@
     "focusParticle": null,
     "status": "published",
     "contentHash": "93abcd61024307e076014d88152e5aeff04561f84b2c53e2db4a7d629b3ed8ee"
+  },
+  {
+    "contentKey": "GRA-025",
+    "name": "Izin: 〜てもいいです",
+    "structure": "V-て もいいです",
+    "functionText": "Menyatakan izin: boleh melakukan sesuatu",
+    "levelCode": "L3",
+    "explanation": "Bentuk て dari kata kerja ditambah もいいです berarti \"boleh\". Pola ini dipakai untuk meminta izin secara sopan atau memberi izin kepada orang lain. Contoh: 窓を開けてもいいです (Mado o akete mo ii desu) = boleh membuka jendela.",
+    "usageText": "Dipakai saat meminta atau memberi izin secara sopan.",
+    "notes": null,
+    "commonMistakes": [
+      "Membentuk て-form yang salah sebelum もいいです",
+      "Memakai pola ini untuk menyatakan larangan"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "debabaf51aa9a125d832838785933aa599eba010da907ce2cc1588b4bcae3aed"
+  },
+  {
+    "contentKey": "GRA-026",
+    "name": "Larangan sopan: 〜ないでください",
+    "structure": "V-ないで ください",
+    "functionText": "Meminta seseorang untuk tidak melakukan sesuatu secara sopan",
+    "levelCode": "L3",
+    "explanation": "Bentuk ない dari kata kerja ditambah でください berarti \"jangan ...\". Pola ini lebih sopan daripada perintah negatif biasa dan sering dipakai untuk aturan di kelas atau tempat umum. Contoh: 授業中に電話をしないでください (Jugyōchū ni denwa o shinaide kudasai) = jangan menelepon saat pelajaran.",
+    "usageText": "Dipakai untuk larangan atau permintaan agar tidak melakukan sesuatu.",
+    "notes": null,
+    "commonMistakes": [
+      "Menghilangkan で sehingga menjadi 〜ないください",
+      "Memakai bentuk kamus, bukan bentuk ない, sebelum でください"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "0004b053b4951f0aa3ce55c81f7a08d177027cd0f242afe9c4955b30fef08ca3"
+  },
+  {
+    "contentKey": "GRA-027",
+    "name": "Larangan: 〜てはいけません",
+    "structure": "V-て はいけません",
+    "functionText": "Menyatakan larangan yang tegas: tidak boleh melakukan sesuatu",
+    "levelCode": "L3",
+    "explanation": "Bentuk て dari kata kerja ditambah はいけません berarti \"tidak boleh\". Pola ini menyatakan larangan atau aturan yang tegas, misalnya di museum, sekolah, atau tempat umum. Contoh: ここで写真を撮ってはいけません (Koko de shashin o totte wa ikemasen) = tidak boleh mengambil foto di sini.",
+    "usageText": "Dipakai untuk aturan atau larangan yang jelas.",
+    "notes": null,
+    "commonMistakes": [
+      "Menghilangkan は sehingga menjadi 〜ていけません",
+      "Memakai pola ini untuk meminta izin"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "80a7c47d54156177e34781be5233af9c17ee32a0260007373dfb84177b8b991b"
+  },
+  {
+    "contentKey": "GRA-028",
+    "name": "Kewajiban pengantar: 〜なければなりません",
+    "structure": "V-ない なければ なりません",
+    "functionText": "Menyatakan kewajiban pengantar: harus melakukan sesuatu",
+    "levelCode": "L3",
+    "explanation": "Bentuk ない kata kerja ditambah なければなりません berarti \"harus\". Ini pengenalan pola kewajiban level awal: 勉強しなければなりません (benkyō shinakereba narimasen) artinya harus belajar. Perhatikan kata kerja する berubah menjadi しなければなりません, bukan するなければなりません.",
+    "usageText": "Dipakai untuk menyatakan kewajiban atau keharusan.",
+    "notes": "Pola pengantar level N5; perlakukan sebagai satu ungkapan utuh lebih dulu.",
+    "commonMistakes": [
+      "Memakai bentuk kamus langsung sebelum なければなりません",
+      "Lupa mengubah する menjadi しなければなりません"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "2a84506a625ea3a4b2be991fdd09bba6590a04f9fcadf111ac742afb0e4c8aa4"
+  },
+  {
+    "contentKey": "GRA-029",
+    "name": "Urutan: 〜てから",
+    "structure": "V-て から、V2",
+    "functionText": "Menyatakan urutan waktu: setelah melakukan V1, lakukan V2",
+    "levelCode": "L3",
+    "explanation": "Bentuk て kata kerja ditambah から berarti \"setelah\". Berbeda dengan bentuk て biasa yang hanya menghubungkan dua aksi, 〜てから menegaskan urutan waktu yang jelas: V1 selesai, baru V2 dilakukan. Contoh: 朝ごはんを食べてから、学校へ行きます (Asagohan o tabete kara, gakkō e ikimasu) = setelah makan sarapan, saya pergi ke sekolah.",
+    "usageText": "Dipakai untuk urutan dua kegiatan yang berurutan.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai 〜てから untuk dua aksi yang terjadi bersamaan",
+      "Membentuk て-form yang salah sebelum から"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "e1cd16c3d91e5f360d4f18e4e2e814d42b4f814d0fdf7bda3f41442647319ad9"
+  },
+  {
+    "contentKey": "GRA-030",
+    "name": "Kondisional 〜たら: bila/sesudah",
+    "structure": "V-た形 ら、Hasil",
+    "functionText": "Menyatakan syarat atau kejadian yang terjadi setelah syarat terpenuhi",
+    "levelCode": "L3",
+    "explanation": "Bentuk lampau (〜た) kata kerja ditambah ら berarti \"kalau\" atau \"setelah\". Sesudah syarat pada klausa pertama terpenuhi, hasil pada klausa kedua terjadi. Kata kerja apa pun dapat dipakai. Contoh: 雨が降ったら、傘を持って行きます (Ame ga futtara, kasa o motte ikimasu) = kalau hujan, saya membawa payung.",
+    "usageText": "Dipakai untuk syarat nyata dan urutan sesudah.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai bentuk kamus, bukan bentuk lampau, sebelum ら",
+      "Memakai 〜たら untuk kebiasaan umum yang selalu benar (lebih cocok 〜と)"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "65a54564831e54947ace32a4945aa757a8ac609adc2512ff088dbced610b1981"
+  },
+  {
+    "contentKey": "GRA-031",
+    "name": "Kondisional 〜と: bila (fakta umum)",
+    "structure": "V-辞書形 と、Hasil",
+    "functionText": "Menyatakan hasil yang pasti terjadi bila syarat terpenuhi (umum)",
+    "levelCode": "L3",
+    "explanation": "Bentuk kamus kata kerja ditambah と berarti \"kalau\". Pola ini dipakai untuk fakta umum atau hasil yang pasti terjadi, bukan keinginan pribadi. Contoh: 春になると、花が咲きます (Haru ni naru to, hana ga sakimasu) = kalau menjadi musim semi, bunga mekar.",
+    "usageText": "Dipakai untuk pola atau hasil yang pasti dan berulang.",
+    "notes": null,
+    "commonMistakes": [
+      "Menggunakan 〜と untuk keinginan atau ajakan pribadi",
+      "Menggunakan bentuk lampau sebelum と"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "a4d01119ce30f4b8569c2a73cd14277b576927f368d8fbe43d51ef5d42b582ed"
+  },
+  {
+    "contentKey": "GRA-032",
+    "name": "Kondisional pengantar: 〜ば",
+    "structure": "V-ば形、Hasil",
+    "functionText": "Pengantar kondisional: bila syarat terpenuhi, maka hasil terjadi",
+    "levelCode": "L3",
+    "explanation": "Ini pengantar pola kondisional 〜ば level N5. Bentuk ば dibentuk dari kata kerja: godan mengubah akhiran menjadi ba/bi/bu/be/bo (mis. ある → あれば), sedangkan ichidan hanya menambahkan ば (mis. 食べれば). Contoh: 時間があれば、日本へ行きます (Jikan ga areba, Nihon e ikimasu) = kalau ada waktu, saya pergi ke Jepang. Pelajari konjugasinya bertahap.",
+    "usageText": "Dipakai untuk syarat dengan nuansa umum; pelajari sebagai pengantar kondisional.",
+    "notes": "Pola pengantar; fokuskan dulu pada pola yang sudah baku seperti あれば.",
+    "commonMistakes": [
+      "Lupa mengubah bunyi akhir godan sebelum ば",
+      "Memakai 〜ば langsung pada kata benda tanpa penyesuaian"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "79c234f481157b524d711c728577b44e9965bc5846222ba9df7efbb8e9a53533"
+  },
+  {
+    "contentKey": "GRA-033",
+    "name": "Berlebihan: 〜すぎる",
+    "structure": "V-ます形 すぎる / A-い すぎる",
+    "functionText": "Menyatakan sesuatu yang berlebihan atau terlalu ...",
+    "levelCode": "L3",
+    "explanation": "すぎる berarti \"terlalu\" dan dilekatkan pada bentuk ます kata kerja (dengan ます diganti すぎます) atau pada batang kata sifat-i. Contoh: この荷物は重すぎます (Kono nimotsu wa omosugimasu) = koper ini terlalu berat. Untuk kata kerja: 食べすぎます (tabesugimasu) = makan terlalu banyak.",
+    "usageText": "Dipakai untuk menyatakan kelebihan dari batas wajar.",
+    "notes": null,
+    "commonMistakes": [
+      "Melekatkan すぎる langsung pada bentuk kamus kata kerja",
+      "Tidak menghilangkan akhiran い kata sifat-i sebelum すぎる"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "8084f915bcf2db87a50d5982e94c120f94caa98d47cc9fb68a08327a28e2bf30"
+  },
+  {
+    "contentKey": "GRA-034",
+    "name": "Keinginan benda: 〜ほしい",
+    "structure": "N が ほしい / V-て ほしい",
+    "functionText": "Menyatakan keinginan akan benda atau meminta orang lain melakukan sesuatu",
+    "levelCode": "L3",
+    "explanation": "ほしい berarti \"ingin (benda)\" dan dipakai untuk benda atau hal abstrak. Untuk keinginan melakukan aksi oleh diri sendiri, gunakan 〜たいです. Untuk meminta orang lain melakukan sesuatu, gunakan bentuk て + ほしい. Contoh: 水がほしいです (Mizu ga hoshii desu) = saya ingin air.",
+    "usageText": "Dipakai untuk menyatakan keinginan akan sesuatu.",
+    "notes": null,
+    "commonMistakes": [
+      "Mengatakan ほしい untuk aksi sendiri; aksi sendiri memakai 〜たいです",
+      "Lupa partikel が sebelum ほしい"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "f8f2ebdae8c7d44d7e3370c93c2823a0ad153b9ed7db9180c4fee18d777f575a"
+  },
+  {
+    "contentKey": "GRA-035",
+    "name": "Contoh aksi bergantian: 〜たり〜たり",
+    "structure": "V-たり V-たり します",
+    "functionText": "Menyebutkan contoh kegiatan yang dilakukan bergantian",
+    "levelCode": "L3",
+    "explanation": "Pola 〜たり〜たり menyebutkan satu atau beberapa contoh dari kegiatan yang dilakukan secara bergantian, dengan nuansa \"kadang ... kadang ...\". Bentuk たり berasal dari bentuk lampau kata kerja (mis. 読んだ → 読んだり). Contoh: 休みの日は映画を見たり、本を読んだりします (Yasumi no hi wa eiga o mitari, hon o yondari shimasu) = pada hari libur saya kadang menonton film, kadang membaca buku.",
+    "usageText": "Dipakai saat menyebutkan contoh-contoh kegiatan.",
+    "notes": null,
+    "commonMistakes": [
+      "Mengulang kata kerja yang sama dua kali",
+      "Salah membentuk bentuk lampau sebelum たり"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "0b7c34a7225f2f5bb0ae30f84e812396038044f003b2d491c7a34b4c7870df2a"
+  },
+  {
+    "contentKey": "GRA-036",
+    "name": "Menghubungkan alasan: 〜し",
+    "structure": "Kalimat1 し、Kalimat2",
+    "functionText": "Menghubungkan dua hal atau alasan secara sejajar",
+    "levelCode": "L3",
+    "explanation": "Partikel し menghubungkan dua klausa yang setara, sering untuk menyebutkan dua alasan atau dua hal yang sama-sama benar. Setelah し, kalimat pertama biasanya memakai bentuk biasa. Contoh: この仕事は安いし、簡単です (Kono shigoto wa yasui shi, kantan desu) = pekerjaan ini murah dan juga mudah.",
+    "usageText": "Dipakai untuk menyebutkan dua hal atau alasan sekaligus.",
+    "notes": null,
+    "commonMistakes": [
+      "Memakai し untuk sebab-akibat langsung; untuk sebab gunakan 〜から",
+      "Memakai bentuk sopan di klausa pertama sebelum し"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "98c9a0a143a627ad071b0c70fd9afb7e1de8ad739d80249b12be72d317ff1e78"
+  },
+  {
+    "contentKey": "GRA-037",
+    "name": "Konsesi: 〜ても (walau)",
+    "structure": "V-て も、Hasil / A-くて も、Hasil",
+    "functionText": "Menyatakan \"meskipun ... tetap ...\"",
+    "levelCode": "L3",
+    "explanation": "Bentuk て ditambah も berarti \"walaupun\" atau \"meskipun\". Hasil pada klausa kedua tetap terjadi meski kondisi pada klausa pertama tidak mendukung. Contoh: 雨が降っても、学校へ行きます (Ame ga futte mo, gakkō e ikimasu) = meskipun hujan, saya tetap pergi ke sekolah.",
+    "usageText": "Dipakai untuk konsesi: kondisi berlawanan dengan hasil.",
+    "notes": null,
+    "commonMistakes": [
+      "Menghilangkan も sehingga berubah makna menjadi urutan biasa",
+      "Memakai pola ini untuk izin (fungsi izin memakai 〜てもいいです)"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "d7fca1e1f5467cd69ab62ecdc902fd4d7c6dcdc4627084d418b6d111700d6c31"
+  },
+  {
+    "contentKey": "GRA-038",
+    "name": "Perubahan hasil pengantar: 〜ようになります",
+    "structure": "V-辞書形 / V-ない形 ように なります",
+    "functionText": "Pengantar: menjadi bisa ... / berubah menjadi keadaan baru",
+    "levelCode": "L3",
+    "explanation": "Pola 〜ようになります adalah pengantar untuk menyatakan perubahan keadaan: \"menjadi ...\" atau \"jadi bisa ...\". Untuk kata kerja kemampuan, bentuk kamus atau bentuk ない dipakai sebelum ようになります. Contoh: 練習したら、日本語が話せるようになりました (Renshū shitara, Nihongo ga hanaseru yō ni narimashita) = setelah berlatih, saya jadi bisa berbicara bahasa Jepang.",
+    "usageText": "Dipakai untuk perubahan kemampuan atau keadaan.",
+    "notes": "Pola pengantar level N5; pelajari sebagai satu ungkapan utuh lebih dulu.",
+    "commonMistakes": [
+      "Menghilangkan に sebelum なります",
+      "Memakai bentuk ます sebelum ようになります"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "e68f108dc9e03ce510f9e97e9a6c88940eea77f3ca4eea4d4196f9d3a9e4b3f8"
+  },
+  {
+    "contentKey": "GRA-039",
+    "name": "Saran pengantar: 〜ほうがいい",
+    "structure": "V-辞書形 / V-ない形 ほうがいい",
+    "functionText": "Pengantar saran: lebih baik ... / sebaiknya ...",
+    "levelCode": "L3",
+    "explanation": "Pola 〜ほうがいい adalah pengantar untuk memberi saran: \"lebih baik ...\". Bentuk kamus dipakai untuk saran positif (寝るほうがいい), sedangkan bentuk lampau sering dipakai karena singkat (寝たほうがいいです). Contoh: 早く寝たほうがいいです (Hayaku neta hō ga ii desu) = lebih baik tidur lebih awal.",
+    "usageText": "Dipakai untuk memberi saran secara sopan dan umum.",
+    "notes": "Pola pengantar; perlakukan sebagai satu ungkapan saran yang baku.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum ほうがいい",
+      "Menggunakan pola ini sebagai perintah keras"
+    ],
+    "focusParticle": null,
+    "status": "published",
+    "contentHash": "c14a1dadc658da5c007af920d4bf14251ce8923a14c7f6b25296d0eea83b8874"
   }
 ]

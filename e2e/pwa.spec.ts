@@ -89,3 +89,52 @@ test('c. offline: beranda tetap tampil dari cache setelah SW aktif', async ({ pa
     await context.setOffline(false);
   }
 });
+
+test('d. manifest memuat ikon PNG asli 192 & 512 & maskable dengan dimensi IHDR benar', async ({ request }) => {
+  const manifestResponse = await request.get('/manifest.webmanifest');
+  expect(manifestResponse.status()).toBe(200);
+  const manifest = JSON.parse(await manifestResponse.text()) as {
+    icons?: Array<{ src?: unknown; sizes?: unknown; type?: unknown; purpose?: unknown }>;
+  };
+  const icons = manifest.icons ?? [];
+  const purposes = (icon: { purpose?: unknown }) => String(icon.purpose ?? 'any').split(/\s+/);
+  const hasSize = (icon: { sizes?: unknown }, size: string) =>
+    String(icon.sizes ?? '')
+      .split(/\s+/)
+      .includes(size);
+
+  const icon192 = icons.find(
+    (icon) => hasSize(icon, '192x192') && icon.type === 'image/png' && purposes(icon).includes('any'),
+  );
+  const icon512 = icons.find(
+    (icon) => hasSize(icon, '512x512') && icon.type === 'image/png' && purposes(icon).includes('any'),
+  );
+  const iconMaskable = icons.find(
+    (icon) =>
+      hasSize(icon, '512x512') && icon.type === 'image/png' && purposes(icon).includes('maskable'),
+  );
+  expect(icon192, 'ikon PNG 192x192 purpose any').toBeTruthy();
+  expect(icon512, 'ikon PNG 512x512 purpose any').toBeTruthy();
+  expect(iconMaskable, 'ikon PNG 512x512 purpose maskable').toBeTruthy();
+
+  const expectations: Array<{ icon: NonNullable<typeof icon192>; width: number; height: number }> = [
+    { icon: icon192!, width: 192, height: 192 },
+    { icon: icon512!, width: 512, height: 512 },
+    { icon: iconMaskable!, width: 512, height: 512 },
+  ];
+
+  for (const { icon, width, height } of expectations) {
+    const src = icon.src as string;
+    const iconResponse = await request.get(src);
+    expect(iconResponse.status(), `ikon ${src}`).toBe(200);
+    const buf = await iconResponse.body();
+    // Signatur PNG: 89 50 4E 47 0D 0A 1A 0A
+    expect(buf.length).toBeGreaterThan(24);
+    expect([buf[0], buf[1], buf[2], buf[3]]).toEqual([0x89, 0x50, 0x4e, 0x47]);
+    expect(buf.toString('ascii', 12, 16)).toBe('IHDR');
+    const ihdrWidth = (buf[16] * 2 ** 24 + buf[17] * 2 ** 16 + buf[18] * 2 ** 8 + buf[19]) >>> 0;
+    const ihdrHeight = (buf[20] * 2 ** 24 + buf[21] * 2 ** 16 + buf[22] * 2 ** 8 + buf[23]) >>> 0;
+    expect(ihdrWidth, `lebar IHDR ${src}`).toBe(width);
+    expect(ihdrHeight, `tinggi IHDR ${src}`).toBe(height);
+  }
+});

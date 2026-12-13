@@ -9,6 +9,7 @@ import {
   ReviewLogSchema,
   UserAchievementSchema,
   UserSettingsSchema,
+  WritingProgressSchema,
   XpEventSchema,
 } from '@/src/schemas/user';
 import {
@@ -23,6 +24,7 @@ import {
   type ReviewLog,
   type UserAchievement,
   type UserSettings,
+  type WritingProgress,
   type XpEvent,
 } from '@/src/types/user';
 import { clearIndexedDB } from './IndexedDBAdapter';
@@ -287,6 +289,30 @@ export class LocalStorageAdapter {
   saveMistakeProgress(progress: MistakeProgress): MistakeProgress {
     const validated = MistakeProgressSchema.parse(progress);
     this.writeJson(STORAGE_KEYS.MISTAKE_PROGRESS, validated);
+    return validated;
+  }
+
+  getWritingProgress(): WritingProgress {
+    const raw = this.backend.getItem(STORAGE_KEYS.WRITING_PROGRESS);
+    if (!raw) return {};
+    let parsedJson: unknown;
+    try {
+      parsedJson = JSON.parse(raw);
+    } catch {
+      this.quarantineCorrupt(STORAGE_KEYS.WRITING_PROGRESS, raw);
+      return {};
+    }
+    const parsed = WritingProgressSchema.safeParse(parsedJson);
+    if (!parsed.success) {
+      this.quarantineCorrupt(STORAGE_KEYS.WRITING_PROGRESS, raw);
+      return {};
+    }
+    return parsed.data;
+  }
+
+  saveWritingProgress(progress: WritingProgress): WritingProgress {
+    const validated = WritingProgressSchema.parse(progress);
+    this.writeJson(STORAGE_KEYS.WRITING_PROGRESS, validated);
     return validated;
   }
 

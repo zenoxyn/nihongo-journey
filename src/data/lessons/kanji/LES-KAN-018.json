@@ -1,0 +1,216 @@
+{
+  "contentKey": "LES-KAN-018",
+  "unitId": "UNIT-048",
+  "area": "kanji",
+  "title": "Kanji: Tempat & arah",
+  "description": "Mempelajari 8 kanji kelompok tempat dan arah.",
+  "sequence": 13,
+  "levelCode": "L2",
+  "pathPosition": 124,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Tempat & arah."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-046",
+          "char": "北",
+          "meaning_id": "utara",
+          "onyomi": [
+            "ホク"
+          ],
+          "kunyomi": [
+            "きた"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-047",
+          "char": "南",
+          "meaning_id": "selatan",
+          "onyomi": [
+            "ナン"
+          ],
+          "kunyomi": [
+            "みなみ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-048",
+          "char": "西",
+          "meaning_id": "barat",
+          "onyomi": [
+            "セイ",
+            "サイ"
+          ],
+          "kunyomi": [
+            "にし"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-049",
+          "char": "前",
+          "meaning_id": "depan",
+          "onyomi": [
+            "ゼン"
+          ],
+          "kunyomi": [
+            "まえ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-050",
+          "char": "後",
+          "meaning_id": "belakang / sesudah",
+          "onyomi": [
+            "ゴ",
+            "コウ"
+          ],
+          "kunyomi": [
+            "あと",
+            "うし.ろ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-051",
+          "char": "左",
+          "meaning_id": "kiri",
+          "onyomi": [
+            "サ"
+          ],
+          "kunyomi": [
+            "ひだり"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-052",
+          "char": "右",
+          "meaning_id": "kanan",
+          "onyomi": [
+            "ウ"
+          ],
+          "kunyomi": [
+            "みぎ"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-053",
+          "char": "家",
+          "meaning_id": "rumah / keluarga",
+          "onyomi": [
+            "カ"
+          ],
+          "kunyomi": [
+            "いえ",
+            "や"
+          ],
+          "stroke_count": 10
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kanji arah mata angin: 北 (kita, utara), 南 (minami, selatan), 西 (nishi, barat), dan 東 (higashi, timur) yang bentuknya sudah dikenal. Kanji posisi relatif: 前 (mae, depan), 後 (ato/ushiro, belakang/sesudah), 左 (hidari, kiri), dan 右 (migi, kanan). 家 (ie/ya, rumah) adalah kata tempat dasar yang muncul dalam 家族 (kazoku, keluarga). Kanji posisi biasanya memakai bacaan kunyomi ketika berdiri sendiri, misalnya 左に駅があります (di sebelah kiri ada stasiun)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "駅の前で待ちます。",
+          "reading": "えき の まえ で まちます。",
+          "romaji": "Eki no mae de machimasu.",
+          "meaning_id": "Saya menunggu di depan stasiun."
+        },
+        {
+          "japanese": "左に駅があります。",
+          "reading": "ひだり に えき が あります。",
+          "romaji": "Hidari ni eki ga arimasu.",
+          "meaning_id": "Di sebelah kiri ada stasiun."
+        },
+        {
+          "japanese": "家族は家にいます。",
+          "reading": "かぞく は いえ に います。",
+          "romaji": "Kazoku wa ie ni imasu.",
+          "meaning_id": "Keluarga ada di rumah."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Pelajari urutan goresan dari diagram bernomor pada tiap kartu kanji, lalu fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara 左 (hidari, kiri) dan 右 (migi, kanan) saat membaca cepat.",
+        "Tertukar antara 前 (mae, depan) dan 後 (ato, belakang/sesudah)."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-046"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-047"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-048"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-049"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-050"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-051"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-052"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-053"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "23a53a18c521aa219804108a668555fc8870854d563e27709f097f1d3dd6c448"
+}

@@ -228,7 +228,7 @@ export function AppLayout() {
         Lewati ke konten
       </a>
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 theme-sidebar border-r sticky top-0 h-screen">
+      <aside className="no-print hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 theme-sidebar border-r sticky top-0 h-screen">
         <div className="px-5 py-5 border-b theme-divider space-y-2">
           <Link to="/" className="block group">
             <div className="flex items-baseline justify-between gap-2">
@@ -387,7 +387,7 @@ export function AppLayout() {
       </aside>
 
       {/* Mobile Top Header */}
-      <header className="lg:hidden sticky top-0 z-30 theme-mobile-bar border-b px-3.5 h-12 flex items-center justify-between gap-2">
+      <header className="no-print lg:hidden sticky top-0 z-30 theme-mobile-bar border-b px-3.5 h-12 flex items-center justify-between gap-2">
         <Link
           to="/"
           className="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1 leading-none"
@@ -444,7 +444,7 @@ export function AppLayout() {
 
       {/* Mobile Drawer */}
       {drawerOpen && (
-        <div className="lg:hidden fixed inset-0 z-50 flex">
+        <div className="no-print lg:hidden fixed inset-0 z-50 flex">
           <div
             className="fixed inset-0 bg-black/50"
             onClick={() => closeDrawer()}
@@ -564,7 +564,7 @@ export function AppLayout() {
       {/* Mobile Bottom Navigation */}
       <nav
         aria-label="Navigasi bawah"
-        className="lg:hidden fixed bottom-0 inset-x-0 z-30 theme-sidebar border-t grid grid-cols-5 h-14"
+        className="no-print lg:hidden fixed bottom-0 inset-x-0 z-30 theme-sidebar border-t grid grid-cols-5 h-14"
       >
         {primaryNav.slice(0, 4).map((item) => {
           const Icon = item.icon;
@@ -605,7 +605,7 @@ export function AppLayout() {
 
       {/* Toast Stack */}
       {toasts.length > 0 && (
-        <div className="fixed bottom-20 left-3.5 right-3.5 sm:left-auto sm:right-4 lg:bottom-6 z-50 flex flex-col gap-2 sm:max-w-sm">
+        <div className="no-print fixed bottom-20 left-3.5 right-3.5 sm:left-auto sm:right-4 lg:bottom-6 z-50 flex flex-col gap-2 sm:max-w-sm">
           {toasts.map((t) => (
             <div
               key={t.id}

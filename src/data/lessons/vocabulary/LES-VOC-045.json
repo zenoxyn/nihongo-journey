@@ -1,0 +1,230 @@
+{
+  "contentKey": "LES-VOC-045",
+  "unitId": "UNIT-012",
+  "area": "vocabulary",
+  "title": "Kosakata: Sekolah, makanan & belanja",
+  "description": "Mempelajari 12 kosakata bertema sekolah, makanan, dan belanja.",
+  "sequence": 13,
+  "levelCode": "L2",
+  "pathPosition": 121,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Sekolah, makanan, dan belanja."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-111",
+          "word": "教室",
+          "reading": "きょうしつ",
+          "romaji": "kyōshitsu",
+          "meaning_id": "ruang kelas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-112",
+          "word": "宿題",
+          "reading": "しゅくだい",
+          "romaji": "shukudai",
+          "meaning_id": "pekerjaan rumah (dari sekolah)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-113",
+          "word": "試験",
+          "reading": "しけん",
+          "romaji": "shiken",
+          "meaning_id": "ujian",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-114",
+          "word": "授業",
+          "reading": "じゅぎょう",
+          "romaji": "jugyō",
+          "meaning_id": "pelajaran di kelas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-117",
+          "word": "教科書",
+          "reading": "きょうかしょ",
+          "romaji": "kyōkasho",
+          "meaning_id": "buku teks / buku pelajaran",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-119",
+          "word": "鉛筆",
+          "reading": "えんぴつ",
+          "romaji": "enpitsu",
+          "meaning_id": "pensil",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-120",
+          "word": "大学",
+          "reading": "だいがく",
+          "romaji": "daigaku",
+          "meaning_id": "universitas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-122",
+          "word": "漢字",
+          "reading": "かんじ",
+          "romaji": "kanji",
+          "meaning_id": "huruf Kanji",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-123",
+          "word": "ご飯",
+          "reading": "ごはん",
+          "romaji": "gohan",
+          "meaning_id": "nasi / makanan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-127",
+          "word": "お茶",
+          "reading": "おちゃ",
+          "romaji": "ocha",
+          "meaning_id": "teh",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-129",
+          "word": "りんご",
+          "reading": "りんご",
+          "romaji": "ringo",
+          "meaning_id": "apel",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-070",
+          "word": "円",
+          "reading": "えん",
+          "romaji": "en",
+          "meaning_id": "yen (mata uang Jepang)",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kosakata sekolah: 教室 (kyōshitsu, ruang kelas), 宿題 (shukudai, PR), 試験 (shiken, ujian), 授業 (jugyō, pelajaran di kelas), 教科書 (kyōkasho, buku teks), 鉛筆 (enpitsu, pensil), 大学 (daigaku, universitas), dan 漢字 (kanji, huruf Kanji). Perhatikan bacaan 授業 yang menggunakan dakuten (ju menjadi ju dengan じゅ) dan 教科書 yang dibaca kyōkasho. Untuk makanan: ご飯 (gohan, nasi/makanan), お茶 (ocha, teh), dan りんご (ringo, apel) — dua kata pertama diawali awalan sopan お/ご. Saat belanja, harga dinyatakan dengan 円 (en, yen) yang diletakkan sesudah angka: 百円 (hyaku-en)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "宿題を終えました。",
+          "reading": "しゅくだい を おえました。",
+          "romaji": "Shukudai o oemashita.",
+          "meaning_id": "Saya selesai mengerjakan PR."
+        },
+        {
+          "japanese": "ご飯を食べます。",
+          "reading": "ごはん を たべます。",
+          "romaji": "Gohan o tabemasu.",
+          "meaning_id": "Saya makan nasi."
+        },
+        {
+          "japanese": "りんごを買いました。",
+          "reading": "りんご を かいました。",
+          "romaji": "Ringo o kaimashita.",
+          "meaning_id": "Saya membeli apel."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Awalan sopan お dan ご dipakai pada banyak kata benda netral: お茶 (ocha) dan ご飯 (gohan).",
+        "円 diletakkan sesudah angka untuk menyatakan harga: 百円 (seratus yen)."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Membaca 授業 sebagai jugyō tanpa dakuten yang benar (じゅぎょう).",
+        "Lupa 円 sesudah angka harga sehingga kalimat belanja terdengar tidak lengkap."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-111"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-112"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-113"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-114"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-117"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-119"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-120"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-122"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-123"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-127"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-129"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-070"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "ab2a800b4b7e1c9147b8cc30e54a157fe3012b5a4ba6dfd0a64db20971a62efc"
+}

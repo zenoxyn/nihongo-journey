@@ -1,0 +1,230 @@
+{
+  "contentKey": "LES-VOC-044",
+  "unitId": "UNIT-009",
+  "area": "vocabulary",
+  "title": "Kosakata: Waktu, tanggal & durasi",
+  "description": "Mempelajari 12 kosakata bertema waktu dan tanggal.",
+  "sequence": 8,
+  "levelCode": "L2",
+  "pathPosition": 120,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Waktu dan tanggal."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-011",
+          "word": "今日",
+          "reading": "きょう",
+          "romaji": "kyō",
+          "meaning_id": "hari ini",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-012",
+          "word": "明日",
+          "reading": "あした",
+          "romaji": "ashita",
+          "meaning_id": "besok",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-013",
+          "word": "昨日",
+          "reading": "きのう",
+          "romaji": "kinō",
+          "meaning_id": "kemarin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-080",
+          "word": "月曜日",
+          "reading": "げつようび",
+          "romaji": "getsuyōbi",
+          "meaning_id": "hari Senin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-086",
+          "word": "日曜日",
+          "reading": "にちようび",
+          "romaji": "nichiyōbi",
+          "meaning_id": "hari Minggu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-087",
+          "word": "一月",
+          "reading": "いちがつ",
+          "romaji": "ichigatsu",
+          "meaning_id": "Januari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-098",
+          "word": "十二月",
+          "reading": "じゅうにがつ",
+          "romaji": "jūnigatsu",
+          "meaning_id": "Desember",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-103",
+          "word": "今週",
+          "reading": "こんしゅう",
+          "romaji": "konshū",
+          "meaning_id": "minggu ini",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-105",
+          "word": "先月",
+          "reading": "せんげつ",
+          "romaji": "sengetsu",
+          "meaning_id": "bulan lalu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-107",
+          "word": "毎日",
+          "reading": "まいにち",
+          "romaji": "mainichi",
+          "meaning_id": "setiap hari",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-109",
+          "word": "秒",
+          "reading": "びょう",
+          "romaji": "byō",
+          "meaning_id": "detik",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-110",
+          "word": "週間",
+          "reading": "しゅうかん",
+          "romaji": "shūkan",
+          "meaning_id": "minggu (satuan durasi)",
+          "pos": "kata bantu hitung"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kata waktu relatif terdiri atas 今日 (hari ini), 明日 (besok), dan 昨日 (kemarin). Hari dalam seminggu memakai pola 〜曜日 (nama hari + yōbi): 月曜日 (Senin), 火曜日 (Selasa), 水曜日 (Rabu), 木曜日 (Kamis), 金曜日 (Jumat), 土曜日 (Sabtu), 日曜日 (Minggu). Nama bulan dibentuk dengan angka + 月: 一月 (Januari) sampai 十二月 (Desember); perhatikan bacaan khusus 七月 (shichigatsu) dan 九月 (kugatsu). Untuk rentang waktu relatif, gunakan 今週 (minggu ini), 先週 (minggu lalu), 来週 (minggu depan), dan pola bulan 先月・今月・来月. Satuan durasi: 秒 (detik), 分 (menit), 時間 (jam), 週間 (minggu), dan kata keterangan 毎日 (setiap hari)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "明日学校へ行きます。",
+          "reading": "あした がっこう へ いきます。",
+          "romaji": "Ashita gakkō e ikimasu.",
+          "meaning_id": "Besok saya pergi ke sekolah."
+        },
+        {
+          "japanese": "一月に日本へ来ました。",
+          "reading": "いちがつ に にほん へ きました。",
+          "romaji": "Ichigatsu ni Nihon e kimashita.",
+          "meaning_id": "Pada Januari saya datang ke Jepang."
+        },
+        {
+          "japanese": "二週間日本にいます。",
+          "reading": "にしゅうかん にほん に います。",
+          "romaji": "Nishūkan Nihon ni imasu.",
+          "meaning_id": "Saya berada di Jepang selama dua minggu."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Tanggal dan bulan memakai partikel に bila menyatakan titik waktu tertentu: 一月に日本へ来ました.",
+        "Bacaan 七月 adalah shichigatsu dan 九月 adalah kugatsu; keduanya pengecualian dari pola angka biasa."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar bacaan bulan dengan bilangan menit: 一月 (ichigatsu) berbeda dari 一分 (ippun).",
+        "Lupa memakai に sesudah nama bulan saat menyatakan waktu."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-011"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-012"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-013"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-080"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-086"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-087"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-098"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-103"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-105"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-107"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-109"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-110"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "986b53f068138a60e38ff9396142df5cd048c54abaa1c950dce3d5bc067e3943"
+}

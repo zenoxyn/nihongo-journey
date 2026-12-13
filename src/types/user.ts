@@ -9,6 +9,7 @@ export const STORAGE_KEYS = {
   REVIEW_LOGS: 'nihongo:reviewLogs',
   PERSONAL_VOCAB: 'nihongo:personalVocab',
   MISTAKE_PROGRESS: 'nihongo:mistakeProgress',
+  WRITING_PROGRESS: 'nihongo:writingProgress',
   XP_EVENTS: 'nihongo:xpEvents',
   ACHIEVEMENTS: 'nihongo:achievements',
   SCHEMA_VERSION: 'nihongo:schemaVersion',
@@ -155,6 +156,21 @@ export interface MistakeProgressEntry {
 
 export type MistakeProgress = Record<string, MistakeProgressEntry>;
 
+export interface WritingProgressEntry {
+  level: number;
+  attempts: number;
+  passes: number;
+  consecutiveFails: number;
+  lastPracticedAt: string | null;
+}
+
+/**
+ * Per-character writing progress (WS11). Keys are the character itself
+ * (e.g. 'あ', '水') because the tracer works per character across kana and
+ * kanji, and a single glyph is unique across both scripts.
+ */
+export type WritingProgress = Record<string, WritingProgressEntry>;
+
 export interface ExportData {
   version: number;
   exportedAt: string;
@@ -168,6 +184,7 @@ export interface ExportData {
   xpEvents: XpEvent[];
   achievements: UserAchievement[];
   mistakeProgress?: MistakeProgress;
+  writingProgress?: WritingProgress;
   appTheme?: 'default' | 'rpg' | 'travel';
   appThemeMode?: 'light' | 'dark';
   themeMode?: 'light' | 'dark';

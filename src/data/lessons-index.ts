@@ -117,6 +117,16 @@ import LES_JLP_001 from './lessons/jlpt-preparation/LES-JLP-001.json';
 import LES_JLP_002 from './lessons/jlpt-preparation/LES-JLP-002.json';
 import LES_JLP_003 from './lessons/jlpt-preparation/LES-JLP-003.json';
 import LES_JLP_004 from './lessons/jlpt-preparation/LES-JLP-004.json';
+import LES_VOC_043 from './lessons/vocabulary/LES-VOC-043.json';
+import LES_VOC_044 from './lessons/vocabulary/LES-VOC-044.json';
+import LES_VOC_045 from './lessons/vocabulary/LES-VOC-045.json';
+import LES_VOC_046 from './lessons/vocabulary/LES-VOC-046.json';
+import LES_KAN_017 from './lessons/kanji/LES-KAN-017.json';
+import LES_KAN_018 from './lessons/kanji/LES-KAN-018.json';
+import LES_KAN_019 from './lessons/kanji/LES-KAN-019.json';
+import LES_KAN_020 from './lessons/kanji/LES-KAN-020.json';
+import LES_GRA_023 from './lessons/grammar/LES-GRA-023.json';
+import LES_GRA_024 from './lessons/grammar/LES-GRA-024.json';
 
 export const ALL_LESSONS: Lesson[] = [
   LES_WS_001,
@@ -237,4 +247,14 @@ export const ALL_LESSONS: Lesson[] = [
   LES_JLP_002,
   LES_JLP_003,
   LES_JLP_004,
+  LES_VOC_043,
+  LES_VOC_044,
+  LES_VOC_045,
+  LES_VOC_046,
+  LES_KAN_017,
+  LES_KAN_018,
+  LES_KAN_019,
+  LES_KAN_020,
+  LES_GRA_023,
+  LES_GRA_024,
 ] as unknown as Lesson[];

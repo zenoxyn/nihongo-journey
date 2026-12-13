@@ -1,0 +1,230 @@
+{
+  "contentKey": "LES-VOC-046",
+  "unitId": "UNIT-016",
+  "area": "vocabulary",
+  "title": "Kosakata: Tempat, transportasi & cuaca",
+  "description": "Mempelajari 12 kosakata bertema tempat, transportasi, dan cuaca.",
+  "sequence": 21,
+  "levelCode": "L2",
+  "pathPosition": 122,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali dan mengingat arti serta bacaan kosakata pada tema Tempat, transportasi, dan cuaca."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Daftar Kosakata",
+      "payload": [
+        {
+          "vocab_id": "VOC-159",
+          "word": "店",
+          "reading": "みせ",
+          "romaji": "mise",
+          "meaning_id": "toko",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-162",
+          "word": "公園",
+          "reading": "こうえん",
+          "romaji": "kōen",
+          "meaning_id": "taman",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-163",
+          "word": "銀行",
+          "reading": "ぎんこう",
+          "romaji": "ginkō",
+          "meaning_id": "bank",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-165",
+          "word": "空港",
+          "reading": "くうこう",
+          "romaji": "kūkō",
+          "meaning_id": "bandara",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-166",
+          "word": "バス",
+          "reading": "バス",
+          "romaji": "basu",
+          "meaning_id": "bus",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-168",
+          "word": "自転車",
+          "reading": "じてんしゃ",
+          "romaji": "jitensha",
+          "meaning_id": "sepeda",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-170",
+          "word": "切符",
+          "reading": "きっぷ",
+          "romaji": "kippu",
+          "meaning_id": "tiket",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-026",
+          "word": "駅",
+          "reading": "えき",
+          "romaji": "eki",
+          "meaning_id": "stasiun",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-028",
+          "word": "電車",
+          "reading": "でんしゃ",
+          "romaji": "densha",
+          "meaning_id": "kereta listrik",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-029",
+          "word": "天気",
+          "reading": "てんき",
+          "romaji": "tenki",
+          "meaning_id": "cuaca",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-171",
+          "word": "雨",
+          "reading": "あめ",
+          "romaji": "ame",
+          "meaning_id": "hujan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-172",
+          "word": "雪",
+          "reading": "ゆき",
+          "romaji": "yuki",
+          "meaning_id": "salju",
+          "pos": "kata benda"
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Tempat dan transportasi sehari-hari: 店 (mise, toko), 公園 (kōen, taman), 銀行 (ginkō, bank), 空港 (kūkō, bandara), 駅 (eki, stasiun), serta kendaraan dan perlengkapannya — バス (basu, bus), 自転車 (jitensha, sepeda), 電車 (densha, kereta listrik), dan 切符 (kippu, tiket). Tempat dinyatakan dengan partikel lokasi に atau で: 銀行は駅の前です (bank ada di depan stasiun). Untuk cuaca: 天気 (tenki, cuaca), 雨 (ame, hujan), dan 雪 (yuki, salju). Kalimat cuaca memakai pola 今日は雨です atau 今日はいい天気ですね."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "銀行は駅の前です。",
+          "reading": "ぎんこう は えき の まえ です。",
+          "romaji": "Ginkō wa eki no mae desu.",
+          "meaning_id": "Bank ada di depan stasiun."
+        },
+        {
+          "japanese": "切符を駅で買いました。",
+          "reading": "きっぷ を えき で かいました。",
+          "romaji": "Kippu o eki de kaimashita.",
+          "meaning_id": "Saya membeli tiket di stasiun."
+        },
+        {
+          "japanese": "雪が降っています。",
+          "reading": "ゆき が ふって います。",
+          "romaji": "Yuki ga futte imasu.",
+          "meaning_id": "Salju sedang turun."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Kata benda tempat memakai partikel に untuk keberadaan dan で untuk tempat kegiatan.",
+        "切符 dibaca kippu dengan bunyi ganda っ; tulis hati-hati saat mengetik romaji."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar antara バス (basu) dan バス停 serta membedakan 電車 (densha) dari 電話 (denwa, telepon).",
+        "Membaca 切符 sebagai kirifu; bacaan yang benar adalah kippu."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi kosakata pada lesson ini dan daftarkan ke kartu review SRS untuk pengulangan berkala."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-159"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-162"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-163"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-165"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-166"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-168"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-170"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-026"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-028"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-029"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-171"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-172"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-005"
+  ],
+  "contentHash": "41c3cb85b13343e71380e3f495e936880789a05f11b710d701a48c04c22fd588"
+}

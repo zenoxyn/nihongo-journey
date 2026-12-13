@@ -15,4 +15,5 @@ export * from './SpeechService';
 export * from './StreakCalculator';
 export * from './StudySessionHelpers';
 export * from './timezone';
+export * from './WritingProgressService';
 export * from './XpService';

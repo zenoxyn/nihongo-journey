@@ -66,3 +66,83 @@ export function setTargetExamDate(
   }
   return normalized;
 }
+
+/**
+ * Waktu ekspor JSON terakhir yang berhasil (WS14). Disimpan terpisah di key
+ * localStorage sendiri mengikuti pola tanggal target di atas: tidak ikut
+ * ekspor/impor JSON. Nilai berupa ISO timestamp UTC kanonik
+ * (`Date#toISOString()`) atau null bila belum pernah tercatat.
+ */
+export const LAST_EXPORT_AT_STORAGE_KEY = 'nihongo:lastExportAt';
+
+const LAST_EXPORT_AT_DATE_PREFIX_RE = /^(\d{4}-\d{2}-\d{2})T/;
+
+/**
+ * Valid bila berupa ISO timestamp nyata. Nilai terparse dinormalisasi ke
+ * bentuk kanonik `toISOString()`; tanggal kalender yang bergeser saat parse
+ * (mis. `2026-02-30T…`) ditolak.
+ */
+export function normalizeLastExportAt(value: string | null | undefined): string | null {
+  if (value === null || value === undefined) return null;
+  const trimmed = value.trim();
+  if (trimmed === '') return null;
+  const parsed = new Date(trimmed);
+  if (Number.isNaN(parsed.getTime())) return null;
+  const prefix = LAST_EXPORT_AT_DATE_PREFIX_RE.exec(trimmed);
+  if (prefix && parsed.toISOString().slice(0, 10) !== prefix[1]) return null;
+  return parsed.toISOString();
+}
+
+export function isValidLastExportAt(value: string): boolean {
+  return normalizeLastExportAt(value) !== null;
+}
+
+export function getLastExportAt(
+  backend: StorageBackend = getDefaultStorageBackend()
+): string | null {
+  try {
+    return normalizeLastExportAt(backend.getItem(LAST_EXPORT_AT_STORAGE_KEY));
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Catat waktu ekspor berhasil, atau hapus bila `null`/kosong.
+ * Mengembalikan timestamp tersimpan (atau `null`). Melempar Error untuk
+ * format tidak valid dan StorageWriteError bila penulisan storage gagal.
+ */
+export function setLastExportAt(
+  value: string | null,
+  backend: StorageBackend = getDefaultStorageBackend()
+): string | null {
+  const trimmed = value?.trim() ?? '';
+  const normalized = trimmed === '' ? null : normalizeLastExportAt(trimmed);
+  if (trimmed !== '' && normalized === null) {
+    throw new Error('Format waktu ekspor tidak valid. Gunakan timestamp ISO.');
+  }
+  try {
+    if (normalized === null) {
+      backend.removeItem(LAST_EXPORT_AT_STORAGE_KEY);
+    } else {
+      backend.setItem(LAST_EXPORT_AT_STORAGE_KEY, normalized);
+    }
+  } catch (err) {
+    throw new StorageWriteError(
+      `Penyimpanan penuh atau gagal menulis data (${err instanceof Error ? err.message : 'unknown'}).`
+    );
+  }
+  return normalized;
+}
+
+/** True bila belum pernah backup atau backup terakhir lebih dari 30 hari lalu. */
+export function isBackupStale(
+  lastExportAt: string | null,
+  nowIsoUtc: string = new Date().toISOString()
+): boolean {
+  const normalized = normalizeLastExportAt(lastExportAt);
+  if (normalized === null) return true;
+  const now = new Date(nowIsoUtc).getTime();
+  if (Number.isNaN(now)) return true;
+  return now - new Date(normalized).getTime() > 30 * 86_400_000;
+}

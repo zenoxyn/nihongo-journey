@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { ArrowRight, BookOpen } from 'lucide-react';
-import { Link, useLocation } from 'react-router';
+import { ArrowRight, BookOpen, BookmarkPlus, Check } from 'lucide-react';
+import { Link, useLocation, useParams } from 'react-router';
 import { kanaList, kanjiList, vocabularyList } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
@@ -11,6 +11,7 @@ import {
   hasStrokeOrder,
 } from '@/src/components/StrokeOrderDiagram';
 import { parseListeningSegments } from '@/src/services';
+import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
   buildGlossIndex,
   segmentGloss,
@@ -84,9 +85,88 @@ export function LessonBlocksRenderer({ blocks }: { blocks: LessonBlock[] }) {
   );
 }
 
+interface SaveSentenceInput {
+  word: string;
+  reading?: string | null;
+  meaningId: string;
+}
+
 function BlockBody({ block }: { block: LessonBlock }) {
   const location = useLocation();
+  const params = useParams();
+  const { services, bumpRevision, showToast } = useApp();
+  const [savedExamples, setSavedExamples] = useState<ReadonlySet<number>>(() => new Set());
   const payload = block.payload;
+
+  const lessonId =
+    params.lessonId ?? location.pathname.match(/\/lessons\/([^/]+)/)?.[1] ?? '';
+
+  const markExampleSaved = (index: number) => {
+    setSavedExamples((prev) => {
+      const next = new Set(prev);
+      next.add(index);
+      return next;
+    });
+  };
+
+  const handleSaveExample = (index: number, input: SaveSentenceInput) => {
+    const word = input.word.trim();
+    const meaningId = input.meaningId.trim();
+    if (!word || !meaningId) return;
+
+    // PersonalVocabService.create does not dedupe, so check first and
+    // surface a duplicate as an info toast instead of creating a copy.
+    const duplicate = services.personalVocab
+      .listActive()
+      .some((item) => item.word.trim() === word);
+    if (duplicate) {
+      markExampleSaved(index);
+      showToast('Sudah ada di kosakata pribadi.', 'info');
+      return;
+    }
+
+    try {
+      services.personalVocab.create(
+        {
+          word,
+          reading: input.reading?.trim() ? input.reading : null,
+          meaningId,
+          notes: lessonId ? `Lesson ${lessonId}` : 'Lesson',
+        },
+        new Date().toISOString(),
+      );
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+    markExampleSaved(index);
+    showToast('Kalimat tersimpan di kosakata pribadi.', 'success');
+  };
+
+  const renderSaveExampleButton = (index: number, input: SaveSentenceInput) => {
+    if (!input.word.trim() || !input.meaningId.trim()) return null;
+    const saved = savedExamples.has(index);
+    return (
+      <button
+        type="button"
+        disabled={saved}
+        onClick={() => handleSaveExample(index, input)}
+        className={`inline-flex items-center gap-1 px-2 py-1 rounded-md border text-[11px] font-medium shrink-0 ${
+          saved
+            ? 'theme-banner-success cursor-default'
+            : 'border-[var(--color-border)] text-[var(--color-primary)] hover:bg-[var(--color-surface-subtle)]'
+        }`}
+      >
+        {saved ? (
+          <Check className="w-3.5 h-3.5" aria-hidden="true" />
+        ) : (
+          <BookmarkPlus className="w-3.5 h-3.5" aria-hidden="true" />
+        )}
+        {saved ? 'Tersimpan' : 'Simpan kalimat'}
+      </button>
+    );
+  };
 
   if (
     block.blockType === 'objectives' ||
@@ -120,7 +200,15 @@ function BlockBody({ block }: { block: LessonBlock }) {
   }
 
   if (block.blockType === 'examples') {
-    const rows = Array.isArray(payload) ? (payload as Array<Record<string, unknown>>) : [];
+    // Actual lesson data uses object rows ({char, word, reading, meaning_id}
+    // for kana lessons, {japanese, reading, meaning_id} for sentences);
+    // a plain string row is tolerated defensively (no meaning -> no button).
+    const rawRows = Array.isArray(payload) ? payload : [];
+    const rows: Array<Record<string, unknown>> = rawRows.map((item) =>
+      typeof item === 'string'
+        ? { japanese: item }
+        : (item as Record<string, unknown>),
+    );
     return (
       <div className="theme-divide">
         {rows.map((ex, i) => {
@@ -142,8 +230,15 @@ function BlockBody({ block }: { block: LessonBlock }) {
                     romaji={ex.word_romaji ? String(ex.word_romaji) : null}
                   />
                 </div>
-                <span className="text-sm text-[var(--color-text-secondary)] text-right shrink-0 max-w-[45%]">
-                  {String(ex.meaning_id ?? '')}
+                <span className="flex flex-col items-end gap-1.5 shrink-0 max-w-[45%]">
+                  <span className="text-sm text-[var(--color-text-secondary)] text-right">
+                    {String(ex.meaning_id ?? '')}
+                  </span>
+                  {renderSaveExampleButton(i, {
+                    word: String(ex.word ?? ''),
+                    reading: ex.reading ? String(ex.reading) : null,
+                    meaningId: String(ex.meaning_id ?? ''),
+                  })}
                 </span>
               </div>
             );
@@ -160,11 +255,18 @@ function BlockBody({ block }: { block: LessonBlock }) {
                   {String(ex.meaning_id ?? ex.translation_id ?? '')}
                 </p>
               </div>
-              <SpeechButton
-                speechId={`example-${i}-${String(ex.japanese ?? ex.word ?? '')}`}
-                text={String(ex.japanese ?? ex.word ?? '')}
-                size="xs"
-              />
+              <span className="flex flex-col items-end gap-1.5 shrink-0">
+                <SpeechButton
+                  speechId={`example-${i}-${String(ex.japanese ?? ex.word ?? '')}`}
+                  text={String(ex.japanese ?? ex.word ?? '')}
+                  size="xs"
+                />
+                {renderSaveExampleButton(i, {
+                  word: String(ex.japanese ?? ex.word ?? ''),
+                  reading: ex.reading ? String(ex.reading) : null,
+                  meaningId: String(ex.meaning_id ?? ex.translation_id ?? ''),
+                })}
+              </span>
             </div>
           );
         })}

@@ -1,0 +1,242 @@
+{
+  "contentKey": "LES-KAN-017",
+  "unitId": "UNIT-047",
+  "area": "kanji",
+  "title": "Kanji: Angka & waktu lanjutan",
+  "description": "Mempelajari 10 kanji kelompok angka dan waktu lanjutan.",
+  "sequence": 11,
+  "levelCode": "L2",
+  "pathPosition": 123,
+  "hasEvaluation": false,
+  "status": "published",
+  "blocks": [
+    {
+      "blockType": "objectives",
+      "title": "Tujuan Pembelajaran",
+      "payload": [
+        "Mengenali arti, onyomi, kunyomi, dan contoh kata kanji pada Kanji: Angka & waktu lanjutan."
+      ]
+    },
+    {
+      "blockType": "main_material",
+      "title": "Kanji yang Dipelajari",
+      "payload": [
+        {
+          "kanji_id": "KAN-025",
+          "char": "百",
+          "meaning_id": "seratus",
+          "onyomi": [
+            "ヒャク"
+          ],
+          "kunyomi": [],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-026",
+          "char": "千",
+          "meaning_id": "seribu",
+          "onyomi": [
+            "セン"
+          ],
+          "kunyomi": [
+            "ち"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-027",
+          "char": "万",
+          "meaning_id": "sepuluh ribu",
+          "onyomi": [
+            "マン"
+          ],
+          "kunyomi": [],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-028",
+          "char": "円",
+          "meaning_id": "yen",
+          "onyomi": [
+            "エン"
+          ],
+          "kunyomi": [],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-029",
+          "char": "年",
+          "meaning_id": "tahun",
+          "onyomi": [
+            "ネン"
+          ],
+          "kunyomi": [
+            "とし"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-030",
+          "char": "月",
+          "meaning_id": "bulan (kalender)",
+          "onyomi": [
+            "ゲツ",
+            "ガツ"
+          ],
+          "kunyomi": [
+            "つき"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-031",
+          "char": "分",
+          "meaning_id": "menit",
+          "onyomi": [
+            "フン",
+            "ブン"
+          ],
+          "kunyomi": [
+            "わ.かる",
+            "わ.ける"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-034",
+          "char": "今",
+          "meaning_id": "sekarang",
+          "onyomi": [
+            "コン"
+          ],
+          "kunyomi": [
+            "いま"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-035",
+          "char": "朝",
+          "meaning_id": "pagi",
+          "onyomi": [
+            "チョウ"
+          ],
+          "kunyomi": [
+            "あさ"
+          ],
+          "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-036",
+          "char": "夜",
+          "meaning_id": "malam",
+          "onyomi": [
+            "ヤ"
+          ],
+          "kunyomi": [
+            "よ",
+            "よる"
+          ],
+          "stroke_count": 8
+        }
+      ]
+    },
+    {
+      "blockType": "explanation",
+      "title": "Penjelasan",
+      "payload": "Kanji angka lanjutan 百 (hyaku, seratus), 千 (sen, seribu), 万 (man, sepuluh ribu), dan 円 (en, yen) dipakai terutama dengan bacaan onyomi dalam kata majemuk dan harga. Kanji waktu 年 (nen/toshi, tahun), 月 (getsu/gatsu/tsuki, bulan), 分 (fun/bun, menit), 今 (kon/ima, sekarang), 朝 (chō/asa, pagi), dan 夜 (ya/yoru, malam) adalah fondasi membaca tanggal dan jadwal. Perhatikan 月 yang berubah bacaan: つき untuk bulan di langit, がつ untuk nama bulan kalender, dan ゲツ/ガツ dalam kata majemuk seperti 今月 (kongetsu)."
+    },
+    {
+      "blockType": "examples",
+      "title": "Contoh Kalimat",
+      "payload": [
+        {
+          "japanese": "来年日本へ行きます。",
+          "reading": "らいねん にほん へ いきます。",
+          "romaji": "Rainen Nihon e ikimasu.",
+          "meaning_id": "Tahun depan saya pergi ke Jepang."
+        },
+        {
+          "japanese": "朝ごはんを食べます。",
+          "reading": "あさごはん を たべます。",
+          "romaji": "Asagohan o tabemasu.",
+          "meaning_id": "Saya sarapan."
+        },
+        {
+          "japanese": "この本は百円です。",
+          "reading": "この ほん は ひゃくえん です。",
+          "romaji": "Kono hon wa hyakuen desu.",
+          "meaning_id": "Buku ini seratus yen."
+        }
+      ]
+    },
+    {
+      "blockType": "important_notes",
+      "title": "Catatan Penting",
+      "payload": [
+        "Pelajari urutan goresan dari diagram bernomor pada tiap kartu kanji, lalu fokus pada pengenalan bentuk, jumlah goresan, dan bacaan dalam kata."
+      ]
+    },
+    {
+      "blockType": "common_mistakes",
+      "title": "Kesalahan Umum",
+      "payload": [
+        "Tertukar membaca onyomi dan kunyomi saat kanji digabung dengan kanji lain vs diikuti okurigana.",
+        "Membaca 月 selalu sebagai tsuki; dalam nama bulan kalender bacaannya adalah -gatsu."
+      ]
+    },
+    {
+      "blockType": "summary",
+      "title": "Ringkasan",
+      "payload": "Ulangi bacaan kanji beserta contoh katanya melalui kartu review SRS."
+    }
+  ],
+  "contentLinks": [
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-025"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-026"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-027"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-028"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-029"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-030"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-031"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-034"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-035"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-036"
+    }
+  ],
+  "prerequisites": [],
+  "sources": [
+    "SRC-004",
+    "SRC-005"
+  ],
+  "contentHash": "217f2f9282099b647ce727f63eca22a32e6d14eb376eceaaa473ac04d8366fb5"
+}

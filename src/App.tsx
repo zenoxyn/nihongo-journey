@@ -22,6 +22,8 @@ const PersonalVocabularyFormPage = lazy(() => import('@/src/pages/PersonalVocabu
 const ReviewPage = lazy(() => import('@/src/pages/ReviewPage'));
 const MistakesPage = lazy(() => import('@/src/pages/MistakesPage'));
 const ConjugationPage = lazy(() => import('@/src/pages/ConjugationPage'));
+const WritingSessionPage = lazy(() => import('@/src/pages/WritingSessionPage'));
+const CheatSheetPage = lazy(() => import('@/src/pages/CheatSheetPage'));
 const DictationPage = lazy(() => import('@/src/pages/DictationPage'));
 const PracticePage = lazy(() => import('@/src/pages/PracticePage'));
 const SimulatorPage = lazy(() => import('@/src/pages/SimulatorPage'));
@@ -76,7 +78,9 @@ const router = createBrowserRouter([
       { path: 'kanji/:kanjiId', element: <PageLoader><KanjiDetailPage /></PageLoader> },
       { path: 'kana', element: <PageLoader><KanaPage /></PageLoader> },
       { path: 'grammar', element: <PageLoader><GrammarPage /></PageLoader> },
+      { path: 'grammar/cheat-sheet', element: <PageLoader><CheatSheetPage /></PageLoader> },
       { path: 'grammar/:grammarId', element: <PageLoader><GrammarDetailPage /></PageLoader> },
+      { path: 'writing', element: <PageLoader><WritingSessionPage /></PageLoader> },
       {
         path: 'personal-vocabulary',
         element: <PageLoader><PersonalVocabularyPage /></PageLoader>,

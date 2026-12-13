@@ -485,3 +485,46 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Print (WS16 cheat sheet): hide app chrome, one clean full-width column. */
+@media print {
+  nav,
+  aside,
+  .no-print,
+  .header-actions {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+  }
+
+  main {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  main > div {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .theme-card,
+  .theme-card-interactive,
+  .theme-card-subtle {
+    box-shadow: none !important;
+  }
+
+  .cheat-sheet-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+@page {
+  margin: 12mm;
+}

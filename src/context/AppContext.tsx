@@ -17,6 +17,7 @@ import {
   ProgressService,
   ReviewScheduler,
   SettingsService,
+  WritingProgressService,
   XpService,
 } from '@/src/services';
 import type { UserSettings } from '@/src/types/user';
@@ -48,6 +49,7 @@ interface AppContextValue {
     achievements: AchievementService;
     exportImport: ExportImportService;
     mistakes: MistakeNotebookService;
+    writing: WritingProgressService;
   };
   toasts: ToastMessage[];
   showToast: (message: string, variant?: ToastMessage['variant']) => void;
@@ -74,6 +76,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       achievements: new AchievementService(storage),
       exportImport: new ExportImportService(storage),
       mistakes: new MistakeNotebookService(storage),
+      writing: new WritingProgressService(storage),
     }),
     [storage]
   );

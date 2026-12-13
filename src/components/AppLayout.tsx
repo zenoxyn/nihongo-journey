@@ -26,9 +26,19 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet } from 'react-router';
+import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router';
 import { useApp } from '@/src/context/AppContext';
 import { type AppThemeId, THEME_LIST, useTheme } from '@/src/theme';
+
+// Kunci restorasi per pathname (+hash), bukan location.key bawaan:
+// perubahan searchParams dalam halaman yang sama (tab Kana/Dictionary,
+// filter Practice) adalah perubahan tampilan sehalaman, bukan pindah
+// halaman — posisinya dipertahankan. Link "Kembali ke lesson" dari
+// /kana adalah PUSH ke pathname lesson yang sama, jadi posisi seksi
+// Materi Terkaitnya pulih. Hash tetap bagian kunci agar navigasi
+// berjangkar ke elemennya, bukan ke posisi tersimpan pathname.
+const getScrollResetKey = (location: { pathname: string; hash: string }) =>
+  `${location.pathname}${location.hash}`;
 
 interface NavItem {
   to: string;
@@ -208,6 +218,9 @@ export function AppLayout() {
 
   return (
     <div className="min-h-screen bg-[var(--color-bg)] text-[var(--color-text)] flex flex-col lg:flex-row">
+      {/* Di dalam RouterProvider (AppLayout adalah elemen route root) —
+          useScrollRestoration butuh konteks data router. */}
+      <ScrollRestoration getKey={getScrollResetKey} />
       <a
         href="#konten-utama"
         className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:rounded-lg focus:bg-[var(--color-primary)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--color-primary-contrast)]"

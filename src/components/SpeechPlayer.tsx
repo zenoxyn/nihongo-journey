@@ -45,8 +45,10 @@ export function SpeechButton({
   size = 'sm',
   className = '',
 }: SpeechButtonProps) {
-  const { status, activeId, supported, hasJapaneseVoice, speakText, stop } = useSpeechPlayer();
+  const { status, activeId, supported, hasJapaneseVoice, error, speakText, stop } =
+    useSpeechPlayer();
   const isThisPlaying = status === 'playing' && activeId === speechId;
+  const thisError = error?.id === speechId ? error : null;
   const trimmed = text.trim();
 
   if (!trimmed) return null;
@@ -71,9 +73,11 @@ export function SpeechButton({
           ? 'Browser ini tidak mendukung Text-to-Speech'
           : isThisPlaying
             ? 'Hentikan audio'
-            : !hasJapaneseVoice
-              ? 'Suara bahasa Jepang tidak ditemukan di perangkat ini — pelafalan mungkin tidak akurat'
-              : 'Putar pelafalan (Text-to-Speech)'
+            : thisError
+              ? thisError.message
+              : !hasJapaneseVoice
+                ? 'Suara bahasa Jepang tidak ditemukan di perangkat ini — pelafalan mungkin tidak akurat'
+                : 'Putar pelafalan (Text-to-Speech)'
       }
       data-testid={`tts-btn-${speechId}`}
       onClick={(e) => {
@@ -128,12 +132,14 @@ export function ListeningAudioPlayer({
     rate,
     supported,
     hasJapaneseVoice,
+    error,
     speakSegments,
     setRate,
     stop,
   } = useSpeechPlayer();
 
   const isThisPlaying = status === 'playing' && activeId === speechId;
+  const thisError = error?.id === speechId ? error : null;
 
   useEffect(() => {
     return () => {
@@ -162,6 +168,15 @@ export function ListeningAudioPlayer({
       } space-y-2.5`}
       data-testid={`listening-player-${speechId}`}
     >
+      {thisError && (
+        <div
+          role="alert"
+          className="flex flex-wrap items-center gap-2 p-2.5 theme-banner-danger text-xs"
+        >
+          <VolumeX className="w-4 h-4 shrink-0" aria-hidden="true" />
+          <span>{thisError.message}</span>
+        </div>
+      )}
       {!hasJapaneseVoice && (
         <div className="flex flex-wrap items-center gap-2 p-2.5 theme-banner-warning text-xs">
           <VolumeX className="w-4 h-4 shrink-0" aria-hidden="true" />

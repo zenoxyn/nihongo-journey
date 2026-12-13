@@ -3,6 +3,11 @@ export interface SpeechSegment {
   text: string;
 }
 
+export interface SpeechErrorState {
+  id: string;
+  message: string;
+}
+
 export interface SpeechState {
   status: 'idle' | 'playing';
   activeId: string | null;
@@ -11,6 +16,7 @@ export interface SpeechState {
   rate: number;
   supported: boolean;
   hasJapaneseVoice: boolean;
+  error: SpeechErrorState | null;
 }
 
 export interface VoiceLike {
@@ -39,6 +45,31 @@ export function isSpeechSupported(): boolean {
     typeof window.speechSynthesis !== 'undefined' &&
     typeof SpeechSynthesisUtterance !== 'undefined'
   );
+}
+
+/**
+ * Maps a SpeechSynthesisUtterance error code to an actionable Indonesian message.
+ * 'canceled'/'interrupted' intentionally return '' — callers must ignore those
+ * codes entirely (the utterance was replaced/stopped on purpose) and never
+ * surface them to the user.
+ */
+export function speechErrorMessage(code: string): string {
+  switch (String(code ?? '').trim().toLowerCase()) {
+    case 'not-allowed':
+      return 'Audio tidak dapat diputar karena izin atau kebijakan browser. Ketuk lagi untuk mencoba, lalu periksa izin suara dan volume perangkat Anda.';
+    case 'synthesis-failed':
+    case 'network':
+      return 'Suara bahasa Jepang gagal dimuat. Periksa koneksi internet Anda, lalu coba lagi.';
+    case 'voice-unavailable':
+      return 'Suara bahasa Jepang tidak tersedia di perangkat ini. Coba gunakan browser lain atau periksa pengaturan suara perangkat.';
+    case 'audio-busy':
+      return 'Audio sedang dipakai aplikasi lain. Tunggu sebentar, lalu coba lagi.';
+    case 'canceled':
+    case 'interrupted':
+      return '';
+    default:
+      return 'Audio gagal diputar. Coba ketuk lagi untuk memutar ulang.';
+  }
 }
 
 export function clampSpeechRate(rate: number): number {
@@ -167,12 +198,14 @@ class BrowserSpeechController {
     rate: 1.0,
     supported: isSpeechSupported(),
     hasJapaneseVoice: false,
+    error: null,
   };
 
   private listeners = new Set<(state: SpeechState) => void>();
   private runToken = 0;
   private gapTimer: ReturnType<typeof setTimeout> | null = null;
   private voicesInitialized = false;
+  private voicesReadyPromise: Promise<SpeechSynthesisVoice | null> | null = null;
 
   private ensureVoicesListener(): void {
     if (this.voicesInitialized || !isSpeechSupported()) return;
@@ -191,6 +224,82 @@ class BrowserSpeechController {
     } else {
       window.speechSynthesis.onvoiceschanged = refreshVoices;
     }
+  }
+
+  /**
+   * Resolves with the best Japanese voice once voices are known. When
+   * getVoices() is still empty (common on the first click before the browser
+   * finishes loading voices) this waits for 'voiceschanged' — or the legacy
+   * onvoiceschanged handler — for at most ~1200ms, then resolves with
+   * whatever is available (possibly null). Concurrent callers share one
+   * cached pending promise; the cache is dropped as soon as it settles so a
+   * later speak re-checks instead of pinning a stale empty result.
+   */
+  private ensureVoicesReady(): Promise<SpeechSynthesisVoice | null> {
+    if (!isSpeechSupported()) return Promise.resolve(null);
+    const synth = window.speechSynthesis;
+
+    let voices: SpeechSynthesisVoice[] = [];
+    try {
+      voices = synth.getVoices();
+    } catch {
+      voices = [];
+    }
+    if (voices.length > 0) {
+      return Promise.resolve(selectJapaneseVoice(voices));
+    }
+    if (this.voicesReadyPromise) return this.voicesReadyPromise;
+
+    const promise = new Promise<SpeechSynthesisVoice | null>((resolve) => {
+      let settled = false;
+      let onChanged: () => void = () => {};
+      let legacyWrapper: ((event: Event) => void) | null = null;
+      let previousOnVoicesChanged: typeof synth.onvoiceschanged = null;
+
+      const finish = () => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (typeof synth.removeEventListener === 'function') {
+          try {
+            synth.removeEventListener('voiceschanged', onChanged);
+          } catch {
+            // Ignore listener cleanup edge errors
+          }
+        } else if (legacyWrapper && synth.onvoiceschanged === legacyWrapper) {
+          synth.onvoiceschanged = previousOnVoicesChanged;
+        }
+        this.voicesReadyPromise = null;
+        let latest: SpeechSynthesisVoice[] = [];
+        try {
+          latest = synth.getVoices();
+        } catch {
+          latest = [];
+        }
+        resolve(selectJapaneseVoice(latest));
+      };
+
+      onChanged = () => finish();
+      const timer = setTimeout(finish, 1200);
+
+      if (typeof synth.addEventListener === 'function') {
+        synth.addEventListener('voiceschanged', onChanged);
+      } else {
+        previousOnVoicesChanged = synth.onvoiceschanged;
+        legacyWrapper = (event: Event) => {
+          try {
+            previousOnVoicesChanged?.call(synth, event);
+          } catch {
+            // Ignore previous handler errors during the voices-ready wait
+          }
+          onChanged();
+        };
+        synth.onvoiceschanged = legacyWrapper;
+      }
+    });
+
+    this.voicesReadyPromise = promise;
+    return promise;
   }
 
   getState(): SpeechState {
@@ -224,6 +333,18 @@ class BrowserSpeechController {
     }
   }
 
+  private transitionToIdle(error: SpeechState['error']): void {
+    this.state = {
+      ...this.state,
+      status: 'idle',
+      activeId: null,
+      activeSegmentIndex: -1,
+      totalSegments: 0,
+      error,
+    };
+    this.emit();
+  }
+
   stop(): void {
     this.runToken += 1;
     if (this.gapTimer !== null) {
@@ -231,21 +352,24 @@ class BrowserSpeechController {
       this.gapTimer = null;
     }
     if (isSpeechSupported()) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-        // Ignore browser cancel edge errors
+      const synth = window.speechSynthesis;
+      // Only cancel when actually speaking/pending: an unconditional
+      // cancel()+speak() in the same tick makes Chrome/iOS drop utterances.
+      if (synth.speaking || synth.pending) {
+        try {
+          synth.cancel();
+        } catch {
+          // Ignore browser cancel edge errors
+        }
       }
     }
-    if (this.state.status !== 'idle' || this.state.activeId !== null) {
-      this.state = {
-        ...this.state,
-        status: 'idle',
-        activeId: null,
-        activeSegmentIndex: -1,
-        totalSegments: 0,
-      };
-      this.emit();
+    // A manual stop always clears any parked error.
+    if (
+      this.state.status !== 'idle' ||
+      this.state.activeId !== null ||
+      this.state.error !== null
+    ) {
+      this.transitionToIdle(null);
     }
   }
 
@@ -262,21 +386,30 @@ class BrowserSpeechController {
 
     const rate = rateOverride !== undefined ? clampSpeechRate(rateOverride) : this.state.rate;
 
-    // Cancel prior speech first and assign a fresh cancellation token
+    // Assign a fresh cancellation token; any previous run (including one
+    // still waiting for voices or sitting in the 60ms cancel delay) is stale.
     this.runToken += 1;
     const token = this.runToken;
     if (this.gapTimer !== null) {
       clearTimeout(this.gapTimer);
       this.gapTimer = null;
     }
-    try {
-      window.speechSynthesis.cancel();
-    } catch {
-      // Ignore cancel errors
-    }
 
-    const voices = window.speechSynthesis.getVoices();
-    const jpVoice = selectJapaneseVoice(voices);
+    // Cancel discipline: only cancel when the synthesizer is actually
+    // speaking/pending. If we did cancel because it was speaking, the new
+    // run waits 60ms before its first speak() — cancel()+speak() in the
+    // same tick is known to make Chrome/iOS drop the new utterance.
+    // Idle -> speak goes straight through with no delay.
+    let cancelDelayMs = 0;
+    const synth = window.speechSynthesis;
+    if (synth.speaking || synth.pending) {
+      cancelDelayMs = 60;
+      try {
+        synth.cancel();
+      } catch {
+        // Ignore cancel errors
+      }
+    }
 
     this.state = {
       ...this.state,
@@ -285,25 +418,52 @@ class BrowserSpeechController {
       activeSegmentIndex: 0,
       totalSegments: segments.length,
       rate,
-      hasJapaneseVoice: jpVoice !== null || this.state.hasJapaneseVoice,
+      // A new speak always clears a previously parked error.
+      error: null,
     };
     this.emit();
 
-    const speakIndex = (idx: number) => {
+    // Fire-and-forget: the boolean return stays synchronous ("accepted for
+    // speech") while voice selection completes asynchronously.
+    void this.runSegments(token, id, segments, rate, cancelDelayMs);
+    return true;
+  }
+
+  private async runSegments(
+    token: number,
+    id: string,
+    segments: SpeechSegment[],
+    rate: number,
+    cancelDelayMs: number,
+  ): Promise<void> {
+    if (cancelDelayMs > 0) {
+      await new Promise<void>((resolve) => setTimeout(resolve, cancelDelayMs));
+      if (this.runToken !== token) return;
+    }
+
+    const jpVoice = await this.ensureVoicesReady();
+    // Token check after every await: if a newer speak/stop replaced this
+    // run while waiting for voices, this run must never speak.
+    if (this.runToken !== token) return;
+
+    if (jpVoice && !this.state.hasJapaneseVoice) {
+      this.state = { ...this.state, hasJapaneseVoice: true };
+      this.emit();
+    }
+
+    const speakIndex = (
+      idx: number,
+      voiceForSegment: SpeechSynthesisVoice | null,
+      alreadyRetried: boolean,
+    ): void => {
       if (this.runToken !== token) return;
       if (idx >= segments.length) {
-        this.state = {
-          ...this.state,
-          status: 'idle',
-          activeId: null,
-          activeSegmentIndex: -1,
-          totalSegments: 0,
-        };
-        this.emit();
+        this.transitionToIdle(null);
         return;
       }
 
       const seg = segments[idx];
+      if (!seg) return;
       this.state = {
         ...this.state,
         activeSegmentIndex: idx,
@@ -311,40 +471,61 @@ class BrowserSpeechController {
       this.emit();
 
       const utterance = new SpeechSynthesisUtterance(seg.text);
-      utterance.lang = jpVoice?.lang ?? 'ja-JP';
-      if (jpVoice) {
-        utterance.voice = jpVoice;
+      utterance.lang = voiceForSegment?.lang ?? 'ja-JP';
+      if (voiceForSegment) {
+        utterance.voice = voiceForSegment;
       }
       utterance.rate = rate;
       utterance.pitch = getSpeakerPitch(seg.speaker);
 
-      const advance = () => {
+      const handleError = (code: string) => {
+        if (this.runToken !== token) return;
+        // Deliberately replaced/stopped utterances: never surface these.
+        if (code === 'canceled' || code === 'interrupted') return;
+        // One retry of the same segment without an explicit voice (lang
+        // only) when the chosen voice itself is the likely failure. The
+        // per-segment `alreadyRetried` flag prevents a retry loop.
+        if (
+          !alreadyRetried &&
+          voiceForSegment !== null &&
+          (code === 'voice-unavailable' || code === 'synthesis-failed')
+        ) {
+          speakIndex(idx, null, true);
+          return;
+        }
+        if (this.gapTimer !== null) {
+          clearTimeout(this.gapTimer);
+          this.gapTimer = null;
+        }
+        // Invalidate any late onend/onerror from this utterance, then park
+        // the error for the UI instead of swallowing it silently.
+        this.runToken += 1;
+        this.transitionToIdle({ id, message: speechErrorMessage(code) });
+      };
+
+      utterance.onend = () => {
         if (this.runToken !== token) return;
         if (idx + 1 < segments.length) {
           this.gapTimer = setTimeout(() => {
             this.gapTimer = null;
-            speakIndex(idx + 1);
+            speakIndex(idx + 1, jpVoice, false);
           }, 220);
         } else {
-          speakIndex(idx + 1);
+          speakIndex(idx + 1, jpVoice, false);
         }
       };
-
-      utterance.onend = advance;
-      utterance.onerror = () => {
-        if (this.runToken !== token) return;
-        this.stop();
+      utterance.onerror = (event) => {
+        handleError(event?.error ?? 'synthesis-failed');
       };
 
       try {
         window.speechSynthesis.speak(utterance);
       } catch {
-        this.stop();
+        handleError('synthesis-failed');
       }
     };
 
-    speakIndex(0);
-    return true;
+    speakIndex(0, jpVoice, false);
   }
 }
 

@@ -111,6 +111,18 @@ export default function KanaPage() {
     bumpRevision();
   };
 
+  const handleResetWritingLevel = () => {
+    if (!selected) return;
+    try {
+      services.writing.resetLevel(selected.kanaChar, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+    showToast('Level menulis dikembalikan ke 1 (trace penuh).', 'success');
+  };
+
   return (
     <div className="space-y-4 sm:space-y-6">
       <header className="space-y-0.5 sm:space-y-1">
@@ -285,6 +297,20 @@ export default function KanaPage() {
                   >
                     {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
                   </button>
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                    <span className="text-[11px] text-[var(--color-muted)]">
+                      Level menulis: {writingLevel} dari 4
+                    </span>
+                    {writingLevel > 1 && (
+                      <button
+                        type="button"
+                        onClick={handleResetWritingLevel}
+                        className="text-[11px] font-medium text-[var(--color-primary)] hover:underline"
+                      >
+                        Ulangi dari level 1
+                      </button>
+                    )}
+                  </div>
                   {showTrace && (
                     <div className="theme-card-subtle p-2">
                       <StrokeTracer
@@ -424,6 +450,20 @@ export default function KanaPage() {
               >
                 {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
               </button>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                <span className="text-[11px] text-[var(--color-muted)]">
+                  Level menulis: {writingLevel} dari 4
+                </span>
+                {writingLevel > 1 && (
+                  <button
+                    type="button"
+                    onClick={handleResetWritingLevel}
+                    className="text-[11px] font-medium text-[var(--color-primary)] hover:underline"
+                  >
+                    Ulangi dari level 1
+                  </button>
+                )}
+              </div>
               {showTrace && (
                 <StrokeTracer
                   char={selected.kanaChar}

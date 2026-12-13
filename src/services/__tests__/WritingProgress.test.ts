@@ -254,3 +254,19 @@ test('replace import rollback restores the previous writingProgress', () => {
   assert.throws(() => exporter.importJson(incomingJson, 'replace'), /Penyimpanan penuh|QuotaExceeded/);
   assert.deepEqual(storage.getWritingProgress(), before);
 });
+
+test('resetLevel returns to level 1, clears consecutiveFails, and preserves history', () => {
+  const { writing } = createService();
+  writing.recordSessionResult('あ', 'clean-pass', T1); // level 2
+  writing.recordSessionResult('あ', 'clean-pass', T2); // level 3
+  writing.recordSessionResult('あ', 'failed', T3); // consecutiveFails 1
+  assert.equal(writing.getLevel('あ'), 3);
+
+  const entry = writing.resetLevel('あ', T4);
+  assert.equal(entry.level, 1);
+  assert.equal(entry.consecutiveFails, 0);
+  assert.equal(entry.attempts, 3);
+  assert.equal(entry.passes, 2);
+  assert.equal(entry.lastPracticedAt, T4);
+  assert.equal(writing.getLevel('あ'), 1);
+});

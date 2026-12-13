@@ -85,6 +85,26 @@ export class WritingProgressService {
     return entry;
   }
 
+  /** Back to guided tracing (level 1) — for when a character was forgotten. */
+  resetLevel(char: string, nowUtc: string): WritingProgressEntry {
+    const progress = this.storage.getWritingProgress();
+    const base: WritingProgressEntry = progress[char] ?? {
+      level: WRITING_MIN_LEVEL,
+      attempts: 0,
+      passes: 0,
+      consecutiveFails: 0,
+      lastPracticedAt: null,
+    };
+    const entry: WritingProgressEntry = {
+      ...base,
+      level: WRITING_MIN_LEVEL,
+      consecutiveFails: 0,
+      lastPracticedAt: nowUtc,
+    };
+    this.storage.saveWritingProgress({ ...progress, [char]: entry });
+    return entry;
+  }
+
   /**
    * Weakest characters first: lowest level, then least recently practiced
    * (never practiced — no entry / null timestamp — first within a level).

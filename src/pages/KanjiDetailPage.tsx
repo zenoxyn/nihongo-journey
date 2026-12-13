@@ -64,6 +64,17 @@ export default function KanjiDetailPage() {
     bumpRevision();
   };
 
+  const handleResetWritingLevel = () => {
+    try {
+      services.writing.resetLevel(entry.kanjiChar, new Date().toISOString());
+    } catch (err) {
+      showToast(storageErrorMessage(err), 'error');
+      return;
+    }
+    bumpRevision();
+    showToast('Level menulis dikembalikan ke 1 (trace penuh).', 'success');
+  };
+
   const handleAddToSrs = () => {
     let res: ReturnType<typeof services.review.enrollCard>;
     try {
@@ -153,6 +164,20 @@ export default function KanjiDetailPage() {
             >
               {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
             </button>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <span className="text-[11px] text-[var(--color-muted)]">
+                Level menulis: {writingLevel} dari 4
+              </span>
+              {writingLevel > 1 && (
+                <button
+                  type="button"
+                  onClick={handleResetWritingLevel}
+                  className="text-[11px] font-medium text-[var(--color-primary)] hover:underline"
+                >
+                  Ulangi dari level 1
+                </button>
+              )}
+            </div>
             {showTrace && (
               <div className="theme-card-subtle p-3">
                 <StrokeTracer

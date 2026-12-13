@@ -173,6 +173,12 @@ export function StrokeTracer({
     if (done) {
       setStatuses([]);
       completedRef.current = false;
+    } else if (drawingRef.current === null && statuses.length > 0) {
+      // Not drawing and at least one stroke resolved: pop the last status
+      // so that stroke becomes active again and can be redrawn. While a
+      // stroke is in progress (drawingRef !== null) only the in-progress
+      // drawing is discarded (clearDrawing below), no status is popped.
+      setStatuses((prev) => prev.slice(0, -1));
     }
     clearDrawing();
     setMessage(null);

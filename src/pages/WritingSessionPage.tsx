@@ -14,7 +14,7 @@ const SESSION_SIZE = 10;
 // "Berhasil! Semua goresan selesai." state is actually readable instead of
 // flashing for a single frame (see audit/writing-blink-fix-plan.md). The
 // "Lanjut" button shown during the delay advances immediately.
-const ADVANCE_DELAY_MS = 900;
+const ADVANCE_DELAY_MS = 2200;
 
 // Every character the tracer can practice: kana with stroke data, plus kanji
 // with stroke data. Glyphs are static (stroke-order.json), so no question

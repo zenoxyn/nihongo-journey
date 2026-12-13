@@ -152,7 +152,7 @@ test('sesi /writing: menampilkan karakter pertama dan tracernya; lewati karakter
   expect(pageErrors).toEqual([]);
 });
 
-test('tidak berkedip: Berhasil tetap tampil ±300ms lalu auto-lanjut; tombol Lanjut melewati jeda tanpa dobel', async ({
+test('tidak berkedip: Berhasil tetap tampil ±1200ms lalu auto-lanjut; tombol Lanjut melewati jeda tanpa dobel', async ({
   page,
 }) => {
   const pageErrors: string[] = [];
@@ -174,10 +174,12 @@ test('tidak berkedip: Berhasil tetap tampil ±300ms lalu auto-lanjut; tombol Lan
   await expect(page.getByText('Goresan 3 dari 3')).toBeVisible();
   await drawDiagramStroke(page, 'あ', 2);
 
-  // (a) ~300 ms after completion the same character is still on screen with
-  // its success state (and the "Lanjut" shortcut), not already replaced.
-  // The result is already recorded by then (level 1 -> 2 for a clean pass).
-  await page.waitForTimeout(300);
+  // (a) ~1200 ms after completion — past the old 900 ms advance delay — the
+  // same character is still on screen with its success state (and the
+  // "Lanjut" shortcut), not already replaced. This is the core anti-blink
+  // regression check for the 2200 ms delay. The result is already recorded
+  // by then (level 1 -> 2 for a clean pass).
+  await page.waitForTimeout(1200);
   await expect(page.getByText(/Berhasil! Semua goresan selesai/).first()).toBeVisible();
   await expect(page.locator('[aria-label="Karakter target あ"]')).toBeVisible();
   await expect(page.getByText('Karakter 1 dari 10')).toBeVisible();
@@ -189,8 +191,14 @@ test('tidak berkedip: Berhasil tetap tampil ±300ms lalu auto-lanjut; tombol Lan
   expect(storedDuringDelay?.['あ']?.attempts).toBe(1);
   expect(storedDuringDelay?.['あ']?.level).toBe(2);
 
-  // (b) Without clicking anything, the next character appears on its own.
-  await expect(page.getByText('Karakter 2 dari 10')).toBeVisible({ timeout: 3000 });
+  // (b) Without clicking anything, the next character appears on its own
+  // after the 2200 ms delay; poll with a timeout well beyond that delay.
+  await expect
+    .poll(async () => page.getByText('Karakter 2 dari 10').first().isVisible(), {
+      timeout: 5000,
+    })
+    .toBe(true);
+  await expect(page.getByText('Karakter 2 dari 10')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Lanjut' })).toHaveCount(0);
 
   // Second character of the same session plan (い, 2 strokes): complete it
@@ -203,9 +211,10 @@ test('tidak berkedip: Berhasil tetap tampil ±300ms lalu auto-lanjut; tombol Lan
   await page.getByRole('button', { name: 'Lanjut' }).click();
   await expect(page.getByText('Karakter 3 dari 10')).toBeVisible({ timeout: 3000 });
 
-  // The cancelled timer must not fire later and skip another character,
+  // The cancelled timer must not fire later and skip another character:
+  // wait past the 2200 ms advance delay (from after the click) to prove it,
   // and neither completion may have been recorded twice.
-  await page.waitForTimeout(1100);
+  await page.waitForTimeout(2400);
   await expect(page.getByText('Karakter 3 dari 10')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Lanjut' })).toHaveCount(0);
   const storedFinal = await page.evaluate(() => {
@@ -214,6 +223,38 @@ test('tidak berkedip: Berhasil tetap tampil ±300ms lalu auto-lanjut; tombol Lan
   });
   expect(storedFinal?.['あ']?.attempts).toBe(1);
   expect(storedFinal?.['い']?.attempts).toBe(1);
+
+  expect(pageErrors).toEqual([]);
+});
+
+test('Ulangi goresan di tengah karakter: pop goresan terakhir lalu bisa digambar ulang', async ({
+  page,
+}) => {
+  const pageErrors: string[] = [];
+  page.on('pageerror', (err) => pageErrors.push(err.message));
+
+  await page.goto('/kana');
+  await expect(page.getByRole('heading', { name: /Tabel Hiragana/ })).toBeVisible();
+
+  await page.getByRole('button', { name: /^あ/ }).first().click();
+  await page.getByRole('button', { name: 'Latihan menulis' }).first().click();
+
+  await expect(page.getByRole('img', { name: 'Area latihan menulis あ' }).first()).toBeVisible();
+  await expect(page.getByText('Goresan 1 dari 3').first()).toBeVisible();
+
+  // Complete the first stroke with a synthetic stroke along its guide/diagram
+  // path (same sampling pattern as the tests above).
+  await drawDiagramStroke(page, 'あ', 0);
+  await expect(page.getByText('Goresan 2 dari 3').first()).toBeVisible();
+
+  // "Ulangi goresan" mid-character pops the last resolved stroke, so progress
+  // returns to the first stroke instead of doing nothing.
+  await page.getByRole('button', { name: 'Ulangi goresan' }).first().click();
+  await expect(page.getByText('Goresan 1 dari 3').first()).toBeVisible();
+
+  // The popped stroke is active again and can be redrawn until it passes.
+  await drawDiagramStroke(page, 'あ', 0);
+  await expect(page.getByText('Goresan 2 dari 3').first()).toBeVisible();
 
   expect(pageErrors).toEqual([]);
 });

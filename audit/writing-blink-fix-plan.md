@@ -51,7 +51,24 @@ Di `WritingSessionPage` saja — `StrokeTracer` tidak diubah:
   (perilaku tracer sendiri tidak diubah).
 - `npx tsc --noEmit` bersih.
 
-## 5. Di luar lingkup
+## 5. Tindak lanjut (laporan pengguna berikutnya)
+
+1. **Durasi auto-lanjut terlalu cepat.** `ADVANCE_DELAY_MS` di
+   `WritingSessionPage` dinaikkan 900ms → **2200ms** agar tulisan
+   "Berhasil" sempat terbaca; tombol Lanjut tetap melewati jeda.
+2. **"Ulangi goresan" tidak berefek di tengah karakter.** Semantik tombol
+   diperbaiki di `StrokeTracer.handleRedo`:
+   - sedang menggambar (drawing aktif): buang gambar berjalan saja;
+   - sudah ada goresan lolos/terlewat tetapi belum selesai: **pop goresan
+     terakhir** dari statuses sehingga goresan itu menjadi aktif lagi dan
+     bisa ditulis ulang;
+   - sudah selesai semua: resettotal seperti sekarang (dan tetap
+     membatalkan pending-advance sesi lewat `onReset`).
+   Spec diperbarui: pada ±1200ms (melewati jeda lama 900ms) karakter yang
+   sama masih tampil; tombol Ulangi setelah satu goresan lolos mengembalikan
+   progres ke goresan itu.
+
+## 6. Di luar lingkup
 
 - Perubahan transisi polyline pengguna → goresan solid di KanaPage
   (terbukti satu transisi bersih, bukan kedipan).

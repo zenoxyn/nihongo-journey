@@ -61,14 +61,18 @@ function main() {
       if (entry.isDirectory()) walk(full);
       else if (entry.name.endsWith('.json') && entry.name !== 'manifest.json') {
         const rel = path.relative(DATA_DIR, full).replace(/\\/g, '/');
-        actualFileHashes[rel] = sha256(fs.readFileSync(full, 'utf8'));
+        // Normalize CRLF to LF so hashes match the committed blobs on any OS.
+        actualFileHashes[rel] = sha256(
+          fs.readFileSync(full, 'utf8').replace(/\r\n/g, '\n'),
+        );
       }
     }
   };
   walk(DATA_DIR);
 
+  // Code-point order, not localeCompare: collation varies across platforms.
   const sortedActual = Object.fromEntries(
-    Object.entries(actualFileHashes).sort(([a], [b]) => a.localeCompare(b))
+    Object.entries(actualFileHashes).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)),
   );
   const actualManifestHash = sha256(sortedActual);
   if (actualManifestHash !== manifest.manifestHash) {

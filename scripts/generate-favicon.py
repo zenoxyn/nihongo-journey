@@ -62,7 +62,7 @@ def write_svg(font_file: Path) -> None:
   <path d="{path_data}" fill="#FFFFFF" transform="translate({CANVAS / 2} {CANVAS / 2}) scale({scale:.6f} {-scale:.6f}) translate({-cx:.1f} {-cy:.1f})"/>
 </svg>
 """
-    (PUBLIC / "favicon.svg").write_text(svg, encoding="utf-8")
+    (PUBLIC / "favicon.svg").write_text(svg, encoding="utf-8", newline="\n")
 
 
 def render_png(size: int, font_file: Path, rounded: bool = True) -> Image.Image:

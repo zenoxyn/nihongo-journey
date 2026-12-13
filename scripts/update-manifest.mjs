@@ -20,14 +20,16 @@ const walk = (dir) => {
     if (entry.isDirectory()) walk(full);
     else if (entry.name.endsWith('.json') && entry.name !== 'manifest.json') {
       const rel = path.relative(DATA_DIR, full).replace(/\\/g, '/');
-      fileHashes[rel] = sha256(fs.readFileSync(full, 'utf8'));
+      // Normalize CRLF to LF so hashes match the committed blobs on any OS.
+      fileHashes[rel] = sha256(fs.readFileSync(full, 'utf8').replace(/\r\n/g, '\n'));
     }
   }
 };
 walk(DATA_DIR);
 
+// Code-point order, not localeCompare: collation varies across platforms.
 const sorted = Object.fromEntries(
-  Object.entries(fileHashes).sort(([a], [b]) => a.localeCompare(b)),
+  Object.entries(fileHashes).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)),
 );
 
 const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));

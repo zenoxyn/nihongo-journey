@@ -93,7 +93,9 @@ def main() -> None:
         "glyphs": ordered,
     }
     OUTPUT.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
     )
     print(f"Wrote {len(ordered)} glyphs to {OUTPUT}")
 

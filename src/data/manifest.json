@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-13T02:19:06.427Z",
-  "manifestHash": "97ab4a5c87df9f33f688caa9fed54fa59d9d79077157f153aca66db6ea7beef0",
+  "generatedAt": "2026-12-13T03:36:35.904Z",
+  "manifestHash": "b70fb4820e82425f40e6a6d8d8c3b1602afa635cd62b7fd61d10336c062b9dee",
   "counts": {
     "modules": 6,
     "units": 50,
@@ -48,7 +48,7 @@
     "datasets/vocabulary/vocabulary.json": "c422ca7bb3b2d9d7037a711d348e2303aedb31a3f56c45a8426b4257c88094bf",
     "datasets/writing-system/hiragana.json": "eb929e8787d2dc569e5804eace627735b6cb5252d36c240e65708902ed64768b",
     "datasets/writing-system/katakana.json": "7562e676139b6cc7da2a7fc51b0115b54a9c4692e905f5a41bb5d0a8aae3ea0b",
-    "datasets/writing-system/stroke-order.json": "2bfc96f44684152e834876791528bf1152cd891def4473b3058c66829a77489f",
+    "datasets/writing-system/stroke-order.json": "be07b65e82fb733edc019adadf8613ca8af65cdf7d4753a63658d283e91e77b3",
     "lessons/grammar/LES-GRA-001.json": "8754b2a14bddd54d5c735f05a3946f93cad11001bd1e3d42244a1bb37c203f3a",
     "lessons/grammar/LES-GRA-002.json": "122bebeab97aad9a4a90ef11a26bf906ee28d48d69434733a1cdbfa1dfd4f0bf",
     "lessons/grammar/LES-GRA-003.json": "ab5d5281d0483da37a4090227c52b77ca40c2458d0be7c3d7e05cbcf3175801c",

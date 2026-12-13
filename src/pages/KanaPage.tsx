@@ -7,6 +7,7 @@ import {
   StrokeOrderDiagram,
   hasStrokeOrder,
 } from '@/src/components/StrokeOrderDiagram';
+import { StrokeTracer } from '@/src/components/StrokeTracer';
 import { useApp } from '@/src/context/AppContext';
 import { filterKana } from '@/src/services';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
@@ -28,6 +29,7 @@ export default function KanaPage() {
   const [group, setGroup] = useState<'ALL' | KanaCharacter['groupType']>('ALL');
   const [query, setQuery] = useState('');
   const [selected, setSelected] = useState<KanaCharacter | null>(null);
+  const [showTrace, setShowTrace] = useState(false);
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
 
@@ -40,7 +42,13 @@ export default function KanaPage() {
     setScript(next);
     setGroup('ALL');
     setSelected(null);
+    setShowTrace(false);
     setSearchParams({ script: next });
+  };
+
+  const handleSelectCharacter = (kana: KanaCharacter) => {
+    setSelected(kana);
+    setShowTrace(false);
   };
 
   const handleEnroll = (kana: KanaCharacter) => {
@@ -135,7 +143,7 @@ export default function KanaPage() {
               <button
                 key={k.contentKey}
                 type="button"
-                onClick={() => setSelected(k)}
+                onClick={() => handleSelectCharacter(k)}
                 className={`p-2 sm:p-3 rounded-xl border text-center transition-colors ${
                   isSel
                     ? 'border-[var(--color-primary)] bg-[var(--color-primary-soft)]'
@@ -154,7 +162,7 @@ export default function KanaPage() {
         </div>
 
         {/* Desktop Detail Panel */}
-        <aside className="hidden lg:block theme-card p-5 space-y-4 sticky top-6">
+        <aside className="hidden lg:block theme-card p-5 space-y-4 sticky top-6 max-h-[calc(100vh-3rem)] overflow-y-auto">
           {!selected ? (
             <p className="text-sm text-[var(--color-muted)]">
               Klik salah satu karakter kana di sebelah kiri untuk melihat detail bacaan, jumlah
@@ -204,6 +212,27 @@ export default function KanaPage() {
                 </div>
               )}
 
+              {hasStrokeOrder(selected.kanaChar) && (
+                <div className="space-y-2">
+                  <button
+                    type="button"
+                    onClick={() => setShowTrace((v) => !v)}
+                    aria-expanded={showTrace}
+                    className="w-full theme-btn-secondary px-4 py-2.5 text-xs font-medium"
+                  >
+                    {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
+                  </button>
+                  {showTrace && (
+                    <div className="theme-card-subtle p-2">
+                      <StrokeTracer
+                        char={selected.kanaChar}
+                        className="w-36 h-36 mx-auto text-[var(--color-text)]"
+                      />
+                    </div>
+                  )}
+                </div>
+              )}
+
               {selected.exampleWord && (
                 <div className="p-3 theme-card-subtle space-y-1">
                   <div className="flex items-center justify-between gap-2">
@@ -245,7 +274,7 @@ export default function KanaPage() {
       {/* Mobile Selected Kana Floating Sheet */}
       {selected && (
         <div
-          className="lg:hidden fixed inset-x-3.5 bottom-20 z-40 theme-card p-4 shadow-lg border-[var(--color-primary)]/50 space-y-3"
+          className="lg:hidden fixed inset-x-3.5 bottom-20 z-40 theme-card p-4 shadow-lg border-[var(--color-primary)]/50 space-y-3 max-h-[calc(100dvh-6rem)] overflow-y-auto"
           role="region"
           aria-label={`Detail karakter ${selected.kanaChar}`}
         >
@@ -278,7 +307,10 @@ export default function KanaPage() {
               />
               <button
                 type="button"
-                onClick={() => setSelected(null)}
+                onClick={() => {
+                  setSelected(null);
+                  setShowTrace(false);
+                }}
                 aria-label="Tutup detail kana"
                 className="p-2 -mr-1 rounded-lg text-[var(--color-muted)] hover:bg-[var(--color-surface-subtle)]"
               >
@@ -294,6 +326,25 @@ export default function KanaPage() {
                 className="w-24 h-24 mx-auto text-[var(--color-text)]"
               />
               <StrokeOrderAttribution className="text-[10px] text-[var(--color-muted)] text-center mt-1" />
+            </div>
+          )}
+
+          {hasStrokeOrder(selected.kanaChar) && (
+            <div className="space-y-2">
+              <button
+                type="button"
+                onClick={() => setShowTrace((v) => !v)}
+                aria-expanded={showTrace}
+                className="w-full theme-btn-secondary px-4 py-2.5 text-xs font-medium"
+              >
+                {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
+              </button>
+              {showTrace && (
+                <StrokeTracer
+                  char={selected.kanaChar}
+                  className="w-20 h-20 mx-auto text-[var(--color-text)]"
+                />
+              )}
             </div>
           )}
 

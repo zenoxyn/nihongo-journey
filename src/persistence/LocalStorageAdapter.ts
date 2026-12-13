@@ -2,6 +2,7 @@ import { z } from 'zod';
 import {
   AttemptResponseSchema,
   LessonProgressSchema,
+  MistakeProgressSchema,
   PersonalVocabularySchema,
   QuizAttemptSchema,
   ReviewCardSchema,
@@ -15,6 +16,7 @@ import {
   STORAGE_KEYS,
   type AttemptResponse,
   type LessonProgress,
+  type MistakeProgress,
   type PersonalVocabulary,
   type QuizAttempt,
   type ReviewCard,
@@ -262,6 +264,30 @@ export class LocalStorageAdapter {
 
   saveAchievements(items: UserAchievement[]): void {
     this.writeJson(STORAGE_KEYS.ACHIEVEMENTS, items);
+  }
+
+  getMistakeProgress(): MistakeProgress {
+    const raw = this.backend.getItem(STORAGE_KEYS.MISTAKE_PROGRESS);
+    if (!raw) return {};
+    let parsedJson: unknown;
+    try {
+      parsedJson = JSON.parse(raw);
+    } catch {
+      this.quarantineCorrupt(STORAGE_KEYS.MISTAKE_PROGRESS, raw);
+      return {};
+    }
+    const parsed = MistakeProgressSchema.safeParse(parsedJson);
+    if (!parsed.success) {
+      this.quarantineCorrupt(STORAGE_KEYS.MISTAKE_PROGRESS, raw);
+      return {};
+    }
+    return parsed.data;
+  }
+
+  saveMistakeProgress(progress: MistakeProgress): MistakeProgress {
+    const validated = MistakeProgressSchema.parse(progress);
+    this.writeJson(STORAGE_KEYS.MISTAKE_PROGRESS, validated);
+    return validated;
   }
 
   clearAllUserData(): void {

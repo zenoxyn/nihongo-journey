@@ -1,0 +1,248 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import strokeOrderData from '@/src/data/datasets/writing-system/stroke-order.json';
+import {
+  flattenStrokePath,
+  scoreStroke,
+  type Point,
+} from '@/src/services/StrokeScoring';
+
+interface StrokeGlyph {
+  strokes: string[];
+  numbers: Array<[number, number]>;
+}
+
+const GLYPHS = (strokeOrderData as unknown as { glyphs: Record<string, StrokeGlyph> }).glyphs;
+
+type StrokeStatus = 'matched' | 'skipped';
+
+/**
+ * Interactive per-stroke tracing practice for one kana/kanji character.
+ *
+ * Completed strokes render solid, the active stroke renders faint as a
+ * guide, and the user's in-progress stroke follows the pointer. On
+ * pointer-up the stroke is scored (see StrokeScoring); a fail clears the
+ * drawn line and asks for a redraw. Keyboard users can always skip a
+ * stroke with the real <button> controls — drawing is never required.
+ * Renders nothing when no stroke data exists for `char`.
+ */
+export function StrokeTracer({
+  char,
+  className,
+}: {
+  char: string;
+  className?: string;
+}) {
+  const glyph = GLYPHS[char];
+  const svgRef = useRef<SVGSVGElement | null>(null);
+  const [statuses, setStatuses] = useState<StrokeStatus[]>([]);
+  const [drawing, setDrawing] = useState<Point[] | null>(null);
+  // Synchronous mirror of `drawing` so the final pointer segment is never
+  // lost between the last pointermove and pointerup.
+  const drawingRef = useRef<Point[] | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
+
+  const targetStrokes = useMemo(
+    () => (glyph ? glyph.strokes.map((d) => flattenStrokePath(d)) : []),
+    [glyph],
+  );
+
+  const total = glyph ? glyph.strokes.length : 0;
+  const currentIndex = statuses.length;
+  const done = total > 0 && currentIndex >= total;
+  const skippedCount = statuses.filter((s) => s === 'skipped').length;
+
+  const clearDrawing = () => {
+    drawingRef.current = null;
+    setDrawing(null);
+  };
+
+  // Reset the exercise whenever the character changes.
+  useEffect(() => {
+    setStatuses([]);
+    drawingRef.current = null;
+    setDrawing(null);
+    setMessage(null);
+  }, [char]);
+
+  if (!glyph) return null;
+
+  const toViewBoxPoint = (clientX: number, clientY: number): Point | null => {
+    const svg = svgRef.current;
+    if (!svg) return null;
+    const rect = svg.getBoundingClientRect();
+    if (rect.width === 0 || rect.height === 0) return null;
+    return {
+      x: ((clientX - rect.left) / rect.width) * 109,
+      y: ((clientY - rect.top) / rect.height) * 109,
+    };
+  };
+
+  const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (done) return;
+    const point = toViewBoxPoint(e.clientX, e.clientY);
+    if (!point) return;
+    e.preventDefault();
+    svgRef.current?.setPointerCapture?.(e.pointerId);
+    drawingRef.current = [point];
+    setDrawing(drawingRef.current);
+    setMessage(null);
+  };
+
+  const handlePointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    const current = drawingRef.current;
+    if (!current) return;
+    const point = toViewBoxPoint(e.clientX, e.clientY);
+    if (!point) return;
+    const last = current[current.length - 1];
+    if (Math.hypot(point.x - last.x, point.y - last.y) < 0.5) return;
+    drawingRef.current = [...current, point];
+    setDrawing(drawingRef.current);
+  };
+
+  const finishStroke = () => {
+    const userPoints = drawingRef.current;
+    clearDrawing();
+    if (!userPoints || done) {
+      return;
+    }
+    const target = targetStrokes[currentIndex];
+    const score = scoreStroke(userPoints, target);
+    if (score.matched) {
+      setStatuses((prev) => [...prev, 'matched']);
+      setMessage(null);
+    } else {
+      setMessage(`Coba lagi goresan ke-${currentIndex + 1}`);
+    }
+  };
+
+  const handlePointerUp = () => {
+    finishStroke();
+  };
+
+  const handlePointerCancel = () => {
+    clearDrawing();
+  };
+
+  const handleRedo = () => {
+    if (done) {
+      setStatuses([]);
+    }
+    clearDrawing();
+    setMessage(null);
+  };
+
+  const handleSkip = () => {
+    if (done) return;
+    setStatuses((prev) => [...prev, 'skipped']);
+    clearDrawing();
+    setMessage(null);
+  };
+
+  const drawingPoints = drawing
+    ? drawing.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ')
+    : null;
+
+  return (
+    <div
+      className="space-y-2"
+      role="group"
+      aria-label={`Latihan menulis ${char}`}
+    >
+      <svg
+        ref={svgRef}
+        viewBox="0 0 109 109"
+        className={className}
+        role="img"
+        aria-label={`Area latihan menulis ${char}`}
+        style={{ touchAction: 'none' }}
+        onPointerDown={handlePointerDown}
+        onPointerMove={handlePointerMove}
+        onPointerUp={handlePointerUp}
+        onPointerCancel={handlePointerCancel}
+      >
+        {glyph.strokes.map((d, i) => {
+          const status = statuses[i];
+          if (status === 'matched') {
+            return (
+              <path
+                key={i}
+                d={d}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={3}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            );
+          }
+          if (status === 'skipped') {
+            return null;
+          }
+          if (i === currentIndex && !done) {
+            return (
+              <path
+                key={i}
+                d={d}
+                fill="none"
+                stroke="currentColor"
+                strokeWidth={3}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                opacity={0.25}
+              />
+            );
+          }
+          return null;
+        })}
+        {drawingPoints && (
+          <polyline
+            points={drawingPoints}
+            fill="none"
+            stroke="var(--color-danger, #DC2626)"
+            strokeWidth={3}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        )}
+      </svg>
+
+      <p className="text-xs text-[var(--color-text-secondary)]" aria-live="polite">
+        {done
+          ? `Goresan ${total} dari ${total} selesai`
+          : `Goresan ${currentIndex + 1} dari ${total}`}
+      </p>
+
+      {message && (
+        <p className="text-xs font-medium text-[var(--color-danger, #DC2626)]" role="alert">
+          {message}
+        </p>
+      )}
+
+      {done && (
+        <p className="text-xs font-medium text-[var(--color-text)]">
+          Berhasil! Semua goresan selesai.
+          {skippedCount > 0 ? ` ${skippedCount} goresan dilewati.` : ''}
+        </p>
+      )}
+
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          onClick={handleRedo}
+          className="theme-btn-secondary px-3 py-1.5 text-xs font-medium"
+        >
+          Ulangi goresan
+        </button>
+        {!done && (
+          <button
+            type="button"
+            onClick={handleSkip}
+            className="theme-btn-secondary px-3 py-1.5 text-xs font-medium"
+          >
+            Lewati goresan ini
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}

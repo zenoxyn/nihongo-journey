@@ -5,6 +5,7 @@ export * from './ExportImportService';
 export * from './GradingService';
 export * from './ids';
 export * from './MasteryEvaluator';
+export * from './MistakeNotebookService';
 export * from './PathRecommender';
 export * from './PersonalVocabService';
 export * from './ProgressService';

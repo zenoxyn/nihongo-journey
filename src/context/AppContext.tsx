@@ -12,6 +12,7 @@ import {
   AchievementService,
   AttemptService,
   ExportImportService,
+  MistakeNotebookService,
   PersonalVocabService,
   ProgressService,
   ReviewScheduler,
@@ -46,6 +47,7 @@ interface AppContextValue {
     xp: XpService;
     achievements: AchievementService;
     exportImport: ExportImportService;
+    mistakes: MistakeNotebookService;
   };
   toasts: ToastMessage[];
   showToast: (message: string, variant?: ToastMessage['variant']) => void;
@@ -71,6 +73,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       xp: new XpService(storage),
       achievements: new AchievementService(storage),
       exportImport: new ExportImportService(storage),
+      mistakes: new MistakeNotebookService(storage),
     }),
     [storage]
   );

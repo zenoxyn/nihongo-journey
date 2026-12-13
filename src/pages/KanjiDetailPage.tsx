@@ -1,9 +1,11 @@
 import { ArrowLeft, Check, Info, PlusCircle } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import {
   StrokeOrderAttribution,
   StrokeOrderDiagram,
   hasStrokeOrder,
 } from '@/src/components/StrokeOrderDiagram';
+import { StrokeTracer } from '@/src/components/StrokeTracer';
 import { Link, useParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
@@ -15,6 +17,12 @@ export default function KanjiDetailPage() {
   const { kanjiId = '' } = useParams();
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
+
+  const [showTrace, setShowTrace] = useState(false);
+
+  useEffect(() => {
+    setShowTrace(false);
+  }, [kanjiId]);
 
   const entry = getKanjiById(kanjiId);
   if (!entry) {
@@ -104,6 +112,22 @@ export default function KanjiDetailPage() {
               />
             </div>
             <StrokeOrderAttribution className="text-[11px] text-[var(--color-muted)]" />
+            <button
+              type="button"
+              onClick={() => setShowTrace((v) => !v)}
+              aria-expanded={showTrace}
+              className="theme-btn-secondary px-4 py-2 text-xs font-medium"
+            >
+              {showTrace ? 'Sembunyikan latihan menulis' : 'Latihan menulis'}
+            </button>
+            {showTrace && (
+              <div className="theme-card-subtle p-3">
+                <StrokeTracer
+                  char={entry.kanjiChar}
+                  className="w-44 h-44 sm:w-52 sm:h-52 mx-auto text-[var(--color-text)]"
+                />
+              </div>
+            )}
           </div>
         ) : (
           <div className="p-3.5 theme-card-subtle text-xs text-[var(--color-text-secondary)] flex items-center gap-2">

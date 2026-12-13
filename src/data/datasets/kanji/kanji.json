@@ -740,5 +740,3727 @@
     "searchText": "本 buku / asal ホン もと hon moto hon moto kata sifat dan benda umum",
     "status": "published",
     "contentHash": "59950d7cc1b419b1a7781428da279a18fffea8a89ffcde7f706ea7b9f01d4aa2"
+  },
+  {
+    "contentKey": "KAN-019",
+    "kanjiChar": "四",
+    "meaningId": "empat",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "よん",
+      "よっ.つ"
+    ],
+    "onyomiRomaji": [
+      "shi"
+    ],
+    "kunyomiRomaji": [
+      "yon",
+      "yottsu"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "四月",
+        "reading": "しがつ",
+        "romaji": "shigatsu",
+        "meaningId": "April"
+      },
+      {
+        "word": "四人",
+        "reading": "よにん",
+        "romaji": "yonin",
+        "meaningId": "empat orang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "四人で日本へ行きます。",
+      "reading": "よにん で にほん へ いきます。",
+      "romaji": "Yonin de Nihon e ikimasu.",
+      "translationId": "Kami berempat pergi ke Jepang."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "四 empat シ よん よっ.つ shi yon yottsu shi yon yottsu angka dan satuan",
+    "status": "published",
+    "contentHash": "57bac9979c0681714eff232461eacb7ea8912758b83b83eafe42e5e7c9b66f8a"
+  },
+  {
+    "contentKey": "KAN-020",
+    "kanjiChar": "五",
+    "meaningId": "lima",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "いつ.つ"
+    ],
+    "onyomiRomaji": [
+      "go"
+    ],
+    "kunyomiRomaji": [
+      "itsutsu"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "五月",
+        "reading": "ごがつ",
+        "romaji": "gogatsu",
+        "meaningId": "Mei"
+      },
+      {
+        "word": "五人",
+        "reading": "ごにん",
+        "romaji": "gonin",
+        "meaningId": "lima orang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "五時に起きます。",
+      "reading": "ごじ に おきます。",
+      "romaji": "Goji ni okimasu.",
+      "translationId": "Saya bangun jam lima."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "五 lima ゴ いつ.つ go itsutsu go itsutsu angka dan satuan",
+    "status": "published",
+    "contentHash": "0472ad895c45eec1c5d2c50279a4f36d0d6832ce27639645e73b0250aafdbc7d"
+  },
+  {
+    "contentKey": "KAN-021",
+    "kanjiChar": "六",
+    "meaningId": "enam",
+    "onyomi": [
+      "ロク"
+    ],
+    "kunyomi": [
+      "むっ.つ"
+    ],
+    "onyomiRomaji": [
+      "roku"
+    ],
+    "kunyomiRomaji": [
+      "muttsu"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "六月",
+        "reading": "ろくがつ",
+        "romaji": "rokugatsu",
+        "meaningId": "Juni"
+      },
+      {
+        "word": "六人",
+        "reading": "ろくにん",
+        "romaji": "rokunin",
+        "meaningId": "enam orang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "六時に寝ます。",
+      "reading": "ろくじ に ねます。",
+      "romaji": "Rokuji ni nemasu.",
+      "translationId": "Saya tidur jam enam."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "六 enam ロク むっ.つ roku muttsu roku muttsu angka dan satuan",
+    "status": "published",
+    "contentHash": "213fc04aefdc53ee27d874e0b14b461419187758b7d82b88c7f388d56f502bda"
+  },
+  {
+    "contentKey": "KAN-022",
+    "kanjiChar": "七",
+    "meaningId": "tujuh",
+    "onyomi": [
+      "シチ"
+    ],
+    "kunyomi": [
+      "なな.つ"
+    ],
+    "onyomiRomaji": [
+      "shichi"
+    ],
+    "kunyomiRomaji": [
+      "nanatsu"
+    ],
+    "strokeCount": 2,
+    "exampleWords": [
+      {
+        "word": "七月",
+        "reading": "しちがつ",
+        "romaji": "shichigatsu",
+        "meaningId": "Juli"
+      },
+      {
+        "word": "七人",
+        "reading": "しちにん",
+        "romaji": "shichinin",
+        "meaningId": "tujuh orang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "七時に起きます。",
+      "reading": "しちじ に おきます。",
+      "romaji": "Shichiji ni okimasu.",
+      "translationId": "Saya bangun jam tujuh."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "七 tujuh シチ なな.つ shichi nanatsu shichi nanatsu angka dan satuan",
+    "status": "published",
+    "contentHash": "0474e5b88d15d26637bc5d94c15ca950e8a95c5bf471a0cc66a55d363b5c4c0b"
+  },
+  {
+    "contentKey": "KAN-023",
+    "kanjiChar": "八",
+    "meaningId": "delapan",
+    "onyomi": [
+      "ハチ"
+    ],
+    "kunyomi": [
+      "やっ.つ"
+    ],
+    "onyomiRomaji": [
+      "hachi"
+    ],
+    "kunyomiRomaji": [
+      "yattsu"
+    ],
+    "strokeCount": 2,
+    "exampleWords": [
+      {
+        "word": "八月",
+        "reading": "はちがつ",
+        "romaji": "hachigatsu",
+        "meaningId": "Agustus"
+      },
+      {
+        "word": "八人",
+        "reading": "はちにん",
+        "romaji": "hachinin",
+        "meaningId": "delapan orang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "八時に学校へ行きます。",
+      "reading": "はちじ に がっこう へ いきます。",
+      "romaji": "Hachiji ni gakkō e ikimasu.",
+      "translationId": "Saya pergi ke sekolah jam delapan."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "八 delapan ハチ やっ.つ hachi yattsu hachi yattsu angka dan satuan",
+    "status": "published",
+    "contentHash": "f3e30d5d7b0b3d8b448b3a0c2e05731860efe70063d9192d81d10158ceb3b196"
+  },
+  {
+    "contentKey": "KAN-024",
+    "kanjiChar": "九",
+    "meaningId": "sembilan",
+    "onyomi": [
+      "キュウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "ここの.つ"
+    ],
+    "onyomiRomaji": [
+      "kyū",
+      "ku"
+    ],
+    "kunyomiRomaji": [
+      "kokonotsu"
+    ],
+    "strokeCount": 2,
+    "exampleWords": [
+      {
+        "word": "九月",
+        "reading": "くがつ",
+        "romaji": "kugatsu",
+        "meaningId": "September"
+      },
+      {
+        "word": "九人",
+        "reading": "きゅうにん",
+        "romaji": "kyūnin",
+        "meaningId": "sembilan orang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "九時に寝ます。",
+      "reading": "くじ に ねます。",
+      "romaji": "Kuji ni nemasu.",
+      "translationId": "Saya tidur jam sembilan."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "九 sembilan キュウ ク ここの.つ kyū ku kokonotsu kyu ku kokonotsu angka dan satuan",
+    "status": "published",
+    "contentHash": "3dc95f0324ffd0e71834fd918b2f7c34e8d04b04049283cfdfeb29bf301d513d"
+  },
+  {
+    "contentKey": "KAN-025",
+    "kanjiChar": "百",
+    "meaningId": "seratus",
+    "onyomi": [
+      "ヒャク"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "hyaku"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "百円",
+        "reading": "ひゃくえん",
+        "romaji": "hyakuen",
+        "meaningId": "seratus yen"
+      },
+      {
+        "word": "三百",
+        "reading": "さんびゃく",
+        "romaji": "sanbyaku",
+        "meaningId": "tiga ratus"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "この本は百円です。",
+      "reading": "この ほん は ひゃくえん です。",
+      "romaji": "Kono hon wa hyakuen desu.",
+      "translationId": "Buku ini seratus yen."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "百 seratus ヒャク hyaku hyaku angka dan satuan",
+    "status": "published",
+    "contentHash": "f03f5314454297ac5271df4f92ec298c61e85fb4f0aa5a36c3f0262d5baab8c7"
+  },
+  {
+    "contentKey": "KAN-026",
+    "kanjiChar": "千",
+    "meaningId": "seribu",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "ち"
+    ],
+    "onyomiRomaji": [
+      "sen"
+    ],
+    "kunyomiRomaji": [
+      "chi"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "千円",
+        "reading": "せんえん",
+        "romaji": "senen",
+        "meaningId": "seribu yen"
+      },
+      {
+        "word": "千",
+        "reading": "せん",
+        "romaji": "sen",
+        "meaningId": "seribu"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "千円を払います。",
+      "reading": "せんえん を はらいます。",
+      "romaji": "Senen o haraimasu.",
+      "translationId": "Saya membayar seribu yen."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "千 seribu セン ち sen chi sen chi angka dan satuan",
+    "status": "published",
+    "contentHash": "2225eec1d9811015e1fe8de864065a5ca1e326079c5c2a9ba4d719c59a309404"
+  },
+  {
+    "contentKey": "KAN-027",
+    "kanjiChar": "万",
+    "meaningId": "sepuluh ribu",
+    "onyomi": [
+      "マン"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "man"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "一万",
+        "reading": "いちまん",
+        "romaji": "ichiman",
+        "meaningId": "sepuluh ribu"
+      },
+      {
+        "word": "一万円",
+        "reading": "いちまんえん",
+        "romaji": "ichimanen",
+        "meaningId": "sepuluh ribu yen"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "一万円を払います。",
+      "reading": "いちまんえん を はらいます。",
+      "romaji": "Ichimanen o haraimasu.",
+      "translationId": "Saya membayar sepuluh ribu yen."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "万 sepuluh ribu マン man man angka dan satuan",
+    "status": "published",
+    "contentHash": "acb27dd79041b906cc94938bfd8de410a2386e426c0fe009ffb12892a37576f1"
+  },
+  {
+    "contentKey": "KAN-028",
+    "kanjiChar": "円",
+    "meaningId": "yen",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "en"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "円",
+        "reading": "えん",
+        "romaji": "en",
+        "meaningId": "yen"
+      },
+      {
+        "word": "千円",
+        "reading": "せんえん",
+        "romaji": "senen",
+        "meaningId": "seribu yen"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "百円を払います。",
+      "reading": "ひゃくえん を はらいます。",
+      "romaji": "Hyakuen o haraimasu.",
+      "translationId": "Saya membayar seratus yen."
+    },
+    "usageNote": null,
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "円 yen エン en en angka dan satuan",
+    "status": "published",
+    "contentHash": "f740d3dd5ae51642f353ff8e121f2618745cc8d70b7a6f347441859126179063"
+  },
+  {
+    "contentKey": "KAN-029",
+    "kanjiChar": "年",
+    "meaningId": "tahun",
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [
+      "とし"
+    ],
+    "onyomiRomaji": [
+      "nen"
+    ],
+    "kunyomiRomaji": [
+      "toshi"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "今年",
+        "reading": "ことし",
+        "romaji": "kotoshi",
+        "meaningId": "tahun ini"
+      },
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "romaji": "rainen",
+        "meaningId": "tahun depan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "来年日本へ行きます。",
+      "reading": "らいねん にほん へ いきます。",
+      "romaji": "Rainen Nihon e ikimasu.",
+      "translationId": "Tahun depan saya pergi ke Jepang."
+    },
+    "usageNote": null,
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "年 tahun ネン とし nen toshi nen toshi waktu",
+    "status": "published",
+    "contentHash": "411f9a07302c5db59cc2d1e785780be766395eb829949a2e46f713bb38658ec7"
+  },
+  {
+    "contentKey": "KAN-030",
+    "kanjiChar": "月",
+    "meaningId": "bulan (kalender)",
+    "onyomi": [
+      "ゲツ",
+      "ガツ"
+    ],
+    "kunyomi": [
+      "つき"
+    ],
+    "onyomiRomaji": [
+      "getsu",
+      "gatsu"
+    ],
+    "kunyomiRomaji": [
+      "tsuki"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "一月",
+        "reading": "いちがつ",
+        "romaji": "ichigatsu",
+        "meaningId": "Januari"
+      },
+      {
+        "word": "今月",
+        "reading": "こんげつ",
+        "romaji": "kongetsu",
+        "meaningId": "bulan ini"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "今月テストがあります。",
+      "reading": "こんげつ テスト が あります。",
+      "romaji": "Kongetsu tesuto ga arimasu.",
+      "translationId": "Bulan ini ada ujian."
+    },
+    "usageNote": "ガツ dipakai untuk nama bulan, sedangkan つき berarti bulan (benda langit).",
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "月 bulan (kalender) ゲツ ガツ つき getsu gatsu tsuki getsu gatsu tsuki waktu",
+    "status": "published",
+    "contentHash": "3b4a9a71885f18e022abbeb555daace4004fd6b2c3e4d5b73a437e198beae30b"
+  },
+  {
+    "contentKey": "KAN-031",
+    "kanjiChar": "分",
+    "meaningId": "menit",
+    "onyomi": [
+      "フン",
+      "ブン"
+    ],
+    "kunyomi": [
+      "わ.かる",
+      "わ.ける"
+    ],
+    "onyomiRomaji": [
+      "fun",
+      "bun"
+    ],
+    "kunyomiRomaji": [
+      "wakaru",
+      "wakeru"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "一分",
+        "reading": "いっぷん",
+        "romaji": "ippun",
+        "meaningId": "satu menit"
+      },
+      {
+        "word": "十分",
+        "reading": "じゅっぷん",
+        "romaji": "juppun",
+        "meaningId": "sepuluh menit"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "十分待ちます。",
+      "reading": "じゅっぷん まちます。",
+      "romaji": "Juppun machimasu.",
+      "translationId": "Saya menunggu sepuluh menit."
+    },
+    "usageNote": null,
+    "groupName": "Waktu",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "分 menit フン ブン わ.かる わ.ける fun bun wakaru wakeru fun bun wakaru wakeru waktu",
+    "status": "published",
+    "contentHash": "6332725c69e81ca781490a01404c1df75dac9080aa56c4cb0880fbef0cdd05bf"
+  },
+  {
+    "contentKey": "KAN-032",
+    "kanjiChar": "毎",
+    "meaningId": "setiap",
+    "onyomi": [
+      "マイ"
+    ],
+    "kunyomi": [
+      "ごと"
+    ],
+    "onyomiRomaji": [
+      "mai"
+    ],
+    "kunyomiRomaji": [
+      "goto"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "romaji": "mainichi",
+        "meaningId": "setiap hari"
+      },
+      {
+        "word": "毎週",
+        "reading": "まいしゅう",
+        "romaji": "maishū",
+        "meaningId": "setiap minggu"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "毎日勉強します。",
+      "reading": "まいにち べんきょう します。",
+      "romaji": "Mainichi benkyō shimasu.",
+      "translationId": "Saya belajar setiap hari."
+    },
+    "usageNote": null,
+    "groupName": "Waktu",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "毎 setiap マイ ごと mai goto mai goto waktu",
+    "status": "published",
+    "contentHash": "8f50de4f897906b2e1dc2c3644e7d2c045943abc6521908409e6a735f3143893"
+  },
+  {
+    "contentKey": "KAN-033",
+    "kanjiChar": "何",
+    "meaningId": "apa",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "なに",
+      "なん"
+    ],
+    "onyomiRomaji": [
+      "ka"
+    ],
+    "kunyomiRomaji": [
+      "nani",
+      "nan"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "何人",
+        "reading": "なんにん",
+        "romaji": "nannin",
+        "meaningId": "berapa orang"
+      },
+      {
+        "word": "何時",
+        "reading": "なんじ",
+        "romaji": "nanji",
+        "meaningId": "jam berapa"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "今は何時ですか。",
+      "reading": "いま は なんじ です か。",
+      "romaji": "Ima wa nanji desu ka.",
+      "translationId": "Sekarang jam berapa?"
+    },
+    "usageNote": "Dibaca なに sebelum beberapa kata, tetapi なん sebelum kata lain (何人なんにん, 何時なんじ).",
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "何 apa カ なに なん ka nani nan ka nani nan waktu",
+    "status": "published",
+    "contentHash": "0a111cd99f4fefd36dcff83ebe2d5d2cc4b0846583ccebd8a1127b52c15dd69a"
+  },
+  {
+    "contentKey": "KAN-034",
+    "kanjiChar": "今",
+    "meaningId": "sekarang",
+    "onyomi": [
+      "コン"
+    ],
+    "kunyomi": [
+      "いま"
+    ],
+    "onyomiRomaji": [
+      "kon"
+    ],
+    "kunyomiRomaji": [
+      "ima"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "今日",
+        "reading": "きょう",
+        "romaji": "kyō",
+        "meaningId": "hari ini"
+      },
+      {
+        "word": "今月",
+        "reading": "こんげつ",
+        "romaji": "kongetsu",
+        "meaningId": "bulan ini"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "今、学校へ行きます。",
+      "reading": "いま、 がっこう へ いきます。",
+      "romaji": "Ima, gakkō e ikimasu.",
+      "translationId": "Sekarang saya pergi ke sekolah."
+    },
+    "usageNote": null,
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "今 sekarang コン いま kon ima kon ima waktu",
+    "status": "published",
+    "contentHash": "ef40b195531b24ffee4bb940a420bfe1ba16c5e05d09b02469a11e7da3d4f128"
+  },
+  {
+    "contentKey": "KAN-035",
+    "kanjiChar": "朝",
+    "meaningId": "pagi",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "あさ"
+    ],
+    "onyomiRomaji": [
+      "chō"
+    ],
+    "kunyomiRomaji": [
+      "asa"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "朝ごはん",
+        "reading": "あさごはん",
+        "romaji": "asagohan",
+        "meaningId": "sarapan"
+      },
+      {
+        "word": "毎朝",
+        "reading": "まいあさ",
+        "romaji": "maiasa",
+        "meaningId": "setiap pagi"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "朝ごはんを食べます。",
+      "reading": "あさごはん を たべます。",
+      "romaji": "Asagohan o tabemasu.",
+      "translationId": "Saya sarapan."
+    },
+    "usageNote": null,
+    "groupName": "Waktu",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "朝 pagi チョウ あさ chō asa cho asa waktu",
+    "status": "published",
+    "contentHash": "70fdc984ef6991cacc3caaad1f7e844510ca5ed191ae5fcf1356415386c50f33"
+  },
+  {
+    "contentKey": "KAN-036",
+    "kanjiChar": "夜",
+    "meaningId": "malam",
+    "onyomi": [
+      "ヤ"
+    ],
+    "kunyomi": [
+      "よ",
+      "よる"
+    ],
+    "onyomiRomaji": [
+      "ya"
+    ],
+    "kunyomiRomaji": [
+      "yo",
+      "yoru"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "夜",
+        "reading": "よる",
+        "romaji": "yoru",
+        "meaningId": "malam"
+      },
+      {
+        "word": "今夜",
+        "reading": "こんや",
+        "romaji": "konya",
+        "meaningId": "malam ini"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "夜、テレビを見ます。",
+      "reading": "よる、 テレビ を みます。",
+      "romaji": "Yoru, terebi o mimasu.",
+      "translationId": "Malam hari saya menonton televisi."
+    },
+    "usageNote": null,
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "夜 malam ヤ よ よる ya yo yoru ya yo yoru waktu",
+    "status": "published",
+    "contentHash": "634b0bea34ee1804a01b38d12d5ac3cfdf2493fc7e3871de6fdeffa11cd684a2"
+  },
+  {
+    "contentKey": "KAN-037",
+    "kanjiChar": "火",
+    "meaningId": "api / hari Selasa",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "ひ"
+    ],
+    "onyomiRomaji": [
+      "ka"
+    ],
+    "kunyomiRomaji": [
+      "hi"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "火曜日",
+        "reading": "かようび",
+        "romaji": "kayōbi",
+        "meaningId": "hari Selasa"
+      },
+      {
+        "word": "火事",
+        "reading": "かじ",
+        "romaji": "kaji",
+        "meaningId": "kebakaran"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "火曜日は休みです。",
+      "reading": "かようび は やすみ です。",
+      "romaji": "Kayōbi wa yasumi desu.",
+      "translationId": "Hari Selasa libur."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "火 api / hari Selasa カ ひ ka hi ka hi hari dan unsur alam",
+    "status": "published",
+    "contentHash": "53589d23453e2a82db715d824e9e01d38cdcf7a1f83ab2a7cf8439bdaf365c83"
+  },
+  {
+    "contentKey": "KAN-038",
+    "kanjiChar": "木",
+    "meaningId": "pohon / hari Kamis",
+    "onyomi": [
+      "モク"
+    ],
+    "kunyomi": [
+      "き"
+    ],
+    "onyomiRomaji": [
+      "moku"
+    ],
+    "kunyomiRomaji": [
+      "ki"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "木曜日",
+        "reading": "もくようび",
+        "romaji": "mokuyōbi",
+        "meaningId": "hari Kamis"
+      },
+      {
+        "word": "木",
+        "reading": "き",
+        "romaji": "ki",
+        "meaningId": "pohon"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "木の下に猫がいます。",
+      "reading": "き の した に ねこ が います。",
+      "romaji": "Ki no shita ni neko ga imasu.",
+      "translationId": "Ada kucing di bawah pohon."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "木 pohon / hari Kamis モク き moku ki moku ki hari dan unsur alam",
+    "status": "published",
+    "contentHash": "d82451258e397245171bf9b81081fa272c958b6bcbf4b2af09a653ad550d5001"
+  },
+  {
+    "contentKey": "KAN-039",
+    "kanjiChar": "金",
+    "meaningId": "emas / hari Jumat",
+    "onyomi": [
+      "キン"
+    ],
+    "kunyomi": [
+      "かね"
+    ],
+    "onyomiRomaji": [
+      "kin"
+    ],
+    "kunyomiRomaji": [
+      "kane"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "金曜日",
+        "reading": "きんようび",
+        "romaji": "kinyōbi",
+        "meaningId": "hari Jumat"
+      },
+      {
+        "word": "お金",
+        "reading": "おかね",
+        "romaji": "okane",
+        "meaningId": "uang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "金曜日、友達に会います。",
+      "reading": "きんようび、 ともだち に あいます。",
+      "romaji": "Kinyōbi, tomodachi ni aimashimasu.",
+      "translationId": "Hari Jumat saya bertemu teman."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "金 emas / hari Jumat キン かね kin kane kin kane hari dan unsur alam",
+    "status": "published",
+    "contentHash": "a8d8524183de1932f59e843815a71bbb8e29e9ce7def1bdcdfba16d0d12ca0e8"
+  },
+  {
+    "contentKey": "KAN-040",
+    "kanjiChar": "土",
+    "meaningId": "tanah / hari Sabtu",
+    "onyomi": [
+      "ド"
+    ],
+    "kunyomi": [
+      "つち"
+    ],
+    "onyomiRomaji": [
+      "do"
+    ],
+    "kunyomiRomaji": [
+      "tsuchi"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "土曜日",
+        "reading": "どようび",
+        "romaji": "doyōbi",
+        "meaningId": "hari Sabtu"
+      },
+      {
+        "word": "土地",
+        "reading": "とち",
+        "romaji": "tochi",
+        "meaningId": "tanah"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "土曜日に映画を見ます。",
+      "reading": "どようび に えいが を みます。",
+      "romaji": "Doyōbi ni eiga o mimasu.",
+      "translationId": "Hari Sabtu saya menonton film."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "土 tanah / hari Sabtu ド つち do tsuchi do tsuchi hari dan unsur alam",
+    "status": "published",
+    "contentHash": "7b95b2de8b9a0b83dd1a11419df7add784d438f2f228d61262ee78deb02b00f6"
+  },
+  {
+    "contentKey": "KAN-041",
+    "kanjiChar": "山",
+    "meaningId": "gunung",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "やま"
+    ],
+    "onyomiRomaji": [
+      "san"
+    ],
+    "kunyomiRomaji": [
+      "yama"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "山",
+        "reading": "やま",
+        "romaji": "yama",
+        "meaningId": "gunung"
+      },
+      {
+        "word": "富士山",
+        "reading": "ふじさん",
+        "romaji": "Fujisan",
+        "meaningId": "Gunung Fuji"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "山に登ります。",
+      "reading": "やま に のぼります。",
+      "romaji": "Yama ni noborimasu.",
+      "translationId": "Saya mendaki gunung."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "山 gunung サン やま san yama san yama hari dan unsur alam",
+    "status": "published",
+    "contentHash": "e1372f5267ef083dd932bc72fcd74743aaae1400bf5be66cc6962e0cca0a02ec"
+  },
+  {
+    "contentKey": "KAN-042",
+    "kanjiChar": "川",
+    "meaningId": "sungai",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "かわ"
+    ],
+    "onyomiRomaji": [
+      "sen"
+    ],
+    "kunyomiRomaji": [
+      "kawa"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "川",
+        "reading": "かわ",
+        "romaji": "kawa",
+        "meaningId": "sungai"
+      },
+      {
+        "word": "小川",
+        "reading": "おがわ",
+        "romaji": "ogawa",
+        "meaningId": "anak sungai"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "川で魚を見ました。",
+      "reading": "かわ で さかな を みました。",
+      "romaji": "Kawa de sakana o mimashita.",
+      "translationId": "Saya melihat ikan di sungai."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "川 sungai セン かわ sen kawa sen kawa hari dan unsur alam",
+    "status": "published",
+    "contentHash": "5126f6f79cc4fff7bbccb164f102aecf515c90480fd3dde5e4c06a3b7feda58e"
+  },
+  {
+    "contentKey": "KAN-043",
+    "kanjiChar": "海",
+    "meaningId": "laut",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "うみ"
+    ],
+    "onyomiRomaji": [
+      "kai"
+    ],
+    "kunyomiRomaji": [
+      "umi"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "海",
+        "reading": "うみ",
+        "romaji": "umi",
+        "meaningId": "laut"
+      },
+      {
+        "word": "海水",
+        "reading": "かいすい",
+        "romaji": "kaisui",
+        "meaningId": "air laut"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "海で泳ぎます。",
+      "reading": "うみ で およぎます。",
+      "romaji": "Umi de oyogimasu.",
+      "translationId": "Saya berenang di laut."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "海 laut カイ うみ kai umi kai umi hari dan unsur alam",
+    "status": "published",
+    "contentHash": "76e092367e485e29915f36512d54d8e017922afdc32b1f38b9ccccf9666da145"
+  },
+  {
+    "contentKey": "KAN-044",
+    "kanjiChar": "空",
+    "meaningId": "langit",
+    "onyomi": [
+      "クウ"
+    ],
+    "kunyomi": [
+      "そら"
+    ],
+    "onyomiRomaji": [
+      "kū"
+    ],
+    "kunyomiRomaji": [
+      "sora"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "空",
+        "reading": "そら",
+        "romaji": "sora",
+        "meaningId": "langit"
+      },
+      {
+        "word": "空港",
+        "reading": "くうこう",
+        "romaji": "kūkō",
+        "meaningId": "bandara"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "空が青いです。",
+      "reading": "そら が あおい です。",
+      "romaji": "Sora ga aoi desu.",
+      "translationId": "Langitnya biru."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "空 langit クウ そら kū sora ku sora hari dan unsur alam",
+    "status": "published",
+    "contentHash": "d0a3b00c301cb8cb1d5affc6469771af5a02ae694acf30bb76e105e9e0201438"
+  },
+  {
+    "contentKey": "KAN-045",
+    "kanjiChar": "雨",
+    "meaningId": "hujan",
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま.る"
+    ],
+    "onyomiRomaji": [
+      "u"
+    ],
+    "kunyomiRomaji": [
+      "ame",
+      "amaru"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "雨",
+        "reading": "あめ",
+        "romaji": "ame",
+        "meaningId": "hujan"
+      },
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "romaji": "ōame",
+        "meaningId": "hujan lebat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "昨日は雨でした。",
+      "reading": "きのう は あめ でした。",
+      "romaji": "Kinō wa ame deshita.",
+      "translationId": "Kemarin hujan."
+    },
+    "usageNote": null,
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "雨 hujan ウ あめ あま.る u ame amaru u ame amaru hari dan unsur alam",
+    "status": "published",
+    "contentHash": "422eb611f12112bc0bae99cf3a08a945cbdf18b6b90b499223d755a85f09a13b"
+  },
+  {
+    "contentKey": "KAN-046",
+    "kanjiChar": "北",
+    "meaningId": "utara",
+    "onyomi": [
+      "ホク"
+    ],
+    "kunyomi": [
+      "きた"
+    ],
+    "onyomiRomaji": [
+      "hoku"
+    ],
+    "kunyomiRomaji": [
+      "kita"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "北",
+        "reading": "きた",
+        "romaji": "kita",
+        "meaningId": "utara"
+      },
+      {
+        "word": "北海道",
+        "reading": "ほっかいどう",
+        "romaji": "Hokkaidō",
+        "meaningId": "Hokkaido"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "北は寒いです。",
+      "reading": "きた は さむい です。",
+      "romaji": "Kita wa samui desu.",
+      "translationId": "Utara itu dingin."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "北 utara ホク きた hoku kita hoku kita tempat dan arah",
+    "status": "published",
+    "contentHash": "0fc1c2f0a73932176168f98c529efc8980f9aecda4dbc931f20dd3be1baa0f9b"
+  },
+  {
+    "contentKey": "KAN-047",
+    "kanjiChar": "南",
+    "meaningId": "selatan",
+    "onyomi": [
+      "ナン"
+    ],
+    "kunyomi": [
+      "みなみ"
+    ],
+    "onyomiRomaji": [
+      "nan"
+    ],
+    "kunyomiRomaji": [
+      "minami"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "南",
+        "reading": "みなみ",
+        "romaji": "minami",
+        "meaningId": "selatan"
+      },
+      {
+        "word": "南口",
+        "reading": "みなみぐち",
+        "romaji": "minamiguchi",
+        "meaningId": "pintu keluar selatan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "南の海へ行きます。",
+      "reading": "みなみ の うみ へ いきます。",
+      "romaji": "Minami no umi e ikimasu.",
+      "translationId": "Saya pergi ke laut selatan."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "南 selatan ナン みなみ nan minami nan minami tempat dan arah",
+    "status": "published",
+    "contentHash": "2335b41ff85ad2a6991b6ddf981b1d16d5a3b2f21306e3cc283118f1aa5a83e0"
+  },
+  {
+    "contentKey": "KAN-048",
+    "kanjiChar": "西",
+    "meaningId": "barat",
+    "onyomi": [
+      "セイ",
+      "サイ"
+    ],
+    "kunyomi": [
+      "にし"
+    ],
+    "onyomiRomaji": [
+      "sei",
+      "sai"
+    ],
+    "kunyomiRomaji": [
+      "nishi"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "西",
+        "reading": "にし",
+        "romaji": "nishi",
+        "meaningId": "barat"
+      },
+      {
+        "word": "西口",
+        "reading": "にしぐち",
+        "romaji": "nishiguchi",
+        "meaningId": "pintu keluar barat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "西へ行きます。",
+      "reading": "にし へ いきます。",
+      "romaji": "Nishi e ikimasu.",
+      "translationId": "Saya pergi ke barat."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "西 barat セイ サイ にし sei sai nishi sei sai nishi tempat dan arah",
+    "status": "published",
+    "contentHash": "0290fa2f7194e40631d2dc8924e03c6daed6f81926e8ead4b7411a759857eadc"
+  },
+  {
+    "contentKey": "KAN-049",
+    "kanjiChar": "前",
+    "meaningId": "depan",
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まえ"
+    ],
+    "onyomiRomaji": [
+      "zen"
+    ],
+    "kunyomiRomaji": [
+      "mae"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "駅前",
+        "reading": "えきまえ",
+        "romaji": "ekimae",
+        "meaningId": "depan stasiun"
+      },
+      {
+        "word": "名前",
+        "reading": "なまえ",
+        "romaji": "namae",
+        "meaningId": "nama"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "駅の前で待ちます。",
+      "reading": "えき の まえ で まちます。",
+      "romaji": "Eki no mae de machimasu.",
+      "translationId": "Saya menunggu di depan stasiun."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "前 depan ゼン まえ zen mae zen mae tempat dan arah",
+    "status": "published",
+    "contentHash": "078c15947d72a477dfa027680ddf4b34a17c44e42559f86d8b6054178c6352fd"
+  },
+  {
+    "contentKey": "KAN-050",
+    "kanjiChar": "後",
+    "meaningId": "belakang / sesudah",
+    "onyomi": [
+      "ゴ",
+      "コウ"
+    ],
+    "kunyomi": [
+      "あと",
+      "うし.ろ"
+    ],
+    "onyomiRomaji": [
+      "go",
+      "kō"
+    ],
+    "kunyomiRomaji": [
+      "ato",
+      "ushiro"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "後で",
+        "reading": "あとで",
+        "romaji": "atode",
+        "meaningId": "sesudah itu"
+      },
+      {
+        "word": "前後",
+        "reading": "ぜんご",
+        "romaji": "zengo",
+        "meaningId": "depan belakang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "学校の後に勉強します。",
+      "reading": "がっこう の あと に べんきょう します。",
+      "romaji": "Gakkō no ato ni benkyō shimasu.",
+      "translationId": "Setelah sekolah saya belajar."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "後 belakang / sesudah ゴ コウ あと うし.ろ go kō ato ushiro go ko ato ushiro tempat dan arah",
+    "status": "published",
+    "contentHash": "0d62f82def68a4cb6240a67a27b95a16388c39fc6100e3e21201aec5287d5c7d"
+  },
+  {
+    "contentKey": "KAN-051",
+    "kanjiChar": "左",
+    "meaningId": "kiri",
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [
+      "ひだり"
+    ],
+    "onyomiRomaji": [
+      "sa"
+    ],
+    "kunyomiRomaji": [
+      "hidari"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "左",
+        "reading": "ひだり",
+        "romaji": "hidari",
+        "meaningId": "kiri"
+      },
+      {
+        "word": "左手",
+        "reading": "ひだて",
+        "romaji": "hidate",
+        "meaningId": "tangan kiri"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "左に駅があります。",
+      "reading": "ひだり に えき が あります。",
+      "romaji": "Hidari ni eki ga arimasu.",
+      "translationId": "Di sebelah kiri ada stasiun."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "左 kiri サ ひだり sa hidari sa hidari tempat dan arah",
+    "status": "published",
+    "contentHash": "809e4708d7579fe2507b1b5752463e97a36abc3b6231dbd2210381d2edfb6e66"
+  },
+  {
+    "contentKey": "KAN-052",
+    "kanjiChar": "右",
+    "meaningId": "kanan",
+    "onyomi": [
+      "ウ"
+    ],
+    "kunyomi": [
+      "みぎ"
+    ],
+    "onyomiRomaji": [
+      "u"
+    ],
+    "kunyomiRomaji": [
+      "migi"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "右",
+        "reading": "みぎ",
+        "romaji": "migi",
+        "meaningId": "kanan"
+      },
+      {
+        "word": "右手",
+        "reading": "みぎて",
+        "romaji": "migite",
+        "meaningId": "tangan kanan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "右に店があります。",
+      "reading": "みぎ に みせ が あります。",
+      "romaji": "Migi ni mise ga arimasu.",
+      "translationId": "Di sebelah kanan ada toko."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "右 kanan ウ みぎ u migi u migi tempat dan arah",
+    "status": "published",
+    "contentHash": "3278c6d6bcec7b39780275b750df77561fc4d577bf0d74a00a00f65be2c9f0d4"
+  },
+  {
+    "contentKey": "KAN-053",
+    "kanjiChar": "家",
+    "meaningId": "rumah / keluarga",
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [
+      "いえ",
+      "や"
+    ],
+    "onyomiRomaji": [
+      "ka"
+    ],
+    "kunyomiRomaji": [
+      "ie",
+      "ya"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "romaji": "kazoku",
+        "meaningId": "keluarga"
+      },
+      {
+        "word": "実家",
+        "reading": "じっか",
+        "romaji": "jikka",
+        "meaningId": "rumah orang tua"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "家族は家にいます。",
+      "reading": "かぞく は いえ に います。",
+      "romaji": "Kazoku wa ie ni imasu.",
+      "translationId": "Keluarga ada di rumah."
+    },
+    "usageNote": null,
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "家 rumah / keluarga カ いえ や ka ie ya ka ie ya tempat dan arah",
+    "status": "published",
+    "contentHash": "62b00d5221afaab411a926a3baec850dc541c6e96dd4d8dd4293e6361f701eac"
+  },
+  {
+    "contentKey": "KAN-054",
+    "kanjiChar": "男",
+    "meaningId": "laki-laki",
+    "onyomi": [
+      "ダン",
+      "ナン"
+    ],
+    "kunyomi": [
+      "おとこ"
+    ],
+    "onyomiRomaji": [
+      "dan",
+      "nan"
+    ],
+    "kunyomiRomaji": [
+      "otoko"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "男の人",
+        "reading": "おとこのひと",
+        "romaji": "otokonohito",
+        "meaningId": "laki-laki"
+      },
+      {
+        "word": "男子",
+        "reading": "だんし",
+        "romaji": "danshi",
+        "meaningId": "anak laki-laki"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "男の人は先生です。",
+      "reading": "おとこのひと は せんせい です。",
+      "romaji": "Otokonohito wa sensei desu.",
+      "translationId": "Laki-laki itu guru."
+    },
+    "usageNote": null,
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "男 laki-laki ダン ナン おとこ dan nan otoko dan nan otoko manusia dan keluarga",
+    "status": "published",
+    "contentHash": "0cbcecaa88223cb28a6bf12012b46adfca85ae2c100479647639c73ed055da5a"
+  },
+  {
+    "contentKey": "KAN-055",
+    "kanjiChar": "女",
+    "meaningId": "perempuan",
+    "onyomi": [
+      "ジョ",
+      "ニョ"
+    ],
+    "kunyomi": [
+      "おんな"
+    ],
+    "onyomiRomaji": [
+      "jo",
+      "nyo"
+    ],
+    "kunyomiRomaji": [
+      "onna"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "女の人",
+        "reading": "おんなのひと",
+        "romaji": "onnanohito",
+        "meaningId": "perempuan"
+      },
+      {
+        "word": "彼女",
+        "reading": "かのじょ",
+        "romaji": "kanojo",
+        "meaningId": "dia (perempuan)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "女の人は学生です。",
+      "reading": "おんなのひと は がくせい です。",
+      "romaji": "Onnanohito wa gakusei desu.",
+      "translationId": "Perempuan itu pelajar."
+    },
+    "usageNote": null,
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "女 perempuan ジョ ニョ おんな jo nyo onna jo nyo onna manusia dan keluarga",
+    "status": "published",
+    "contentHash": "8a6952cfa1e13e3a3acf5b6f3a8076c5acb21d0ea40f6da0fa3f044394ebc35b"
+  },
+  {
+    "contentKey": "KAN-056",
+    "kanjiChar": "子",
+    "meaningId": "anak",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "こ"
+    ],
+    "onyomiRomaji": [
+      "shi"
+    ],
+    "kunyomiRomaji": [
+      "ko"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "子供",
+        "reading": "こども",
+        "romaji": "kodomo",
+        "meaningId": "anak"
+      },
+      {
+        "word": "男子",
+        "reading": "だんし",
+        "romaji": "danshi",
+        "meaningId": "anak laki-laki"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "子供は公園で遊びます。",
+      "reading": "こども は こうえん で あそびます。",
+      "romaji": "Kodomo wa kōen de asobimasu.",
+      "translationId": "Anak bermain di taman."
+    },
+    "usageNote": null,
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "子 anak シ こ shi ko shi ko manusia dan keluarga",
+    "status": "published",
+    "contentHash": "a9c839700d2aa3ff7b278e6b0762fab49240ed1190aecc44647338b76093b4b5"
+  },
+  {
+    "contentKey": "KAN-057",
+    "kanjiChar": "父",
+    "meaningId": "ayah",
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ちち",
+      "とう"
+    ],
+    "onyomiRomaji": [
+      "fu"
+    ],
+    "kunyomiRomaji": [
+      "chichi",
+      "tō"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "父",
+        "reading": "ちち",
+        "romaji": "chichi",
+        "meaningId": "ayah (sendiri)"
+      },
+      {
+        "word": "お父さん",
+        "reading": "おとうさん",
+        "romaji": "otōsan",
+        "meaningId": "ayah (orang lain)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "父は会社員です。",
+      "reading": "ちち は かいしゃいん です。",
+      "romaji": "Chichi wa kaishain desu.",
+      "translationId": "Ayah saya pegawai perusahaan."
+    },
+    "usageNote": "ちち adalah 'ayah saya sendiri', sedangkan おとうさん dipakai untuk ayah orang lain.",
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "父 ayah フ ちち とう fu chichi tō fu chichi to manusia dan keluarga",
+    "status": "published",
+    "contentHash": "3ed5055360fb9ac58e649cdb125220d7bd631b7345b62e5774123b862ef0bce0"
+  },
+  {
+    "contentKey": "KAN-058",
+    "kanjiChar": "母",
+    "meaningId": "ibu",
+    "onyomi": [
+      "ボ"
+    ],
+    "kunyomi": [
+      "はは",
+      "かか"
+    ],
+    "onyomiRomaji": [
+      "bo"
+    ],
+    "kunyomiRomaji": [
+      "haha",
+      "kaka"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "母",
+        "reading": "はは",
+        "romaji": "haha",
+        "meaningId": "ibu (sendiri)"
+      },
+      {
+        "word": "お母さん",
+        "reading": "おかあさん",
+        "romaji": "okāsan",
+        "meaningId": "ibu (orang lain)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "母は台所にいます。",
+      "reading": "はは は だいどころ に います。",
+      "romaji": "Haha wa daidokoro ni imasu.",
+      "translationId": "Ibu ada di dapur."
+    },
+    "usageNote": "はは adalah 'ibu saya sendiri', sedangkan おかあさん dipakai untuk ibu orang lain.",
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "母 ibu ボ はは かか bo haha kaka bo haha kaka manusia dan keluarga",
+    "status": "published",
+    "contentHash": "89df7915d82e69fbddd1f4820b752516aec193ba9365a6deda903e160986b8b7"
+  },
+  {
+    "contentKey": "KAN-059",
+    "kanjiChar": "友",
+    "meaningId": "teman",
+    "onyomi": [
+      "ユウ"
+    ],
+    "kunyomi": [
+      "とも"
+    ],
+    "onyomiRomaji": [
+      "yū"
+    ],
+    "kunyomiRomaji": [
+      "tomo"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "友達",
+        "reading": "ともだち",
+        "romaji": "tomodachi",
+        "meaningId": "teman"
+      },
+      {
+        "word": "友人",
+        "reading": "ゆうじん",
+        "romaji": "yūjin",
+        "meaningId": "teman (sopan)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "友達と映画を見ます。",
+      "reading": "ともだち と えいが を みます。",
+      "romaji": "Tomodachi to eiga o mimasu.",
+      "translationId": "Saya menonton film bersama teman."
+    },
+    "usageNote": null,
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "友 teman ユウ とも yū tomo yu tomo manusia dan keluarga",
+    "status": "published",
+    "contentHash": "342a855f1151734390380649ec18092e5a3c8dd9527d4edd25a26f3e69ebc991"
+  },
+  {
+    "contentKey": "KAN-060",
+    "kanjiChar": "心",
+    "meaningId": "hati",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "こころ"
+    ],
+    "onyomiRomaji": [
+      "shin"
+    ],
+    "kunyomiRomaji": [
+      "kokoro"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "心配",
+        "reading": "しんぱい",
+        "romaji": "shinpai",
+        "meaningId": "khawatir"
+      },
+      {
+        "word": "安心",
+        "reading": "あんしん",
+        "romaji": "anshin",
+        "meaningId": "tenang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "友達を心配します。",
+      "reading": "ともだち を しんぱいします。",
+      "romaji": "Tomodachi o shinpai shimasu.",
+      "translationId": "Saya mengkhawatirkan teman."
+    },
+    "usageNote": null,
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "心 hati シン こころ shin kokoro shin kokoro manusia dan keluarga",
+    "status": "published",
+    "contentHash": "aefa489d87d112858a8abf5e3604d9963e52edb6944918eaa5f73f45af576aec"
+  },
+  {
+    "contentKey": "KAN-061",
+    "kanjiChar": "体",
+    "meaningId": "tubuh",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "からだ"
+    ],
+    "onyomiRomaji": [
+      "tai"
+    ],
+    "kunyomiRomaji": [
+      "karada"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "体",
+        "reading": "からだ",
+        "romaji": "karada",
+        "meaningId": "tubuh"
+      },
+      {
+        "word": "身体",
+        "reading": "しんたい",
+        "romaji": "shintai",
+        "meaningId": "badan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "体を洗います。",
+      "reading": "からだ を あらいます。",
+      "romaji": "Karada o araimasu.",
+      "translationId": "Saya mencuci badan."
+    },
+    "usageNote": null,
+    "groupName": "Bagian tubuh",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "体 tubuh タイ からだ tai karada tai karada bagian tubuh",
+    "status": "published",
+    "contentHash": "8fdb43c88938aa2ba09be27afbc51f3f10038aa8c28af9c8bb6066206e022b4f"
+  },
+  {
+    "contentKey": "KAN-062",
+    "kanjiChar": "手",
+    "meaningId": "tangan",
+    "onyomi": [
+      "シュ"
+    ],
+    "kunyomi": [
+      "て"
+    ],
+    "onyomiRomaji": [
+      "shu"
+    ],
+    "kunyomiRomaji": [
+      "te"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "手",
+        "reading": "て",
+        "romaji": "te",
+        "meaningId": "tangan"
+      },
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "romaji": "tegami",
+        "meaningId": "surat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "手で書きます。",
+      "reading": "て で かきます。",
+      "romaji": "Te de kakimasu.",
+      "translationId": "Saya menulis dengan tangan."
+    },
+    "usageNote": null,
+    "groupName": "Bagian tubuh",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "手 tangan シュ て shu te shu te bagian tubuh",
+    "status": "published",
+    "contentHash": "4763f979ffb01c72b493bf143a28fe49db976ef7309530172ebb0d8e055ebe23"
+  },
+  {
+    "contentKey": "KAN-063",
+    "kanjiChar": "足",
+    "meaningId": "kaki",
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "あし"
+    ],
+    "onyomiRomaji": [
+      "soku"
+    ],
+    "kunyomiRomaji": [
+      "ashi"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "足",
+        "reading": "あし",
+        "romaji": "ashi",
+        "meaningId": "kaki"
+      },
+      {
+        "word": "足りる",
+        "reading": "たりる",
+        "romaji": "tariru",
+        "meaningId": "cukup"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "足が痛いです。",
+      "reading": "あし が いたい です。",
+      "romaji": "Ashi ga itai desu.",
+      "translationId": "Kaki saya sakit."
+    },
+    "usageNote": null,
+    "groupName": "Bagian tubuh",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "足 kaki ソク あし soku ashi soku ashi bagian tubuh",
+    "status": "published",
+    "contentHash": "68eae7cdaa8cfdd9d53517d93bc706206b5d3f193650a81c7508dd3e7e34ba2a"
+  },
+  {
+    "contentKey": "KAN-064",
+    "kanjiChar": "頭",
+    "meaningId": "kepala",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "あたま"
+    ],
+    "onyomiRomaji": [
+      "tō"
+    ],
+    "kunyomiRomaji": [
+      "atama"
+    ],
+    "strokeCount": 16,
+    "exampleWords": [
+      {
+        "word": "頭",
+        "reading": "あたま",
+        "romaji": "atama",
+        "meaningId": "kepala"
+      },
+      {
+        "word": "頭痛",
+        "reading": "ずつう",
+        "romaji": "zutsū",
+        "meaningId": "sakit kepala"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "頭が痛いです。",
+      "reading": "あたま が いたい です。",
+      "romaji": "Atama ga itai desu.",
+      "translationId": "Kepala saya sakit."
+    },
+    "usageNote": null,
+    "groupName": "Bagian tubuh",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "頭 kepala トウ あたま tō atama to atama bagian tubuh",
+    "status": "published",
+    "contentHash": "05f91aa2778f95f8fd1128517ebf023b1a9d6bc3cd1ef2fbe6fc63e2c1d914e5"
+  },
+  {
+    "contentKey": "KAN-065",
+    "kanjiChar": "顔",
+    "meaningId": "wajah",
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "かお"
+    ],
+    "onyomiRomaji": [
+      "gan"
+    ],
+    "kunyomiRomaji": [
+      "kao"
+    ],
+    "strokeCount": 18,
+    "exampleWords": [
+      {
+        "word": "顔",
+        "reading": "かお",
+        "romaji": "kao",
+        "meaningId": "wajah"
+      },
+      {
+        "word": "顔色",
+        "reading": "かおいろ",
+        "romaji": "kaoiro",
+        "meaningId": "warna wajah"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "顔を洗います。",
+      "reading": "かお を あらいます。",
+      "romaji": "Kao o araimasu.",
+      "translationId": "Saya mencuci wajah."
+    },
+    "usageNote": null,
+    "groupName": "Bagian tubuh",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "顔 wajah ガン かお gan kao gan kao bagian tubuh",
+    "status": "published",
+    "contentHash": "4ccc26fb4ecb0b5c368d2ed32f842000373bd0811d86b7a5b16c8e258b627a00"
+  },
+  {
+    "contentKey": "KAN-066",
+    "kanjiChar": "見",
+    "meaningId": "melihat",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "み.る",
+      "み.せる"
+    ],
+    "onyomiRomaji": [
+      "ken"
+    ],
+    "kunyomiRomaji": [
+      "miru",
+      "miseru"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "見る",
+        "reading": "みる",
+        "romaji": "miru",
+        "meaningId": "melihat"
+      },
+      {
+        "word": "見える",
+        "reading": "みえる",
+        "romaji": "mieru",
+        "meaningId": "terlihat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "テレビを見ます。",
+      "reading": "テレビ を みます。",
+      "romaji": "Terebi o mimasu.",
+      "translationId": "Saya menonton televisi."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "見 melihat ケン み.る み.せる ken miru miseru ken miru miseru kata kerja",
+    "status": "published",
+    "contentHash": "0a888ed38bde4257bf728d6c26ea885346e29df8dce92fc92615648d04c72db4"
+  },
+  {
+    "contentKey": "KAN-067",
+    "kanjiChar": "聞",
+    "meaningId": "mendengar",
+    "onyomi": [
+      "ブン"
+    ],
+    "kunyomi": [
+      "き.く",
+      "き.こえる"
+    ],
+    "onyomiRomaji": [
+      "bun"
+    ],
+    "kunyomiRomaji": [
+      "kiku",
+      "kikoeru"
+    ],
+    "strokeCount": 14,
+    "exampleWords": [
+      {
+        "word": "聞く",
+        "reading": "きく",
+        "romaji": "kiku",
+        "meaningId": "mendengar"
+      },
+      {
+        "word": "聞こえる",
+        "reading": "きこえる",
+        "romaji": "kikoeru",
+        "meaningId": "terdengar"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "音楽を聞きます。",
+      "reading": "おんがく を ききます。",
+      "romaji": "Ongaku o kikimasu.",
+      "translationId": "Saya mendengarkan musik."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "聞 mendengar ブン き.く き.こえる bun kiku kikoeru bun kiku kikoeru kata kerja",
+    "status": "published",
+    "contentHash": "95b3ed91eae5d9128ffb801a6d9a0c0bfe74520dbec0852ad02c1c1deda65897"
+  },
+  {
+    "contentKey": "KAN-068",
+    "kanjiChar": "言",
+    "meaningId": "berkata",
+    "onyomi": [
+      "ゲン"
+    ],
+    "kunyomi": [
+      "い.う"
+    ],
+    "onyomiRomaji": [
+      "gen"
+    ],
+    "kunyomiRomaji": [
+      "iu"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "言う",
+        "reading": "いう",
+        "romaji": "iu",
+        "meaningId": "berkata"
+      },
+      {
+        "word": "言葉",
+        "reading": "ことば",
+        "romaji": "kotoba",
+        "meaningId": "kata"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "日本語で言います。",
+      "reading": "にほんご で いいます。",
+      "romaji": "Nihongo de iimasu.",
+      "translationId": "Saya mengatakannya dalam bahasa Jepang."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "言 berkata ゲン い.う gen iu gen iu kata kerja",
+    "status": "published",
+    "contentHash": "cdc962ca1a3dcc08e32e50d0c2316e496f75839fa42d4e6955a456089c0df93a"
+  },
+  {
+    "contentKey": "KAN-069",
+    "kanjiChar": "買",
+    "meaningId": "membeli",
+    "onyomi": [
+      "バイ"
+    ],
+    "kunyomi": [
+      "か.う"
+    ],
+    "onyomiRomaji": [
+      "bai"
+    ],
+    "kunyomiRomaji": [
+      "kau"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "買う",
+        "reading": "かう",
+        "romaji": "kau",
+        "meaningId": "membeli"
+      },
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "romaji": "kaimono",
+        "meaningId": "belanja"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "新しい傘を買います。",
+      "reading": "あたらしい かさ を かいます。",
+      "romaji": "Atarashii kasa o kaimasu.",
+      "translationId": "Saya membeli payung baru."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "買 membeli バイ か.う bai kau bai kau kata kerja",
+    "status": "published",
+    "contentHash": "f45a6e03b72134a53e656c426f5432e75b8244f36cb37cf77c7191b189bea19e"
+  },
+  {
+    "contentKey": "KAN-070",
+    "kanjiChar": "作",
+    "meaningId": "membuat",
+    "onyomi": [
+      "サク"
+    ],
+    "kunyomi": [
+      "つく.る"
+    ],
+    "onyomiRomaji": [
+      "saku"
+    ],
+    "kunyomiRomaji": [
+      "tsukuru"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "作る",
+        "reading": "つくる",
+        "romaji": "tsukuru",
+        "meaningId": "membuat"
+      },
+      {
+        "word": "作家",
+        "reading": "さっか",
+        "romaji": "sakka",
+        "meaningId": "penulis"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "料理を作ります。",
+      "reading": "りょうり を つくります。",
+      "romaji": "Ryōri o tsukurimasu.",
+      "translationId": "Saya membuat masakan."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "作 membuat サク つく.る saku tsukuru saku tsukuru kata kerja",
+    "status": "published",
+    "contentHash": "9212fd023cb4c0cdd6438444371144cfee435dcf78f61cd4c22c91c09d5cfcb0"
+  },
+  {
+    "contentKey": "KAN-071",
+    "kanjiChar": "走",
+    "meaningId": "berlari",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はし.る"
+    ],
+    "onyomiRomaji": [
+      "sō"
+    ],
+    "kunyomiRomaji": [
+      "hashiru"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "走る",
+        "reading": "はしる",
+        "romaji": "hashiru",
+        "meaningId": "berlari"
+      },
+      {
+        "word": "競走",
+        "reading": "きょうそう",
+        "romaji": "kyōsō",
+        "meaningId": "balapan lari"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "公園を走ります。",
+      "reading": "こうえん を はしります。",
+      "romaji": "Kōen o hashirimasu.",
+      "translationId": "Saya berlari di taman."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "走 berlari ソウ はし.る sō hashiru so hashiru kata kerja",
+    "status": "published",
+    "contentHash": "3ece461801a19d7626911ece77080bfef78290af372f2be0bc9daaed257b2a30"
+  },
+  {
+    "contentKey": "KAN-072",
+    "kanjiChar": "帰",
+    "meaningId": "pulang",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "かえ.る"
+    ],
+    "onyomiRomaji": [
+      "ki"
+    ],
+    "kunyomiRomaji": [
+      "kaeru"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "帰る",
+        "reading": "かえる",
+        "romaji": "kaeru",
+        "meaningId": "pulang"
+      },
+      {
+        "word": "帰国",
+        "reading": "きこく",
+        "romaji": "kikoku",
+        "meaningId": "pulang ke negara asal"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "家に帰ります。",
+      "reading": "いえ に かえります。",
+      "romaji": "Ie ni kaerimasu.",
+      "translationId": "Saya pulang ke rumah."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "帰 pulang キ かえ.る ki kaeru ki kaeru kata kerja",
+    "status": "published",
+    "contentHash": "859dacb237fad7d712f9df7aaf58e673ee21b1a4a0e24af8c9de1f04d22021ac"
+  },
+  {
+    "contentKey": "KAN-073",
+    "kanjiChar": "起",
+    "meaningId": "bangun",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "お.きる",
+      "お.こる"
+    ],
+    "onyomiRomaji": [
+      "ki"
+    ],
+    "kunyomiRomaji": [
+      "okiru",
+      "okoru"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "起きる",
+        "reading": "おきる",
+        "romaji": "okiru",
+        "meaningId": "bangun"
+      },
+      {
+        "word": "起こる",
+        "reading": "おこる",
+        "romaji": "okoru",
+        "meaningId": "terjadi"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "七時に起きます。",
+      "reading": "しちじ に おきます。",
+      "romaji": "Shichiji ni okimasu.",
+      "translationId": "Saya bangun jam tujuh."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "起 bangun キ お.きる お.こる ki okiru okoru ki okiru okoru kata kerja",
+    "status": "published",
+    "contentHash": "9f8cdb0933a5fb9ed826c83c8d406abfb5026067a043c649cf8933a557a63774"
+  },
+  {
+    "contentKey": "KAN-074",
+    "kanjiChar": "寝",
+    "meaningId": "tidur",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ね.る"
+    ],
+    "onyomiRomaji": [
+      "shin"
+    ],
+    "kunyomiRomaji": [
+      "neru"
+    ],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "寝る",
+        "reading": "ねる",
+        "romaji": "neru",
+        "meaningId": "tidur"
+      },
+      {
+        "word": "寝坊",
+        "reading": "ねぼう",
+        "romaji": "nebō",
+        "meaningId": "bangun kesiangan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "十時に寝ます。",
+      "reading": "じゅうじ に ねます。",
+      "romaji": "Jūji ni nemasu.",
+      "translationId": "Saya tidur jam sepuluh."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "寝 tidur シン ね.る shin neru shin neru kata kerja",
+    "status": "published",
+    "contentHash": "9567613ea696bf62c95c559368022469e383fad09278ec2ef6eeb98f9cc2e7a8"
+  },
+  {
+    "contentKey": "KAN-075",
+    "kanjiChar": "働",
+    "meaningId": "bekerja",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [
+      "はたら.く"
+    ],
+    "onyomiRomaji": [
+      "dō"
+    ],
+    "kunyomiRomaji": [
+      "hataraku"
+    ],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "働く",
+        "reading": "はたらく",
+        "romaji": "hataraku",
+        "meaningId": "bekerja"
+      },
+      {
+        "word": "労働",
+        "reading": "ろうどう",
+        "romaji": "rōdō",
+        "meaningId": "kerja / buruh"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "会社で働きます。",
+      "reading": "かいしゃ で はたらきます。",
+      "romaji": "Kaisha de hatarakimasu.",
+      "translationId": "Saya bekerja di perusahaan."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "働 bekerja ドウ はたら.く dō hataraku do hataraku kata kerja",
+    "status": "published",
+    "contentHash": "7147fdc78ee655359e2634ad9602be7f178e17a34235a71800aee807ec840c2d"
+  },
+  {
+    "contentKey": "KAN-076",
+    "kanjiChar": "読",
+    "meaningId": "membaca",
+    "onyomi": [
+      "ドク"
+    ],
+    "kunyomi": [
+      "よ.む"
+    ],
+    "onyomiRomaji": [
+      "doku"
+    ],
+    "kunyomiRomaji": [
+      "yomu"
+    ],
+    "strokeCount": 14,
+    "exampleWords": [
+      {
+        "word": "読む",
+        "reading": "よむ",
+        "romaji": "yomu",
+        "meaningId": "membaca"
+      },
+      {
+        "word": "読書",
+        "reading": "どくしょ",
+        "romaji": "dokusho",
+        "meaningId": "membaca buku"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "本を読みます。",
+      "reading": "ほん を よみます。",
+      "romaji": "Hon o yomimasu.",
+      "translationId": "Saya membaca buku."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "読 membaca ドク よ.む doku yomu doku yomu kata kerja",
+    "status": "published",
+    "contentHash": "65e443ed45e77164cd1ae03af38e92badc04a64188f715f1c9eae5ac3ee61307"
+  },
+  {
+    "contentKey": "KAN-077",
+    "kanjiChar": "書",
+    "meaningId": "menulis",
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "か.く"
+    ],
+    "onyomiRomaji": [
+      "sho"
+    ],
+    "kunyomiRomaji": [
+      "kaku"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "書く",
+        "reading": "かく",
+        "romaji": "kaku",
+        "meaningId": "menulis"
+      },
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "romaji": "jisho",
+        "meaningId": "kamus"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "手紙を書きます。",
+      "reading": "てがみ を かきます。",
+      "romaji": "Tegami o kakimasu.",
+      "translationId": "Saya menulis surat."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "書 menulis ショ か.く sho kaku sho kaku kata kerja",
+    "status": "published",
+    "contentHash": "1357b7f5edc3ac92a85a0d220a66335b2dd763c437bf19c5ddc00dfef34e2ac9"
+  },
+  {
+    "contentKey": "KAN-078",
+    "kanjiChar": "遊",
+    "meaningId": "bermain",
+    "onyomi": [
+      "ユウ",
+      "ユ"
+    ],
+    "kunyomi": [
+      "あそ.ぶ",
+      "あそ.ばす"
+    ],
+    "onyomiRomaji": [
+      "yū",
+      "yu"
+    ],
+    "kunyomiRomaji": [
+      "asobu",
+      "asobasu"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "遊ぶ",
+        "reading": "あそぶ",
+        "romaji": "asobu",
+        "meaningId": "bermain"
+      },
+      {
+        "word": "遊び",
+        "reading": "あそび",
+        "romaji": "asobi",
+        "meaningId": "permainan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "公園で遊びます。",
+      "reading": "こうえん で あそびます。",
+      "romaji": "Kōen de asobimasu.",
+      "translationId": "Saya bermain di taman."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "遊 bermain ユウ ユ あそ.ぶ あそ.ばす yū yu asobu asobasu yu yu asobu asobasu kata kerja",
+    "status": "published",
+    "contentHash": "6e0d8a106f2de21d0730b53e56c79096f3dc86e719e9d71cbb45d2736af8c5e4"
+  },
+  {
+    "contentKey": "KAN-079",
+    "kanjiChar": "会",
+    "meaningId": "bertemu",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "あ.う"
+    ],
+    "onyomiRomaji": [
+      "kai"
+    ],
+    "kunyomiRomaji": [
+      "au"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "会う",
+        "reading": "あう",
+        "romaji": "au",
+        "meaningId": "bertemu"
+      },
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "romaji": "kaisha",
+        "meaningId": "perusahaan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "友達に会います。",
+      "reading": "ともだち に あいます。",
+      "romaji": "Tomodachi ni aimashimasu.",
+      "translationId": "Saya bertemu teman."
+    },
+    "usageNote": null,
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "会 bertemu カイ あ.う kai au kai au kata kerja",
+    "status": "published",
+    "contentHash": "ecae96bbf7f7ea4c948f479e981bc77cc8ad63a887363f6f0d9e9b0564ab48d1"
+  },
+  {
+    "contentKey": "KAN-080",
+    "kanjiChar": "校",
+    "meaningId": "sekolah",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "kō"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "romaji": "gakkō",
+        "meaningId": "sekolah"
+      },
+      {
+        "word": "校長",
+        "reading": "こうちょう",
+        "romaji": "kōchō",
+        "meaningId": "kepala sekolah"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "学校で勉強します。",
+      "reading": "がっこう で べんきょう します。",
+      "romaji": "Gakkō de benkyō shimasu.",
+      "translationId": "Saya belajar di sekolah."
+    },
+    "usageNote": null,
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "校 sekolah コウ kō ko sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "426432cb0718af36d7707071a2947d638351fe9987fd0b9a916de2ac04168de3"
+  },
+  {
+    "contentKey": "KAN-081",
+    "kanjiChar": "生",
+    "meaningId": "hidup / lahir",
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "い.きる",
+      "う.まれる",
+      "なま"
+    ],
+    "onyomiRomaji": [
+      "sei",
+      "shō"
+    ],
+    "kunyomiRomaji": [
+      "ikiru",
+      "umareru",
+      "nama"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "romaji": "gakusei",
+        "meaningId": "pelajar"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaningId": "guru"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "学生は学校で勉強します。",
+      "reading": "がくせい は がっこう で べんきょう します。",
+      "romaji": "Gakusei wa gakkō de benkyō shimasu.",
+      "translationId": "Pelajar belajar di sekolah."
+    },
+    "usageNote": "Bacaan beragam: い.きる berarti 'hidup', なま berarti 'mentah', sedangkan セイ dipakai dalam kata seperti 学生 dan 先生.",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "生 hidup / lahir セイ ショウ い.きる う.まれる なま sei shō ikiru umareru nama sei sho ikiru umareru nama sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "03ce7b00aafc7f1191120d03c2c72875dced36d0515d3d997d1759704342ceff"
+  },
+  {
+    "contentKey": "KAN-082",
+    "kanjiChar": "先",
+    "meaningId": "duluan / sebelum",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "さき"
+    ],
+    "onyomiRomaji": [
+      "sen"
+    ],
+    "kunyomiRomaji": [
+      "saki"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "先週",
+        "reading": "せんしゅう",
+        "romaji": "senshū",
+        "meaningId": "minggu lalu"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "romaji": "sensei",
+        "meaningId": "guru"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "先週、友達に会いました。",
+      "reading": "せんしゅう、 ともだち に あいました。",
+      "romaji": "Senshū, tomodachi ni aimashita.",
+      "translationId": "Minggu lalu saya bertemu teman."
+    },
+    "usageNote": null,
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "先 duluan / sebelum セン さき sen saki sen saki sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "e33a745f5dbb7f58633a09026aa7843592b9ff892dc4af77ca794a44f579bd22"
+  },
+  {
+    "contentKey": "KAN-083",
+    "kanjiChar": "語",
+    "meaningId": "bahasa",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [
+      "かた.る"
+    ],
+    "onyomiRomaji": [
+      "go"
+    ],
+    "kunyomiRomaji": [
+      "kataru"
+    ],
+    "strokeCount": 14,
+    "exampleWords": [
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "romaji": "nihongo",
+        "meaningId": "bahasa Jepang"
+      },
+      {
+        "word": "外国語",
+        "reading": "がいこくご",
+        "romaji": "gaikokugo",
+        "meaningId": "bahasa asing"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "日本語を勉強します。",
+      "reading": "にほんご を べんきょう します。",
+      "romaji": "Nihongo o benkyō shimasu.",
+      "translationId": "Saya belajar bahasa Jepang."
+    },
+    "usageNote": null,
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "語 bahasa ゴ かた.る go kataru go kataru sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "fe2ab172dd47b1c651b29b1be594831faccc65907149ad68576f2b0066ebdd8b"
+  },
+  {
+    "contentKey": "KAN-084",
+    "kanjiChar": "国",
+    "meaningId": "negara",
+    "onyomi": [
+      "コク"
+    ],
+    "kunyomi": [
+      "くに"
+    ],
+    "onyomiRomaji": [
+      "koku"
+    ],
+    "kunyomiRomaji": [
+      "kuni"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "国",
+        "reading": "くに",
+        "romaji": "kuni",
+        "meaningId": "negara"
+      },
+      {
+        "word": "外国",
+        "reading": "がいこく",
+        "romaji": "gaikoku",
+        "meaningId": "luar negeri"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "私の国はインドネシアです。",
+      "reading": "わたし の くに は インドネシア です。",
+      "romaji": "Watashi no kuni wa Indoneshia desu.",
+      "translationId": "Negara saya Indonesia."
+    },
+    "usageNote": null,
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "国 negara コク くに koku kuni koku kuni sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "b83da5ef8e08579021edd004d96981da62b18b41e0b164fed058557552b539b2"
+  },
+  {
+    "contentKey": "KAN-085",
+    "kanjiChar": "文",
+    "meaningId": "tulisan / kalimat",
+    "onyomi": [
+      "ブン"
+    ],
+    "kunyomi": [
+      "ふみ"
+    ],
+    "onyomiRomaji": [
+      "bun"
+    ],
+    "kunyomiRomaji": [
+      "fumi"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "文字",
+        "reading": "もじ",
+        "romaji": "moji",
+        "meaningId": "huruf"
+      },
+      {
+        "word": "注文",
+        "reading": "ちゅうもん",
+        "romaji": "chūmon",
+        "meaningId": "pesanan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "文字を書きます。",
+      "reading": "もじ を かきます。",
+      "romaji": "Moji o kakimasu.",
+      "translationId": "Saya menulis huruf."
+    },
+    "usageNote": null,
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "文 tulisan / kalimat ブン ふみ bun fumi bun fumi sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "65beee2016f77cbb6a12ff876e0a0e315af049f146c64611cc3d8577293dd7d3"
+  },
+  {
+    "contentKey": "KAN-086",
+    "kanjiChar": "広",
+    "meaningId": "luas",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "ひろ.い"
+    ],
+    "onyomiRomaji": [
+      "kō"
+    ],
+    "kunyomiRomaji": [
+      "hiroi"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "romaji": "hiroi",
+        "meaningId": "luas"
+      },
+      {
+        "word": "広告",
+        "reading": "こうこく",
+        "romaji": "kōkoku",
+        "meaningId": "iklan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "この部屋は広いです。",
+      "reading": "この へや は ひろい です。",
+      "romaji": "Kono heya wa hiroi desu.",
+      "translationId": "Kamar ini luas."
+    },
+    "usageNote": null,
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "広 luas コウ ひろ.い kō hiroi ko hiroi posisi dan ukuran",
+    "status": "published",
+    "contentHash": "114236251dd230c9f8ed30972b7091496ee944bccfc33ea748908d2a7dab6fcc"
+  },
+  {
+    "contentKey": "KAN-087",
+    "kanjiChar": "近",
+    "meaningId": "dekat",
+    "onyomi": [
+      "キン"
+    ],
+    "kunyomi": [
+      "ちか.い"
+    ],
+    "onyomiRomaji": [
+      "kin"
+    ],
+    "kunyomiRomaji": [
+      "chikai"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "近い",
+        "reading": "ちかい",
+        "romaji": "chikai",
+        "meaningId": "dekat"
+      },
+      {
+        "word": "近く",
+        "reading": "ちかく",
+        "romaji": "chikaku",
+        "meaningId": "dekat (lokasi)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "駅は近いです。",
+      "reading": "えき は ちかい です。",
+      "romaji": "Eki wa chikai desu.",
+      "translationId": "Stasiun itu dekat."
+    },
+    "usageNote": null,
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "近 dekat キン ちか.い kin chikai kin chikai posisi dan ukuran",
+    "status": "published",
+    "contentHash": "6dfd9299b5cbad86295e79c25c13e711640b0c1ec43e257793cc72ddb90808a0"
+  },
+  {
+    "contentKey": "KAN-088",
+    "kanjiChar": "遠",
+    "meaningId": "jauh",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "とお.い"
+    ],
+    "onyomiRomaji": [
+      "en"
+    ],
+    "kunyomiRomaji": [
+      "tōi"
+    ],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "遠い",
+        "reading": "とおい",
+        "romaji": "tōi",
+        "meaningId": "jauh"
+      },
+      {
+        "word": "遠く",
+        "reading": "とおく",
+        "romaji": "tōku",
+        "meaningId": "jauh (lokasi)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "学校は遠いです。",
+      "reading": "がっこう は とおい です。",
+      "romaji": "Gakkō wa tōi desu.",
+      "translationId": "Sekolah itu jauh."
+    },
+    "usageNote": null,
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "遠 jauh エン とお.い en tōi en toi posisi dan ukuran",
+    "status": "published",
+    "contentHash": "e10896f4f0624988e91b9120d5ee996f8a291da22a9ec528d86e244bebf5ab14"
+  },
+  {
+    "contentKey": "KAN-089",
+    "kanjiChar": "古",
+    "meaningId": "tua / lama",
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "ふる.い"
+    ],
+    "onyomiRomaji": [
+      "ko"
+    ],
+    "kunyomiRomaji": [
+      "furui"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "古い",
+        "reading": "ふるい",
+        "romaji": "furui",
+        "meaningId": "tua / lama"
+      },
+      {
+        "word": "古典",
+        "reading": "こてん",
+        "romaji": "koten",
+        "meaningId": "klasik"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "古い本を読みます。",
+      "reading": "ふるい ほん を よみます。",
+      "romaji": "Furui hon o yomimasu.",
+      "translationId": "Saya membaca buku lama."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "古 tua / lama コ ふる.い ko furui ko furui kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "c0c16adc0d09fad339d8fbc606ccac425601fd43a7788c3b78049e757971178e"
+  },
+  {
+    "contentKey": "KAN-090",
+    "kanjiChar": "明",
+    "meaningId": "terang",
+    "onyomi": [
+      "メイ"
+    ],
+    "kunyomi": [
+      "あか.るい"
+    ],
+    "onyomiRomaji": [
+      "mei"
+    ],
+    "kunyomiRomaji": [
+      "akarui"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "明るい",
+        "reading": "あかるい",
+        "romaji": "akarui",
+        "meaningId": "terang"
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "romaji": "ashita",
+        "meaningId": "besok"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "明日学校へ行きます。",
+      "reading": "あした がっこう へ いきます。",
+      "romaji": "Ashita gakkō e ikimasu.",
+      "translationId": "Besok saya pergi ke sekolah."
+    },
+    "usageNote": "明日 dibaca あした (besok), bukan dari bacaan あか.るい.",
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "明 terang メイ あか.るい mei akarui mei akarui kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "0f3af683cb5238696915f897153cea152366e1167339174844bb7670753cf2fb"
+  },
+  {
+    "contentKey": "KAN-091",
+    "kanjiChar": "暗",
+    "meaningId": "gelap",
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "くら.い"
+    ],
+    "onyomiRomaji": [
+      "an"
+    ],
+    "kunyomiRomaji": [
+      "kurai"
+    ],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "romaji": "kurai",
+        "meaningId": "gelap"
+      },
+      {
+        "word": "暗記",
+        "reading": "あんき",
+        "romaji": "anki",
+        "meaningId": "hafalan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "夜は暗いです。",
+      "reading": "よる は くらい です。",
+      "romaji": "Yoru wa kurai desu.",
+      "translationId": "Malam itu gelap."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "暗 gelap アン くら.い an kurai an kurai kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "eba36e3980b365ec73c549278dab249fe41cd7d3149a64c75480a38a48b2e811"
+  },
+  {
+    "contentKey": "KAN-092",
+    "kanjiChar": "重",
+    "meaningId": "berat",
+    "onyomi": [
+      "ジュウ",
+      "チョウ"
+    ],
+    "kunyomi": [
+      "おも.い",
+      "おも.る"
+    ],
+    "onyomiRomaji": [
+      "jū",
+      "chō"
+    ],
+    "kunyomiRomaji": [
+      "omoi",
+      "omoru"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "重い",
+        "reading": "おもい",
+        "romaji": "omoi",
+        "meaningId": "berat"
+      },
+      {
+        "word": "体重",
+        "reading": "たいじゅう",
+        "romaji": "taijū",
+        "meaningId": "berat badan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "この傘は重いです。",
+      "reading": "この かさ は おもい です。",
+      "romaji": "Kono kasa wa omoi desu.",
+      "translationId": "Payung ini berat."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "重 berat ジュウ チョウ おも.い おも.る jū chō omoi omoru ju cho omoi omoru kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "f8a674bf7aa5d7dfaa49b3424e7c5b168830e21b3bfd648ffa5eae74a033ef09"
+  },
+  {
+    "contentKey": "KAN-093",
+    "kanjiChar": "軽",
+    "meaningId": "ringan",
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "かる.い"
+    ],
+    "onyomiRomaji": [
+      "kei"
+    ],
+    "kunyomiRomaji": [
+      "karui"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "軽い",
+        "reading": "かるい",
+        "romaji": "karui",
+        "meaningId": "ringan"
+      },
+      {
+        "word": "軽食",
+        "reading": "けいしょく",
+        "romaji": "keishoku",
+        "meaningId": "makanan ringan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "このかばんは軽いです。",
+      "reading": "この かばん は かるい です。",
+      "romaji": "Kono kaban wa karui desu.",
+      "translationId": "Tas ini ringan."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "軽 ringan ケイ かる.い kei karui kei karui kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "f4759ca29bc75797c81c4073f7341c23476748493978bec503609c14bfc11cef"
+  },
+  {
+    "contentKey": "KAN-094",
+    "kanjiChar": "早",
+    "meaningId": "cepat / awal",
+    "onyomi": [
+      "ソウ"
+    ],
+    "kunyomi": [
+      "はや.い"
+    ],
+    "onyomiRomaji": [
+      "sō"
+    ],
+    "kunyomiRomaji": [
+      "hayai"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "romaji": "hayai",
+        "meaningId": "cepat / awal"
+      },
+      {
+        "word": "早朝",
+        "reading": "そうちょう",
+        "romaji": "sōchō",
+        "meaningId": "pagi-pagi sekali"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "早く起きます。",
+      "reading": "はやく おきます。",
+      "romaji": "Hayaku okimasu.",
+      "translationId": "Saya bangun pagi-pagi."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "早 cepat / awal ソウ はや.い sō hayai so hayai kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "c039bf657840eb6390d67e812d52a41ae446e889998278a2bf4a0002bd1dee6c"
+  },
+  {
+    "contentKey": "KAN-095",
+    "kanjiChar": "速",
+    "meaningId": "cepat",
+    "onyomi": [
+      "ソク"
+    ],
+    "kunyomi": [
+      "はや.い"
+    ],
+    "onyomiRomaji": [
+      "soku"
+    ],
+    "kunyomiRomaji": [
+      "hayai"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "速い",
+        "reading": "はやい",
+        "romaji": "hayai",
+        "meaningId": "cepat"
+      },
+      {
+        "word": "時速",
+        "reading": "じそく",
+        "romaji": "jisoku",
+        "meaningId": "kecepatan per jam"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "電車は速いです。",
+      "reading": "でんしゃ は はやい です。",
+      "romaji": "Densha wa hayai desu.",
+      "translationId": "Kereta itu cepat."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "速 cepat ソク はや.い soku hayai soku hayai kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "770d97f2bc0075fcf42e58299450eb94f0697e9c6435cd7279085759c7642a8d"
+  },
+  {
+    "contentKey": "KAN-096",
+    "kanjiChar": "遅",
+    "meaningId": "lambat",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おそ.い"
+    ],
+    "onyomiRomaji": [
+      "chi"
+    ],
+    "kunyomiRomaji": [
+      "osoi"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "遅い",
+        "reading": "おそい",
+        "romaji": "osoi",
+        "meaningId": "lambat"
+      },
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "romaji": "okureru",
+        "meaningId": "terlambat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "電車が遅れます。",
+      "reading": "でんしゃ が おくれます。",
+      "romaji": "Densha ga okuremasu.",
+      "translationId": "Kereta terlambat."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "遅 lambat チ おそ.い chi osoi chi osoi kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "9855c7dcef25dbbb918d6ee311bf1f3e7d91cf052a203c226bcc153fe1abadb5"
+  },
+  {
+    "contentKey": "KAN-097",
+    "kanjiChar": "多",
+    "meaningId": "banyak",
+    "onyomi": [
+      "タ"
+    ],
+    "kunyomi": [
+      "おお.い"
+    ],
+    "onyomiRomaji": [
+      "ta"
+    ],
+    "kunyomiRomaji": [
+      "ōi"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "多い",
+        "reading": "おおい",
+        "romaji": "ōi",
+        "meaningId": "banyak"
+      },
+      {
+        "word": "多分",
+        "reading": "たぶん",
+        "romaji": "tabun",
+        "meaningId": "mungkin"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "人が多いです。",
+      "reading": "ひと が おおい です。",
+      "romaji": "Hito ga ōi desu.",
+      "translationId": "Orangnya banyak."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "多 banyak タ おお.い ta ōi ta oi kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "f3b5cecf0a2e02cb0a85dcb6a42fbe94cad469404682314dd1c78302c657c7a9"
+  },
+  {
+    "contentKey": "KAN-098",
+    "kanjiChar": "電",
+    "meaningId": "listrik",
+    "onyomi": [
+      "デン"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "den"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "romaji": "densha",
+        "meaningId": "kereta listrik"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "romaji": "denwa",
+        "meaningId": "telepon"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "電車で学校へ行きます。",
+      "reading": "でんしゃ で がっこう へ いきます。",
+      "romaji": "Densha de gakkō e ikimasu.",
+      "translationId": "Saya pergi ke sekolah naik kereta."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "電 listrik デン den den kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "4a6652268ae42a675628df8403c61402a8b1f1b510e2ddecaabcf043d79669f4"
+  },
+  {
+    "contentKey": "KAN-099",
+    "kanjiChar": "車",
+    "meaningId": "kendaraan / mobil",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "くるま"
+    ],
+    "onyomiRomaji": [
+      "sha"
+    ],
+    "kunyomiRomaji": [
+      "kuruma"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "車",
+        "reading": "くるま",
+        "romaji": "kuruma",
+        "meaningId": "mobil"
+      },
+      {
+        "word": "自動車",
+        "reading": "じどうしゃ",
+        "romaji": "jidōsha",
+        "meaningId": "mobil / kendaraan bermotor"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "車を買いました。",
+      "reading": "くるま を かいました。",
+      "romaji": "Kuruma o kaimashita.",
+      "translationId": "Saya membeli mobil."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "車 kendaraan / mobil シャ くるま sha kuruma sha kuruma kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "87c0eae82b0ee5c45e1af1dc32003a96384ad8aebb3ee6c02550c1668c0a37a9"
+  },
+  {
+    "contentKey": "KAN-100",
+    "kanjiChar": "気",
+    "meaningId": "udara / semangat",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "いき"
+    ],
+    "onyomiRomaji": [
+      "ki"
+    ],
+    "kunyomiRomaji": [
+      "iki"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "romaji": "tenki",
+        "meaningId": "cuaca"
+      },
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "romaji": "genki",
+        "meaningId": "sehat / bersemangat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "今日はいい天気ですね。",
+      "reading": "きょう は いい てんき です ね。",
+      "romaji": "Kyō wa ii tenki desu ne.",
+      "translationId": "Hari ini cuacanya bagus ya."
+    },
+    "usageNote": null,
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "気 udara / semangat キ いき ki iki ki iki kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "ebf415e7155d6b12e1406bc40ba9819428280f6355ddcd759cf788ea02ab462c"
   }
 ]

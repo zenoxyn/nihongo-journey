@@ -6,7 +6,11 @@ import {
   saveStoredTheme,
   saveStoredThemeMode,
 } from '@/src/theme/themeStorage';
-import { CURRENT_SCHEMA_VERSION, type ExportData } from '@/src/types/user';
+import {
+  CURRENT_SCHEMA_VERSION,
+  type ExportData,
+  type MistakeProgress,
+} from '@/src/types/user';
 
 export const MAX_IMPORT_BYTES = 5_000_000;
 
@@ -62,6 +66,26 @@ function mergeByTimestamp<T>(
   return [...map.values()];
 }
 
+function mergeMistakeProgress(
+  existing: MistakeProgress,
+  incoming: MistakeProgress
+): MistakeProgress {
+  const merged: MistakeProgress = { ...existing };
+  for (const [questionId, entry] of Object.entries(incoming)) {
+    const current = merged[questionId];
+    if (!current) {
+      merged[questionId] = entry;
+      continue;
+    }
+    const incomingMs = parseTimestampMs(entry.lastAttemptAt);
+    const existingMs = parseTimestampMs(current.lastAttemptAt);
+    if (incomingMs !== null && (existingMs === null || incomingMs > existingMs)) {
+      merged[questionId] = entry;
+    }
+  }
+  return merged;
+}
+
 export class ExportImportService {
   constructor(private readonly storage: LocalStorageAdapter) {}
 
@@ -78,6 +102,7 @@ export class ExportImportService {
       personalVocab: this.storage.getPersonalVocab(),
       xpEvents: this.storage.getXpEvents(),
       achievements: this.storage.getAchievements(),
+      mistakeProgress: this.storage.getMistakeProgress(),
       appTheme: readStoredTheme(),
       appThemeMode: readStoredThemeMode(),
     };
@@ -128,6 +153,7 @@ export class ExportImportService {
       personalVocab: this.storage.getPersonalVocab(),
       xpEvents: this.storage.getXpEvents(),
       achievements: this.storage.getAchievements(),
+      mistakeProgress: this.storage.getMistakeProgress(),
     };
 
     // Referential integrity within the combined payload, before any write.
@@ -171,6 +197,7 @@ export class ExportImportService {
     const rollback = (): boolean => {
       let allRestored = true;
       const steps: Array<() => void> = [
+        () => this.storage.saveMistakeProgress(snapshot.mistakeProgress),
         () => this.storage.saveAchievements(snapshot.achievements),
         () => this.storage.saveXpEvents(snapshot.xpEvents),
         () => this.storage.savePersonalVocab(snapshot.personalVocab),
@@ -203,6 +230,7 @@ export class ExportImportService {
         this.storage.savePersonalVocab(incoming.personalVocab);
         this.storage.saveXpEvents(incoming.xpEvents);
         this.storage.saveAchievements(incoming.achievements);
+        this.storage.saveMistakeProgress(incoming.mistakeProgress ?? {});
         summary = {
           mode,
           progressCount: incoming.progress.length,
@@ -244,6 +272,10 @@ export class ExportImportService {
           incoming.achievements,
           (a) => a.achievementKey
         );
+        const mergedMistakes = mergeMistakeProgress(
+          snapshot.mistakeProgress,
+          incoming.mistakeProgress ?? {}
+        );
 
         this.storage.saveProgress(mergedProgress);
         this.storage.saveAttempts(mergedAttempts);
@@ -253,6 +285,7 @@ export class ExportImportService {
         this.storage.savePersonalVocab(mergedVocab);
         this.storage.saveXpEvents(mergedXp);
         this.storage.saveAchievements(mergedAch);
+        this.storage.saveMistakeProgress(mergedMistakes);
 
         summary = {
           mode,

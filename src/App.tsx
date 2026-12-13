@@ -20,6 +20,7 @@ const GrammarDetailPage = lazy(() => import('@/src/pages/GrammarDetailPage'));
 const PersonalVocabularyPage = lazy(() => import('@/src/pages/PersonalVocabularyPage'));
 const PersonalVocabularyFormPage = lazy(() => import('@/src/pages/PersonalVocabularyFormPage'));
 const ReviewPage = lazy(() => import('@/src/pages/ReviewPage'));
+const MistakesPage = lazy(() => import('@/src/pages/MistakesPage'));
 const PracticePage = lazy(() => import('@/src/pages/PracticePage'));
 const SimulatorPage = lazy(() => import('@/src/pages/SimulatorPage'));
 const SimulatorDetailPage = lazy(() => import('@/src/pages/SimulatorDetailPage'));
@@ -87,6 +88,7 @@ const router = createBrowserRouter([
         element: <PageLoader><PersonalVocabularyFormPage /></PageLoader>,
       },
       { path: 'review', element: <PageLoader><ReviewPage /></PageLoader> },
+      { path: 'mistakes', element: <PageLoader><MistakesPage /></PageLoader> },
       { path: 'practice', element: <PageLoader><PracticePage /></PageLoader> },
       { path: 'simulator', element: <PageLoader><SimulatorPage /></PageLoader> },
       {

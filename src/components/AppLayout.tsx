@@ -2,6 +2,7 @@ import type { LucideIcon } from 'lucide-react';
 import {
   Award,
   BookOpen,
+  BookX,
   Compass,
   FileCheck2,
   Home,
@@ -136,6 +137,12 @@ export function AppLayout() {
       shortLabel: 'Review',
       icon: themeId === 'default' ? RefreshCw : Sparkles,
       badge: true,
+    },
+    {
+      to: '/mistakes',
+      label: 'Buku Salah',
+      shortLabel: 'Buku Salah',
+      icon: BookX,
     },
     {
       to: '/dictionary',

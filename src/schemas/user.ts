@@ -141,6 +141,15 @@ export const UserAchievementSchema = z.object({
   unlockedAt: z.string().min(1),
 });
 
+export const MistakeProgressEntrySchema = z.object({
+  wrongAttempts: z.number().int().nonnegative(),
+  correctedAttempts: z.number().int().nonnegative(),
+  lastAttemptAt: z.string().min(1),
+  lastResult: z.enum(['wrong', 'correct']),
+});
+
+export const MistakeProgressSchema = z.record(z.string(), MistakeProgressEntrySchema);
+
 export const ExportDataSchema = z.object({
   version: z.number().int().positive(),
   exportedAt: z.string().min(1),
@@ -153,6 +162,7 @@ export const ExportDataSchema = z.object({
   personalVocab: z.array(PersonalVocabularySchema),
   xpEvents: z.array(XpEventSchema),
   achievements: z.array(UserAchievementSchema),
+  mistakeProgress: MistakeProgressSchema.optional().default({}),
   appTheme: z.enum(['default', 'rpg', 'travel']).optional(),
   appThemeMode: z.enum(['light', 'dark']).optional(),
   themeMode: z.enum(['light', 'dark']).optional(),

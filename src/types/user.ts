@@ -8,6 +8,7 @@ export const STORAGE_KEYS = {
   REVIEW_CARDS: 'nihongo:reviewCards',
   REVIEW_LOGS: 'nihongo:reviewLogs',
   PERSONAL_VOCAB: 'nihongo:personalVocab',
+  MISTAKE_PROGRESS: 'nihongo:mistakeProgress',
   XP_EVENTS: 'nihongo:xpEvents',
   ACHIEVEMENTS: 'nihongo:achievements',
   SCHEMA_VERSION: 'nihongo:schemaVersion',
@@ -145,6 +146,15 @@ export interface UserAchievement {
   unlockedAt: string;
 }
 
+export interface MistakeProgressEntry {
+  wrongAttempts: number;
+  correctedAttempts: number;
+  lastAttemptAt: string;
+  lastResult: 'wrong' | 'correct';
+}
+
+export type MistakeProgress = Record<string, MistakeProgressEntry>;
+
 export interface ExportData {
   version: number;
   exportedAt: string;
@@ -157,6 +167,7 @@ export interface ExportData {
   personalVocab: PersonalVocabulary[];
   xpEvents: XpEvent[];
   achievements: UserAchievement[];
+  mistakeProgress?: MistakeProgress;
   appTheme?: 'default' | 'rpg' | 'travel';
   appThemeMode?: 'light' | 'dark';
   themeMode?: 'light' | 'dark';

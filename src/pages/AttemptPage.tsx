@@ -426,7 +426,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
       {isFinal && (
         <section className="theme-card p-4 sm:p-6 space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="space-y-1">
+            <div className="space-y-1 min-w-0 sm:flex-1">
               <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--color-success)]">
                 {attempt.status === 'expired' ? (
                   <>
@@ -462,7 +462,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
               )}
             </div>
 
-            <div className="flex flex-wrap gap-2.5 w-full sm:w-auto">
+            <div className="flex flex-wrap gap-2.5 w-full sm:w-auto lg:flex-nowrap lg:shrink-0">
               <button
                 type="button"
                 onClick={() => {

@@ -1012,5 +1012,223 @@
     "focusParticle": "はどうですか",
     "status": "published",
     "contentHash": "8c3d340ae990c86e7dd3836faeb1d7a8d4831005c13937bdae0231c81a3d3ddc"
+  },
+  {
+    "contentKey": "GRA-062",
+    "name": "〜とき: ketika sesuatu terjadi",
+    "structure": "V-辞書形・V-た形 + とき / Adj-i + とき / Adj-na + な とき / N + の とき",
+    "functionText": "Menyatakan waktu terjadinya sesuatu; ketika ...",
+    "levelCode": "L3",
+    "explanation": "〜とき mengikuti klausa atau kata yang menjadi penanda waktu, dan klausa utama menyatakan apa yang terjadi pada waktu itu. Bentuk di depan とき menyesuaikan jenis katanya: verba memakai bentuk biasa (bentuk kamus atau bentuk lampau), kata sifat-i langsung ditambah とき, kata sifat-na ditambah な, dan kata benda ditambah の. Contohnya 子供のとき (ketika masih anak-anak) dan 雨が降るとき (ketika hujan turun).",
+    "usageText": "Dipakai untuk menyatakan atau menanyakan kapan suatu peristiwa terjadi.",
+    "notes": "Fokuskan pada とき sesudah klausa bentuk biasa; peristiwa yang terjadi pada saat itu dinyatakan pada klausa utama.",
+    "commonMistakes": [
+      "Lupa menambahkan の sesudah kata benda sebelum とき (mis. 子供とき)",
+      "Memakai bentuk ます sebelum とき (mis. 行きますとき)"
+    ],
+    "focusParticle": "とき",
+    "status": "published",
+    "contentHash": "49fd047326d0a84f189485f3c9bad593de9ee6ca00f2b1438af96d7575bf8b26"
+  },
+  {
+    "contentKey": "GRA-063",
+    "name": "〜てみる: mencoba melakukan",
+    "structure": "V-て みる / V-て みます",
+    "functionText": "Mencoba melakukan sesuatu, biasanya untuk pertama kali atau sekadar mencoba",
+    "levelCode": "L3",
+    "explanation": "Pola ini dibentuk dari bentuk て kata kerja ditambah みる dan berarti mencoba melakukan. Pada kalimat yang berdiri sendiri, みる dalam pola ini memakai bentuk sopan みます, misalnya 食べてみます berarti saya coba makan. Maknanya bukan melihat, melainkan melakukan aksi itu untuk mencobanya.",
+    "usageText": "Dipakai saat pembicara mencoba sesuatu, misalnya makanan, pakaian, atau kegiatan baru.",
+    "notes": "みる pada pola ini adalah bentuk gabungan yang berarti mencoba; berbeda dari みる biasa yang berarti melihat.",
+    "commonMistakes": [
+      "Memakai bentuk kamus, bukan bentuk て, sebelum みる (mis. 食べるみる)"
+    ],
+    "focusParticle": "てみる",
+    "status": "published",
+    "contentHash": "1519c4b5ca3154c0bc0661a035fe2460ee0e887fc3a2459b66134a9e301e4852"
+  },
+  {
+    "contentKey": "GRA-064",
+    "name": "〜か dan 〜も〜ない: seseorang/sesuatu dan tidak seorang pun/tidak apa pun",
+    "structure": "だれか・なにか + V-ます (kalimat positif atau pertanyaan) / だれも・なにも + V-ません (kalimat negatif)",
+    "functionText": "Menyatakan ada seseorang atau sesuatu (dengan 〜か), atau tidak ada sama sekali (dengan 〜も yang berpasangan dengan verba negatif)",
+    "levelCode": "L1",
+    "explanation": "Kata tanya だれ atau なに ditambah か berarti seseorang atau sesuatu dalam kalimat positif dan pertanyaan, misalnya だれかいますか (apakah ada seseorang?). Pasangannya adalah kata tanya ditambah も dengan verba negatif, yang berarti tidak seorang pun atau tidak apa pun, misalnya だれもいません (tidak ada seorang pun). Pasangan も〜ない wajib memakai verba negatif; polaritas ini tidak boleh tertukar.",
+    "usageText": "〜か dipakai dalam kalimat positif dan pertanyaan; 〜も〜ない selalu berpasangan dengan bentuk negatif.",
+    "notes": "Perhatian polaritas: なにも食べません berarti tidak makan apa pun. Bentuk だれも〜ます tidak dipakai untuk makna tidak ada siapa pun.",
+    "commonMistakes": [
+      "Memakai だれか dengan verba negatif untuk makna tidak ada siapa pun (seharusnya だれも〜ません)",
+      "Lupa membalik verba ke bentuk negatif sesudah だれも atau なにも"
+    ],
+    "focusParticle": "も",
+    "status": "published",
+    "contentHash": "848f46ff6bfa359fdd3157be4b306d895a6a79a15b6d93efbaf4cda9e252afe7"
+  },
+  {
+    "contentKey": "GRA-065",
+    "name": "〜方: cara melakukan sesuatu",
+    "structure": "V-ます語幹 + 方",
+    "functionText": "Menyatakan cara melakukan sesuatu",
+    "levelCode": "L1",
+    "explanation": "〜方 (dibaca かた) ditempelkan pada batang kata kerja bentuk ます, yaitu bentuk ます tanpa ます, dan berarti cara melakukan. Misalnya 行きます menjadi 行き方 (cara pergi), 食べます menjadi 食べ方 (cara makan), dan 書きます menjadi 書き方 (cara menulis). Pola ini menanyakan atau menyatakan cara, bukan tujuan atau arah.",
+    "usageText": "Dipakai untuk menanyakan dan menjelaskan cara melakukan sesuatu, misalnya cara membaca atau cara membuat.",
+    "notes": "方 dibaca かた dalam pola ini; jangan tertukar dengan 方 (ほう) yang berarti arah pada kata seperti 東の方.",
+    "commonMistakes": [
+      "Memakai bentuk kamus sebelum 方 (mis. 食べる方)",
+      "Memakai bentuk ます utuh sebelum 方 (mis. 食べます方)"
+    ],
+    "focusParticle": "方",
+    "status": "published",
+    "contentHash": "9998481cbc37f16aa42ca4edf5763379c5c1258ece60e3ced33bd3f77be4f853"
+  },
+  {
+    "contentKey": "GRA-066",
+    "name": "〜にする: memilih/menentukan pilihan",
+    "structure": "これ・それ・あれ / N + にする",
+    "functionText": "Menyatakan pilihan yang diputuskan pembicara",
+    "levelCode": "L1",
+    "explanation": "Pola ini dipakai setelah memilih di antara beberapa kemungkinan: pembicara menyatakan pilihannya dengan にする. これにします berarti saya pilih yang ini, dan コーヒーにします berarti saya pilih kopi. Bentuk pertanyaan どれにしますか menanyakan pilihan lawan bicara.",
+    "usageText": "Sering dipakai di toko, restoran, atau saat memutuskan di antara dua hal atau lebih.",
+    "notes": "Di sini にする berarti memilih atau menentukan; jangan tertukar dengan 〜になる yang berarti menjadi.",
+    "commonMistakes": [
+      "Menghilangkan に sebelum する (mis. これします)"
+    ],
+    "focusParticle": "にする",
+    "status": "published",
+    "contentHash": "d06cf08b7c474f85640970102346db3235186e48fb295bb298b7c66a74f3fe8a"
+  },
+  {
+    "contentKey": "GRA-067",
+    "name": "〜の中で〜が一番: paling di antara kelompok",
+    "structure": "N の中で N が 一番 Adj です",
+    "functionText": "Menyatakan yang paling di dalam satu kelompok",
+    "levelCode": "L3",
+    "explanation": "〜の中で menetapkan kelompok pembanding, dan 一番 sebelum kata sifat menyatakan yang paling di dalam kelompok itu. Pola ini berlaku untuk kata sifat-i (一番高い), kata sifat-na (一番静か), dan ungkapan kesukaan dengan kata benda (一番好き). Tanpa bingkai 〜の中で, 一番 hanya menyatakan paling secara umum tanpa kelompok yang jelas.",
+    "usageText": "Dipakai untuk menyatakan superlatif dalam satu kelompok yang disebutkan, misalnya di kelas, di perpustakaan, atau di antara olahraga.",
+    "notes": "Kelompok pembanding dinyatakan dengan 〜の中で; jangan menghilangkan bingkai ini bila maksudnya paling di antara kelompok tertentu.",
+    "commonMistakes": [
+      "Lupa memakai 〜の中で untuk kelompok pembanding (mis. クラス一番高いです)",
+      "Meletakkan 一番 sesudah kata sifat (mis. 高い一番です)"
+    ],
+    "focusParticle": "一番",
+    "status": "published",
+    "contentHash": "142548b6163fc9a5aa4cddb0b8ebfcbb8dddcdf259233413d5730ef9a8819eae"
+  },
+  {
+    "contentKey": "GRA-068",
+    "name": "〜か〜か: memilih di antara dua hal",
+    "structure": "N か N か / V-辞書形 か V-辞書形 か",
+    "functionText": "Menanyakan atau menyatakan pilihan di antara dua hal",
+    "levelCode": "L1",
+    "explanation": "Partikel か diulang pada kedua pilihan: AかBか berarti A atau B. Pola ini dipakai untuk kata benda (コーヒーか紅茶か, kopi atau teh) dan verba bentuk biasa (読むか書くか, membaca atau menulis). Lawan bicara diminta memilih salah satu, berbeda dari どちらが yang membandingkan sifat dua hal pada GRA-022.",
+    "usageText": "Dipakai untuk meminta lawan bicara memilih salah satu dari dua kemungkinan.",
+    "notes": "か harus muncul pada kedua pilihan; jawaban atas pertanyaan ini biasanya memilih salah satu kemungkinan.",
+    "commonMistakes": [
+      "Hanya memakai か satu kali pada akhir kalimat untuk pilihan (mis. コーヒーか紅茶ですか)"
+    ],
+    "focusParticle": "か",
+    "status": "published",
+    "contentHash": "cc8fde2f901dc8b2505f3b46fa0c1f0499206f5bfd5dfd3b6403b1ae2c387fc0"
+  },
+  {
+    "contentKey": "GRA-069",
+    "name": "は vs が: topik vs subjek/fokus",
+    "structure": "N は ... (topik yang dibicarakan) / N が ... (subjek yang difokuskan)",
+    "functionText": "Membedakan topik keseluruhan kalimat (は) dari subjek yang difokuskan atau informasi baru (が)",
+    "levelCode": "L2",
+    "explanation": "は menandai topik yang dibicarakan dalam keseluruhan kalimat, sedangkan が menandai subjek yang difokuskan, terutama informasi baru atau jawaban atas pertanyaan. Bandingkan 象は鼻が長いです: 象 adalah topik, 鼻 adalah subjek yang difokuskan. Dalam 私は日本語が好きです, 私 adalah topik dan 日本語が menjadi subjek dari 好き.",
+    "usageText": "Dipakai untuk memilih penanda berdasarkan fungsi kalimat: topik yang sudah dibicarakan memakai は, subjek yang difokuskan memakai が.",
+    "notes": "Subpola dari GRA-007: pola ini dipecah dari GRA-007 (Partikel の, も, dan は/が) dan hanya membandingkan は dengan が. GRA-007 tetap menjadi pola induk untuk keseluruhan partikel tersebut.",
+    "commonMistakes": [
+      "Memakai は untuk subjek yang sedang ditonjolkan sebagai jawaban atas pertanyaan (mis. jawaban untuk 誰が来ましたか)",
+      "Memakai が pada topik yang sudah dibicarakan dan menjadi kerangka keseluruhan kalimat"
+    ],
+    "focusParticle": "は/が",
+    "status": "published",
+    "contentHash": "c285f285f18cc35fbd8d42e28ea9f78d81c015dcbed195b00cd3f8e5a5d8a558"
+  },
+  {
+    "contentKey": "GRA-070",
+    "name": "〜ています: sedang berlangsung atau keadaan hasil",
+    "structure": "V-て います",
+    "functionText": "Menyatakan aksi yang sedang berlangsung atau keadaan hasil yang masih berlanjut saat ini",
+    "levelCode": "L3",
+    "explanation": "〜ています mempunyai dua pemakaian utama yang harus dibedakan. Pertama, aksi sedang berlangsung saat ini, misalnya 本を読んでいます (sedang membaca buku). Kedua, keadaan hasil dari aksi yang sudah selesai tetapi masih berlanjut, misalnya 結婚しています (sudah menikah) dan 窓が開いています (jendela terbuka). Pada pemakaian kedua, yang ditekankan adalah keadaan sekarang, bukan aksinya yang sedang dilakukan.",
+    "usageText": "Dipakai untuk aksi yang sedang terjadi sekarang dan untuk keadaan hasil yang masih ada pada saat berbicara.",
+    "notes": "Subpola dari GRA-020 (Permintaan dan keadaan: 〜てください / 〜ています): pola ini hanya memisahkan 〜ています. Bedakan makna progresif (aksi kini) dari makna keadaan hasil (aksi selesai, keadaan masih ada).",
+    "commonMistakes": [
+      "Lupa memakai bentuk て sebelum います (mis. 読むいます)",
+      "Memakai 〜ています untuk aksi satu kali yang sudah selesai tanpa keadaan yang berlanjut"
+    ],
+    "focusParticle": "ています",
+    "status": "published",
+    "contentHash": "4846982092e9f6b5e720539f6887797e04909969f4c403646f7569b5d56fada1"
+  },
+  {
+    "contentKey": "GRA-071",
+    "name": "〜ましょうか: menawarkan bantuan",
+    "structure": "V-ましょうか",
+    "functionText": "Menawarkan bantuan kepada lawan bicara; menanyakan apakah pembicara boleh melakukan sesuatu untuk lawan bicara",
+    "levelCode": "L2",
+    "explanation": "〜ましょうか dibentuk dari bentuk ajakan 〜ましょう ditambah か, tetapi maknanya bukan mengajak bersama. Pada GRA-017, 〜ましょう berarti mari lakukan bersama, dengan pembicara ikut serta. Pada 〜ましょうか, pembicara menawarkan diri untuk melakukan sesuatu bagi lawan bicara, misalnya 荷物を持ちましょうか berarti boleh saya bawakan barangnya?",
+    "usageText": "Dipakai secara sopan untuk menawarkan bantuan kepada lawan bicara.",
+    "notes": "Subpola dari GRA-017 (Ajakan dan keinginan: 〜ましょう / 〜たいです). Bandingkan 一緒に行きましょう (mari pergi bersama) dengan 荷物を持ちましょうか (boleh saya bawakan barang?).",
+    "commonMistakes": [
+      "Memakai 〜ましょうか untuk mengajak melakukan bersama-sama (seharusnya 〜ましょう)",
+      "Memakai bentuk kamus sebelum ましょうか (mis. 持つましょうか)"
+    ],
+    "focusParticle": "ましょうか",
+    "status": "published",
+    "contentHash": "43227a32c231593d7bb0ad7e1af7058ddb1d0ba35fdc740089df62bb53cffd16"
+  },
+  {
+    "contentKey": "GRA-072",
+    "name": "〜ないで: tanpa melakukan",
+    "structure": "V-ない形 + で + klausa utama",
+    "functionText": "Melakukan klausa utama tanpa melakukan aksi pada klausa sebelumnya",
+    "levelCode": "L3",
+    "explanation": "Bentuk negatif dari bentuk て, yaitu V-ない形 ditambah で, menghubungkan dua aksi: aksi pertama tidak dilakukan, lalu aksi pada klausa berikutnya dilakukan. Misalnya 朝ごはんを食べないで学校へ行きます berarti pergi ke sekolah tanpa makan sarapan. Subjek kedua klausa pada pola ini adalah orang yang sama.",
+    "usageText": "Dipakai untuk menyatakan melakukan sesuatu tanpa melakukan sesuatu yang lain lebih dulu, sering dengan verba bergerak seperti 行く, 来る, 帰る, 出る, dan 入る pada klausa utama.",
+    "notes": "Berbeda dari GRA-026 〜ないでください: di sini tidak ada ください dan bukan larangan. 〜ないで hanya berarti tanpa melakukan lalu dilanjutkan klausa utama; larangan yang sopan memakai 〜ないでください (GRA-026).",
+    "commonMistakes": [
+      "Menambahkan ください sesudah 〜ないで bila maksudnya tanpa melakukan (maknanya berubah menjadi larangan)",
+      "Memakai bentuk て positif sebelum klausa utama bila maksudnya tanpa melakukan aksi pertama"
+    ],
+    "focusParticle": "ないで",
+    "status": "published",
+    "contentHash": "1e13ea824e1c4f82e00235873d24ae4e3773e2abc9c88753b70af2e2322d781d"
+  },
+  {
+    "contentKey": "GRA-073",
+    "name": "〜をくれる・〜をもらう: memberi kepada saya dan menerima benda",
+    "structure": "A は 私に N を くれます / 私は A に N を もらいます",
+    "functionText": "Menyatakan pemberian benda kepada pembicara (くれる) dan penerimaan benda oleh pembicara (もらう) pada level dasar",
+    "levelCode": "L2",
+    "explanation": "Pada level dasar ini, objeknya hanya benda. くれる menyatakan seseorang memberikan benda kepada saya: 母は私に花をくれます berarti ibu memberikan bunga kepada saya. もらう menyatakan saya menerima benda dari seseorang: 友達に本をもらいました berarti saya menerima buku dari teman. Pada くれる, に menandai penerima; pada もらう, に menandai orang yang memberi.",
+    "usageText": "Dipakai untuk benda sehari-hari seperti hadiah, buku, makanan, dan surat, dalam bentuk sopan sekarang dan lampau.",
+    "notes": "Ruang lingkup pola ini hanya pemberian dan penerimaan benda secara nominal. Sistem pemberian dan penerimaan dengan bentuk て (mis. 〜てくれる, 〜てあげる, 〜てもらう) berada di luar cakupan pola ini dan dipelajari kemudian.",
+    "commonMistakes": [
+      "Memakai くれる untuk pemberian dari saya kepada orang lain (arahnya terbalik dari pola ini)",
+      "Memakai を untuk orang penerima (seharusnya に ditambah benda dengan を)"
+    ],
+    "focusParticle": "くれる・もらう",
+    "status": "published",
+    "contentHash": "832b2a7f094f6f13a2e7f5ddbb95ad0b6d01ef3563016855a54eb50018c1bd04"
+  },
+  {
+    "contentKey": "GRA-074",
+    "name": "〜てある: keadaan hasil (Bridge N5→N4)",
+    "structure": "V-て ある",
+    "functionText": "Menyatakan keadaan hasil yang dibuat dengan sengaja dan masih ada sekarang",
+    "levelCode": "L3",
+    "explanation": "Pola ini dibentuk dari bentuk て ditambah ある dan menyatakan keadaan hasil yang sengaja dibuat dan masih tampak sekarang. Misalnya 窓を開けてあります berarti jendela sudah dibuka dan dibiarkan terbuka. Pola ini menekankan hasil yang disiapkan, berbeda dari 〜ています (GRA-070) yang menekankan aksi sedang berlangsung atau keadaan yang berlanjut.",
+    "usageText": "Dipakai untuk keadaan yang sudah disiapkan atau ditata, misalnya jendela yang sudah dibuka, buku yang sudah ditaruh, atau barang yang sudah disiapkan untuk orang lain atau untuk dipakai kemudian.",
+    "notes": "Materi Bridge N5→N4: pola ini melampaui inti N5 dan menjadi pengantar menuju N4, jadi pelajari sebagai pengenalan saja di level ini. Subjeknya biasanya benda, dan pelaku tidak ditonjolkan.",
+    "commonMistakes": [
+      "Memakai 〜てある untuk aksi yang sedang berlangsung (untuk itu dipakai 〜ています, GRA-070)",
+      "Memakai 〜てある untuk aksi yang tidak meninggalkan keadaan hasil yang tampak"
+    ],
+    "focusParticle": "てある",
+    "status": "published",
+    "contentHash": "c4f9fe8bff818ad7f90dafd340eb970d789c45b46d6aaa738bcfc1d2b67673ab"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-14T16:26:27.262Z",
-  "manifestHash": "f75e9c80e66f08a5453c0283c6bd830a637e875c7256083298ef423c9a9283c1",
+  "generatedAt": "2026-12-14T16:31:14.372Z",
+  "manifestHash": "3f44930060e87691d252feeae7da787b448f79f4810060ce4a016f1f99647126",
   "counts": {
     "modules": 6,
     "units": 50,
@@ -34,8 +34,8 @@
     "datasets/examinations/lesson-practice-eval.json": "3c8e7e448bf5d8edd0bb4ec80935ec2086cecdfc571e4103734fcf5e0a5c26ae",
     "datasets/examinations/practice-sets.json": "0825a28790b0157904cc335c45ec584bafbfc3208074376cbb4a6f372828b944",
     "datasets/examinations/simulations-n5.json": "fb852632976919e912873d917f2b25e98cab1951c2345e5a2fdc967accea2e75",
-    "datasets/grammar/grammar-examples.json": "2bf9c70dce677aa493dc54cf95c481e9db089081771a4091f9ee0819a0f3ecd2",
-    "datasets/grammar/grammar-patterns.json": "d1dfe790962e6a8cdd55bd1c436c59095f5d889fc687559e7810837a3f6f5c84",
+    "datasets/grammar/grammar-examples.json": "4eb4c70dd4c87d654b76b4d1703e8db9c5bac8dff313aa354c1694d6934bb1a2",
+    "datasets/grammar/grammar-patterns.json": "43364dc4c79937685075bdd7cade51b18f36c714157cb17d6bf8f8b5819fcf4b",
     "datasets/kanji/kanji.json": "ba62b4763c34d4d2995d463a99bee8d13f92e53e73e35f3d18c2fe2c6ef0ea1b",
     "datasets/questions/listening-scripts.json": "40670473a1f481791da16ed7efada08dfcb9b92ee1c35e6629661822bab62719",
     "datasets/questions/questions-module-01.json": "56a0f507196fb13e1ed873c61b6f87d6acf63a36891f9e64d07cd67d17e945fd",

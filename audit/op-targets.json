@@ -36,5 +36,11 @@
   "kanji": {
     "usageNoteFilled": 135
   },
-  "bridgePatternIds": ["GRA-028", "GRA-032", "GRA-038", "GRA-039"]
+  "bridgePatternIds": [
+    "GRA-028",
+    "GRA-032",
+    "GRA-038",
+    "GRA-039",
+    "GRA-074"
+  ]
 }

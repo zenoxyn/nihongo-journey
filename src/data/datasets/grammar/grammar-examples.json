@@ -2438,5 +2438,525 @@
     "reading": "あした の あさごはん はどうですか。",
     "romaji": "Ashita no asagohan wa dō desu ka.",
     "translationId": "Bagaimana dengan sarapan pagi besok?"
+  },
+  {
+    "contentKey": "GRA-062-EX-001",
+    "grammarPatternId": "GRA-062",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "日本へ行くとき、日本語を勉強します。",
+    "reading": "にっぽん へ いく とき、にほんご を べんきょう します。",
+    "romaji": "Nihon e iku toki, Nihongo o benkyō shimasu.",
+    "translationId": "Saya belajar bahasa Jepang ketika pergi ke Jepang."
+  },
+  {
+    "contentKey": "GRA-062-EX-002",
+    "grammarPatternId": "GRA-062",
+    "position": 2,
+    "exampleType": "past",
+    "japanese": "子供のとき、よく海で泳ぎました。",
+    "reading": "こども の とき、よく うみ で およぎました。",
+    "romaji": "Kodomo no toki, yoku umi de oyogimashita.",
+    "translationId": "Ketika masih anak-anak, saya sering berenang di laut."
+  },
+  {
+    "contentKey": "GRA-062-EX-003",
+    "grammarPatternId": "GRA-062",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "静かなときは本を読みます。",
+    "reading": "しずか な とき は ほん を よみます。",
+    "romaji": "Shizuka na toki wa hon o yomimasu.",
+    "translationId": "Kalau suasana tenang, saya membaca buku."
+  },
+  {
+    "contentKey": "GRA-062-EX-004",
+    "grammarPatternId": "GRA-062",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "雨が降るときは傘を持って行きます。",
+    "reading": "あめ が ふる とき は かさ を もって いきます。",
+    "romaji": "Ame ga furu toki wa kasa o motte ikimasu.",
+    "translationId": "Kalau hujan, saya membawa payung pergi."
+  },
+  {
+    "contentKey": "GRA-063-EX-001",
+    "grammarPatternId": "GRA-063",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "このケーキを食べてみます。",
+    "reading": "この ケーキ を たべて みます。",
+    "romaji": "Kono kēki o tabete mimasu.",
+    "translationId": "Saya coba makan kue ini."
+  },
+  {
+    "contentKey": "GRA-063-EX-002",
+    "grammarPatternId": "GRA-063",
+    "position": 2,
+    "exampleType": "past",
+    "japanese": "昨日新しい店でラーメンを食べてみました。",
+    "reading": "きのう あたらしい みせ で ラーメン を たべて みました。",
+    "romaji": "Kinō atarashii mise de rāmen o tabete mimashita.",
+    "translationId": "Kemarin saya coba makan ramen di restoran baru."
+  },
+  {
+    "contentKey": "GRA-063-EX-003",
+    "grammarPatternId": "GRA-063",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "この本を読んでみます。",
+    "reading": "この ほん を よんで みます。",
+    "romaji": "Kono hon o yonde mimasu.",
+    "translationId": "Saya coba membaca buku ini."
+  },
+  {
+    "contentKey": "GRA-063-EX-004",
+    "grammarPatternId": "GRA-063",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "店で靴を履いてみます。",
+    "reading": "みせ で くつ を はいて みます。",
+    "romaji": "Mise de kutsu o haite mimasu.",
+    "translationId": "Saya coba pakai sepatu di toko."
+  },
+  {
+    "contentKey": "GRA-064-EX-001",
+    "grammarPatternId": "GRA-064",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "だれかいます。",
+    "reading": "だれ か います。",
+    "romaji": "Dare ka imasu.",
+    "translationId": "Ada seseorang di sini."
+  },
+  {
+    "contentKey": "GRA-064-EX-002",
+    "grammarPatternId": "GRA-064",
+    "position": 2,
+    "exampleType": "negative",
+    "japanese": "部屋にだれもいません。",
+    "reading": "へや に だれ も いません。",
+    "romaji": "Heya ni dare mo imasen.",
+    "translationId": "Tidak ada seorang pun di ruangan."
+  },
+  {
+    "contentKey": "GRA-064-EX-003",
+    "grammarPatternId": "GRA-064",
+    "position": 3,
+    "exampleType": "question",
+    "japanese": "なにか飲みますか。",
+    "reading": "なに か のみます か。",
+    "romaji": "Nani ka nomimasu ka.",
+    "translationId": "Mau minum sesuatu?"
+  },
+  {
+    "contentKey": "GRA-064-EX-004",
+    "grammarPatternId": "GRA-064",
+    "position": 4,
+    "exampleType": "negative",
+    "japanese": "テーブルになにもありません。",
+    "reading": "テーブル に なに も ありません。",
+    "romaji": "Tēburu ni nani mo arimasen.",
+    "translationId": "Tidak ada apa pun di atas meja."
+  },
+  {
+    "contentKey": "GRA-065-EX-001",
+    "grammarPatternId": "GRA-065",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "この漢字の読み方を教えてください。",
+    "reading": "この かんじ の よみかた を おしえて ください。",
+    "romaji": "Kono kanji no yomikata o oshiete kudasai.",
+    "translationId": "Tolong ajarkan cara membaca kanji ini."
+  },
+  {
+    "contentKey": "GRA-065-EX-002",
+    "grammarPatternId": "GRA-065",
+    "position": 2,
+    "exampleType": "negative",
+    "japanese": "この字の書き方がわかりません。",
+    "reading": "この じ の かきかた が わかりません。",
+    "romaji": "Kono ji no kakikata ga wakarimasen.",
+    "translationId": "Saya tidak tahu cara menulis huruf ini."
+  },
+  {
+    "contentKey": "GRA-065-EX-003",
+    "grammarPatternId": "GRA-065",
+    "position": 3,
+    "exampleType": "past",
+    "japanese": "あそび方を友達に教わりました。",
+    "reading": "あそびかた を ともだち に おそわりました。",
+    "romaji": "Asobikata o tomodachi ni osowarimashita.",
+    "translationId": "Saya belajar cara bermain dari teman."
+  },
+  {
+    "contentKey": "GRA-065-EX-004",
+    "grammarPatternId": "GRA-065",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "日本料理の作り方を本で調べます。",
+    "reading": "にっぽんりょうり の つくりかた を ほん で しらべます。",
+    "romaji": "Nihon ryōri no tsukurikata o hon de shirabemasu.",
+    "translationId": "Saya mencari cara membuat masakan Jepang di buku."
+  },
+  {
+    "contentKey": "GRA-066-EX-001",
+    "grammarPatternId": "GRA-066",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私はコーヒーにします。",
+    "reading": "わたし は コーヒー に します。",
+    "romaji": "Watashi wa kōhī ni shimasu.",
+    "translationId": "Saya pilih kopi."
+  },
+  {
+    "contentKey": "GRA-066-EX-002",
+    "grammarPatternId": "GRA-066",
+    "position": 2,
+    "exampleType": "question",
+    "japanese": "どれにしますか。",
+    "reading": "どれ に します か。",
+    "romaji": "Dore ni shimasu ka.",
+    "translationId": "Anda pilih yang mana?"
+  },
+  {
+    "contentKey": "GRA-066-EX-003",
+    "grammarPatternId": "GRA-066",
+    "position": 3,
+    "exampleType": "past",
+    "japanese": "田中さんは赤い車にしました。",
+    "reading": "たなか さん は あかい くるま に しました。",
+    "romaji": "Tanaka san wa akai kuruma ni shimashita.",
+    "translationId": "Tanaka memilih mobil merah."
+  },
+  {
+    "contentKey": "GRA-066-EX-004",
+    "grammarPatternId": "GRA-066",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "じゃあ、野菜カレーにします。",
+    "reading": "じゃあ、やさいカレー に します。",
+    "romaji": "Jā, yasai karē ni shimasu.",
+    "translationId": "Kalau begitu, saya pilih kari sayur."
+  },
+  {
+    "contentKey": "GRA-067-EX-001",
+    "grammarPatternId": "GRA-067",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "クラスの中で田中さんが一番背が高いです。",
+    "reading": "クラス の なか で たなか さん が いちばん せ が たかい です。",
+    "romaji": "Kurasu no naka de Tanaka san ga ichiban se ga takai desu.",
+    "translationId": "Di kelas, Tanaka yang paling tinggi."
+  },
+  {
+    "contentKey": "GRA-067-EX-002",
+    "grammarPatternId": "GRA-067",
+    "position": 2,
+    "exampleType": "past",
+    "japanese": "昨日のテストの中で日本語が一番難しかったです。",
+    "reading": "きのう の テスト の なか で にほんご が いちばん むずかしかった です。",
+    "romaji": "Kinō no tesuto no naka de Nihongo ga ichiban muzukashikatta desu.",
+    "translationId": "Dalam tes kemarin, bahasa Jepang yang paling sulit."
+  },
+  {
+    "contentKey": "GRA-067-EX-003",
+    "grammarPatternId": "GRA-067",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "図書館の中で二階が一番静かです。",
+    "reading": "としょかん の なか で にかい が いちばん しずか です。",
+    "romaji": "Toshokan no naka de nikai ga ichiban shizuka desu.",
+    "translationId": "Di perpustakaan, lantai dua yang paling tenang."
+  },
+  {
+    "contentKey": "GRA-067-EX-004",
+    "grammarPatternId": "GRA-067",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "スポーツの中でサッカーが一番好きです。",
+    "reading": "スポーツ の なか で サッカー が いちばん すき です。",
+    "romaji": "Supōtsu no naka de Sakkā ga ichiban suki desu.",
+    "translationId": "Di antara olahraga, sepak bola yang paling saya sukai."
+  },
+  {
+    "contentKey": "GRA-068-EX-001",
+    "grammarPatternId": "GRA-068",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "お茶かコーヒーか飲みたいです。",
+    "reading": "おちゃ か コーヒー か のみたい です。",
+    "romaji": "Ocha ka kōhī ka nomitai desu.",
+    "translationId": "Saya ingin minum teh atau kopi."
+  },
+  {
+    "contentKey": "GRA-068-EX-002",
+    "grammarPatternId": "GRA-068",
+    "position": 2,
+    "exampleType": "question",
+    "japanese": "日本語か英語か、どちらを勉強しますか。",
+    "reading": "にほんご か えいご か、どちら を べんきょう します か。",
+    "romaji": "Nihongo ka Eigo ka, dochira o benkyō shimasu ka.",
+    "translationId": "Anda belajar bahasa Jepang atau bahasa Inggris?"
+  },
+  {
+    "contentKey": "GRA-068-EX-003",
+    "grammarPatternId": "GRA-068",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "宿題は読むか書くか選んでください。",
+    "reading": "しゅくだい は よむ か かく か えらんで ください。",
+    "romaji": "Shukudai wa yomu ka kaku ka erande kudasai.",
+    "translationId": "Silakan pilih untuk mengerjakan PR dengan membaca atau menulis."
+  },
+  {
+    "contentKey": "GRA-068-EX-004",
+    "grammarPatternId": "GRA-068",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "ここで食べるか、持ち帰るか選べます。",
+    "reading": "ここ で たべる か、もちかえる か えらべます。",
+    "romaji": "Koko de taberu ka, mochikaeru ka erabemasu.",
+    "translationId": "Anda bisa memilih makan di sini atau dibawa pulang."
+  },
+  {
+    "contentKey": "GRA-069-EX-001",
+    "grammarPatternId": "GRA-069",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "象は鼻が長いです。",
+    "reading": "ぞう は はな が ながい です。",
+    "romaji": "Zō wa hana ga nagai desu.",
+    "translationId": "Gajah itu hidungnya panjang."
+  },
+  {
+    "contentKey": "GRA-069-EX-002",
+    "grammarPatternId": "GRA-069",
+    "position": 2,
+    "exampleType": "question",
+    "japanese": "だれが昨日来ましたか。",
+    "reading": "だれ が きのう きました か。",
+    "romaji": "Dare ga kinō kimashita ka.",
+    "translationId": "Siapa yang datang kemarin?"
+  },
+  {
+    "contentKey": "GRA-069-EX-003",
+    "grammarPatternId": "GRA-069",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "私は日本語が好きです。",
+    "reading": "わたし は にほんご が すき です。",
+    "romaji": "Watashi wa Nihongo ga suki desu.",
+    "translationId": "Saya suka bahasa Jepang."
+  },
+  {
+    "contentKey": "GRA-069-EX-004",
+    "grammarPatternId": "GRA-069",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "テーブルに猫がいます。",
+    "reading": "テーブル に ねこ が います。",
+    "romaji": "Tēburu ni neko ga imasu.",
+    "translationId": "Ada kucing di atas meja."
+  },
+  {
+    "contentKey": "GRA-070-EX-001",
+    "grammarPatternId": "GRA-070",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は今本を読んでいます。",
+    "reading": "わたし は いま ほん を よんで います。",
+    "romaji": "Watashi wa ima hon o yonde imasu.",
+    "translationId": "Saya sedang membaca buku sekarang."
+  },
+  {
+    "contentKey": "GRA-070-EX-002",
+    "grammarPatternId": "GRA-070",
+    "position": 2,
+    "exampleType": "past",
+    "japanese": "昨日友達と映画を見ていました。",
+    "reading": "きのう ともだち と えいが を みて いました。",
+    "romaji": "Kinō tomodachi to eiga o mite imashita.",
+    "translationId": "Kemarin saya sedang menonton film bersama teman."
+  },
+  {
+    "contentKey": "GRA-070-EX-003",
+    "grammarPatternId": "GRA-070",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "田中さんはもう結婚しています。",
+    "reading": "たなか さん は もう けっこん して います。",
+    "romaji": "Tanaka san wa mō kekkon shite imasu.",
+    "translationId": "Tanaka sudah menikah."
+  },
+  {
+    "contentKey": "GRA-070-EX-004",
+    "grammarPatternId": "GRA-070",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "窓が開いています。",
+    "reading": "まど が あいて います。",
+    "romaji": "Mado ga aite imasu.",
+    "translationId": "Jendela (sedang) terbuka."
+  },
+  {
+    "contentKey": "GRA-071-EX-001",
+    "grammarPatternId": "GRA-071",
+    "position": 1,
+    "exampleType": "question",
+    "japanese": "荷物を持ちましょうか。",
+    "reading": "にもつ を もちましょう か。",
+    "romaji": "Nimotsu o mochimashō ka.",
+    "translationId": "Boleh saya bawakan barang bawaan Anda?"
+  },
+  {
+    "contentKey": "GRA-071-EX-002",
+    "grammarPatternId": "GRA-071",
+    "position": 2,
+    "exampleType": "question",
+    "japanese": "窓を開けましょうか。",
+    "reading": "まど を あけましょう か。",
+    "romaji": "Mado o akemashō ka.",
+    "translationId": "Boleh saya bukakan jendela?"
+  },
+  {
+    "contentKey": "GRA-071-EX-003",
+    "grammarPatternId": "GRA-071",
+    "position": 3,
+    "exampleType": "question",
+    "japanese": "雨なので傘を持ちましょうか。",
+    "reading": "あめ な ので かさ を もちましょう か。",
+    "romaji": "Ame na node kasa o mochimashō ka.",
+    "translationId": "Karena hujan, boleh saya ambilkan payung?"
+  },
+  {
+    "contentKey": "GRA-071-EX-004",
+    "grammarPatternId": "GRA-071",
+    "position": 4,
+    "exampleType": "question",
+    "japanese": "ホテルを予約しましょうか。",
+    "reading": "ホテル を よやく しましょうか。",
+    "romaji": "Hoteru o yoyaku shimashō ka.",
+    "translationId": "Boleh saya pesan hotel untuk Anda?"
+  },
+  {
+    "contentKey": "GRA-072-EX-001",
+    "grammarPatternId": "GRA-072",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "朝ごはんを食べないで学校へ行きます。",
+    "reading": "あさごはん を たべない で がっこう へ いきます。",
+    "romaji": "Asagohan o tabenai de gakkō e ikimasu.",
+    "translationId": "Saya pergi ke sekolah tanpa makan sarapan."
+  },
+  {
+    "contentKey": "GRA-072-EX-002",
+    "grammarPatternId": "GRA-072",
+    "position": 2,
+    "exampleType": "past",
+    "japanese": "傘を持たないで外へ出ました。",
+    "reading": "かさ を もたない で そと へ でました。",
+    "romaji": "Kasa o motanai de soto e demashita.",
+    "translationId": "Saya keluar tanpa membawa payung."
+  },
+  {
+    "contentKey": "GRA-072-EX-003",
+    "grammarPatternId": "GRA-072",
+    "position": 3,
+    "exampleType": "past",
+    "japanese": "靴を履かないで部屋に入りました。",
+    "reading": "くつ を はかない で へや に はいりました。",
+    "romaji": "Kutsu o hakanai de heya ni hairimashita.",
+    "translationId": "Saya masuk kamar tanpa memakai sepatu."
+  },
+  {
+    "contentKey": "GRA-072-EX-004",
+    "grammarPatternId": "GRA-072",
+    "position": 4,
+    "exampleType": "past",
+    "japanese": "宿題をしないで遊びに行きました。",
+    "reading": "しゅくだい を しない で あそび に いきました。",
+    "romaji": "Shukudai o shinai de asobi ni ikimashita.",
+    "translationId": "Saya pergi bermain tanpa mengerjakan PR."
+  },
+  {
+    "contentKey": "GRA-073-EX-001",
+    "grammarPatternId": "GRA-073",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "母は私に花をくれます。",
+    "reading": "はは は わたし に はな を くれます。",
+    "romaji": "Haha wa watashi ni hana o kuremasu.",
+    "translationId": "Ibu memberikan bunga kepada saya."
+  },
+  {
+    "contentKey": "GRA-073-EX-002",
+    "grammarPatternId": "GRA-073",
+    "position": 2,
+    "exampleType": "past",
+    "japanese": "友達に本をもらいました。",
+    "reading": "ともだち に ほん を もらいました。",
+    "romaji": "Tomodachi ni hon o moraimashita.",
+    "translationId": "Saya menerima buku dari teman."
+  },
+  {
+    "contentKey": "GRA-073-EX-003",
+    "grammarPatternId": "GRA-073",
+    "position": 3,
+    "exampleType": "past",
+    "japanese": "祖母は私にケーキをくれました。",
+    "reading": "そぼ は わたし に ケーキ を くれました。",
+    "romaji": "Sobo wa watashi ni kēki o kuremashita.",
+    "translationId": "Nenek memberikan kue kepada saya."
+  },
+  {
+    "contentKey": "GRA-073-EX-004",
+    "grammarPatternId": "GRA-073",
+    "position": 4,
+    "exampleType": "past",
+    "japanese": "誕生日に友達に時計をもらいました。",
+    "reading": "たんじょうび に ともだち に とけい を もらいました。",
+    "romaji": "Tanjōbi ni tomodachi ni tokei o moraimashita.",
+    "translationId": "Pada ulang tahun, saya menerima jam tangan dari teman."
+  },
+  {
+    "contentKey": "GRA-074-EX-001",
+    "grammarPatternId": "GRA-074",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "窓を開けてあります。",
+    "reading": "まど を あけて あります。",
+    "romaji": "Mado o akete arimasu.",
+    "translationId": "Jendela sudah dibuka (dan dibiarkan terbuka)."
+  },
+  {
+    "contentKey": "GRA-074-EX-002",
+    "grammarPatternId": "GRA-074",
+    "position": 2,
+    "exampleType": "question",
+    "japanese": "だれか窓を開けてありますか。",
+    "reading": "だれ か まど を あけて あります か。",
+    "romaji": "Dare ka mado o akete arimasu ka.",
+    "translationId": "Apakah seseorang sudah membuka jendela?"
+  },
+  {
+    "contentKey": "GRA-074-EX-003",
+    "grammarPatternId": "GRA-074",
+    "position": 3,
+    "exampleType": "positive",
+    "japanese": "テーブルに本を置いてあります。",
+    "reading": "テーブル に ほん を おいて あります。",
+    "romaji": "Tēburu ni hon o oite arimasu.",
+    "translationId": "Buku sudah ditaruh di atas meja."
+  },
+  {
+    "contentKey": "GRA-074-EX-004",
+    "grammarPatternId": "GRA-074",
+    "position": 4,
+    "exampleType": "positive",
+    "japanese": "会議の資料を机に置いてあります。",
+    "reading": "かいぎ の しりょう を つくえ に おいて あります。",
+    "romaji": "Kaigi no shiryō o tsukue ni oite arimasu.",
+    "translationId": "Bahan rapat sudah ditaruh di meja."
   }
 ]

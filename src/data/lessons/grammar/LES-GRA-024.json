@@ -75,6 +75,12 @@
           "name": "Perubahan hasil pengantar: 〜ようになります",
           "structure": "V-辞書形 / V-ない形 ように なります",
           "function": "Pengantar: menjadi bisa ... / berubah menjadi keadaan baru"
+        },
+        {
+          "grammar_id": "GRA-062",
+          "name": "〜とき: ketika sesuatu terjadi",
+          "structure": "V-辞書形・V-た形 + とき / Adj-i + とき / Adj-na + な とき / N + の とき",
+          "function": "Menyatakan waktu terjadinya sesuatu; ketika ..."
         }
       ]
     },
@@ -161,6 +167,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-038"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-062"
     }
   ],
   "prerequisites": [],
@@ -168,5 +178,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "08d874fdacee5c2fd2755177812f7c03b397642a4869ff20684ffa81a00b5261"
+  "contentHash": "71744fe04471e7ae7e3ffcaca0afc0013f5c529c50e7a5ba683ce2d0d7be0a22"
 }

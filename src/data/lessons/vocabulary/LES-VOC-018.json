@@ -60,6 +60,30 @@
           "romaji": "sakana",
           "meaning_id": "ikan (makanan)",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-795",
+          "word": "フォーク",
+          "reading": "フォーク",
+          "romaji": "fōku",
+          "meaning_id": "garpu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-848",
+          "word": "カップ",
+          "reading": "カップ",
+          "romaji": "kappu",
+          "meaning_id": "cangkir",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-867",
+          "word": "コップ",
+          "reading": "コップ",
+          "romaji": "koppu",
+          "meaning_id": "gelas",
+          "pos": "kata benda"
         }
       ]
     },
@@ -126,6 +150,18 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-133"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-795"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-848"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-867"
     }
   ],
   "prerequisites": [
@@ -136,5 +172,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "24ad09e23bc13cad28d6073f2208b724dc70224398bb7850bf085a9bd80940b7"
+  "contentHash": "f8b0067d61375ddcebde0a57d3f77e4c515ba5279a77f488929d3f09310a08e1"
 }

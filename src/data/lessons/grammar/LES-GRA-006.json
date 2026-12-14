@@ -32,6 +32,12 @@
           "name": "Tujuan pergi: 〜に行きます (pergi untuk ...)",
           "structure": "V-ます形 tanpa ます + に行きます / に来ます / に帰ります",
           "function": "Menyatakan pergi ke suatu tempat untuk melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-065",
+          "name": "〜方: cara melakukan sesuatu",
+          "structure": "V-ます語幹 + 方",
+          "function": "Menyatakan cara melakukan sesuatu"
         }
       ]
     },
@@ -186,6 +192,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-048"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-065"
     }
   ],
   "prerequisites": [
@@ -195,5 +205,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "d86465deddd088f1a7ef7412bc03c4df31ae74f544f89b48a1c1fa578130427a"
+  "contentHash": "4093fd496adc6d257efffbb19a53ebad360fabeb9a8352485aab7bafb6caab9e"
 }

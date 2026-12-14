@@ -260,6 +260,14 @@
           "romaji": "makeru",
           "meaning_id": "kalah",
           "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-984",
+          "word": "勤める",
+          "reading": "つとめる",
+          "romaji": "tsutomeru",
+          "meaning_id": "bekerja di",
+          "pos": "kata kerja"
         }
       ]
     },
@@ -420,6 +428,10 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-490"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-984"
     }
   ],
   "prerequisites": [
@@ -430,5 +442,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "16c94ad742928d5fb3f4a98ab7bde301fdc71e8223047565398ecb8e609d75b0"
+  "contentHash": "2c6c8fe85cc6716ddc6cc787b7e3afed153ea00ef07c64c054bd1e088ca5673a"
 }

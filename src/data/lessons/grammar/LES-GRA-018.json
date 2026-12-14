@@ -26,6 +26,24 @@
           "name": "Permintaan dan keadaan: 〜てください / 〜ています",
           "structure": "V-て ください / V-て います",
           "function": "Meminta dengan sopan atau menyatakan aksi sedang berlangsung"
+        },
+        {
+          "grammar_id": "GRA-063",
+          "name": "〜てみる: mencoba melakukan",
+          "structure": "V-て みる / V-て みます",
+          "function": "Mencoba melakukan sesuatu, biasanya untuk pertama kali atau sekadar mencoba"
+        },
+        {
+          "grammar_id": "GRA-070",
+          "name": "〜ています: sedang berlangsung atau keadaan hasil",
+          "structure": "V-て います",
+          "function": "Menyatakan aksi yang sedang berlangsung atau keadaan hasil yang masih berlanjut saat ini"
+        },
+        {
+          "grammar_id": "GRA-074",
+          "name": "〜てある: keadaan hasil (Bridge N5→N4)",
+          "structure": "V-て ある",
+          "function": "Menyatakan keadaan hasil yang dibuat dengan sengaja dan masih ada sekarang"
         }
       ]
     },
@@ -68,6 +86,18 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-020"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-063"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-070"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-074"
     }
   ],
   "prerequisites": [
@@ -77,5 +107,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "76988c5be0ed0886c3105e3209df17358876a85bb24ebf321deefed65a16ab54"
+  "contentHash": "68d6dd56daba0d34467f686049e644f17f2cb944696c3229a016c227d74ef6cf"
 }

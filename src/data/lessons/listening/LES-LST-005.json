@@ -116,6 +116,537 @@
             }
           ],
           "audio_path": "/audio/listening/LST-023.mp3"
+        },
+        {
+          "id": "LST-028",
+          "title": "Pengumuman kereta tujuan Shibuya",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "お知らせです。渋谷行きの電車は、五分遅れています。",
+              "reading": "おしらせ です。しぶや いき の でんしゃ は、ごふん おくれて います。",
+              "romaji": "Oshirase desu. Shibuya iki no densha wa, gofun okurete imasu.",
+              "translationId": "Pengumuman. Kereta tujuan Shibuya terlambat lima menit."
+            },
+            {
+              "speaker": "A",
+              "japanese": "電車は、二番ホームから出ます。",
+              "reading": "でんしゃ は、にばん ほーむ から でます。",
+              "romaji": "Densha wa, nibanhōmu kara demasu.",
+              "translationId": "Kereta berangkat dari peron dua."
+            },
+            {
+              "speaker": "A",
+              "japanese": "ご注意ください。",
+              "reading": "ごちゅうい ください。",
+              "romaji": "Gochūi kudasai.",
+              "translationId": "Mohon berhati-hati."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "お知らせ",
+              "reading": "おしらせ",
+              "meaningId": "pengumuman"
+            },
+            {
+              "word": "遅れる",
+              "reading": "おくれる",
+              "meaningId": "terlambat"
+            },
+            {
+              "word": "ホーム",
+              "reading": "ほーむ",
+              "meaningId": "peron"
+            },
+            {
+              "word": "注意",
+              "reading": "ちゅうい",
+              "meaningId": "perhatian"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "お知らせです。渋谷行きの電車は、五分遅れています。"
+            },
+            {
+              "speaker": "A",
+              "text": "電車は、二番ホームから出ます。"
+            },
+            {
+              "speaker": "A",
+              "text": "ご注意ください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-028.mp3"
+        },
+        {
+          "id": "LST-029",
+          "title": "Pengumuman jam tutup perpustakaan",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "図書館のお知らせです。図書館は、午後六時に閉まります。",
+              "reading": "としょかん の おしらせ です。としょかん は、ごご ろくじ に しまります。",
+              "romaji": "Toshokan no oshirase desu. Toshokan wa, gogo rokuji ni shimarimasu.",
+              "translationId": "Pengumuman perpustakaan. Perpustakaan tutup pukul enam sore."
+            },
+            {
+              "speaker": "A",
+              "japanese": "本を借りたい人は、六時までにカウンターへ来てください。",
+              "reading": "ほん を かりたい ひと は、ろくじ までに カウンター へ きて ください。",
+              "romaji": "Hon o karitai hito wa, rokuji made ni kauntā e kite kudasai.",
+              "translationId": "Bagi yang ingin meminjam buku, silakan datang ke konter sebelum pukul enam."
+            },
+            {
+              "speaker": "A",
+              "japanese": "明日も午前九時から開いています。",
+              "reading": "あした も ごぜん くじ から あいて います。",
+              "romaji": "Ashita mo gozen kuji kara aite imasu.",
+              "translationId": "Besok juga buka mulai pukul sembilan pagi."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            },
+            {
+              "word": "閉まる",
+              "reading": "しまる",
+              "meaningId": "tutup"
+            },
+            {
+              "word": "借りる",
+              "reading": "かりる",
+              "meaningId": "meminjam"
+            },
+            {
+              "word": "開く",
+              "reading": "あく",
+              "meaningId": "buka"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "図書館のお知らせです。図書館は、午後六時に閉まります。"
+            },
+            {
+              "speaker": "A",
+              "text": "本を借りたい人は、六時までにカウンターへ来てください。"
+            },
+            {
+              "speaker": "A",
+              "text": "明日も午前九時から開いています。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-029.mp3"
+        },
+        {
+          "id": "LST-030",
+          "title": "Pengumuman tes bahasa Jepang besok",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "お知らせです。明日、日本語のテストがあります。",
+              "reading": "おしらせ です。あした、にほんご の テスト が あります。",
+              "romaji": "Oshirase desu. Ashita, Nihongo no tesuto ga arimasu.",
+              "translationId": "Pengumuman. Besok ada tes bahasa Jepang."
+            },
+            {
+              "speaker": "A",
+              "japanese": "テストは午前九時から始まります。教室は三階です。",
+              "reading": "テスト は ごぜん くじ から はじまります。きょうしつ は さんがい です。",
+              "romaji": "Tesuto wa gozen kuji kara hajimarimasu. Kyōshitsu wa sangai desu.",
+              "translationId": "Tes dimulai pukul sembilan pagi. Ruang kelas berada di lantai tiga."
+            },
+            {
+              "speaker": "A",
+              "japanese": "教科書を忘れずに持って来てください。",
+              "reading": "きょうかしょ を わすれずに もって きて ください。",
+              "romaji": "Kyōkasho o wasurezuni motte kite kudasai.",
+              "translationId": "Jangan lupa membawa buku teks."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "テスト",
+              "reading": "てすと",
+              "meaningId": "tes"
+            },
+            {
+              "word": "教室",
+              "reading": "きょうしつ",
+              "meaningId": "ruang kelas"
+            },
+            {
+              "word": "教科書",
+              "reading": "きょうかしょ",
+              "meaningId": "buku teks"
+            },
+            {
+              "word": "始まる",
+              "reading": "はじまる",
+              "meaningId": "dimulai"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "お知らせです。明日、日本語のテストがあります。"
+            },
+            {
+              "speaker": "A",
+              "text": "テストは午前九時から始まります。教室は三階です。"
+            },
+            {
+              "speaker": "A",
+              "text": "教科書を忘れずに持って来てください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-030.mp3"
+        },
+        {
+          "id": "LST-031",
+          "title": "Pengumuman keterlambatan bus karena hujan",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "お知らせです。雨のため、バスは少し遅れています。",
+              "reading": "おしらせ です。あめ の ため、バス は すこし おくれて います。",
+              "romaji": "Oshirase desu. Ame no tame, basu wa sukoshi okurete imasu.",
+              "translationId": "Pengumuman. Karena hujan, bus sedikit terlambat."
+            },
+            {
+              "speaker": "A",
+              "japanese": "バスは午前八時四十分ごろ着きます。",
+              "reading": "バス は ごぜん はちじ よんじゅっぷん ごろ つきます。",
+              "romaji": "Basu wa gozen hachiji yonjuppun goro tsukimasu.",
+              "translationId": "Bus tiba sekitar pukul delapan lewat empat puluh menit pagi."
+            },
+            {
+              "speaker": "A",
+              "japanese": "しばらくお待ちください。",
+              "reading": "しばらく おまち ください。",
+              "romaji": "Shibaraku omachi kudasai.",
+              "translationId": "Mohon tunggu sebentar."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "雨",
+              "reading": "あめ",
+              "meaningId": "hujan"
+            },
+            {
+              "word": "遅れる",
+              "reading": "おくれる",
+              "meaningId": "terlambat"
+            },
+            {
+              "word": "待つ",
+              "reading": "まつ",
+              "meaningId": "menunggu"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "お知らせです。雨のため、バスは少し遅れています。"
+            },
+            {
+              "speaker": "A",
+              "text": "バスは午前八時四十分ごろ着きます。"
+            },
+            {
+              "speaker": "A",
+              "text": "しばらくお待ちください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-031.mp3"
+        },
+        {
+          "id": "LST-041",
+          "title": "Pengumuman jadwal kereta ke Osaka dari peron satu",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "お知らせです。大阪行きの電車は、午前八時三十分に出ます。",
+              "reading": "おしらせ です。おおさか いき の でんしゃ は、ごぜん はちじ さんじゅっぷん に でます。",
+              "romaji": "Oshirase desu. Ōsaka iki no densha wa, gozen hachiji sanjuppun ni demasu.",
+              "translationId": "Pengumuman. Kereta tujuan Osaka berangkat pukul delapan lewat tiga puluh menit pagi."
+            },
+            {
+              "speaker": "A",
+              "japanese": "電車は一番ホームから出ます。乗る人は、早く来てください。",
+              "reading": "でんしゃ は いちばん ほーむ から でます。のる ひと は、はやく きて ください。",
+              "romaji": "Densha wa ichibanhōmu kara demasu. Noru hito wa, hayaku kite kudasai.",
+              "translationId": "Kereta berangkat dari peron satu. Bagi yang naik, silakan datang lebih awal."
+            },
+            {
+              "speaker": "A",
+              "japanese": "ご注意ください。",
+              "reading": "ごちゅうい ください。",
+              "romaji": "Gochūi kudasai.",
+              "translationId": "Mohon berhati-hati."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "お知らせ",
+              "reading": "おしらせ",
+              "meaningId": "pengumuman"
+            },
+            {
+              "word": "電車",
+              "reading": "でんしゃ",
+              "meaningId": "kereta"
+            },
+            {
+              "word": "ホーム",
+              "reading": "ほーむ",
+              "meaningId": "peron"
+            },
+            {
+              "word": "注意",
+              "reading": "ちゅうい",
+              "meaningId": "perhatian"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "お知らせです。大阪行きの電車は、午前八時三十分に出ます。"
+            },
+            {
+              "speaker": "A",
+              "text": "電車は一番ホームから出ます。乗る人は、早く来てください。"
+            },
+            {
+              "speaker": "A",
+              "text": "ご注意ください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-041.mp3"
+        },
+        {
+          "id": "LST-042",
+          "title": "Pengumuman upacara sekolah hari Senin",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "お知らせです。月曜日の午前九時から、学校の集会があります。",
+              "reading": "おしらせ です。げつようび の ごぜん くじ から、がっこう の しゅうかい が あります。",
+              "romaji": "Oshirase desu. Getsuyōbi no gozen kuji kara, gakkō no shūkai ga arimasu.",
+              "translationId": "Pengumuman. Hari Senin mulai pukul sembilan pagi ada pertemuan sekolah."
+            },
+            {
+              "speaker": "A",
+              "japanese": "生徒はみんな、校庭に来てください。",
+              "reading": "せいと は みんな、こうてい に きて ください。",
+              "romaji": "Seitō wa minna, kōtei ni kite kudasai.",
+              "translationId": "Semua siswa, silakan datang ke halaman sekolah."
+            },
+            {
+              "speaker": "A",
+              "japanese": "雨の日は、一階の教室で会います。",
+              "reading": "あめ の ひ は、いっかい の きょうしつ で あいます。",
+              "romaji": "Ame no hi wa, ikkai no kyōshitsu de aimasu.",
+              "translationId": "Pada hari hujan, kita bertemu di ruang kelas lantai satu."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "集会",
+              "reading": "しゅうかい",
+              "meaningId": "pertemuan"
+            },
+            {
+              "word": "校庭",
+              "reading": "こうてい",
+              "meaningId": "halaman sekolah"
+            },
+            {
+              "word": "生徒",
+              "reading": "せいと",
+              "meaningId": "siswa"
+            },
+            {
+              "word": "教室",
+              "reading": "きょうしつ",
+              "meaningId": "ruang kelas"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "お知らせです。月曜日の午前九時から、学校の集会があります。"
+            },
+            {
+              "speaker": "A",
+              "text": "生徒はみんな、校庭に来てください。"
+            },
+            {
+              "speaker": "A",
+              "text": "雨の日は、一階の教室で会います。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-042.mp3"
+        },
+        {
+          "id": "LST-043",
+          "title": "Pengumuman perpanjangan buku di perpustakaan",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "図書館のお知らせです。今週は新しい本が来ました。",
+              "reading": "としょかん の おしらせ です。こんしゅう は あたらしい ほん が きました。",
+              "romaji": "Toshokan no oshirase desu. Konshū wa atarashii hon ga kimashita.",
+              "translationId": "Pengumuman perpustakaan. Minggu ini ada buku-buku baru."
+            },
+            {
+              "speaker": "A",
+              "japanese": "本は三冊まで借りられます。",
+              "reading": "ほん は さんさつ まで かりられます。",
+              "romaji": "Hon wa sansatsu made kariraremasu.",
+              "translationId": "Buku dapat dipinjam maksimal tiga buku."
+            },
+            {
+              "speaker": "A",
+              "japanese": "返したい本は、カウンターへ持って来てください。",
+              "reading": "かえしたい ほん は、カウンター へ もって きて ください。",
+              "romaji": "Kaeshitai hon wa, kauntā e motte kite kudasai.",
+              "translationId": "Buku yang ingin dikembalikan, silakan bawa ke konter."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            },
+            {
+              "word": "新しい",
+              "reading": "あたらしい",
+              "meaningId": "baru"
+            },
+            {
+              "word": "借りる",
+              "reading": "かりる",
+              "meaningId": "meminjam"
+            },
+            {
+              "word": "返す",
+              "reading": "かえす",
+              "meaningId": "mengembalikan"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "図書館のお知らせです。今週は新しい本が来ました。"
+            },
+            {
+              "speaker": "A",
+              "text": "本は三冊まで借りられます。"
+            },
+            {
+              "speaker": "A",
+              "text": "返したい本は、カウンターへ持って来てください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-043.mp3"
+        },
+        {
+          "id": "LST-044",
+          "title": "Pengumuman museum: larangan foto",
+          "type": "announcement",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "お知らせです。博物館の中では、写真を撮らないでください。",
+              "reading": "おしらせ です。はくぶつかん の なか で は、しゃしん を とらないで ください。",
+              "romaji": "Oshirase desu. Hakubutsukan no naka de wa, shashin o toranaide kudasai.",
+              "translationId": "Pengumuman. Di dalam museum, mohon tidak mengambil foto."
+            },
+            {
+              "speaker": "A",
+              "japanese": "展覧会は午後五時までです。",
+              "reading": "てんらんかい は ごご ごじ まで です。",
+              "romaji": "Tenrankai wa gogo goji made desu.",
+              "translationId": "Pameran berlangsung sampai pukul lima sore."
+            },
+            {
+              "speaker": "A",
+              "japanese": "出口から出てください。",
+              "reading": "でぐち から でて ください。",
+              "romaji": "Deguchi kara dete kudasai.",
+              "translationId": "Silakan keluar dari pintu keluar."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "博物館",
+              "reading": "はくぶつかん",
+              "meaningId": "museum"
+            },
+            {
+              "word": "写真",
+              "reading": "しゃしん",
+              "meaningId": "foto"
+            },
+            {
+              "word": "撮る",
+              "reading": "とる",
+              "meaningId": "memotret"
+            },
+            {
+              "word": "展覧会",
+              "reading": "てんらんかい",
+              "meaningId": "pameran"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "お知らせです。博物館の中では、写真を撮らないでください。"
+            },
+            {
+              "speaker": "A",
+              "text": "展覧会は午後五時までです。"
+            },
+            {
+              "speaker": "A",
+              "text": "出口から出てください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-044.mp3"
         }
       ]
     },
@@ -152,5 +683,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "ec14a42bfe45cd187c3b1f1376e125d40bafe50ef20ba629290a25daf753327f"
+  "contentHash": "a923f5720bfb2f8b7fd559f4ddadd93cbfb982c10887fe2bff1d32c85469d96d"
 }

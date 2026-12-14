@@ -76,6 +76,78 @@
           "romaji": "fuyu",
           "meaning_id": "musim dingin",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-892",
+          "word": "六日",
+          "reading": "むいか",
+          "romaji": "muika",
+          "meaning_id": "tanggal enam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-900",
+          "word": "七日",
+          "reading": "なのか",
+          "romaji": "nanoka",
+          "meaning_id": "tanggal tujuh",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-927",
+          "word": "一昨年",
+          "reading": "おととし",
+          "romaji": "ototoshi",
+          "meaning_id": "dua tahun yang lalu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-944",
+          "word": "再来年",
+          "reading": "さらいねん",
+          "romaji": "sarainen",
+          "meaning_id": "dua tahun lagi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-979",
+          "word": "十日",
+          "reading": "とおか",
+          "romaji": "tōka",
+          "meaning_id": "tanggal sepuluh",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-982",
+          "word": "一日",
+          "reading": "ついたち",
+          "romaji": "tsuitachi",
+          "meaning_id": "tanggal satu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-995",
+          "word": "四日",
+          "reading": "よっか",
+          "romaji": "yokka",
+          "meaning_id": "tanggal empat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-999",
+          "word": "八日",
+          "reading": "ようか",
+          "romaji": "yōka",
+          "meaning_id": "tanggal delapan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-1000",
+          "word": "昨夜",
+          "reading": "ゆうべ",
+          "romaji": "yūbe",
+          "meaning_id": "semalam",
+          "pos": "kata benda"
         }
       ]
     },
@@ -150,6 +222,42 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-102"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-892"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-900"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-927"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-944"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-979"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-982"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-995"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-999"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-1000"
     }
   ],
   "prerequisites": [
@@ -160,5 +268,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "1c85a541616ca476912a712f07a58d194e95dd0bd24d8d698f4b0eb9f72025e4"
+  "contentHash": "a2ba2f0913390e954fe3e0d6c436622013d0545528267b5049df268062cd62fd"
 }

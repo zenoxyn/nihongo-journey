@@ -28,6 +28,22 @@
           "romaji": "neko",
           "meaning_id": "kucing",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-789",
+          "word": "動物",
+          "reading": "どうぶつ",
+          "romaji": "dōbutsu",
+          "meaning_id": "hewan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-931",
+          "word": "ペット",
+          "reading": "ペット",
+          "romaji": "petto",
+          "meaning_id": "hewan peliharaan",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +88,14 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-031"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-789"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-931"
     }
   ],
   "prerequisites": [
@@ -82,5 +106,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "fb255228918eaa06836048f3fe916493c0bc44bcae9e29e154c80a5c18670441"
+  "contentHash": "e281fb705b7c3d7d68d15f632df9415dcf1695615730b3af1d0f1064d7ee5ed2"
 }

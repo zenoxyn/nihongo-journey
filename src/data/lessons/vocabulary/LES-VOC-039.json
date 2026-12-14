@@ -76,6 +76,78 @@
           "romaji": "dō",
           "meaning_id": "bagaimana",
           "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-754",
+          "word": "どなた",
+          "reading": "どなた",
+          "romaji": "donata",
+          "meaning_id": "siapa (sopan)",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-755",
+          "word": "どちら",
+          "reading": "どちら",
+          "romaji": "dochira",
+          "meaning_id": "yang mana (sopan)",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-756",
+          "word": "どっち",
+          "reading": "どっち",
+          "romaji": "dotchi",
+          "meaning_id": "yang mana (kasual)",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-757",
+          "word": "誰か",
+          "reading": "だれか",
+          "romaji": "dareka",
+          "meaning_id": "seseorang",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-758",
+          "word": "何か",
+          "reading": "なにか",
+          "romaji": "nanika",
+          "meaning_id": "sesuatu",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-759",
+          "word": "だれも",
+          "reading": "だれも",
+          "romaji": "daremo",
+          "meaning_id": "tidak ada seorang pun (dengan ない)",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-760",
+          "word": "何も",
+          "reading": "なにも",
+          "romaji": "nanimo",
+          "meaning_id": "tidak ada apa pun (dengan ない)",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-826",
+          "word": "いかが",
+          "reading": "いかが",
+          "romaji": "ikaga",
+          "meaning_id": "bagaimana",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-828",
+          "word": "いくら",
+          "reading": "いくら",
+          "romaji": "ikura",
+          "meaning_id": "berapa harganya",
+          "pos": "kata tanya"
         }
       ]
     },
@@ -144,6 +216,42 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-441"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-754"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-755"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-756"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-757"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-758"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-759"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-760"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-826"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-828"
     }
   ],
   "prerequisites": [
@@ -154,5 +262,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "7fb74769d31474c86b2811670c43452fffa85f8d9a7d3d78b4d0267ce8f5e5a8"
+  "contentHash": "9d2c7fc0a37f4c7304a90f113c60e840355912d0c15235c7400db63985e8e606"
 }

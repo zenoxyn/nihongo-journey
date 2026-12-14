@@ -116,6 +116,527 @@
             }
           ],
           "audio_path": "/audio/listening/LST-027.mp3"
+        },
+        {
+          "id": "LST-036",
+          "title": "Mengajak bertemu di stasiun hari Sabtu",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "すみません、土曜日に駅で会いませんか。",
+              "reading": "すみません、どようび に えき で あいません か。",
+              "romaji": "Sumimasen, doyōbi ni eki de aimasen ka.",
+              "translationId": "Permisi, mau bertemu di stasiun hari Sabtu?"
+            },
+            {
+              "speaker": "B",
+              "japanese": "いいですね。何時ごろですか。",
+              "reading": "いい ですね。なんじ ごろ です か。",
+              "romaji": "Ii desu ne. Nanji goro desu ka.",
+              "translationId": "Boleh. Kira-kira jam berapa?"
+            },
+            {
+              "speaker": "A",
+              "japanese": "午前十時ごろです。田中さんも来ます。",
+              "reading": "ごぜん じゅうじ ごろ です。たなかさん も きます。",
+              "romaji": "Gozen jūji goro desu. Tanaka-san mo kimasu.",
+              "translationId": "Sekitar pukul sepuluh pagi. Tanaka-san juga datang."
+            },
+            {
+              "speaker": "B",
+              "japanese": "分かりました。駅の前で待っています。",
+              "reading": "わかりました。えき の まえ で まっています。",
+              "romaji": "Wakarimashita. Eki no mae de matte imasu.",
+              "translationId": "Baiklah. Saya tunggu di depan stasiun."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "駅",
+              "reading": "えき",
+              "meaningId": "stasiun"
+            },
+            {
+              "word": "会う",
+              "reading": "あう",
+              "meaningId": "bertemu"
+            },
+            {
+              "word": "土曜日",
+              "reading": "どようび",
+              "meaningId": "hari Sabtu"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "すみません、土曜日に駅で会いませんか。"
+            },
+            {
+              "speaker": "B",
+              "text": "いいですね。何時ごろですか。"
+            },
+            {
+              "speaker": "A",
+              "text": "午前十時ごろです。田中さんも来ます。"
+            },
+            {
+              "speaker": "B",
+              "text": "分かりました。駅の前で待っています。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-036.mp3"
+        },
+        {
+          "id": "LST-037",
+          "title": "Mengembalikan buku ke perpustakaan besok",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "明日、図書館へ本を返しに行きます。",
+              "reading": "あした、としょかん へ ほん を かえし に いきます。",
+              "romaji": "Ashita, toshokan e hon o kaeshi ni ikimasu.",
+              "translationId": "Besok saya pergi mengembalikan buku ke perpustakaan."
+            },
+            {
+              "speaker": "B",
+              "japanese": "何時に行きますか。",
+              "reading": "なんじ に いきます か。",
+              "romaji": "Nanji ni ikimasu ka.",
+              "translationId": "Jam berapa pergi?"
+            },
+            {
+              "speaker": "A",
+              "japanese": "午後三時ごろです。一緒に行きますか。",
+              "reading": "ごご さんじ ごろ です。いっしょ に いきます か。",
+              "romaji": "Gogo sanji goro desu. Issho ni ikimasu ka.",
+              "translationId": "Sekitar pukul tiga sore. Mau pergi bersama?"
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、行きましょう。学校の前で会いましょう。",
+              "reading": "はい、いきましょう。がっこう の まえ で あいましょう。",
+              "romaji": "Hai, ikimashō. Gakkō no mae de aimashō.",
+              "translationId": "Ya, ayo pergi. Kita bertemu di depan sekolah."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "図書館",
+              "reading": "としょかん",
+              "meaningId": "perpustakaan"
+            },
+            {
+              "word": "返す",
+              "reading": "かえす",
+              "meaningId": "mengembalikan"
+            },
+            {
+              "word": "学校",
+              "reading": "がっこう",
+              "meaningId": "sekolah"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "明日、図書館へ本を返しに行きます。"
+            },
+            {
+              "speaker": "B",
+              "text": "何時に行きますか。"
+            },
+            {
+              "speaker": "A",
+              "text": "午後三時ごろです。一緒に行きますか。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、行きましょう。学校の前で会いましょう。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-037.mp3"
+        },
+        {
+          "id": "LST-038",
+          "title": "Pembicara ingin segera pulang",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "今日は少し疲れました。早く帰りたいです。",
+              "reading": "きょう は すこし つかれました。はやく かえりたい です。",
+              "romaji": "Kyō wa sukoshi tsukaremashita. Hayaku kaeritai desu.",
+              "translationId": "Hari ini saya agak lelah. Saya ingin segera pulang."
+            },
+            {
+              "speaker": "B",
+              "japanese": "そうですか。明日も忙しいですか。",
+              "reading": "そう です か。あした も いそがしい です か。",
+              "romaji": "Sō desu ka. Ashita mo isogashii desu ka.",
+              "translationId": "Begitu ya. Besok juga sibuk?"
+            },
+            {
+              "speaker": "A",
+              "japanese": "はい、明日はテストがあります。早く寝ます。",
+              "reading": "はい、あした は テスト が あります。はやく ねます。",
+              "romaji": "Hai, ashita wa tesuto ga arimasu. Hayaku nemasu.",
+              "translationId": "Ya, besok ada tes. Saya tidur lebih awal."
+            },
+            {
+              "speaker": "B",
+              "japanese": "体に気をつけてください。",
+              "reading": "からだ に きを つけて ください。",
+              "romaji": "Karada ni ki o tsukete kudasai.",
+              "translationId": "Jaga kesehatan baik-baik, ya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "疲れる",
+              "reading": "つかれる",
+              "meaningId": "lelah"
+            },
+            {
+              "word": "忙しい",
+              "reading": "いそがしい",
+              "meaningId": "sibuk"
+            },
+            {
+              "word": "テスト",
+              "reading": "てすと",
+              "meaningId": "tes"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "今日は少し疲れました。早く帰りたいです。"
+            },
+            {
+              "speaker": "B",
+              "text": "そうですか。明日も忙しいですか。"
+            },
+            {
+              "speaker": "A",
+              "text": "はい、明日はテストがあります。早く寝ます。"
+            },
+            {
+              "speaker": "B",
+              "text": "体に気をつけてください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-038.mp3"
+        },
+        {
+          "id": "LST-045",
+          "title": "Memesan di kafe",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "すみません、メニューをください。",
+              "reading": "すみません、メニュー を ください。",
+              "romaji": "Sumimasen, menyū o kudasai.",
+              "translationId": "Permisi, minta menunya, tolong."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、お水はどうですか。",
+              "reading": "はい、おみず は どう です か。",
+              "romaji": "Hai, omizu wa dō desu ka.",
+              "translationId": "Baik. Air minumnya bagaimana?"
+            },
+            {
+              "speaker": "A",
+              "japanese": "コーヒーを一つください。ケーキも一つください。",
+              "reading": "コーヒー を ひとつ ください。ケーキ も ひとつ ください。",
+              "romaji": "Kōhī o hitotsu kudasai. Kēki mo hitotsu kudasai.",
+              "translationId": "Satu kopi, tolong. Satu kue juga, tolong."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、すぐお持ちします。",
+              "reading": "はい、すぐ おもち します。",
+              "romaji": "Hai, sugu omochi shimasu.",
+              "translationId": "Baik, segera saya bawakan."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "メニュー",
+              "reading": "めにゅー",
+              "meaningId": "menu"
+            },
+            {
+              "word": "コーヒー",
+              "reading": "こーひー",
+              "meaningId": "kopi"
+            },
+            {
+              "word": "ケーキ",
+              "reading": "けーき",
+              "meaningId": "kue"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "すみません、メニューをください。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、お水はどうですか。"
+            },
+            {
+              "speaker": "A",
+              "text": "コーヒーを一つください。ケーキも一つください。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、すぐお持ちします。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-045.mp3"
+        },
+        {
+          "id": "LST-046",
+          "title": "Pembicara menanyakan kelas bahasa Jepang besok",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "明日も日本語の授業がありますか。",
+              "reading": "あした も にほんご の じゅぎょう が あります か。",
+              "romaji": "Ashita mo Nihongo no jugyō ga arimasu ka.",
+              "translationId": "Besok juga ada kelas bahasa Jepang?"
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、午前九時から二階の教室です。",
+              "reading": "はい、ごぜん くじ から にかい の きょうしつ です。",
+              "romaji": "Hai, gozen kuji kara nikai no kyōshitsu desu.",
+              "translationId": "Ya, mulai pukul sembilan pagi di ruang kelas lantai dua."
+            },
+            {
+              "speaker": "A",
+              "japanese": "分かりました。九時前に来ます。宿題も持って来ます。",
+              "reading": "わかりました。くじまえ に きます。しゅくだい も もって きます。",
+              "romaji": "Wakarimashita. Kujimae ni kimasu. Shukudai mo motte kimasu.",
+              "translationId": "Baiklah. Saya datang sebelum pukul sembilan. PR juga saya bawa."
+            },
+            {
+              "speaker": "B",
+              "japanese": "よろしくお願いします。気をつけて来てください。",
+              "reading": "よろしく おねがい します。きを つけて きて ください。",
+              "romaji": "Yoroshiku onegaishimasu. Ki o tsukete kite kudasai.",
+              "translationId": "Mohon kerjasamanya. Hati-hati di jalan, ya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "日本語",
+              "reading": "にほんご",
+              "meaningId": "bahasa Jepang"
+            },
+            {
+              "word": "授業",
+              "reading": "じゅぎょう",
+              "meaningId": "kelas"
+            },
+            {
+              "word": "教室",
+              "reading": "きょうしつ",
+              "meaningId": "ruang kelas"
+            },
+            {
+              "word": "宿題",
+              "reading": "しゅくだい",
+              "meaningId": "pekerjaan rumah"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "明日も日本語の授業がありますか。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、午前九時から二階の教室です。"
+            },
+            {
+              "speaker": "A",
+              "text": "分かりました。九時前に来ます。宿題も持って来ます。"
+            },
+            {
+              "speaker": "B",
+              "text": "よろしくお願いします。気をつけて来てください。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-046.mp3"
+        },
+        {
+          "id": "LST-047",
+          "title": "Pembicara adalah guru di sekolah",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "山田さん、宿題は終わりましたか。",
+              "reading": "やまださん、しゅくだい は おわりました か。",
+              "romaji": "Yamada-san, shukudai wa owarimashita ka.",
+              "translationId": "Yamada-san, apakah PR-nya sudah selesai?"
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、終わりました。漢字は少し難しいです。",
+              "reading": "はい、おわりました。かんじ は すこし むずかしい です。",
+              "romaji": "Hai, owarimashita. Kanji wa sukoshi muzukashii desu.",
+              "translationId": "Ya, sudah selesai. Kanji agak sulit."
+            },
+            {
+              "speaker": "A",
+              "japanese": "よくできました。明日も漢字を勉強してください。",
+              "reading": "よく できました。あした も かんじ を べんきょう してください。",
+              "romaji": "Yoku dekimashita. Ashita mo kanji o benkyō shite kudasai.",
+              "translationId": "Bagus sekali. Besok belajar kanji lagi, ya."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、ありがとうございます。先生、また明日。",
+              "reading": "はい、ありがとう ございます。せんせい、また あした。",
+              "romaji": "Hai, arigatō gozaimasu. Sensei, mata ashita.",
+              "translationId": "Ya, terima kasih. Sensei, sampai besok lagi."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "宿題",
+              "reading": "しゅくだい",
+              "meaningId": "pekerjaan rumah"
+            },
+            {
+              "word": "終わる",
+              "reading": "おわる",
+              "meaningId": "selesai"
+            },
+            {
+              "word": "漢字",
+              "reading": "かんじ",
+              "meaningId": "kanji"
+            },
+            {
+              "word": "勉強",
+              "reading": "べんきょう",
+              "meaningId": "belajar"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "山田さん、宿題は終わりましたか。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、終わりました。漢字は少し難しいです。"
+            },
+            {
+              "speaker": "A",
+              "text": "よくできました。明日も漢字を勉強してください。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、ありがとうございます。先生、また明日。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-047.mp3"
+        },
+        {
+          "id": "LST-048",
+          "title": "Pembicara merencanakan perjalanan hari Minggu",
+          "type": "dialogue",
+          "level": "L3",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "日曜日に山へ行きたいです。",
+              "reading": "にちようび に やま へ いきたい です。",
+              "romaji": "Nichiyōbi ni yama e ikitai desu.",
+              "translationId": "Hari Minggu saya ingin pergi ke gunung."
+            },
+            {
+              "speaker": "B",
+              "japanese": "いいですね。何時に出ますか。",
+              "reading": "いい ですね。なんじ に でます か。",
+              "romaji": "Ii desu ne. Nanji ni demasu ka.",
+              "translationId": "Bagus ya. Berangkat jam berapa?"
+            },
+            {
+              "speaker": "A",
+              "japanese": "朝七時に出ます。お弁当も作ります。",
+              "reading": "あさ しちじ に でます。おべんとう も つくります。",
+              "romaji": "Asa shichiji ni demasu. Obentō mo tsukurimasu.",
+              "translationId": "Berangkat pukul tujuh pagi. Saya juga membuat bekal."
+            },
+            {
+              "speaker": "B",
+              "japanese": "じゃ、私も一緒に行きます。日曜日の朝、駅で会いましょう。",
+              "reading": "じゃ、わたし も いっしょ に いきます。にちようび の あさ、えき で あいましょう。",
+              "romaji": "Ja, watashi mo issho ni ikimasu. Nichiyōbi no asa, eki de aimashō.",
+              "translationId": "Kalau begitu, saya juga ikut pergi. Minggu pagi, kita bertemu di stasiun."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "日曜日",
+              "reading": "にちようび",
+              "meaningId": "hari Minggu"
+            },
+            {
+              "word": "山",
+              "reading": "やま",
+              "meaningId": "gunung"
+            },
+            {
+              "word": "お弁当",
+              "reading": "おべんとう",
+              "meaningId": "bekal"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "日曜日に山へ行きたいです。"
+            },
+            {
+              "speaker": "B",
+              "text": "いいですね。何時に出ますか。"
+            },
+            {
+              "speaker": "A",
+              "text": "朝七時に出ます。お弁当も作ります。"
+            },
+            {
+              "speaker": "B",
+              "text": "じゃ、私も一緒に行きます。日曜日の朝、駅で会いましょう。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-048.mp3"
         }
       ]
     },
@@ -152,5 +673,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "c225b64ed2e5ed2ec5fcff9bb3b98fe2e7560c055210c940562603b1636acbec"
+  "contentHash": "b36cd478a3749ff3ae26b4c86fb9690ebf140c379c94561b74973c03b2487b4c"
 }

@@ -28,6 +28,142 @@
           "romaji": "soshite",
           "meaning_id": "lalu / kemudian / dan",
           "pos": "kata penghubung"
+        },
+        {
+          "vocab_id": "VOC-808",
+          "word": "話",
+          "reading": "はなし",
+          "romaji": "hanashi",
+          "meaning_id": "percakapan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-820",
+          "word": "ほか",
+          "reading": "ほか",
+          "romaji": "hoka",
+          "meaning_id": "lainnya",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-833",
+          "word": "一緒",
+          "reading": "いっしょ",
+          "romaji": "issho",
+          "meaning_id": "bersama",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-838",
+          "word": "じゃあ",
+          "reading": "じゃあ",
+          "romaji": "jā",
+          "meaning_id": "kalau begitu",
+          "pos": "kata penghubung"
+        },
+        {
+          "vocab_id": "VOC-860",
+          "word": "声",
+          "reading": "こえ",
+          "romaji": "koe",
+          "meaning_id": "suara",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-897",
+          "word": "中",
+          "reading": "なか",
+          "romaji": "naka",
+          "meaning_id": "di dalam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-939",
+          "word": "さあ",
+          "reading": "さあ",
+          "romaji": "sā",
+          "meaning_id": "nah",
+          "pos": "kata penghubung"
+        },
+        {
+          "vocab_id": "VOC-940",
+          "word": "先",
+          "reading": "さき",
+          "romaji": "saki",
+          "meaning_id": "sebelumnya",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-955",
+          "word": "下",
+          "reading": "した",
+          "romaji": "shita",
+          "meaning_id": "bawah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-958",
+          "word": "外",
+          "reading": "そと",
+          "romaji": "soto",
+          "meaning_id": "bagian luar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-968",
+          "word": "縦",
+          "reading": "たて",
+          "romaji": "tate",
+          "meaning_id": "vertikal (panjang)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-976",
+          "word": "所",
+          "reading": "ところ",
+          "romaji": "tokoro",
+          "meaning_id": "tempat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-981",
+          "word": "次",
+          "reading": "つぎ",
+          "romaji": "tsugi",
+          "meaning_id": "berikutnya",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-985",
+          "word": "上",
+          "reading": "うえ",
+          "romaji": "ue",
+          "meaning_id": "bagian atas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-986",
+          "word": "後ろ",
+          "reading": "うしろ",
+          "romaji": "ushiro",
+          "meaning_id": "belakang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-996",
+          "word": "横",
+          "reading": "よこ",
+          "romaji": "yoko",
+          "meaning_id": "samping",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-1003",
+          "word": "全部",
+          "reading": "ぜんぶ",
+          "romaji": "zenbu",
+          "meaning_id": "semua",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +208,74 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-049"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-808"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-820"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-833"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-838"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-860"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-897"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-939"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-940"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-955"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-958"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-968"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-976"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-981"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-985"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-986"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-996"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-1003"
     }
   ],
   "prerequisites": [
@@ -82,5 +286,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "8dd8845fe384859bf8481b07ed10e68df59eb795430445eb7fb8b01afcc2f15b"
+  "contentHash": "7a64aec312b880f04e11f1a77d6144b37ff1322f1f5d094000385371bb8e0b76"
 }

@@ -220,6 +220,86 @@
           "romaji": "kirai",
           "meaning_id": "tidak suka",
           "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-783",
+          "word": "小さな",
+          "reading": "ちいさな",
+          "romaji": "chīsana",
+          "meaning_id": "kecil",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-786",
+          "word": "大好き",
+          "reading": "だいすき",
+          "romaji": "daisuki",
+          "meaning_id": "sangat suka",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-821",
+          "word": "本当",
+          "reading": "ほんとう",
+          "romaji": "hontō",
+          "meaning_id": "kebenaran",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-832",
+          "word": "色々",
+          "reading": "いろいろ",
+          "romaji": "iroiro",
+          "meaning_id": "berbagai",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-837",
+          "word": "嫌",
+          "reading": "いや",
+          "romaji": "iya",
+          "meaning_id": "tidak menyenangkan",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-854",
+          "word": "結構",
+          "reading": "けっこう",
+          "romaji": "kekkō",
+          "meaning_id": "cukup bagus",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-881",
+          "word": "真っ直ぐ",
+          "reading": "まっすぐ",
+          "romaji": "massugu",
+          "meaning_id": "lurus",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-915",
+          "word": "同じ",
+          "reading": "おなじ",
+          "romaji": "onaji",
+          "meaning_id": "sama",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-920",
+          "word": "大きな",
+          "reading": "おおきな",
+          "romaji": "ōkina",
+          "meaning_id": "besar",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-966",
+          "word": "大変",
+          "reading": "たいへん",
+          "romaji": "taihen",
+          "meaning_id": "berat; sulit",
+          "pos": "kata sifat-na"
         }
       ]
     },
@@ -366,6 +446,46 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-587"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-783"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-786"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-821"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-832"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-837"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-854"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-881"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-915"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-920"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-966"
     }
   ],
   "prerequisites": [
@@ -376,5 +496,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "93c9d2a2a63fb6c1c664f58862a67239e515d755923fb4aaf44624ff7f182bc6"
+  "contentHash": "231ab4995a65fc1d94e2d17eb5bff6342b90612cb4b1d2ad8fceab8bad584ba0"
 }

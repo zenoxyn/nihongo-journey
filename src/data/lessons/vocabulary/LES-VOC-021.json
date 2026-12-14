@@ -28,6 +28,14 @@
           "romaji": "densha",
           "meaning_id": "kereta listrik",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-841",
+          "word": "自動車",
+          "reading": "じどうしゃ",
+          "romaji": "jidōsha",
+          "meaning_id": "mobil",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +80,10 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-028"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-841"
     }
   ],
   "prerequisites": [
@@ -82,5 +94,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "c624520b4724f2aa2ec01fff126e3eaea6a462391caf5dff6a7cbc868431e96e"
+  "contentHash": "2abb406277fe7b73df3e009985981602bc52e6da07b58f5e2cef4cdf37e5f21d"
 }

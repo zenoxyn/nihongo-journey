@@ -220,6 +220,14 @@
           "romaji": "mochiron",
           "meaning_id": "tentu saja",
           "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-761",
+          "word": "こちらこそ",
+          "reading": "こちらこそ",
+          "romaji": "kochira koso",
+          "meaning_id": "sama-sama; justru saya (yang berterima kasih)",
+          "pos": "ungkapan"
         }
       ]
     },
@@ -372,6 +380,10 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-721"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-761"
     }
   ],
   "prerequisites": [
@@ -382,5 +394,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "29d216b488fabde2d757d8a0746c784cf2b24c2eb674e326343627aacc84e13b"
+  "contentHash": "d75efdfbf89cb7fdec7cd046a981e7a423f7207363c8e6cd10b8f0fb37e962e2"
 }

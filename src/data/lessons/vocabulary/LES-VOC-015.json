@@ -148,6 +148,70 @@
           "romaji": "hasami",
           "meaning_id": "gunting",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-778",
+          "word": "ボタン",
+          "reading": "ボタン",
+          "romaji": "botan",
+          "meaning_id": "kancing",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-890",
+          "word": "物",
+          "reading": "もの",
+          "romaji": "mono",
+          "meaning_id": "benda",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-896",
+          "word": "ナイフ",
+          "reading": "ナイフ",
+          "romaji": "naifu",
+          "meaning_id": "pisau",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-911",
+          "word": "お金",
+          "reading": "おかね",
+          "romaji": "okane",
+          "meaning_id": "uang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-932",
+          "word": "ポケット",
+          "reading": "ポケット",
+          "romaji": "poketto",
+          "meaning_id": "saku",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-960",
+          "word": "スプーン",
+          "reading": "スプーン",
+          "romaji": "supūn",
+          "meaning_id": "sendok",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-970",
+          "word": "テープ",
+          "reading": "テープ",
+          "romaji": "tēpu",
+          "meaning_id": "pita kaset",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-971",
+          "word": "テープレコーダー",
+          "reading": "テープレコーダー",
+          "romaji": "tēpu rekōdā",
+          "meaning_id": "perekam kaset",
+          "pos": "kata benda"
         }
       ]
     },
@@ -252,6 +316,38 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-617"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-778"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-890"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-896"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-911"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-932"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-960"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-970"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-971"
     }
   ],
   "prerequisites": [
@@ -262,5 +358,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "02f3f40dcc60941d546ec24c5d813acf325cc3bb4259b18fee7fceb925daeb89"
+  "contentHash": "49a75f103810db51343f62ce333fe7ffc91a2e5989af2927f30b245a07e44014"
 }

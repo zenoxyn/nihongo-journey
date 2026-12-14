@@ -44,6 +44,12 @@
           "name": "Tujuan: 〜ために (demi/agar)",
           "structure": "N のために / V-辞書形 ために、〜ます",
           "function": "Menyatakan tujuan: demi ... / agar ..."
+        },
+        {
+          "grammar_id": "GRA-071",
+          "name": "〜ましょうか: menawarkan bantuan",
+          "structure": "V-ましょうか",
+          "function": "Menawarkan bantuan kepada lawan bicara; menanyakan apakah pembicara boleh melakukan sesuatu untuk lawan bicara"
         }
       ]
     },
@@ -116,6 +122,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-047"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-071"
     }
   ],
   "prerequisites": [
@@ -125,5 +135,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "421fbf51ead5ec35cd3935c213f777473eab76a28511216124189e9409372376"
+  "contentHash": "5c02a541f14604f1c63dd155bc99a46c1749e755e40edb0145dd3f558234599f"
 }

@@ -26,6 +26,12 @@
           "name": "Kata tunjuk benda: これ・それ・あれ・どれ",
           "structure": "これ / それ / あれ / どれ は N です",
           "function": "Menunjuk benda berdasarkan jarak"
+        },
+        {
+          "grammar_id": "GRA-066",
+          "name": "〜にする: memilih/menentukan pilihan",
+          "structure": "これ・それ・あれ / N + にする",
+          "function": "Menyatakan pilihan yang diputuskan pembicara"
         }
       ]
     },
@@ -68,6 +74,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-005"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-066"
     }
   ],
   "prerequisites": [
@@ -77,5 +87,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "e9bd7ced3780965475c5da845f7e536395f542b7fb3f41696883648cd2d14196"
+  "contentHash": "92062984f49c898fc049fdf726642cd3dfa23ca3de1f31806341cf52cd25f8bc"
 }

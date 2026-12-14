@@ -148,6 +148,46 @@
           "romaji": "hako",
           "meaning_id": "kotak",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-773",
+          "word": "アパート",
+          "reading": "アパート",
+          "romaji": "apāto",
+          "meaning_id": "apartemen",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-802",
+          "word": "玄関",
+          "reading": "げんかん",
+          "romaji": "genkan",
+          "meaning_id": "pintu masuk rumah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-844",
+          "word": "階段",
+          "reading": "かいだん",
+          "romaji": "kaidan",
+          "meaning_id": "tangga",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-904",
+          "word": "庭",
+          "reading": "にわ",
+          "romaji": "niwa",
+          "meaning_id": "halaman (taman)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-973",
+          "word": "戸",
+          "reading": "と",
+          "romaji": "to",
+          "meaning_id": "pintu (gaya Jepang)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -252,6 +292,26 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-615"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-773"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-802"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-844"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-904"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-973"
     }
   ],
   "prerequisites": [
@@ -262,5 +322,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "7c290e701fbc7bb3f56ea8732a2f6782d2081f0e371b7ece910cc1147dd8bee3"
+  "contentHash": "3407303e9b64727393ba055dd41b0f34cfe8ad489fe27d3027cb5e9ab5459f31"
 }

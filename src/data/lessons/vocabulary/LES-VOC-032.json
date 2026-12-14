@@ -172,6 +172,30 @@
           "romaji": "sabishii",
           "meaning_id": "kesepian",
           "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-818",
+          "word": "低い",
+          "reading": "ひくい",
+          "romaji": "hikui",
+          "meaning_id": "rendah",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-823",
+          "word": "細い",
+          "reading": "ほそい",
+          "romaji": "hosoi",
+          "meaning_id": "tipis",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-859",
+          "word": "汚い",
+          "reading": "きたない",
+          "romaji": "kitanai",
+          "meaning_id": "kotor",
+          "pos": "kata sifat-i"
         }
       ]
     },
@@ -288,6 +312,18 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-582"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-818"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-823"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-859"
     }
   ],
   "prerequisites": [
@@ -298,5 +334,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "b8d5a5f15422debad093ef5e6b54d0462b7e8c8cb1a6116cd14dedd72b606d75"
+  "contentHash": "2ec545d968e1dbcec0398b6ebb99cb038c556523ff918105ac4171ca773cd2fd"
 }

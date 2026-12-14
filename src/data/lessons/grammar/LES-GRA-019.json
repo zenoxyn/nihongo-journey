@@ -26,6 +26,12 @@
           "name": "Izin, larangan, dan bentuk ない",
           "structure": "V-てもいいです / V-てはいけません / V-ないでください",
           "function": "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan"
+        },
+        {
+          "grammar_id": "GRA-072",
+          "name": "〜ないで: tanpa melakukan",
+          "structure": "V-ない形 + で + klausa utama",
+          "function": "Melakukan klausa utama tanpa melakukan aksi pada klausa sebelumnya"
         }
       ]
     },
@@ -170,6 +176,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-021"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-072"
     }
   ],
   "prerequisites": [
@@ -179,5 +189,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "3f2079cfbe9def87112605b12fb9cf9720f7eeceaa07dbe2fa7646ac8d16f888"
+  "contentHash": "a1575b07523629f27c91a3466c60d4c65f2ace80cbce27d5fec89505e7b04319"
 }

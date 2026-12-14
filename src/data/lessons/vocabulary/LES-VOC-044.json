@@ -420,6 +420,86 @@
           "romaji": "raishū",
           "meaning_id": "minggu depan",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-774",
+          "word": "後",
+          "reading": "あと",
+          "romaji": "ato",
+          "meaning_id": "belakang; sesudah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-799",
+          "word": "二日",
+          "reading": "ふつか",
+          "romaji": "futsuka",
+          "meaning_id": "tanggal dua; dua hari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-807",
+          "word": "半",
+          "reading": "はん",
+          "romaji": "han",
+          "meaning_id": "setengah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-812",
+          "word": "二十日",
+          "reading": "はつか",
+          "romaji": "hatsuka",
+          "meaning_id": "tanggal dua puluh; dua puluh hari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-825",
+          "word": "一日",
+          "reading": "いちにち",
+          "romaji": "ichinichi",
+          "meaning_id": "sehari penuh",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-835",
+          "word": "五日",
+          "reading": "いつか",
+          "romaji": "itsuka",
+          "meaning_id": "tanggal lima; lima hari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-849",
+          "word": "カレンダー",
+          "reading": "カレンダー",
+          "romaji": "karendā",
+          "meaning_id": "kalender",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-861",
+          "word": "九日",
+          "reading": "ここのか",
+          "romaji": "kokonoka",
+          "meaning_id": "tanggal sembilan; sembilan hari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-864",
+          "word": "今月",
+          "reading": "こんげつ",
+          "romaji": "kongetsu",
+          "meaning_id": "bulan ini",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-886",
+          "word": "三日",
+          "reading": "みっか",
+          "romaji": "mikka",
+          "meaning_id": "tanggal tiga; tiga hari",
+          "pos": "kata benda"
         }
       ]
     },
@@ -674,6 +754,46 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-104"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-774"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-799"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-807"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-812"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-825"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-835"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-849"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-861"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-864"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-886"
     }
   ],
   "prerequisites": [],
@@ -682,5 +802,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "5bacdf89005a34ef7d635b3d4d013388697acc81440713cda3dc06d646af9b7f"
+  "contentHash": "45feec08c4cd1bd3a8da66ff54449a869fae26e2b4d6e544e79118e47663339e"
 }

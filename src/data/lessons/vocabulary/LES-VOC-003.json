@@ -36,6 +36,62 @@
           "romaji": "namae",
           "meaning_id": "nama",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-748",
+          "word": "あなた",
+          "reading": "あなた",
+          "romaji": "anata",
+          "meaning_id": "kamu; Anda",
+          "pos": "kata ganti"
+        },
+        {
+          "vocab_id": "VOC-749",
+          "word": "彼",
+          "reading": "かれ",
+          "romaji": "kare",
+          "meaning_id": "dia (laki-laki)",
+          "pos": "kata ganti"
+        },
+        {
+          "vocab_id": "VOC-750",
+          "word": "彼女",
+          "reading": "かのじょ",
+          "romaji": "kanojo",
+          "meaning_id": "dia (perempuan); pacar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-751",
+          "word": "私たち",
+          "reading": "わたしたち",
+          "romaji": "watashitachi",
+          "meaning_id": "kami; kita",
+          "pos": "kata ganti"
+        },
+        {
+          "vocab_id": "VOC-752",
+          "word": "みんな",
+          "reading": "みんな",
+          "romaji": "minna",
+          "meaning_id": "semua orang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-753",
+          "word": "みなさん",
+          "reading": "みなさん",
+          "romaji": "minasan",
+          "meaning_id": "kalian semua (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-840",
+          "word": "自分",
+          "reading": "じぶん",
+          "romaji": "jibun",
+          "meaning_id": "diri sendiri",
+          "pos": "kata ganti"
         }
       ]
     },
@@ -90,6 +146,34 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-008"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-748"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-749"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-750"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-751"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-752"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-753"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-840"
     }
   ],
   "prerequisites": [
@@ -100,5 +184,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "9220776c4fd879d562f4f166c78b240e6b9d38cb13092f0342403dde8b84e083"
+  "contentHash": "db9e815232f0af57f536da56ab48fb49c5dc87c8264f7810533f5864874597a5"
 }

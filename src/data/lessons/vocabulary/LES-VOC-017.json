@@ -52,6 +52,54 @@
           "romaji": "niku",
           "meaning_id": "daging",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-781",
+          "word": "茶碗",
+          "reading": "ちゃわん",
+          "romaji": "chawan",
+          "meaning_id": "mangkuk",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-905",
+          "word": "飲み物",
+          "reading": "のみもの",
+          "romaji": "nomimono",
+          "meaning_id": "minuman",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-909",
+          "word": "お弁当",
+          "reading": "おべんとう",
+          "romaji": "obentō",
+          "meaning_id": "bekal (makan siang)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-922",
+          "word": "お酒",
+          "reading": "おさけ",
+          "romaji": "osake",
+          "meaning_id": "alkohol",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-964",
+          "word": "食べ物",
+          "reading": "たべもの",
+          "romaji": "tabemono",
+          "meaning_id": "makanan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-1001",
+          "word": "夕飯",
+          "reading": "ゆうはん",
+          "romaji": "yūhan",
+          "meaning_id": "makan malam",
+          "pos": "kata benda"
         }
       ]
     },
@@ -108,6 +156,30 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-132"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-781"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-905"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-909"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-922"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-964"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-1001"
     }
   ],
   "prerequisites": [
@@ -118,5 +190,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "9adad8334b240ff8f004ebcd75d575b24b3443991a74d13fb33dcff80a6468e1"
+  "contentHash": "399b830dcf92ce0c147f06ba52875a51c29f2e30b62334cd8127dfeb440f46e8"
 }

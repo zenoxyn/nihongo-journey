@@ -28,6 +28,30 @@
           "romaji": "me",
           "meaning_id": "mata",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-780",
+          "word": "病気",
+          "reading": "びょうき",
+          "romaji": "byōki",
+          "meaning_id": "penyakit",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-874",
+          "word": "薬",
+          "reading": "くすり",
+          "romaji": "kusuri",
+          "meaning_id": "obat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-946",
+          "word": "背",
+          "reading": "せ",
+          "romaji": "se",
+          "meaning_id": "punggung",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +96,18 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-032"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-780"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-874"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-946"
     }
   ],
   "prerequisites": [
@@ -82,5 +118,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "05ad25b8bc6315c53877a0ac17cc40b2621b0fc5ae5bc655ea7745ee94959f93"
+  "contentHash": "0682c3b08bbb8da9d2277f0c385bb8840d4881f448f424a5780e24a540228dd1"
 }

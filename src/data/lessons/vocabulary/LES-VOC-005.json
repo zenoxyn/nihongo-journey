@@ -76,6 +76,38 @@
           "romaji": "raigetsu",
           "meaning_id": "bulan depan",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-829",
+          "word": "今",
+          "reading": "いま",
+          "romaji": "ima",
+          "meaning_id": "sekarang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-975",
+          "word": "時",
+          "reading": "とき",
+          "romaji": "toki",
+          "meaning_id": "saat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-980",
+          "word": "年",
+          "reading": "とし",
+          "romaji": "toshi",
+          "meaning_id": "tahun",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-992",
+          "word": "休み",
+          "reading": "やすみ",
+          "romaji": "yasumi",
+          "meaning_id": "hari libur",
+          "pos": "kata benda"
         }
       ]
     },
@@ -144,6 +176,22 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-106"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-829"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-975"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-980"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-992"
     }
   ],
   "prerequisites": [
@@ -154,5 +202,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "91c09b5db27d37f9dde23f7327d4208bfee805b10369588d6288688c7fc20d75"
+  "contentHash": "367fc73d25ba4d081988bec87809640767fe1567d39b18e162f278695e8fb240"
 }

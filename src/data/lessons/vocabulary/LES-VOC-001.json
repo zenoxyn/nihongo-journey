@@ -220,6 +220,46 @@
           "romaji": "wakarimashita",
           "meaning_id": "saya mengerti",
           "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-790",
+          "word": "どうも",
+          "reading": "どうも",
+          "romaji": "dōmo",
+          "meaning_id": "terima kasih",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-792",
+          "word": "ええ",
+          "reading": "ええ",
+          "romaji": "ē",
+          "meaning_id": "ya",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-870",
+          "word": "下さい",
+          "reading": "ください",
+          "romaji": "kudasai",
+          "meaning_id": "tolong",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-891",
+          "word": "もう一度",
+          "reading": "もういちど",
+          "romaji": "mōichido",
+          "meaning_id": "sekali lagi",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-957",
+          "word": "それでは",
+          "reading": "それでは",
+          "romaji": "sore dewa",
+          "meaning_id": "kalau begitu",
+          "pos": "ungkapan"
         }
       ]
     },
@@ -372,6 +412,26 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-720"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-790"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-792"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-870"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-891"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-957"
     }
   ],
   "prerequisites": [
@@ -382,5 +442,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "10ae713ad4950206443cbc40a0cd3805e0284f9f111cb302f473b0fc0e6243f5"
+  "contentHash": "e4b5fb2ec369449c989c253e96847e107957b4414669e228491e51673de5e236"
 }

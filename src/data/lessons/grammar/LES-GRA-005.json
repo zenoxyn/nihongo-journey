@@ -32,6 +32,12 @@
           "name": "〜も〜も: ... dan juga ...",
           "structure": "N1 も N2 も + Predikat = baik N1 maupun N2 / N1 dan N2 sama-sama ...",
           "function": "Menyatakan kedua hal sama-sama berlaku: ... dan juga ..."
+        },
+        {
+          "grammar_id": "GRA-069",
+          "name": "は vs が: topik vs subjek/fokus",
+          "structure": "N は ... (topik yang dibicarakan) / N が ... (subjek yang difokuskan)",
+          "function": "Membedakan topik keseluruhan kalimat (は) dari subjek yang difokuskan atau informasi baru (が)"
         }
       ]
     },
@@ -84,6 +90,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-055"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-069"
     }
   ],
   "prerequisites": [
@@ -93,5 +103,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "fe10c70ca0eb6f8e6caad39e9541cb8357ea52bc58389f688224fdcb28762320"
+  "contentHash": "4043b414f54a138dbdc57a336f91ae42e32e5b7e2a604a8ab799efe633be48d3"
 }

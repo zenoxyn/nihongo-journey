@@ -26,6 +26,12 @@
           "name": "Partikel に, で, dan へ",
           "structure": "Waktu/Tujuan に / Tempat/Alat で / Arah へ",
           "function": "Waktu spesifik, tempat aksi, alat, dan arah tujuan"
+        },
+        {
+          "grammar_id": "GRA-073",
+          "name": "〜をくれる・〜をもらう: memberi kepada saya dan menerima benda",
+          "structure": "A は 私に N を くれます / 私は A に N を もらいます",
+          "function": "Menyatakan pemberian benda kepada pembicara (くれる) dan penerimaan benda oleh pembicara (もらう) pada level dasar"
         }
       ]
     },
@@ -68,6 +74,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-010"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-073"
     }
   ],
   "prerequisites": [
@@ -77,5 +87,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "dfbdda1064708a3714fdd29de945be053507270c9fd46673d19499573b8dbf21"
+  "contentHash": "db88aa70293dc3221d02da4a158bd832184bd243197ee2d90cd9d6f7e2ce8e1f"
 }

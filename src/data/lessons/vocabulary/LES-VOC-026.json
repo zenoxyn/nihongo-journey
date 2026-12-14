@@ -260,6 +260,150 @@
           "romaji": "mieru",
           "meaning_id": "terlihat",
           "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-771",
+          "word": "上げる",
+          "reading": "あげる",
+          "romaji": "ageru",
+          "meaning_id": "mengangkat",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-772",
+          "word": "開く",
+          "reading": "あく",
+          "romaji": "aku",
+          "meaning_id": "terbuka",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-782",
+          "word": "違う",
+          "reading": "ちがう",
+          "romaji": "chigau",
+          "meaning_id": "berbeda",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-816",
+          "word": "引く",
+          "reading": "ひく",
+          "romaji": "hiku",
+          "meaning_id": "menarik",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-846",
+          "word": "掛かる",
+          "reading": "かかる",
+          "romaji": "kakaru",
+          "meaning_id": "memerlukan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-855",
+          "word": "消える",
+          "reading": "きえる",
+          "romaji": "kieru",
+          "meaning_id": "menghilang",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-863",
+          "word": "困る",
+          "reading": "こまる",
+          "romaji": "komaru",
+          "meaning_id": "kesulitan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-884",
+          "word": "磨く",
+          "reading": "みがく",
+          "romaji": "migaku",
+          "meaning_id": "menggosok",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-898",
+          "word": "無くす",
+          "reading": "なくす",
+          "romaji": "nakusu",
+          "meaning_id": "kehilangan (sesuatu)",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-901",
+          "word": "並べる",
+          "reading": "ならべる",
+          "romaji": "naraberu",
+          "meaning_id": "menata berjajar",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-902",
+          "word": "並ぶ",
+          "reading": "ならぶ",
+          "romaji": "narabu",
+          "meaning_id": "berbaris",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-941",
+          "word": "咲く",
+          "reading": "さく",
+          "romaji": "saku",
+          "meaning_id": "mekar",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-945",
+          "word": "差す",
+          "reading": "さす",
+          "romaji": "sasu",
+          "meaning_id": "membuka (payung)",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-952",
+          "word": "閉まる",
+          "reading": "しまる",
+          "romaji": "shimaru",
+          "meaning_id": "tertutup",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-962",
+          "word": "吸う",
+          "reading": "すう",
+          "romaji": "sū",
+          "meaning_id": "merokok",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-974",
+          "word": "飛ぶ",
+          "reading": "とぶ",
+          "romaji": "tobu",
+          "meaning_id": "terbang",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-977",
+          "word": "止まる",
+          "reading": "とまる",
+          "romaji": "tomaru",
+          "meaning_id": "berhenti",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-991",
+          "word": "やる",
+          "reading": "やる",
+          "romaji": "yaru",
+          "meaning_id": "mengerjakan",
+          "pos": "kata kerja"
         }
       ]
     },
@@ -420,6 +564,78 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-489"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-771"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-772"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-782"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-816"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-846"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-855"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-863"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-884"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-898"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-901"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-902"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-941"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-945"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-952"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-962"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-974"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-977"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-991"
     }
   ],
   "prerequisites": [
@@ -430,5 +646,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "fbab89b65d85a6c6ae9ee9724bfe214ddd572c3402daef96a902b3a69f60d908"
+  "contentHash": "0f451f1055b2d412e5d84fa0ef08055810c68df028eb2321dab4ecf91961a935"
 }

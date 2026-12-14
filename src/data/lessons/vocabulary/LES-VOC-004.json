@@ -36,6 +36,14 @@
           "romaji": "ni",
           "meaning_id": "dua",
           "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-1004",
+          "word": "ゼロ",
+          "reading": "ゼロ",
+          "romaji": "zero",
+          "meaning_id": "nol",
+          "pos": "angka"
         }
       ]
     },
@@ -90,6 +98,10 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-010"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-1004"
     }
   ],
   "prerequisites": [
@@ -100,5 +112,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "77eae19f6474b2f6195f73ac8ed5d4099119107c2f4f20219ed6ee4cec5896be"
+  "contentHash": "73bff1f3080851e38a8b0d670b73cdae601f8d09802be911fd7c0ab226a39fc7"
 }

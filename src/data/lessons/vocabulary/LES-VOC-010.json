@@ -84,6 +84,126 @@
           "romaji": "untenshu",
           "meaning_id": "pengemudi / sopir",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-762",
+          "word": "お客様",
+          "reading": "おきゃくさま",
+          "romaji": "okyakusama",
+          "meaning_id": "tamu; pelanggan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-763",
+          "word": "この方",
+          "reading": "このかた",
+          "romaji": "kono kata",
+          "meaning_id": "orang ini (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-764",
+          "word": "その方",
+          "reading": "そのかた",
+          "romaji": "sono kata",
+          "meaning_id": "orang itu (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-801",
+          "word": "外国人",
+          "reading": "がいこくじん",
+          "romaji": "gaikokujin",
+          "meaning_id": "orang asing",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-811",
+          "word": "二十歳",
+          "reading": "はたち",
+          "romaji": "hatachi",
+          "meaning_id": "dua puluh tahun",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-819",
+          "word": "人",
+          "reading": "ひと",
+          "romaji": "hito",
+          "meaning_id": "orang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-852",
+          "word": "警官",
+          "reading": "けいかん",
+          "romaji": "keikan",
+          "meaning_id": "polisi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-853",
+          "word": "結婚",
+          "reading": "けっこん",
+          "romaji": "kekkon",
+          "meaning_id": "pernikahan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-913",
+          "word": "お巡りさん",
+          "reading": "おまわりさん",
+          "romaji": "omawarisan",
+          "meaning_id": "polisi (sebutan ramah)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-918",
+          "word": "女",
+          "reading": "おんな",
+          "romaji": "onna",
+          "meaning_id": "perempuan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-921",
+          "word": "大勢",
+          "reading": "おおぜい",
+          "romaji": "ōzei",
+          "meaning_id": "banyak orang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-924",
+          "word": "男",
+          "reading": "おとこ",
+          "romaji": "otoko",
+          "meaning_id": "laki-laki",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-926",
+          "word": "大人",
+          "reading": "おとな",
+          "romaji": "otona",
+          "meaning_id": "orang dewasa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-938",
+          "word": "留学生",
+          "reading": "りゅうがくせい",
+          "romaji": "ryūgakusei",
+          "meaning_id": "pelajar asing",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-951",
+          "word": "仕事",
+          "reading": "しごと",
+          "romaji": "shigoto",
+          "meaning_id": "pekerjaan",
+          "pos": "kata benda"
         }
       ]
     },
@@ -156,6 +276,66 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-369"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-762"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-763"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-764"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-801"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-811"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-819"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-852"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-853"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-913"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-918"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-921"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-924"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-926"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-938"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-951"
     }
   ],
   "prerequisites": [
@@ -166,5 +346,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "a942faa3b34308ec947435624fcd42f0ef6ed8dff9a05cde79f46c91d9f500e4"
+  "contentHash": "e1f869896ebb75db7f4738b9fec7623faa9bc1ffef97a648e3fc1a5b5934844b"
 }

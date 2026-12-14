@@ -184,6 +184,218 @@
               "meaningId": "ujian"
             }
           ]
+        },
+        {
+          "id": "RDG-057",
+          "title": "Catatan harian: membuat kari",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は母とカレーを作りました。台所で野菜と肉を切りました。",
+              "reading": "きょう は はは と カレー を つくりました。だいどころ で やさい と にく を きりました。",
+              "romaji": "Kyō wa haha to karē o tsukurimashita. Daidokoro de yasai to niku o kirimashita.",
+              "translationId": "Hari ini saya membuat kari bersama ibu. Di dapur saya memotong sayur dan daging."
+            },
+            {
+              "speaker": null,
+              "japanese": "カレーは少し辛かったですが、とてもおいしかったです。",
+              "reading": "カレー は すこし からかった です が、 とても おいしかった です。",
+              "romaji": "Karē wa sukoshi karakatta desu ga, totemo oishikatta desu.",
+              "translationId": "Karinya agak pedas, tetapi sangat enak."
+            },
+            {
+              "speaker": null,
+              "japanese": "夕方、家族で食べました。ご飯も食べました。",
+              "reading": "ゆうがた、 かぞく で たべました。ごはん も たべました。",
+              "romaji": "Yūgata, kazoku de tabemashita. Gohan mo tabemashita.",
+              "translationId": "Sore hari, kami makan bersama keluarga. Saya juga makan nasi."
+            },
+            {
+              "speaker": null,
+              "japanese": "明日も母と料理をしたいです。料理は楽しいです。",
+              "reading": "あした も はは と りょうり を したい です。りょうり は たのしい です。",
+              "romaji": "Ashita mo haha to ryōri o shitai desu. Ryōri wa tanoshii desu.",
+              "translationId": "Besok saya juga ingin memasak bersama ibu. Memasak itu menyenangkan."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "カレー",
+              "reading": "カレー",
+              "meaningId": "kari"
+            },
+            {
+              "word": "母",
+              "reading": "はは",
+              "meaningId": "ibu (sendiri)"
+            },
+            {
+              "word": "野菜",
+              "reading": "やさい",
+              "meaningId": "sayur"
+            }
+          ]
+        },
+        {
+          "id": "RDG-058",
+          "title": "Catatan harian: hari hujan",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は朝から雨でした。家で本を読んで、音楽を聞きました。",
+              "reading": "きょう は あさ から あめ でした。いえ で ほん を よんで、 おんがく を ききました。",
+              "romaji": "Kyō wa asa kara ame deshita. Ie de hon o yonde, ongaku o kikimashita.",
+              "translationId": "Hari ini sejak pagi hujan. Di rumah saya membaca buku dan mendengarkan musik."
+            },
+            {
+              "speaker": null,
+              "japanese": "外は暗かったですが、部屋は暖かかったです。",
+              "reading": "そと は くらかった です が、 へや は あたたかかった です。",
+              "romaji": "Soto wa kurakatta desu ga, heya wa atatakakatta desu.",
+              "translationId": "Di luar gelap, tetapi kamar hangat."
+            },
+            {
+              "speaker": null,
+              "japanese": "猫はベッドで寝ていました。わたしもベッドで休みました。",
+              "reading": "ねこ は ベッド で ねて いました。わたし も ベッド で やすみました。",
+              "romaji": "Neko wa beddo de nete imashita. Watashi mo beddo de yasumimashita.",
+              "translationId": "Kucing tidur di tempat tidur. Saya juga beristirahat di tempat tidur."
+            },
+            {
+              "speaker": null,
+              "japanese": "明日は天気がいいといいです。公園で犬と遊びたいです。",
+              "reading": "あした は てんき が いい と いい です。こうえん で いぬ と あそびたい です。",
+              "romaji": "Ashita wa tenki ga ii to ii desu. Kōen de inu to asobitai desu.",
+              "translationId": "Semoga besok cuacanya bagus. Saya ingin bermain dengan anjing di taman."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "雨",
+              "reading": "あめ",
+              "meaningId": "hujan"
+            },
+            {
+              "word": "音楽",
+              "reading": "おんがく",
+              "meaningId": "musik"
+            },
+            {
+              "word": "猫",
+              "reading": "ねこ",
+              "meaningId": "kucing"
+            }
+          ]
+        },
+        {
+          "id": "RDG-059",
+          "title": "Catatan harian: bermain di taman",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は天気がよかったので、自転車で公園へ行きました。",
+              "reading": "きょう は てんき が よかった ので、 じてんしゃ で こうえん へ いきました。",
+              "romaji": "Kyō wa tenki ga yokatta node, jitensha de kōen e ikimashita.",
+              "translationId": "Karena hari ini cuacanya bagus, saya pergi ke taman dengan sepeda."
+            },
+            {
+              "speaker": null,
+              "japanese": "公園で犬と遊んで、お茶を飲みました。木の下でゆっくり休みました。",
+              "reading": "こうえん で いぬ と あそんで、 おちゃ を のみました。き の した で ゆっくり やすみました。",
+              "romaji": "Kōen de inu to asonde, ocha o nomimashita. Ki no shita de yukkuri yasumimashita.",
+              "translationId": "Di taman saya bermain dengan anjing dan minum teh. Saya beristirahat santai di bawah pohon."
+            },
+            {
+              "speaker": null,
+              "japanese": "犬は公園を走りました。鳥も木にいました。",
+              "reading": "いぬ は こうえん を はしりました。とり も き に いました。",
+              "romaji": "Inu wa kōen o hashirimashita. Tori mo ki ni imashita.",
+              "translationId": "Anjing berlari di taman. Burung juga ada di pohon."
+            },
+            {
+              "speaker": null,
+              "japanese": "夕方、家へ帰りました。今日はとても楽しい日でした。",
+              "reading": "ゆうがた、 いえ へ かえりました。きょう は とても たのしい ひ でした。",
+              "romaji": "Yūgata, ie e kaerimashita. Kyō wa totemo tanoshii hi deshita.",
+              "translationId": "Sore hari, saya pulang ke rumah. Hari ini hari yang sangat menyenangkan."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "自転車",
+              "reading": "じてんしゃ",
+              "meaningId": "sepeda"
+            },
+            {
+              "word": "公園",
+              "reading": "こうえん",
+              "meaningId": "taman"
+            },
+            {
+              "word": "犬",
+              "reading": "いぬ",
+              "meaningId": "anjing"
+            }
+          ]
+        },
+        {
+          "id": "RDG-060",
+          "title": "Catatan harian: kamar yang bersih",
+          "type": "diary",
+          "level": "L3",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "今日は朝から部屋をきれいにしました。窓を開けて、ドアも開けました。",
+              "reading": "きょう は あさ から へや を きれい に しました。まど を あけて、 ドア も あけました。",
+              "romaji": "Kyō wa asa kara heya o kirei ni shimashita. Mado o akete, doa mo akemashita.",
+              "translationId": "Hari ini sejak pagi saya membersihkan kamar. Saya membuka jendela dan juga membuka pintu."
+            },
+            {
+              "speaker": null,
+              "japanese": "机に本とノートを置きました。新しい鉛筆を買いました。",
+              "reading": "つくえ に ほん と ノート を おきました。あたらしい えんぴつ を かいました。",
+              "romaji": "Tsukue ni hon to nōto o okimashita. Atarashii enpitsu o kaimashita.",
+              "translationId": "Saya meletakkan buku dan buku catatan di meja. Saya membeli pensil baru."
+            },
+            {
+              "speaker": null,
+              "japanese": "部屋が明るくて、気持ちがいいです。",
+              "reading": "へや が あかるくて、 きもち が いい です。",
+              "romaji": "Heya ga akarukute, kimochi ga ii desu.",
+              "translationId": "Kamar menjadi terang dan saya merasa nyaman."
+            },
+            {
+              "speaker": null,
+              "japanese": "夕方、漢字を少し勉強しました。明日も勉強したいです。",
+              "reading": "ゆうがた、 かんじ を すこし べんきょう しました。あした も べんきょう したい です。",
+              "romaji": "Yūgata, kanji o sukoshi benkyō shimashita. Ashita mo benkyō shitai desu.",
+              "translationId": "Sore hari, saya sedikit belajar kanji. Besok saya juga ingin belajar."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "部屋",
+              "reading": "へや",
+              "meaningId": "kamar"
+            },
+            {
+              "word": "鉛筆",
+              "reading": "えんぴつ",
+              "meaningId": "pensil"
+            },
+            {
+              "word": "漢字",
+              "reading": "かんじ",
+              "meaningId": "huruf Kanji"
+            }
+          ]
         }
       ]
     }
@@ -196,5 +408,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "723395b8bf6d1d8c6f00abfdf4f673f6d18748e762e293d42eabe93f7581d3a3"
+  "contentHash": "234e024f54baad25db07f829492b0bc55aaa5e2fb2b403a383916eeab8181bcd"
 }

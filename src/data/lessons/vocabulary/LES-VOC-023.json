@@ -76,6 +76,22 @@
           "romaji": "chairo",
           "meaning_id": "cokelat (warna)",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-831",
+          "word": "色",
+          "reading": "いろ",
+          "romaji": "iro",
+          "meaning_id": "warna",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-954",
+          "word": "白",
+          "reading": "しろ",
+          "romaji": "shiro",
+          "meaning_id": "putih",
+          "pos": "kata benda"
         }
       ]
     },
@@ -144,6 +160,14 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-435"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-831"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-954"
     }
   ],
   "prerequisites": [
@@ -154,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "d289baa1bbd89ff63255645c514bb9757c26add2c38dbe15ca5e055af592917b"
+  "contentHash": "9ad94cb6e4a0c6cacff57f2f5a14861a5be9dc984bb94a2e66d069c01994d5fe"
 }

@@ -1,0 +1,248 @@
+{
+  "generatedFrom": "src/data (recomputed)",
+  "counts": {
+    "vocabulary_entries": 1001,
+    "kanji_entries": 135,
+    "grammar_patterns": 74,
+    "grammar_examples": 296,
+    "questions": 2077,
+    "reading_passages": 75,
+    "listening_scripts": 52,
+    "lessons": 128,
+    "simulations": 3
+  },
+  "expectationsMatch": {
+    "vocabulary_entries": true,
+    "kanji_entries": true,
+    "grammar_patterns": true,
+    "grammar_examples": true,
+    "questions": true,
+    "reading_passages": true,
+    "listening_scripts": true,
+    "lessons": true
+  },
+  "vocab": {
+    "byPos": {
+      "exp": 56,
+      "pn": 22,
+      "n": 578,
+      "num": 20,
+      "adj-i": 73,
+      "v": 142,
+      "adj-na": 35,
+      "adv": 33,
+      "qw": 17,
+      "ctr": 22,
+      "conj": 3
+    },
+    "categories": 14,
+    "unlinkedToLesson": [],
+    "neverInQuestions": [
+      "VOC-078",
+      "VOC-098",
+      "VOC-105",
+      "VOC-165",
+      "VOC-168"
+    ]
+  },
+  "grammar": {
+    "patternsBelow4Examples": [],
+    "minExamples": 4
+  },
+  "kanji": {
+    "usageNoteFilled": 135,
+    "orphanFromLessonLinks": [
+      "KAN-019",
+      "KAN-020",
+      "KAN-021",
+      "KAN-022",
+      "KAN-023",
+      "KAN-024",
+      "KAN-032",
+      "KAN-033",
+      "KAN-037",
+      "KAN-038",
+      "KAN-039",
+      "KAN-040",
+      "KAN-041",
+      "KAN-042",
+      "KAN-043",
+      "KAN-044",
+      "KAN-045",
+      "KAN-060",
+      "KAN-067",
+      "KAN-071",
+      "KAN-073",
+      "KAN-074",
+      "KAN-075",
+      "KAN-078",
+      "KAN-079",
+      "KAN-086",
+      "KAN-087",
+      "KAN-088",
+      "KAN-089",
+      "KAN-090",
+      "KAN-091",
+      "KAN-092",
+      "KAN-093",
+      "KAN-094",
+      "KAN-095",
+      "KAN-096",
+      "KAN-097",
+      "KAN-098",
+      "KAN-099",
+      "KAN-100"
+    ]
+  },
+  "questions": {
+    "byType": {
+      "flashcard": 1101,
+      "character_recognition": 73,
+      "multiple_choice": 167,
+      "true_false": 102,
+      "typing_answer": 80,
+      "matching": 40,
+      "vocabulary_recall": 72,
+      "fill_in_blank": 127,
+      "reading_comprehension": 157,
+      "sentence_arrangement": 40,
+      "reading": 46,
+      "listening_comprehension": 72
+    },
+    "byDifficultyRaw": {
+      "easy": 1619,
+      "medium": 440,
+      "hard": 18
+    },
+    "scorable": 976,
+    "scorableByDifficulty": {
+      "easy": 518,
+      "medium": 440,
+      "hard": 18
+    }
+  },
+  "passages": {
+    "readingByType": {
+      "words": 5,
+      "sentences": 8,
+      "dialogue": 11,
+      "paragraph": 10,
+      "diary": 9,
+      "notice": 18,
+      "email": 8,
+      "announcement": 6
+    },
+    "readingBelow2Questions": [
+      "RDG-003",
+      "RDG-006",
+      "RDG-009",
+      "RDG-012",
+      "RDG-015",
+      "RDG-018",
+      "RDG-046",
+      "RDG-047",
+      "RDG-048",
+      "RDG-049",
+      "RDG-050",
+      "RDG-051",
+      "RDG-052",
+      "RDG-053",
+      "RDG-054",
+      "RDG-055",
+      "RDG-056",
+      "RDG-057",
+      "RDG-058",
+      "RDG-059",
+      "RDG-060",
+      "RDG-061",
+      "RDG-062",
+      "RDG-063",
+      "RDG-064",
+      "RDG-065",
+      "RDG-066",
+      "RDG-067",
+      "RDG-068",
+      "RDG-069",
+      "RDG-070",
+      "RDG-071",
+      "RDG-072",
+      "RDG-073",
+      "RDG-074",
+      "RDG-075"
+    ],
+    "listeningBelow3Questions": [
+      "LST-002",
+      "LST-003",
+      "LST-005",
+      "LST-007",
+      "LST-008",
+      "LST-009",
+      "LST-011",
+      "LST-012",
+      "LST-014",
+      "LST-015",
+      "LST-018",
+      "LST-022",
+      "LST-023",
+      "LST-026",
+      "LST-027",
+      "LST-028",
+      "LST-029",
+      "LST-030",
+      "LST-031",
+      "LST-032",
+      "LST-033",
+      "LST-034",
+      "LST-035",
+      "LST-036",
+      "LST-037",
+      "LST-038",
+      "LST-039",
+      "LST-040",
+      "LST-041",
+      "LST-042",
+      "LST-043",
+      "LST-044",
+      "LST-045",
+      "LST-046",
+      "LST-047",
+      "LST-048",
+      "LST-049",
+      "LST-050",
+      "LST-051",
+      "LST-052"
+    ],
+    "listeningAudioStatus": {
+      "available": 52
+    }
+  },
+  "simulations": {
+    "slots": 120,
+    "unique": 115,
+    "reusedIds": [
+      "QST-JLP-0036",
+      "QST-JLP-0073",
+      "QST-JLP-0110"
+    ],
+    "perSim": [
+      {
+        "id": "SIM-001",
+        "questions": 40
+      },
+      {
+        "id": "SIM-002",
+        "questions": 40
+      },
+      {
+        "id": "SIM-003",
+        "questions": 40
+      }
+    ]
+  },
+  "verbs": {
+    "vocabVerbs": 142,
+    "trainerVerbs": 142,
+    "vocabVerbsMissingFromTrainer": [],
+    "trainerNotInVocab": []
+  }
+}

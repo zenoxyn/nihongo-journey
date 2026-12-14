@@ -28,6 +28,70 @@
           "romaji": "hitotsu",
           "meaning_id": "satu buah",
           "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-797",
+          "word": "二つ",
+          "reading": "ふたつ",
+          "romaji": "futatsu",
+          "meaning_id": "dua",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-836",
+          "word": "五つ",
+          "reading": "いつつ",
+          "romaji": "itsutsu",
+          "meaning_id": "lima",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-862",
+          "word": "九つ",
+          "reading": "ここのつ",
+          "romaji": "kokonotsu",
+          "meaning_id": "sembilan",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-888",
+          "word": "三つ",
+          "reading": "みっつ",
+          "romaji": "mittsu",
+          "meaning_id": "tiga buah",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-895",
+          "word": "六つ",
+          "reading": "むっつ",
+          "romaji": "muttsu",
+          "meaning_id": "enam buah",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-899",
+          "word": "七つ",
+          "reading": "ななつ",
+          "romaji": "nanatsu",
+          "meaning_id": "tujuh buah",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-993",
+          "word": "八つ",
+          "reading": "やっつ",
+          "romaji": "yattsu",
+          "meaning_id": "delapan buah",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-997",
+          "word": "四つ",
+          "reading": "よつ",
+          "romaji": "yotsu",
+          "meaning_id": "empat buah",
+          "pos": "kata bantu hitung"
         }
       ]
     },
@@ -72,6 +136,38 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-047"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-797"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-836"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-862"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-888"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-895"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-899"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-993"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-997"
     }
   ],
   "prerequisites": [
@@ -82,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "0cc0ab1ad9588c2963ec825aa2aa2b66240defefc22f7ed772a061bf8bacfa45"
+  "contentHash": "7f79a625d367bd35c1590c0bf04983dbfa9db8e6684dfff6e21e9109248f3564"
 }

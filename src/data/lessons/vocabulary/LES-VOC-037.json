@@ -28,6 +28,70 @@
           "romaji": "kore",
           "meaning_id": "ini (benda dekat pembicara)",
           "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-734",
+          "word": "それ",
+          "reading": "それ",
+          "romaji": "sore",
+          "meaning_id": "itu (benda dekat lawan bicara)",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-735",
+          "word": "あれ",
+          "reading": "あれ",
+          "romaji": "are",
+          "meaning_id": "itu (benda jauh dari keduanya)",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-744",
+          "word": "この",
+          "reading": "この",
+          "romaji": "kono",
+          "meaning_id": "ini (sebelum kata benda)",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-745",
+          "word": "その",
+          "reading": "その",
+          "romaji": "sono",
+          "meaning_id": "itu (sebelum kata benda)",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-746",
+          "word": "あの",
+          "reading": "あの",
+          "romaji": "ano",
+          "meaning_id": "itu jauh (sebelum kata benda)",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-747",
+          "word": "どの",
+          "reading": "どの",
+          "romaji": "dono",
+          "meaning_id": "yang mana (sebelum kata benda)",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-865",
+          "word": "こんな",
+          "reading": "こんな",
+          "romaji": "konna",
+          "meaning_id": "seperti ini",
+          "pos": "kata tunjuk"
+        },
+        {
+          "vocab_id": "VOC-893",
+          "word": "向こう",
+          "reading": "むこう",
+          "romaji": "mukō",
+          "meaning_id": "seberang sana",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +136,38 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-044"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-734"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-735"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-744"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-745"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-746"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-747"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-865"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-893"
     }
   ],
   "prerequisites": [
@@ -82,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "e4a0c606be1a1d9c0ed54f733b973ff41286d34e658c94ab235fc01ea791b642"
+  "contentHash": "0faa58fd3c1422de906d7fc20c82aa681587616917f7f85ceeed947de19eeb19"
 }

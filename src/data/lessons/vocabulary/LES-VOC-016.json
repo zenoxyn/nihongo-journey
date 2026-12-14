@@ -140,6 +140,94 @@
           "romaji": "osara",
           "meaning_id": "piring",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-805",
+          "word": "灰皿",
+          "reading": "はいざら",
+          "romaji": "haizara",
+          "meaning_id": "asbak",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-842",
+          "word": "花瓶",
+          "reading": "かびん",
+          "romaji": "kabin",
+          "meaning_id": "vas bunga",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-876",
+          "word": "マッチ",
+          "reading": "マッチ",
+          "romaji": "macchi",
+          "meaning_id": "korek api",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-947",
+          "word": "背広",
+          "reading": "せびろ",
+          "romaji": "sebiro",
+          "meaning_id": "jas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-949",
+          "word": "洗濯",
+          "reading": "せんたく",
+          "romaji": "sentaku",
+          "meaning_id": "cucian",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-950",
+          "word": "シャワー",
+          "reading": "シャワー",
+          "romaji": "shawā",
+          "meaning_id": "shower",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-959",
+          "word": "掃除",
+          "reading": "そうじ",
+          "romaji": "sōji",
+          "meaning_id": "membersihkan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-961",
+          "word": "ストーブ",
+          "reading": "ストーブ",
+          "romaji": "sutōbu",
+          "meaning_id": "alat pemanas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-963",
+          "word": "たばこ",
+          "reading": "たばこ",
+          "romaji": "tabako",
+          "meaning_id": "rokok",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-988",
+          "word": "ワイシャツ",
+          "reading": "ワイシャツ",
+          "romaji": "waishatsu",
+          "meaning_id": "kemeja",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-998",
+          "word": "洋服",
+          "reading": "ようふく",
+          "romaji": "yōfuku",
+          "meaning_id": "pakaian barat",
+          "pos": "kata benda"
         }
       ]
     },
@@ -240,6 +328,50 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-614"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-805"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-842"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-876"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-947"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-949"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-950"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-959"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-961"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-963"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-988"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-998"
     }
   ],
   "prerequisites": [
@@ -250,5 +382,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "25aba3d413e0ff1c0a7676d61e9d1c07a96aa5b363115a2d8bf05cfc0ad2deaa"
+  "contentHash": "dd98f9a282d76cc794905e101d0c6898edf594242215b9ceea03a31b107f7fa5"
 }

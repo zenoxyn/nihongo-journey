@@ -92,6 +92,118 @@
           "romaji": "ryokō",
           "meaning_id": "perjalanan wisata",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-791",
+          "word": "絵",
+          "reading": "え",
+          "romaji": "e",
+          "meaning_id": "gambar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-794",
+          "word": "フィルム",
+          "reading": "フィルム",
+          "romaji": "firumu",
+          "meaning_id": "film",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-803",
+          "word": "ギター",
+          "reading": "ギター",
+          "romaji": "gitā",
+          "meaning_id": "gitar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-817",
+          "word": "弾く",
+          "reading": "ひく",
+          "romaji": "hiku",
+          "meaning_id": "memainkan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-847",
+          "word": "カメラ",
+          "reading": "カメラ",
+          "romaji": "kamera",
+          "meaning_id": "kamera",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-907",
+          "word": "ニュース",
+          "reading": "ニュース",
+          "romaji": "nyūsu",
+          "meaning_id": "berita",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-928",
+          "word": "パーティー",
+          "reading": "パーティー",
+          "romaji": "pātī",
+          "meaning_id": "pesta",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-934",
+          "word": "プール",
+          "reading": "プール",
+          "romaji": "pūru",
+          "meaning_id": "kolam renang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-935",
+          "word": "ラジオ",
+          "reading": "ラジオ",
+          "romaji": "rajio",
+          "meaning_id": "radio",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-936",
+          "word": "レコード",
+          "reading": "レコード",
+          "romaji": "rekōdo",
+          "meaning_id": "piringan hitam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-943",
+          "word": "散歩",
+          "reading": "さんぽ",
+          "romaji": "sanpo",
+          "meaning_id": "jalan-jalan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-953",
+          "word": "新聞",
+          "reading": "しんぶん",
+          "romaji": "shinbun",
+          "meaning_id": "koran",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-987",
+          "word": "歌",
+          "reading": "うた",
+          "romaji": "uta",
+          "meaning_id": "lagu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-1002",
+          "word": "雑誌",
+          "reading": "ざっし",
+          "romaji": "zasshi",
+          "meaning_id": "majalah",
+          "pos": "kata benda"
         }
       ]
     },
@@ -168,6 +280,62 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-429"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-791"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-794"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-803"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-817"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-847"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-907"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-928"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-934"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-935"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-936"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-943"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-953"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-987"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-1002"
     }
   ],
   "prerequisites": [
@@ -178,5 +346,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "fbac498f537e6a2cf60ed95e6e32fa656f64a46be5e82b235a0adfb6bbeb64c6"
+  "contentHash": "a2f2cfa0a14e2605dbd1f9cf267fe127c03ff8f60c158b7f8a3e02025b6d8cf1"
 }

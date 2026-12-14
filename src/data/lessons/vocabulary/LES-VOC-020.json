@@ -28,6 +28,14 @@
           "romaji": "toshokan",
           "meaning_id": "perpustakaan",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-933",
+          "word": "ポスト",
+          "reading": "ポスト",
+          "romaji": "posuto",
+          "meaning_id": "kotak pos",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +80,10 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-027"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-933"
     }
   ],
   "prerequisites": [
@@ -82,5 +94,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "a233b6e0b775e0ad6c7583c18f22e9f51a5c70709999f093bc59593fd319b619"
+  "contentHash": "1275521397265c9ffa85be3f3de202664c60c65fea740ca29a2a00cd2a9a1341"
 }

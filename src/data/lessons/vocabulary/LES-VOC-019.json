@@ -28,6 +28,86 @@
           "romaji": "eki",
           "meaning_id": "stasiun",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-830",
+          "word": "入口",
+          "reading": "いりぐち",
+          "romaji": "iriguchi",
+          "meaning_id": "pintu masuk",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-868",
+          "word": "交番",
+          "reading": "こうばん",
+          "romaji": "kōban",
+          "meaning_id": "pos polisi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-877",
+          "word": "町",
+          "reading": "まち",
+          "romaji": "machi",
+          "meaning_id": "kota",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-889",
+          "word": "門",
+          "reading": "もん",
+          "romaji": "mon",
+          "meaning_id": "gerbang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-894",
+          "word": "村",
+          "reading": "むら",
+          "romaji": "mura",
+          "meaning_id": "desa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-903",
+          "word": "西",
+          "reading": "にし",
+          "romaji": "nishi",
+          "meaning_id": "barat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-956",
+          "word": "食堂",
+          "reading": "しょくどう",
+          "romaji": "shokudō",
+          "meaning_id": "ruang makan; kantin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-967",
+          "word": "大使館",
+          "reading": "たいしかん",
+          "romaji": "taishikan",
+          "meaning_id": "kedutaan besar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-969",
+          "word": "建物",
+          "reading": "たてもの",
+          "romaji": "tatemono",
+          "meaning_id": "bangunan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-978",
+          "word": "隣",
+          "reading": "となり",
+          "romaji": "tonari",
+          "meaning_id": "di sebelah",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +152,46 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-026"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-830"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-868"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-877"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-889"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-894"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-903"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-956"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-967"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-969"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-978"
     }
   ],
   "prerequisites": [
@@ -82,5 +202,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "27ff6962f50b5d88b777023a1b78ac8747898ae3d97759faa7d9dbeeae66a545"
+  "contentHash": "aae47fe3bc446fd5a4db02b418e22cc1753f2136b529aae8a66e98741a3f38b8"
 }

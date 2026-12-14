@@ -804,6 +804,142 @@
           "romaji": "ashi",
           "meaning_id": "kaki",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-788",
+          "word": "出口",
+          "reading": "でぐち",
+          "romaji": "deguchi",
+          "meaning_id": "pintu keluar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-793",
+          "word": "エレベーター",
+          "reading": "エレベーター",
+          "romaji": "erebētā",
+          "meaning_id": "lift",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-796",
+          "word": "降る",
+          "reading": "ふる",
+          "romaji": "furu",
+          "meaning_id": "turun (hujan/salju)",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-800",
+          "word": "外国",
+          "reading": "がいこく",
+          "romaji": "gaikoku",
+          "meaning_id": "negara asing",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-810",
+          "word": "晴れる",
+          "reading": "はれる",
+          "romaji": "hareru",
+          "meaning_id": "cerah",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-813",
+          "word": "辺",
+          "reading": "へん",
+          "romaji": "hen",
+          "meaning_id": "daerah sekitar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-814",
+          "word": "左",
+          "reading": "ひだり",
+          "romaji": "hidari",
+          "meaning_id": "kiri",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-815",
+          "word": "東",
+          "reading": "ひがし",
+          "romaji": "higashi",
+          "meaning_id": "timur",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-827",
+          "word": "池",
+          "reading": "いけ",
+          "romaji": "ike",
+          "meaning_id": "kolam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-843",
+          "word": "角",
+          "reading": "かど",
+          "romaji": "kado",
+          "meaning_id": "sudut",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-858",
+          "word": "北",
+          "reading": "きた",
+          "romaji": "kita",
+          "meaning_id": "utara",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-869",
+          "word": "交差点",
+          "reading": "こうさてん",
+          "romaji": "kōsaten",
+          "meaning_id": "persimpangan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-871",
+          "word": "曇る",
+          "reading": "くもる",
+          "romaji": "kumoru",
+          "meaning_id": "mendung",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-872",
+          "word": "国",
+          "reading": "くに",
+          "romaji": "kuni",
+          "meaning_id": "negara",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-878",
+          "word": "前",
+          "reading": "まえ",
+          "romaji": "mae",
+          "meaning_id": "depan; sebelum",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-885",
+          "word": "右",
+          "reading": "みぎ",
+          "romaji": "migi",
+          "meaning_id": "kanan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-887",
+          "word": "南",
+          "reading": "みなみ",
+          "romaji": "minami",
+          "meaning_id": "selatan",
+          "pos": "kata benda"
         }
       ]
     },
@@ -1250,6 +1386,74 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-182"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-788"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-793"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-796"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-800"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-810"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-813"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-814"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-815"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-827"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-843"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-858"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-869"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-871"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-872"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-878"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-885"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-887"
     }
   ],
   "prerequisites": [],
@@ -1258,5 +1462,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "c10a486bb956fd95028d496812bda346fb93365cce7585315089c7668e7ff34a"
+  "contentHash": "51ae459ac6ef5aa91ddf39c88010ab5b1b51efcce614c07f24305ad1e56947d4"
 }

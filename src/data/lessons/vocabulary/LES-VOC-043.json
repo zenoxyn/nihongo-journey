@@ -228,6 +228,86 @@
           "romaji": "ikutsu",
           "meaning_id": "berapa banyak / berapa buah",
           "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-765",
+          "word": "個",
+          "reading": "こ",
+          "romaji": "ko",
+          "meaning_id": "kata bantu bilangan untuk benda umum (~ko)",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-767",
+          "word": "冊",
+          "reading": "さつ",
+          "romaji": "satsu",
+          "meaning_id": "kata bantu bilangan untuk buku (~satsu)",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-768",
+          "word": "台",
+          "reading": "だい",
+          "romaji": "dai",
+          "meaning_id": "kata bantu bilangan untuk kendaraan dan mesin (~dai)",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-775",
+          "word": "番号",
+          "reading": "ばんごう",
+          "romaji": "bangō",
+          "meaning_id": "nomor",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-804",
+          "word": "グラム",
+          "reading": "グラム",
+          "romaji": "guramu",
+          "meaning_id": "gram",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-809",
+          "word": "半分",
+          "reading": "はんぶん",
+          "romaji": "hanbun",
+          "meaning_id": "setengah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-824",
+          "word": "一番",
+          "reading": "いちばん",
+          "romaji": "ichiban",
+          "meaning_id": "nomor satu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-856",
+          "word": "キログラム",
+          "reading": "キログラム",
+          "romaji": "kiroguramu",
+          "meaning_id": "kilogram",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-857",
+          "word": "キロメートル",
+          "reading": "キロメートル",
+          "romaji": "kiromētoru",
+          "meaning_id": "kilometer",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-883",
+          "word": "メートル",
+          "reading": "メートル",
+          "romaji": "mētoru",
+          "meaning_id": "meter",
+          "pos": "kata benda"
         }
       ]
     },
@@ -386,6 +466,46 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-077"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-765"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-767"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-768"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-775"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-804"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-809"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-824"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-856"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-857"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-883"
     }
   ],
   "prerequisites": [],
@@ -394,5 +514,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "024c751e2850b0fa76606fb34cd56674b3fe25838dfdb97bf9cd34f6bb592e7f"
+  "contentHash": "0fc3f76ea8b66f47dda7937eb5944d3e8290d5eaea2ae4404542305000cbb2cb"
 }

@@ -1020,6 +1020,22 @@
           "romaji": "jisho",
           "meaning_id": "kamus",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-845",
+          "word": "買い物",
+          "reading": "かいもの",
+          "romaji": "kaimono",
+          "meaning_id": "belanja",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-990",
+          "word": "八百屋",
+          "reading": "やおや",
+          "romaji": "yaoya",
+          "meaning_id": "toko sayur (dan buah)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -1574,6 +1590,14 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-121"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-845"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-990"
     }
   ],
   "prerequisites": [],
@@ -1582,5 +1606,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "566bc1a089ebfa4a256413437a80d81fd0dd1811ca68dadb79fadc833ec3a21a"
+  "contentHash": "933878e1d4b0f69cd4d1aca18859a95117b961e22bd35c5f29e5f2920e20b40b"
 }

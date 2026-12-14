@@ -172,6 +172,86 @@
           "romaji": "hazukashii",
           "meaning_id": "malu",
           "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-770",
+          "word": "危ない",
+          "reading": "あぶない",
+          "romaji": "abunai",
+          "meaning_id": "berbahaya",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-798",
+          "word": "太い",
+          "reading": "ふとい",
+          "romaji": "futoi",
+          "meaning_id": "tebal",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-822",
+          "word": "欲しい",
+          "reading": "ほしい",
+          "romaji": "hoshii",
+          "meaning_id": "ingin",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-834",
+          "word": "痛い",
+          "reading": "いたい",
+          "romaji": "itai",
+          "meaning_id": "sakit",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-851",
+          "word": "可愛い",
+          "reading": "かわいい",
+          "romaji": "kawaii",
+          "meaning_id": "lucu",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-906",
+          "word": "温い",
+          "reading": "ぬるい",
+          "romaji": "nurui",
+          "meaning_id": "suam-suam kuku",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-914",
+          "word": "面白い",
+          "reading": "おもしろい",
+          "romaji": "omoshiroi",
+          "meaning_id": "menarik; lucu",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-983",
+          "word": "詰まらない",
+          "reading": "つまらない",
+          "romaji": "tsumaranai",
+          "meaning_id": "membosankan",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-989",
+          "word": "悪い",
+          "reading": "わるい",
+          "romaji": "warui",
+          "meaning_id": "buruk",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-994",
+          "word": "良い",
+          "reading": "よい",
+          "romaji": "yoi",
+          "meaning_id": "baik",
+          "pos": "kata sifat-i"
         }
       ]
     },
@@ -288,6 +368,46 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-581"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-770"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-798"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-822"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-834"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-851"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-906"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-914"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-983"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-989"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-994"
     }
   ],
   "prerequisites": [
@@ -298,5 +418,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "ba666ab95a7911aa8bf7cc9036a1f913ef04f4be46772b8d97a0dc210bead02c"
+  "contentHash": "303099994c1da466e14ba7a0d1d3120b5ac58eebaefd4ad7caf11c558b174479"
 }

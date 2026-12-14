@@ -140,6 +140,146 @@
             }
           ],
           "audio_path": "/audio/listening/LST-005.mp3"
+        },
+        {
+          "id": "LST-039",
+          "title": "Membedakan panjang vokal: paman dan kakek",
+          "type": "sound",
+          "level": "L1",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "おじさん",
+              "reading": "おじさん",
+              "romaji": "Ojisan",
+              "translationId": "paman"
+            },
+            {
+              "speaker": "A",
+              "japanese": "おじいさん",
+              "reading": "おじいさん",
+              "romaji": "Ojīsan",
+              "translationId": "kakek"
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "おじさん"
+            },
+            {
+              "speaker": "A",
+              "text": "おじいさん"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-039.mp3"
+        },
+        {
+          "id": "LST-040",
+          "title": "Membedakan bunyi tsu dan su",
+          "type": "sound",
+          "level": "L1",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "つき",
+              "reading": "つき",
+              "romaji": "Tsuki",
+              "translationId": "bulan"
+            },
+            {
+              "speaker": "A",
+              "japanese": "すき",
+              "reading": "すき",
+              "romaji": "Suki",
+              "translationId": "suka"
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "つき"
+            },
+            {
+              "speaker": "A",
+              "text": "すき"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-040.mp3"
+        },
+        {
+          "id": "LST-051",
+          "title": "Membedakan bunyi zu dan ji: lonceng dan garis",
+          "type": "sound",
+          "level": "L1",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "すず",
+              "reading": "すず",
+              "romaji": "Suzu",
+              "translationId": "lonceng"
+            },
+            {
+              "speaker": "A",
+              "japanese": "すじ",
+              "reading": "すじ",
+              "romaji": "Suji",
+              "translationId": "garis"
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "すず"
+            },
+            {
+              "speaker": "A",
+              "text": "すじ"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-051.mp3"
+        },
+        {
+          "id": "LST-052",
+          "title": "Membedakan panjang vokal: burung dan jalan",
+          "type": "sound",
+          "level": "L1",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "とり",
+              "reading": "とり",
+              "romaji": "Tori",
+              "translationId": "burung"
+            },
+            {
+              "speaker": "A",
+              "japanese": "とおり",
+              "reading": "とおり",
+              "romaji": "Tōri",
+              "translationId": "jalan"
+            }
+          ],
+          "vocabulary": [],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "とり"
+            },
+            {
+              "speaker": "A",
+              "text": "とおり"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-052.mp3"
         }
       ]
     },
@@ -176,5 +316,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "24738133b2c14507c20ecd3c5b2e7bfddf7901a61b27e24f1b845c0952b5a734"
+  "contentHash": "baf3dc23202a871472aa919fab2ee79585ed0d00562694ee5b1e5fbe1edbac88"
 }

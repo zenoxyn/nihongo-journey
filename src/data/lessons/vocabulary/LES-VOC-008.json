@@ -124,6 +124,38 @@
           "romaji": "fūfu",
           "meaning_id": "suami istri",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-850",
+          "word": "家庭",
+          "reading": "かてい",
+          "romaji": "katei",
+          "meaning_id": "keluarga",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-875",
+          "word": "兄弟",
+          "reading": "きょうだい",
+          "romaji": "kyōdai",
+          "meaning_id": "saudara kandung",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-908",
+          "word": "伯母さん",
+          "reading": "おばさん",
+          "romaji": "obasan",
+          "meaning_id": "bibi (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-910",
+          "word": "伯父さん",
+          "reading": "おじさん",
+          "romaji": "ojisan",
+          "meaning_id": "paman (sopan)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -216,6 +248,22 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-362"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-850"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-875"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-908"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-910"
     }
   ],
   "prerequisites": [
@@ -226,5 +274,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "cd6b40b7fe20d291e6c9e8cfed3a6baebbb9d3b6322f30c14b6489c625dcafcb"
+  "contentHash": "8dbd86647f0973035052dd6530c036a49a4a1c74ede430d84aff132a2fcdcb9f"
 }

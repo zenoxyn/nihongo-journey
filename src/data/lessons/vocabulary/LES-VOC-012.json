@@ -36,6 +36,102 @@
           "romaji": "gakusei",
           "meaning_id": "pelajar / mahasiswa",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-777",
+          "word": "ボールペン",
+          "reading": "ボールペン",
+          "romaji": "bōrupen",
+          "meaning_id": "pulpen",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-779",
+          "word": "文章",
+          "reading": "ぶんしょう",
+          "romaji": "bunshō",
+          "meaning_id": "kalimat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-839",
+          "word": "字引",
+          "reading": "じびき",
+          "romaji": "jibiki",
+          "meaning_id": "kamus",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-866",
+          "word": "コピー",
+          "reading": "コピー",
+          "romaji": "kopī",
+          "meaning_id": "fotokopi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-873",
+          "word": "クラス",
+          "reading": "クラス",
+          "romaji": "kurasu",
+          "meaning_id": "kelas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-879",
+          "word": "万年筆",
+          "reading": "まんねんひつ",
+          "romaji": "mannenhitsu",
+          "meaning_id": "pena tinta",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-929",
+          "word": "ページ",
+          "reading": "ページ",
+          "romaji": "pēji",
+          "meaning_id": "halaman",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-930",
+          "word": "ペン",
+          "reading": "ペン",
+          "romaji": "pen",
+          "meaning_id": "pulpen",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-937",
+          "word": "練習",
+          "reading": "れんしゅう",
+          "romaji": "renshū",
+          "meaning_id": "latihan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-942",
+          "word": "作文",
+          "reading": "さくぶん",
+          "romaji": "sakubun",
+          "meaning_id": "karangan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-948",
+          "word": "生徒",
+          "reading": "せいと",
+          "romaji": "seito",
+          "meaning_id": "siswa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-972",
+          "word": "テスト",
+          "reading": "テスト",
+          "romaji": "tesuto",
+          "meaning_id": "tes",
+          "pos": "kata benda"
         }
       ]
     },
@@ -90,6 +186,54 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-019"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-777"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-779"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-839"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-866"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-873"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-879"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-929"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-930"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-937"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-942"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-948"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-972"
     }
   ],
   "prerequisites": [
@@ -100,5 +244,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "76f5e049dc4e11a1bb7be89736f136f587c3baf9f0b7254c2df066a7f418bdec"
+  "contentHash": "f97045fc3c6ab18d5961c728d44608f7c88a9aaa223a042ee3cec773f6387d3e"
 }

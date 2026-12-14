@@ -26,6 +26,12 @@
           "name": "Kata tanya dasar (なに・だれ・いつ・どこ)",
           "structure": "Kata tanya + partikel + Predikat か",
           "function": "Menanyakan informasi spesifik"
+        },
+        {
+          "grammar_id": "GRA-064",
+          "name": "〜か dan 〜も〜ない: seseorang/sesuatu dan tidak seorang pun/tidak apa pun",
+          "structure": "だれか・なにか + V-ます (kalimat positif atau pertanyaan) / だれも・なにも + V-ません (kalimat negatif)",
+          "function": "Menyatakan ada seseorang atau sesuatu (dengan 〜か), atau tidak ada sama sekali (dengan 〜も yang berpasangan dengan verba negatif)"
         }
       ]
     },
@@ -68,6 +74,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-006"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-064"
     }
   ],
   "prerequisites": [
@@ -77,5 +87,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "3acf843033c9a600385c946542b0d570afbe6952269e6e3daf9eb0ef555ccf77"
+  "contentHash": "cae9c7f64e2eda456076b84875480dbaec464f44e55096673b590b0fbb305ba1"
 }

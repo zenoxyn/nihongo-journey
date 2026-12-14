@@ -188,6 +188,46 @@
           "romaji": "hakkiri",
           "meaning_id": "dengan jelas",
           "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-784",
+          "word": "ちょっと",
+          "reading": "ちょっと",
+          "romaji": "chotto",
+          "meaning_id": "sedikit",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-785",
+          "word": "丁度",
+          "reading": "ちょうど",
+          "romaji": "chōdo",
+          "meaning_id": "tepat",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-787",
+          "word": "だんだん",
+          "reading": "だんだん",
+          "romaji": "dandan",
+          "meaning_id": "perlahan-lahan",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-806",
+          "word": "初めて",
+          "reading": "はじめて",
+          "romaji": "hajimete",
+          "meaning_id": "untuk pertama kali",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-965",
+          "word": "多分",
+          "reading": "たぶん",
+          "romaji": "tabun",
+          "meaning_id": "mungkin",
+          "pos": "kata keterangan"
         }
       ]
     },
@@ -312,6 +352,26 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-733"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-784"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-785"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-787"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-806"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-965"
     }
   ],
   "prerequisites": [
@@ -322,5 +382,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "8bcffe81a6e8e26e8677f3fb037beaf88fe7c253e20a3885d59a774c3efea96c"
+  "contentHash": "990aa32bed4bf63b55bdc82de86ca879da35d672e134683c6dbacd27a896bd60"
 }

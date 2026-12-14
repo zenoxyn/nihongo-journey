@@ -172,6 +172,22 @@
           "romaji": "kanashii",
           "meaning_id": "sedih",
           "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-880",
+          "word": "丸い",
+          "reading": "まるい",
+          "romaji": "marui",
+          "meaning_id": "bulat",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-882",
+          "word": "不味い",
+          "reading": "まずい",
+          "romaji": "mazui",
+          "meaning_id": "tidak enak",
+          "pos": "kata sifat-i"
         }
       ]
     },
@@ -288,6 +304,14 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-583"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-880"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-882"
     }
   ],
   "prerequisites": [
@@ -298,5 +322,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "ff4e768d9dcf333f1f9e33439144ac9a804f252beb95bfb3cc3aad1f4c8614e4"
+  "contentHash": "dbea1a98a2eb0c303e0a28b89ba886cf714ffffffc4ef00fa1a387305929b19b"
 }

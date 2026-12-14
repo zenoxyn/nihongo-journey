@@ -33,6 +33,12 @@
           "name": "Bentuk lampau & tanya: でした / ですか",
           "structure": "N1 は N2 でした / N1 は N2 ですか",
           "function": "Menyatakan lampau atau kalimat tanya"
+        },
+        {
+          "grammar_id": "GRA-068",
+          "name": "〜か〜か: memilih di antara dua hal",
+          "structure": "N か N か / V-辞書形 か V-辞書形 か",
+          "function": "Menanyakan atau menyatakan pilihan di antara dua hal"
         }
       ]
     },
@@ -92,6 +98,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-004"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-068"
     }
   ],
   "prerequisites": [
@@ -101,5 +111,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "cbf18c3403de1a020f441937a7b0071fbfeaa237b164735d376eafefc52fff9e"
+  "contentHash": "f47fdfe3ab6f8a5db7d96d3f2c5a23e545960f790feee72fa92ad446f20de9a9"
 }

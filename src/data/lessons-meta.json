@@ -1446,6 +1446,26 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-720"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-790"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-792"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-870"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-891"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-957"
       }
     ],
     "prerequisites": [
@@ -1568,6 +1588,10 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-721"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-761"
       }
     ],
     "prerequisites": [
@@ -1640,6 +1664,34 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-008"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-748"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-749"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-750"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-751"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-752"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-753"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-840"
       }
     ],
     "prerequisites": [
@@ -1670,6 +1722,10 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-010"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-1004"
       }
     ],
     "prerequisites": [
@@ -1700,6 +1756,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-004"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-068"
       }
     ],
     "prerequisites": [
@@ -1749,6 +1809,22 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-106"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-829"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-975"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-980"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-992"
       }
     ],
     "prerequisites": [
@@ -1825,6 +1901,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-005"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-066"
       }
     ],
     "prerequisites": [
@@ -1874,6 +1954,42 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-102"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-892"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-900"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-927"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-944"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-979"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-982"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-995"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-999"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-1000"
       }
     ],
     "prerequisites": [
@@ -1948,6 +2064,22 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-362"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-850"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-875"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-908"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-910"
       }
     ],
     "prerequisites": [
@@ -1974,6 +2106,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-006"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-064"
       }
     ],
     "prerequisites": [
@@ -2043,6 +2179,26 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-361"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-912"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-916"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-917"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-919"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-925"
       }
     ],
     "prerequisites": [
@@ -2097,6 +2253,66 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-369"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-762"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-763"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-764"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-801"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-811"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-819"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-852"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-853"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-913"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-918"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-921"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-924"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-926"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-938"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-951"
       }
     ],
     "prerequisites": [
@@ -2127,6 +2343,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-055"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-069"
       }
     ],
     "prerequisites": [
@@ -2182,6 +2402,54 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-019"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-777"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-779"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-839"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-866"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-873"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-879"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-929"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-930"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-937"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-942"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-948"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-972"
       }
     ],
     "prerequisites": [
@@ -2212,6 +2480,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-048"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-065"
       }
     ],
     "prerequisites": [
@@ -2317,6 +2589,26 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-615"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-773"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-802"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-844"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-904"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-973"
       }
     ],
     "prerequisites": [
@@ -2403,6 +2695,10 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-616"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-923"
       }
     ],
     "prerequisites": [
@@ -2522,6 +2818,38 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-617"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-778"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-890"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-896"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-911"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-932"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-960"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-970"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-971"
       }
     ],
     "prerequisites": [
@@ -2604,6 +2932,50 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-614"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-805"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-842"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-876"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-947"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-949"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-950"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-959"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-961"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-963"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-988"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-998"
       }
     ],
     "prerequisites": [
@@ -2630,6 +3002,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-010"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-073"
       }
     ],
     "prerequisites": [
@@ -2687,6 +3063,30 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-132"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-781"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-905"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-909"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-922"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-964"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-1001"
       }
     ],
     "prerequisites": [
@@ -2729,6 +3129,18 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-133"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-795"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-848"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-867"
       }
     ],
     "prerequisites": [
@@ -2788,6 +3200,46 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-026"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-830"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-868"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-877"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-889"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-894"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-903"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-956"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-967"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-969"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-978"
       }
     ],
     "prerequisites": [
@@ -2814,6 +3266,10 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-027"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-933"
       }
     ],
     "prerequisites": [
@@ -2919,6 +3375,10 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-028"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-841"
       }
     ],
     "prerequisites": [
@@ -3045,6 +3505,14 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-435"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-831"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-954"
       }
     ],
     "prerequisites": [
@@ -3071,6 +3539,14 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-031"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-789"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-931"
       }
     ],
     "prerequisites": [
@@ -3207,6 +3683,18 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-032"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-780"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-874"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-946"
       }
     ],
     "prerequisites": [
@@ -3349,6 +3837,78 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-489"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-771"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-772"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-782"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-816"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-846"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-855"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-863"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-884"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-898"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-901"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-902"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-941"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-945"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-952"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-962"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-974"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-977"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-991"
       }
     ],
     "prerequisites": [
@@ -3541,6 +4101,10 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-490"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-984"
       }
     ],
     "prerequisites": [
@@ -3949,6 +4513,62 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-429"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-791"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-794"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-803"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-817"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-847"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-907"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-928"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-934"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-935"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-936"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-943"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-953"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-987"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-1002"
       }
     ],
     "prerequisites": [
@@ -3987,6 +4607,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-047"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-071"
       }
     ],
     "prerequisites": [
@@ -4109,6 +4733,46 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-581"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-770"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-798"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-822"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-834"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-851"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-906"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-914"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-983"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-989"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-994"
       }
     ],
     "prerequisites": [
@@ -4207,6 +4871,18 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-582"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-818"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-823"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-859"
       }
     ],
     "prerequisites": [
@@ -4383,6 +5059,14 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-583"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-880"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-882"
       }
     ],
     "prerequisites": [
@@ -4505,6 +5189,46 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-587"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-783"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-786"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-821"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-832"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-837"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-854"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-881"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-915"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-920"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-966"
       }
     ],
     "prerequisites": [
@@ -4701,6 +5425,26 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-733"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-784"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-785"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-787"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-806"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-965"
       }
     ],
     "prerequisites": [
@@ -4753,6 +5497,18 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-020"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-063"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-070"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-074"
       }
     ],
     "prerequisites": [
@@ -4823,6 +5579,38 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-044"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-734"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-735"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-744"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-745"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-746"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-747"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-865"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-893"
       }
     ],
     "prerequisites": [
@@ -4849,6 +5637,38 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-045"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-736"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-737"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-738"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-739"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-740"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-741"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-742"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-743"
       }
     ],
     "prerequisites": [
@@ -4875,6 +5695,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-021"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-072"
       }
     ],
     "prerequisites": [
@@ -4949,6 +5773,42 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-441"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-754"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-755"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-756"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-757"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-758"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-759"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-760"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-826"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-828"
       }
     ],
     "prerequisites": [
@@ -4975,6 +5835,38 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-047"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-797"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-836"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-862"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-888"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-895"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-899"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-993"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-997"
       }
     ],
     "prerequisites": [
@@ -5009,6 +5901,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-054"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-067"
       }
     ],
     "prerequisites": [
@@ -5105,6 +6001,74 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-049"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-808"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-820"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-833"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-838"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-860"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-897"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-939"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-940"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-955"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-958"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-968"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-976"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-981"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-985"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-986"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-996"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-1003"
       }
     ],
     "prerequisites": [
@@ -5591,6 +6555,46 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-077"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-765"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-767"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-768"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-775"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-804"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-809"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-824"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-856"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-857"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-883"
       }
     ],
     "prerequisites": [],
@@ -5811,6 +6815,46 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-104"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-774"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-799"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-807"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-812"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-825"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-835"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-849"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-861"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-864"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-886"
       }
     ],
     "prerequisites": [],
@@ -6331,6 +7375,14 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-121"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-845"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-990"
       }
     ],
     "prerequisites": [],
@@ -6743,6 +7795,74 @@
       {
         "targetType": "vocabulary",
         "targetId": "VOC-182"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-788"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-793"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-796"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-800"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-810"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-813"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-814"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-815"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-827"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-843"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-858"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-869"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-871"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-872"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-878"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-885"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-887"
       }
     ],
     "prerequisites": [],
@@ -7158,6 +8278,10 @@
       {
         "targetType": "grammar",
         "targetId": "GRA-038"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-062"
       }
     ],
     "prerequisites": [],

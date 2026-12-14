@@ -140,6 +140,434 @@
             }
           ],
           "audio_path": "/audio/listening/LST-015.mp3"
+        },
+        {
+          "id": "LST-032",
+          "title": "Meminta nomor telepon",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "すみません、田中さんの電話番号を教えてください。",
+              "reading": "すみません、たなかさん の でんわばんごう を おしえて ください。",
+              "romaji": "Sumimasen, Tanaka-san no denwabangō o oshiete kudasai.",
+              "translationId": "Permisi, tolong beritahu nomor telepon Tanaka-san."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい。〇九〇 一二三四 五六七八です。",
+              "reading": "はい。ぜろ きゅう ぜろ いち に さん よん ご ろく なな はち です。",
+              "romaji": "Hai. Zero kyū zero ichi ni san yon go roku nana hachi desu.",
+              "translationId": "Ya. Nol sembilan nol satu dua tiga empat lima enam tujuh delapan."
+            },
+            {
+              "speaker": "A",
+              "japanese": "ありがとうございます。もう一度お願いします。",
+              "reading": "ありがとう ございます。もういちど おねがい します。",
+              "romaji": "Arigatō gozaimasu. Mōichido onegaishimasu.",
+              "translationId": "Terima kasih. Sekali lagi, tolong."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい。〇九〇 一二三四 五六七八です。",
+              "reading": "はい。ぜろ きゅう ぜろ いち に さん よん ご ろく なな はち です。",
+              "romaji": "Hai. Zero kyū zero ichi ni san yon go roku nana hachi desu.",
+              "translationId": "Ya. Nol sembilan nol satu dua tiga empat lima enam tujuh delapan."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "電話番号",
+              "reading": "でんわばんごう",
+              "meaningId": "nomor telepon"
+            },
+            {
+              "word": "教える",
+              "reading": "おしえる",
+              "meaningId": "memberi tahu"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "すみません、田中さんの電話番号を教えてください。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい。〇九〇 一二三四 五六七八です。"
+            },
+            {
+              "speaker": "A",
+              "text": "ありがとうございます。もう一度お願いします。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい。〇九〇 一二三四 五六七八です。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-032.mp3"
+        },
+        {
+          "id": "LST-033",
+          "title": "Harga jam dan waktu pengambilan",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "すみません、この時計はいくらですか。",
+              "reading": "すみません、この とけい は いくら です か。",
+              "romaji": "Sumimasen, kono tokei wa ikura desu ka.",
+              "translationId": "Permisi, jam tangan ini berapa harganya?"
+            },
+            {
+              "speaker": "B",
+              "japanese": "八百五十円です。今日は安いですよ。",
+              "reading": "はっぴゃく ごじゅうえん です。きょう は やすい です よ。",
+              "romaji": "Happyaku gojūen desu. Kyō wa yasui desu yo.",
+              "translationId": "Delapan ratus lima puluh yen. Hari ini murah, lho."
+            },
+            {
+              "speaker": "A",
+              "japanese": "じゃ、二つください。明日、午前十時に取りに来ます。",
+              "reading": "じゃ、ふたつ ください。あした、ごぜん じゅうじ に とりに きます。",
+              "romaji": "Ja, futatsu kudasai. Ashita, gozen jūji ni tori ni kimasu.",
+              "translationId": "Kalau begitu, dua ya. Besok saya datang mengambilnya pukul sepuluh pagi."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、ありがとうございます。お待ちしています。",
+              "reading": "はい、ありがとう ございます。おまち しています。",
+              "romaji": "Hai, arigatō gozaimasu. Omachi shite imasu.",
+              "translationId": "Baik, terima kasih. Kami tunggu kedatangannya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "時計",
+              "reading": "とけい",
+              "meaningId": "jam tangan"
+            },
+            {
+              "word": "安い",
+              "reading": "やすい",
+              "meaningId": "murah"
+            },
+            {
+              "word": "円",
+              "reading": "えん",
+              "meaningId": "yen"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "すみません、この時計はいくらですか。"
+            },
+            {
+              "speaker": "B",
+              "text": "八百五十円です。今日は安いですよ。"
+            },
+            {
+              "speaker": "A",
+              "text": "じゃ、二つください。明日、午前十時に取りに来ます。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、ありがとうございます。お待ちしています。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-033.mp3"
+        },
+        {
+          "id": "LST-034",
+          "title": "Menanyakan jadwal rapat lewat telepon",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "もしもし、佐藤さんですか。会議は何時ですか。",
+              "reading": "もしもし、さとうさん です か。かいぎ は なんじ です か。",
+              "romaji": "Moshi moshi, Satō-san desu ka. Kaigi wa nanji desu ka.",
+              "translationId": "Halo, apakah ini Satō-san? Rapatnya jam berapa?"
+            },
+            {
+              "speaker": "B",
+              "japanese": "午後一時です。六月十五日です。",
+              "reading": "ごご いちじ です。ろくがつ じゅうごにち です。",
+              "romaji": "Gogo ichiji desu. Rokugatsu jūgonichi desu.",
+              "translationId": "Pukul satu siang. Tanggal lima belas Juni."
+            },
+            {
+              "speaker": "A",
+              "japanese": "ありがとうございます。午後一時ですね。",
+              "reading": "ありがとう ございます。ごご いちじ ですね。",
+              "romaji": "Arigatō gozaimasu. Gogo ichiji desu ne.",
+              "translationId": "Terima kasih. Pukul satu siang, ya."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、よろしくお願いします。",
+              "reading": "はい、よろしく おねがい します。",
+              "romaji": "Hai, yoroshiku onegaishimasu.",
+              "translationId": "Ya, mohon kerjasamanya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "会議",
+              "reading": "かいぎ",
+              "meaningId": "rapat"
+            },
+            {
+              "word": "午後",
+              "reading": "ごご",
+              "meaningId": "sore"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "もしもし、佐藤さんですか。会議は何時ですか。"
+            },
+            {
+              "speaker": "B",
+              "text": "午後一時です。六月十五日です。"
+            },
+            {
+              "speaker": "A",
+              "text": "ありがとうございます。午後一時ですね。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、よろしくお願いします。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-034.mp3"
+        },
+        {
+          "id": "LST-035",
+          "title": "Reservasi restoran lewat telepon",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "レストランを予約したいです。明日の午後七時、二人でお願いします。",
+              "reading": "レストラン を よやく したい です。あした の ごご しちじ、ふたり で おねがい します。",
+              "romaji": "Resutoran o yoyaku shitai desu. Ashita no gogo shichiji, futari de onegaishimasu.",
+              "translationId": "Saya ingin reservasi restoran. Besok pukul tujuh malam, untuk dua orang, tolong."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい。お名前と電話番号をお願いします。",
+              "reading": "はい。おなまえ と でんわばんごう を おねがい します。",
+              "romaji": "Hai. Onamae to denwabangō o onegaishimasu.",
+              "translationId": "Baik. Nama dan nomor teleponnya, tolong."
+            },
+            {
+              "speaker": "A",
+              "japanese": "山田です。〇八〇 三四五六 七八九〇です。",
+              "reading": "やまだ です。ぜろ はち ぜろ さん よん ご ろく なな はち きゅう ぜろ です。",
+              "romaji": "Yamada desu. Zero hachi zero san yon go roku nana hachi kyū zero desu.",
+              "translationId": "Yamada. Nol delapan nol tiga empat lima enam tujuh delapan sembilan nol."
+            },
+            {
+              "speaker": "B",
+              "japanese": "ありがとうございます。明日、午後七時ですね。",
+              "reading": "ありがとう ございます。あした、ごご しちじ ですね。",
+              "romaji": "Arigatō gozaimasu. Ashita, gogo shichiji desu ne.",
+              "translationId": "Terima kasih. Besok pukul tujuh malam, ya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "予約",
+              "reading": "よやく",
+              "meaningId": "reservasi"
+            },
+            {
+              "word": "電話番号",
+              "reading": "でんわばんごう",
+              "meaningId": "nomor telepon"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "レストランを予約したいです。明日の午後七時、二人でお願いします。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい。お名前と電話番号をお願いします。"
+            },
+            {
+              "speaker": "A",
+              "text": "山田です。〇八〇 三四五六 七八九〇です。"
+            },
+            {
+              "speaker": "B",
+              "text": "ありがとうございます。明日、午後七時ですね。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-035.mp3"
+        },
+        {
+          "id": "LST-049",
+          "title": "Nomor telepon kantor dan jam kontak lewat telepon",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "もしもし、学校の事務所ですか。電話番号を教えてください。",
+              "reading": "もしもし、がっこう の じむしょ です か。でんわばんごう を おしえて ください。",
+              "romaji": "Moshi moshi, gakkō no jimusho desu ka. Denwabangō o oshiete kudasai.",
+              "translationId": "Halo, apakah ini kantor sekolah? Tolong beritahu nomor teleponnya."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい。〇三 三二一 四五六七です。",
+              "reading": "はい。ぜろ さん さん に いち よん ご ろく なな です。",
+              "romaji": "Hai. Zero san san ni ichi yon go roku nana desu.",
+              "translationId": "Ya. Nol tiga tiga dua satu empat lima enam tujuh."
+            },
+            {
+              "speaker": "A",
+              "japanese": "ありがとうございます。今日の午後、電話します。",
+              "reading": "ありがとう ございます。きょう の ごご、でんわ します。",
+              "romaji": "Arigatō gozaimasu. Kyō no gogo, denwa shimasu.",
+              "translationId": "Terima kasih. Sore hari ini saya menelepon."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、かしこまりました。午後三時までにお願いします。",
+              "reading": "はい、かしこまりました。ごご さんじ までに おねがい します。",
+              "romaji": "Hai, kashikomarimashita. Gogo sanji made ni onegaishimasu.",
+              "translationId": "Baik, dimengerti. Mohon sampai pukul tiga sore."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "学校",
+              "reading": "がっこう",
+              "meaningId": "sekolah"
+            },
+            {
+              "word": "事務所",
+              "reading": "じむしょ",
+              "meaningId": "kantor"
+            },
+            {
+              "word": "電話番号",
+              "reading": "でんわばんごう",
+              "meaningId": "nomor telepon"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "もしもし、学校の事務所ですか。電話番号を教えてください。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい。〇三 三二一 四五六七です。"
+            },
+            {
+              "speaker": "A",
+              "text": "ありがとうございます。今日の午後、電話します。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、かしこまりました。午後三時までにお願いします。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-049.mp3"
+        },
+        {
+          "id": "LST-050",
+          "title": "Harga tiket dan waktu keberangkatan lewat telepon",
+          "type": "dialogue",
+          "level": "L2",
+          "audio_status": "available",
+          "lines": [
+            {
+              "speaker": "A",
+              "japanese": "もしもし、飛行機のチケットを買いたいです。",
+              "reading": "もしもし、ひこうき の チケット を かいたい です。",
+              "romaji": "Moshi moshi, hikōki no chiketto o kaitaidesu.",
+              "translationId": "Halo, saya ingin membeli tiket pesawat."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい。東京まで一万二千円です。明日は午前九時出発です。",
+              "reading": "はい。とうきょう まで いちまん にせんえん です。あした は ごぜん くじ しゅっぱつ です。",
+              "romaji": "Hai. Tōkyō made ichiman nisen'en desu. Ashita wa gozen kuji shuppatsu desu.",
+              "translationId": "Ya. Ke Tokyo dua belas ribu yen. Besok berangkat pukul sembilan pagi."
+            },
+            {
+              "speaker": "A",
+              "japanese": "じゃ、一枚ください。九時ですね。",
+              "reading": "じゃ、いちまい ください。くじ ですね。",
+              "romaji": "Ja, ichimai kudasai. Kuji desu ne.",
+              "translationId": "Kalau begitu, satu lembar, tolong. Pukul sembilan, ya."
+            },
+            {
+              "speaker": "B",
+              "japanese": "はい、ありがとうございます。空港でお待ちしています。",
+              "reading": "はい、ありがとう ございます。くうこう で おまち しています。",
+              "romaji": "Hai, arigatō gozaimasu. Kūkō de omachi shite imasu.",
+              "translationId": "Baik, terima kasih. Kami tunggu di bandara."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "飛行機",
+              "reading": "ひこうき",
+              "meaningId": "pesawat terbang"
+            },
+            {
+              "word": "チケット",
+              "reading": "ちけっと",
+              "meaningId": "tiket"
+            },
+            {
+              "word": "円",
+              "reading": "えん",
+              "meaningId": "yen"
+            },
+            {
+              "word": "出発",
+              "reading": "しゅっぱつ",
+              "meaningId": "keberangkatan"
+            }
+          ],
+          "tts_script": [
+            {
+              "speaker": "A",
+              "text": "もしもし、飛行機のチケットを買いたいです。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい。東京まで一万二千円です。明日は午前九時出発です。"
+            },
+            {
+              "speaker": "A",
+              "text": "じゃ、一枚ください。九時ですね。"
+            },
+            {
+              "speaker": "B",
+              "text": "はい、ありがとうございます。空港でお待ちしています。"
+            }
+          ],
+          "audio_path": "/audio/listening/LST-050.mp3"
         }
       ]
     },
@@ -176,5 +604,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "cf3acb66d573632ce28445881a7c01d82f19bed7b44743e11c5dbe75824cd6d9"
+  "contentHash": "65fa8db00bdffb80210144f94b03d1a4e8ec8ac38985c4042d4ce4662912450d"
 }

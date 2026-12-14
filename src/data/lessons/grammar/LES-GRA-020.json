@@ -38,6 +38,12 @@
           "name": "〜くらい・ぐらい: kira-kira ...",
           "structure": "Jumlah・waktu・jarak + くらい／ぐらい + Predikat = kira-kira ...",
           "function": "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ..."
+        },
+        {
+          "grammar_id": "GRA-067",
+          "name": "〜の中で〜が一番: paling di antara kelompok",
+          "structure": "N の中で N が 一番 Adj です",
+          "function": "Menyatakan yang paling di dalam satu kelompok"
         }
       ]
     },
@@ -100,6 +106,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-054"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-067"
     }
   ],
   "prerequisites": [
@@ -109,5 +119,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "ef8dbfd3886c8b2ff164d5182e6cb35184bfeac4446104e418de31a768c6195d"
+  "contentHash": "8e7a1e4c03542ef67f07b13f0e8915115a2035b9853889e16b6f56423b1955e3"
 }

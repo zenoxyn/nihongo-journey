@@ -148,6 +148,14 @@
           "romaji": "fukuro",
           "meaning_id": "kantong",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-923",
+          "word": "お手洗い",
+          "reading": "おてあらい",
+          "romaji": "otearai",
+          "meaning_id": "toilet",
+          "pos": "kata benda"
         }
       ]
     },
@@ -252,6 +260,10 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-616"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-923"
     }
   ],
   "prerequisites": [
@@ -262,5 +274,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "6779acc3425d279a979832d30cf90a7eb28e9682562b4777bfc704fcbdd419f5"
+  "contentHash": "14ede60113c14cd12d6ebd0a33d323c8cbd76d0d0b9487e97450d6b7fe2ef7f5"
 }

@@ -110,6 +110,58 @@
     "/audio/listening/LST-027.mp3": {
       "bytes": 48672,
       "sha256": "160dd6ead7f20460a50104ef5ddedda43aae706fc0712b31bace44c082b6adfd"
+    },
+    "/audio/listening/LST-028.mp3": {
+      "bytes": 71856,
+      "sha256": "d040b3cfc16a03fa56e7826fc59c9fdaf19a7efd9c477bc8c47c7199287ef2bb"
+    },
+    "/audio/listening/LST-029.mp3": {
+      "bytes": 89712,
+      "sha256": "34e7e2100480e76a6eb82d18d2dece5097633d441638890c059c96bcd5118aa2"
+    },
+    "/audio/listening/LST-030.mp3": {
+      "bytes": 90144,
+      "sha256": "a487b1527e6a1a8991f5fe1dbdc273f28119ef3d287b093ac823d79efc647a22"
+    },
+    "/audio/listening/LST-031.mp3": {
+      "bytes": 75600,
+      "sha256": "bffa7b09ea4f06db590985fae6a00e398ad2c1b76c9618026dc0b0a5937e008c"
+    },
+    "/audio/listening/LST-032.mp3": {
+      "bytes": 132480,
+      "sha256": "aafc75cfd813ebe91a078022d4afdbfd887fb22ee34563bc5060b38a4391a866"
+    },
+    "/audio/listening/LST-033.mp3": {
+      "bytes": 119664,
+      "sha256": "a190cd32bc2d7b654ddf78a019b6677d19b10f14ea85eb73c40eebf58f00e884"
+    },
+    "/audio/listening/LST-034.mp3": {
+      "bytes": 109728,
+      "sha256": "4ae9bc4b128f341534ce1be486bba194136983cfcd0a9aaf7a9511059e8bbe22"
+    },
+    "/audio/listening/LST-035.mp3": {
+      "bytes": 144288,
+      "sha256": "a8e7cb2517e708e1895a2d2dcd83c32908aab04c4d8d57567364d46041be39a5"
+    },
+    "/audio/listening/LST-036.mp3": {
+      "bytes": 103680,
+      "sha256": "f99bcc478b6fe498126db9da96c3be46515d0322bac27faf43aa46ca7a0a4376"
+    },
+    "/audio/listening/LST-037.mp3": {
+      "bytes": 96624,
+      "sha256": "3669c5a41faec0888c82ce45af67b9cdfaf9cf446888b9c276d9875d63b20ed4"
+    },
+    "/audio/listening/LST-038.mp3": {
+      "bytes": 107424,
+      "sha256": "1457d5a31305320ea3cc65b2d9052710aae88ff5398e2cf16767054c71525dec"
+    },
+    "/audio/listening/LST-039.mp3": {
+      "bytes": 14544,
+      "sha256": "c0667815af03d598717ccd0af800e1a80574cb3a10bcb32428c578ad882b8ae6"
+    },
+    "/audio/listening/LST-040.mp3": {
+      "bytes": 11232,
+      "sha256": "41a6a7dabf6c1eb275de7016c4a276fd0e00ca7d74a737669db048bd51e04d5b"
     }
   }
 }

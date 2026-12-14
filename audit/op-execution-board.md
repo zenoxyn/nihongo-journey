@@ -116,9 +116,10 @@ dari entri vocab (pola existing dibaca dulu) — bukan tugas subagent.
 ## Status wave
 
 - [x] Wave 0 — board + keputusan (file ini)
-- [ ] Wave 0 — B0.1/B0.2/S-1/B0.3/B0.4 merge + validate
-- [ ] Wave 1 — fragment SA..SF diterima
-- [ ] Wave 1 — merge + validate
+- [x] Wave 0 — B0.1/B0.2/S-1/B0.3/B0.4 merge + validate (commit `4a1e62a`; gate penuh hijau: validate, typecheck, lint 0err/21warn baseline, test, component, build, bundle 173,7/200KB, e2e simulator+audio 4/4). Artefak inspeksi: `audit/op-question-formats.md`.
+- [ ] Wave 1 — fragment SA..SF diterima (6 subagent jalan: SA-SOURCE, SB-GEX-A, SC-GEX-B, SD-READ-A, SE-LIST-A, SF-VOC-A)
+- [x] Wave 1 — SB/SC/SF/SE merge + validate: grammar contoh 86→194 (36 pola kini 4 contoh... 17+19 pola SB/SC; 25 pola lain menyusul SG Wave 2), vocab 733→767 (SF 34 item; slot 本/週間 skip = duplikat nyata, levelCode counter L2 diterima), listening 27→40 script (13 MP3 tergenerate via pipeline existing, status flipped `available`, DATA-012 PASS). Keputusan openQuestion SB/SC/SE dicatat supervisor di laporan sesi (どれが/〜ませんか/rotasi sub-pola diterima; normalisasi spasi `、` di fragment grammar; ttsScript multi-segmen & dialog per-turn diterima; risiko baca 〇 nomor telepon dicatat).
+- [ ] Wave 1 — SD-READ-A + SA-SOURCE diterima lalu merge
 - [ ] Wave 2 — fragment SG..SM diterima
 - [ ] Wave 2 — merge + validate
 - [ ] Wave 3 — fragment SN..SS diterima

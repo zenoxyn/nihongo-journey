@@ -781,5 +781,899 @@
     ],
     "status": "published",
     "contentHash": "76b2387087ce5feb06d874c7e3458890dcd864a61eb81d1b79907c3d9d4b64ad"
+  },
+  {
+    "contentKey": "LST-028",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Pengumuman kereta tujuan Shibuya",
+    "levelCode": "L3",
+    "position": 5,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "お知らせです。渋谷行きの電車は、五分遅れています。",
+        "reading": "おしらせ です。しぶや いき の でんしゃ は、ごふん おくれて います。",
+        "romaji": "Oshirase desu. Shibuya iki no densha wa, gofun okurete imasu.",
+        "translationId": "Pengumuman. Kereta tujuan Shibuya terlambat lima menit."
+      },
+      {
+        "speaker": "A",
+        "japanese": "電車は、二番ホームから出ます。",
+        "reading": "でんしゃ は、にばん ほーむ から でます。",
+        "romaji": "Densha wa, nibanhōmu kara demasu.",
+        "translationId": "Kereta berangkat dari peron dua."
+      },
+      {
+        "speaker": "A",
+        "japanese": "ご注意ください。",
+        "reading": "ごちゅうい ください。",
+        "romaji": "Gochūi kudasai.",
+        "translationId": "Mohon berhati-hati."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "お知らせ",
+        "reading": "おしらせ",
+        "meaningId": "pengumuman"
+      },
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "meaningId": "terlambat"
+      },
+      {
+        "word": "ホーム",
+        "reading": "ほーむ",
+        "meaningId": "peron"
+      },
+      {
+        "word": "注意",
+        "reading": "ちゅうい",
+        "meaningId": "perhatian"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-028.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "お知らせです。渋谷行きの電車は、五分遅れています。"
+      },
+      {
+        "speaker": "A",
+        "text": "電車は、二番ホームから出ます。"
+      },
+      {
+        "speaker": "A",
+        "text": "ご注意ください。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "250c4e722a1a58b107d87a60bbf01ab5514d69fbce377c9cf2977cb57bfc6aa9"
+  },
+  {
+    "contentKey": "LST-029",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Pengumuman jam tutup perpustakaan",
+    "levelCode": "L3",
+    "position": 6,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "図書館のお知らせです。図書館は、午後六時に閉まります。",
+        "reading": "としょかん の おしらせ です。としょかん は、ごご ろくじ に しまります。",
+        "romaji": "Toshokan no oshirase desu. Toshokan wa, gogo rokuji ni shimarimasu.",
+        "translationId": "Pengumuman perpustakaan. Perpustakaan tutup pukul enam sore."
+      },
+      {
+        "speaker": "A",
+        "japanese": "本を借りたい人は、六時までにカウンターへ来てください。",
+        "reading": "ほん を かりたい ひと は、ろくじ までに カウンター へ きて ください。",
+        "romaji": "Hon o karitai hito wa, rokuji made ni kauntā e kite kudasai.",
+        "translationId": "Bagi yang ingin meminjam buku, silakan datang ke konter sebelum pukul enam."
+      },
+      {
+        "speaker": "A",
+        "japanese": "明日も午前九時から開いています。",
+        "reading": "あした も ごぜん くじ から あいて います。",
+        "romaji": "Ashita mo gozen kuji kara aite imasu.",
+        "translationId": "Besok juga buka mulai pukul sembilan pagi."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningId": "perpustakaan"
+      },
+      {
+        "word": "閉まる",
+        "reading": "しまる",
+        "meaningId": "tutup"
+      },
+      {
+        "word": "借りる",
+        "reading": "かりる",
+        "meaningId": "meminjam"
+      },
+      {
+        "word": "開く",
+        "reading": "あく",
+        "meaningId": "buka"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-029.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "図書館のお知らせです。図書館は、午後六時に閉まります。"
+      },
+      {
+        "speaker": "A",
+        "text": "本を借りたい人は、六時までにカウンターへ来てください。"
+      },
+      {
+        "speaker": "A",
+        "text": "明日も午前九時から開いています。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "a142882e5368d02beaa59f4972db67a640b6fdfd65cac88ea941671593a33d63"
+  },
+  {
+    "contentKey": "LST-030",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Pengumuman tes bahasa Jepang besok",
+    "levelCode": "L3",
+    "position": 7,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "お知らせです。明日、日本語のテストがあります。",
+        "reading": "おしらせ です。あした、にほんご の テスト が あります。",
+        "romaji": "Oshirase desu. Ashita, Nihongo no tesuto ga arimasu.",
+        "translationId": "Pengumuman. Besok ada tes bahasa Jepang."
+      },
+      {
+        "speaker": "A",
+        "japanese": "テストは午前九時から始まります。教室は三階です。",
+        "reading": "テスト は ごぜん くじ から はじまります。きょうしつ は さんがい です。",
+        "romaji": "Tesuto wa gozen kuji kara hajimarimasu. Kyōshitsu wa sangai desu.",
+        "translationId": "Tes dimulai pukul sembilan pagi. Ruang kelas berada di lantai tiga."
+      },
+      {
+        "speaker": "A",
+        "japanese": "教科書を忘れずに持って来てください。",
+        "reading": "きょうかしょ を わすれずに もって きて ください。",
+        "romaji": "Kyōkasho o wasurezuni motte kite kudasai.",
+        "translationId": "Jangan lupa membawa buku teks."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "テスト",
+        "reading": "てすと",
+        "meaningId": "tes"
+      },
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "meaningId": "ruang kelas"
+      },
+      {
+        "word": "教科書",
+        "reading": "きょうかしょ",
+        "meaningId": "buku teks"
+      },
+      {
+        "word": "始まる",
+        "reading": "はじまる",
+        "meaningId": "dimulai"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-030.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "お知らせです。明日、日本語のテストがあります。"
+      },
+      {
+        "speaker": "A",
+        "text": "テストは午前九時から始まります。教室は三階です。"
+      },
+      {
+        "speaker": "A",
+        "text": "教科書を忘れずに持って来てください。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "5e8c93e20c37e4c988fb96eda24d32ba848c3afaf4de3ae9b1cbeaf9aa0a54c3"
+  },
+  {
+    "contentKey": "LST-031",
+    "lessonId": "LES-LST-005",
+    "kind": "listening",
+    "passageType": "announcement",
+    "title": "Pengumuman keterlambatan bus karena hujan",
+    "levelCode": "L3",
+    "position": 8,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "お知らせです。雨のため、バスは少し遅れています。",
+        "reading": "おしらせ です。あめ の ため、バス は すこし おくれて います。",
+        "romaji": "Oshirase desu. Ame no tame, basu wa sukoshi okurete imasu.",
+        "translationId": "Pengumuman. Karena hujan, bus sedikit terlambat."
+      },
+      {
+        "speaker": "A",
+        "japanese": "バスは午前八時四十分ごろ着きます。",
+        "reading": "バス は ごぜん はちじ よんじゅっぷん ごろ つきます。",
+        "romaji": "Basu wa gozen hachiji yonjuppun goro tsukimasu.",
+        "translationId": "Bus tiba sekitar pukul delapan lewat empat puluh menit pagi."
+      },
+      {
+        "speaker": "A",
+        "japanese": "しばらくお待ちください。",
+        "reading": "しばらく おまち ください。",
+        "romaji": "Shibaraku omachi kudasai.",
+        "translationId": "Mohon tunggu sebentar."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "雨",
+        "reading": "あめ",
+        "meaningId": "hujan"
+      },
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "meaningId": "terlambat"
+      },
+      {
+        "word": "待つ",
+        "reading": "まつ",
+        "meaningId": "menunggu"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-031.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "お知らせです。雨のため、バスは少し遅れています。"
+      },
+      {
+        "speaker": "A",
+        "text": "バスは午前八時四十分ごろ着きます。"
+      },
+      {
+        "speaker": "A",
+        "text": "しばらくお待ちください。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "1f02883c81e48e9d12980a7560ce6be0251b1f5423235fa637e42b017b0b5d90"
+  },
+  {
+    "contentKey": "LST-032",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Meminta nomor telepon",
+    "levelCode": "L2",
+    "position": 6,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "すみません、田中さんの電話番号を教えてください。",
+        "reading": "すみません、たなかさん の でんわばんごう を おしえて ください。",
+        "romaji": "Sumimasen, Tanaka-san no denwabangō o oshiete kudasai.",
+        "translationId": "Permisi, tolong beritahu nomor telepon Tanaka-san."
+      },
+      {
+        "speaker": "B",
+        "japanese": "はい。〇九〇 一二三四 五六七八です。",
+        "reading": "はい。ぜろ きゅう ぜろ いち に さん よん ご ろく なな はち です。",
+        "romaji": "Hai. Zero kyū zero ichi ni san yon go roku nana hachi desu.",
+        "translationId": "Ya. Nol sembilan nol satu dua tiga empat lima enam tujuh delapan."
+      },
+      {
+        "speaker": "A",
+        "japanese": "ありがとうございます。もう一度お願いします。",
+        "reading": "ありがとう ございます。もういちど おねがい します。",
+        "romaji": "Arigatō gozaimasu. Mōichido onegaishimasu.",
+        "translationId": "Terima kasih. Sekali lagi, tolong."
+      },
+      {
+        "speaker": "B",
+        "japanese": "はい。〇九〇 一二三四 五六七八です。",
+        "reading": "はい。ぜろ きゅう ぜろ いち に さん よん ご ろく なな はち です。",
+        "romaji": "Hai. Zero kyū zero ichi ni san yon go roku nana hachi desu.",
+        "translationId": "Ya. Nol sembilan nol satu dua tiga empat lima enam tujuh delapan."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "電話番号",
+        "reading": "でんわばんごう",
+        "meaningId": "nomor telepon"
+      },
+      {
+        "word": "教える",
+        "reading": "おしえる",
+        "meaningId": "memberi tahu"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-032.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "すみません、田中さんの電話番号を教えてください。"
+      },
+      {
+        "speaker": "B",
+        "text": "はい。〇九〇 一二三四 五六七八です。"
+      },
+      {
+        "speaker": "A",
+        "text": "ありがとうございます。もう一度お願いします。"
+      },
+      {
+        "speaker": "B",
+        "text": "はい。〇九〇 一二三四 五六七八です。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "c0d4067fe23f0fdf43300dab991753dfbc0fd2fb26336a04679a13a9e88f5716"
+  },
+  {
+    "contentKey": "LST-033",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Harga jam dan waktu pengambilan",
+    "levelCode": "L2",
+    "position": 7,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "すみません、この時計はいくらですか。",
+        "reading": "すみません、この とけい は いくら です か。",
+        "romaji": "Sumimasen, kono tokei wa ikura desu ka.",
+        "translationId": "Permisi, jam tangan ini berapa harganya?"
+      },
+      {
+        "speaker": "B",
+        "japanese": "八百五十円です。今日は安いですよ。",
+        "reading": "はっぴゃく ごじゅうえん です。きょう は やすい です よ。",
+        "romaji": "Happyaku gojūen desu. Kyō wa yasui desu yo.",
+        "translationId": "Delapan ratus lima puluh yen. Hari ini murah, lho."
+      },
+      {
+        "speaker": "A",
+        "japanese": "じゃ、二つください。明日、午前十時に取りに来ます。",
+        "reading": "じゃ、ふたつ ください。あした、ごぜん じゅうじ に とりに きます。",
+        "romaji": "Ja, futatsu kudasai. Ashita, gozen jūji ni tori ni kimasu.",
+        "translationId": "Kalau begitu, dua ya. Besok saya datang mengambilnya pukul sepuluh pagi."
+      },
+      {
+        "speaker": "B",
+        "japanese": "はい、ありがとうございます。お待ちしています。",
+        "reading": "はい、ありがとう ございます。おまち しています。",
+        "romaji": "Hai, arigatō gozaimasu. Omachi shite imasu.",
+        "translationId": "Baik, terima kasih. Kami tunggu kedatangannya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "時計",
+        "reading": "とけい",
+        "meaningId": "jam tangan"
+      },
+      {
+        "word": "安い",
+        "reading": "やすい",
+        "meaningId": "murah"
+      },
+      {
+        "word": "円",
+        "reading": "えん",
+        "meaningId": "yen"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-033.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "すみません、この時計はいくらですか。"
+      },
+      {
+        "speaker": "B",
+        "text": "八百五十円です。今日は安いですよ。"
+      },
+      {
+        "speaker": "A",
+        "text": "じゃ、二つください。明日、午前十時に取りに来ます。"
+      },
+      {
+        "speaker": "B",
+        "text": "はい、ありがとうございます。お待ちしています。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "4f83cc40d82292c142379dd436453507897a4d8e0217850c05996451c51b29d1"
+  },
+  {
+    "contentKey": "LST-034",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Menanyakan jadwal rapat lewat telepon",
+    "levelCode": "L2",
+    "position": 8,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "もしもし、佐藤さんですか。会議は何時ですか。",
+        "reading": "もしもし、さとうさん です か。かいぎ は なんじ です か。",
+        "romaji": "Moshi moshi, Satō-san desu ka. Kaigi wa nanji desu ka.",
+        "translationId": "Halo, apakah ini Satō-san? Rapatnya jam berapa?"
+      },
+      {
+        "speaker": "B",
+        "japanese": "午後一時です。六月十五日です。",
+        "reading": "ごご いちじ です。ろくがつ じゅうごにち です。",
+        "romaji": "Gogo ichiji desu. Rokugatsu jūgonichi desu.",
+        "translationId": "Pukul satu siang. Tanggal lima belas Juni."
+      },
+      {
+        "speaker": "A",
+        "japanese": "ありがとうございます。午後一時ですね。",
+        "reading": "ありがとう ございます。ごご いちじ ですね。",
+        "romaji": "Arigatō gozaimasu. Gogo ichiji desu ne.",
+        "translationId": "Terima kasih. Pukul satu siang, ya."
+      },
+      {
+        "speaker": "B",
+        "japanese": "はい、よろしくお願いします。",
+        "reading": "はい、よろしく おねがい します。",
+        "romaji": "Hai, yoroshiku onegaishimasu.",
+        "translationId": "Ya, mohon kerjasamanya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "meaningId": "rapat"
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "meaningId": "sore"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-034.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "もしもし、佐藤さんですか。会議は何時ですか。"
+      },
+      {
+        "speaker": "B",
+        "text": "午後一時です。六月十五日です。"
+      },
+      {
+        "speaker": "A",
+        "text": "ありがとうございます。午後一時ですね。"
+      },
+      {
+        "speaker": "B",
+        "text": "はい、よろしくお願いします。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "9512e5135b23c34ad8a10762766ee4ffc4d4fb1781fe87fbbf23afeac39bb769"
+  },
+  {
+    "contentKey": "LST-035",
+    "lessonId": "LES-LST-003",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Reservasi restoran lewat telepon",
+    "levelCode": "L2",
+    "position": 9,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "レストランを予約したいです。明日の午後七時、二人でお願いします。",
+        "reading": "レストラン を よやく したい です。あした の ごご しちじ、ふたり で おねがい します。",
+        "romaji": "Resutoran o yoyaku shitai desu. Ashita no gogo shichiji, futari de onegaishimasu.",
+        "translationId": "Saya ingin reservasi restoran. Besok pukul tujuh malam, untuk dua orang, tolong."
+      },
+      {
+        "speaker": "B",
+        "japanese": "はい。お名前と電話番号をお願いします。",
+        "reading": "はい。おなまえ と でんわばんごう を おねがい します。",
+        "romaji": "Hai. Onamae to denwabangō o onegaishimasu.",
+        "translationId": "Baik. Nama dan nomor teleponnya, tolong."
+      },
+      {
+        "speaker": "A",
+        "japanese": "山田です。〇八〇 三四五六 七八九〇です。",
+        "reading": "やまだ です。ぜろ はち ぜろ さん よん ご ろく なな はち きゅう ぜろ です。",
+        "romaji": "Yamada desu. Zero hachi zero san yon go roku nana hachi kyū zero desu.",
+        "translationId": "Yamada. Nol delapan nol tiga empat lima enam tujuh delapan sembilan nol."
+      },
+      {
+        "speaker": "B",
+        "japanese": "ありがとうございます。明日、午後七時ですね。",
+        "reading": "ありがとう ございます。あした、ごご しちじ ですね。",
+        "romaji": "Arigatō gozaimasu. Ashita, gogo shichiji desu ne.",
+        "translationId": "Terima kasih. Besok pukul tujuh malam, ya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "予約",
+        "reading": "よやく",
+        "meaningId": "reservasi"
+      },
+      {
+        "word": "電話番号",
+        "reading": "でんわばんごう",
+        "meaningId": "nomor telepon"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-035.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "レストランを予約したいです。明日の午後七時、二人でお願いします。"
+      },
+      {
+        "speaker": "B",
+        "text": "はい。お名前と電話番号をお願いします。"
+      },
+      {
+        "speaker": "A",
+        "text": "山田です。〇八〇 三四五六 七八九〇です。"
+      },
+      {
+        "speaker": "B",
+        "text": "ありがとうございます。明日、午後七時ですね。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "40ea6b3237ab36562196ad9b0c3c735150df75f2c090b74418456e570295f357"
+  },
+  {
+    "contentKey": "LST-036",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Mengajak bertemu di stasiun hari Sabtu",
+    "levelCode": "L3",
+    "position": 5,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "すみません、土曜日に駅で会いませんか。",
+        "reading": "すみません、どようび に えき で あいません か。",
+        "romaji": "Sumimasen, doyōbi ni eki de aimasen ka.",
+        "translationId": "Permisi, mau bertemu di stasiun hari Sabtu?"
+      },
+      {
+        "speaker": "B",
+        "japanese": "いいですね。何時ごろですか。",
+        "reading": "いい ですね。なんじ ごろ です か。",
+        "romaji": "Ii desu ne. Nanji goro desu ka.",
+        "translationId": "Boleh. Kira-kira jam berapa?"
+      },
+      {
+        "speaker": "A",
+        "japanese": "午前十時ごろです。田中さんも来ます。",
+        "reading": "ごぜん じゅうじ ごろ です。たなかさん も きます。",
+        "romaji": "Gozen jūji goro desu. Tanaka-san mo kimasu.",
+        "translationId": "Sekitar pukul sepuluh pagi. Tanaka-san juga datang."
+      },
+      {
+        "speaker": "B",
+        "japanese": "分かりました。駅の前で待っています。",
+        "reading": "わかりました。えき の まえ で まっています。",
+        "romaji": "Wakarimashita. Eki no mae de matte imasu.",
+        "translationId": "Baiklah. Saya tunggu di depan stasiun."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "駅",
+        "reading": "えき",
+        "meaningId": "stasiun"
+      },
+      {
+        "word": "会う",
+        "reading": "あう",
+        "meaningId": "bertemu"
+      },
+      {
+        "word": "土曜日",
+        "reading": "どようび",
+        "meaningId": "hari Sabtu"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-036.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "すみません、土曜日に駅で会いませんか。"
+      },
+      {
+        "speaker": "B",
+        "text": "いいですね。何時ごろですか。"
+      },
+      {
+        "speaker": "A",
+        "text": "午前十時ごろです。田中さんも来ます。"
+      },
+      {
+        "speaker": "B",
+        "text": "分かりました。駅の前で待っています。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "29ceec6305168d53eea090697b7e3f97a528802b618faf03e865060da63c6d77"
+  },
+  {
+    "contentKey": "LST-037",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Mengembalikan buku ke perpustakaan besok",
+    "levelCode": "L3",
+    "position": 6,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "明日、図書館へ本を返しに行きます。",
+        "reading": "あした、としょかん へ ほん を かえし に いきます。",
+        "romaji": "Ashita, toshokan e hon o kaeshi ni ikimasu.",
+        "translationId": "Besok saya pergi mengembalikan buku ke perpustakaan."
+      },
+      {
+        "speaker": "B",
+        "japanese": "何時に行きますか。",
+        "reading": "なんじ に いきます か。",
+        "romaji": "Nanji ni ikimasu ka.",
+        "translationId": "Jam berapa pergi?"
+      },
+      {
+        "speaker": "A",
+        "japanese": "午後三時ごろです。一緒に行きますか。",
+        "reading": "ごご さんじ ごろ です。いっしょ に いきます か。",
+        "romaji": "Gogo sanji goro desu. Issho ni ikimasu ka.",
+        "translationId": "Sekitar pukul tiga sore. Mau pergi bersama?"
+      },
+      {
+        "speaker": "B",
+        "japanese": "はい、行きましょう。学校の前で会いましょう。",
+        "reading": "はい、いきましょう。がっこう の まえ で あいましょう。",
+        "romaji": "Hai, ikimashō. Gakkō no mae de aimashō.",
+        "translationId": "Ya, ayo pergi. Kita bertemu di depan sekolah."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "meaningId": "perpustakaan"
+      },
+      {
+        "word": "返す",
+        "reading": "かえす",
+        "meaningId": "mengembalikan"
+      },
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "meaningId": "sekolah"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-037.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "明日、図書館へ本を返しに行きます。"
+      },
+      {
+        "speaker": "B",
+        "text": "何時に行きますか。"
+      },
+      {
+        "speaker": "A",
+        "text": "午後三時ごろです。一緒に行きますか。"
+      },
+      {
+        "speaker": "B",
+        "text": "はい、行きましょう。学校の前で会いましょう。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "24f9271e7a243248075909da8321a2aa2a63536d0e62aade3fe29e5526dacb66"
+  },
+  {
+    "contentKey": "LST-038",
+    "lessonId": "LES-LST-006",
+    "kind": "listening",
+    "passageType": "dialogue",
+    "title": "Pembicara ingin segera pulang",
+    "levelCode": "L3",
+    "position": 7,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "今日は少し疲れました。早く帰りたいです。",
+        "reading": "きょう は すこし つかれました。はやく かえりたい です。",
+        "romaji": "Kyō wa sukoshi tsukaremashita. Hayaku kaeritai desu.",
+        "translationId": "Hari ini saya agak lelah. Saya ingin segera pulang."
+      },
+      {
+        "speaker": "B",
+        "japanese": "そうですか。明日も忙しいですか。",
+        "reading": "そう です か。あした も いそがしい です か。",
+        "romaji": "Sō desu ka. Ashita mo isogashii desu ka.",
+        "translationId": "Begitu ya. Besok juga sibuk?"
+      },
+      {
+        "speaker": "A",
+        "japanese": "はい、明日はテストがあります。早く寝ます。",
+        "reading": "はい、あした は テスト が あります。はやく ねます。",
+        "romaji": "Hai, ashita wa tesuto ga arimasu. Hayaku nemasu.",
+        "translationId": "Ya, besok ada tes. Saya tidur lebih awal."
+      },
+      {
+        "speaker": "B",
+        "japanese": "体に気をつけてください。",
+        "reading": "からだ に きを つけて ください。",
+        "romaji": "Karada ni ki o tsukete kudasai.",
+        "translationId": "Jaga kesehatan baik-baik, ya."
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "疲れる",
+        "reading": "つかれる",
+        "meaningId": "lelah"
+      },
+      {
+        "word": "忙しい",
+        "reading": "いそがしい",
+        "meaningId": "sibuk"
+      },
+      {
+        "word": "テスト",
+        "reading": "てすと",
+        "meaningId": "tes"
+      }
+    ],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-038.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "今日は少し疲れました。早く帰りたいです。"
+      },
+      {
+        "speaker": "B",
+        "text": "そうですか。明日も忙しいですか。"
+      },
+      {
+        "speaker": "A",
+        "text": "はい、明日はテストがあります。早く寝ます。"
+      },
+      {
+        "speaker": "B",
+        "text": "体に気をつけてください。"
+      }
+    ],
+    "status": "published",
+    "contentHash": "f445e49cfde480c4a78c6b506080ff1c009f289d3b75026f7a055894d964ae31"
+  },
+  {
+    "contentKey": "LST-039",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan panjang vokal: paman dan kakek",
+    "levelCode": "L1",
+    "position": 6,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "おじさん",
+        "reading": "おじさん",
+        "romaji": "Ojisan",
+        "translationId": "paman"
+      },
+      {
+        "speaker": "A",
+        "japanese": "おじいさん",
+        "reading": "おじいさん",
+        "romaji": "Ojīsan",
+        "translationId": "kakek"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-039.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "おじさん"
+      },
+      {
+        "speaker": "A",
+        "text": "おじいさん"
+      }
+    ],
+    "status": "published",
+    "contentHash": "1d6b8d269564c2eb6ae3dd4d5500d9c635954c53fbf3d4dc8455b530d575629c"
+  },
+  {
+    "contentKey": "LST-040",
+    "lessonId": "LES-LST-001",
+    "kind": "listening",
+    "passageType": "sound",
+    "title": "Membedakan bunyi tsu dan su",
+    "levelCode": "L1",
+    "position": 7,
+    "lines": [
+      {
+        "speaker": "A",
+        "japanese": "つき",
+        "reading": "つき",
+        "romaji": "Tsuki",
+        "translationId": "bulan"
+      },
+      {
+        "speaker": "A",
+        "japanese": "すき",
+        "reading": "すき",
+        "romaji": "Suki",
+        "translationId": "suka"
+      }
+    ],
+    "vocabulary": [],
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-040.mp3",
+    "ttsScript": [
+      {
+        "speaker": "A",
+        "text": "つき"
+      },
+      {
+        "speaker": "A",
+        "text": "すき"
+      }
+    ],
+    "status": "published",
+    "contentHash": "8dff5f0632424f704a9b3053b4fa69dcc9ce25481f9ae10e13b16fdacb315fb4"
   }
 ]

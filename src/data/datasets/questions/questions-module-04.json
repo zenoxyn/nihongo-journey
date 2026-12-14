@@ -4012,7 +4012,7 @@
   },
   {
     "contentKey": "QST-KAN-0167",
-    "lessonId": null,
+    "lessonId": "LES-KAN-001",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4033,11 +4033,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 四月 dibaca しがつ (shigatsu) — 'April'. Pengecoh よがつ memakai bacaan kun 四=よ, しげつ tidak mengalami rendaku がつ, dan しつき menukar bacaan on 月=がつ dengan kun つき.",
-    "contentHash": "d49ab0d511f1b6756f198d91a5f505413e7849e538175706bf832741f3222ba9"
+    "contentHash": "a29a5bf494d65e0146a4e3a89814d492ec1241667db33769df77eae6c6bb4bf2"
   },
   {
     "contentKey": "QST-KAN-0168",
-    "lessonId": null,
+    "lessonId": "LES-KAN-002",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4058,11 +4058,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 五月 dibaca ごがつ (gogatsu) — 'Mei'. Pengecoh ごげつ tidak merendaku menjadi がつ, いつがつ memakai kun 五=いつつ yang dipotong, dan ろくがつ adalah bacaan 六月.",
-    "contentHash": "b4556e447132192871dc088afec3cecb19cb99a37d51637512e4f40c0523ecfe"
+    "contentHash": "a4311a97bfe5122bb7761d7772195d2996d1a77ab050641ff44c8c9e701982c6"
   },
   {
     "contentKey": "QST-KAN-0169",
-    "lessonId": null,
+    "lessonId": "LES-KAN-017",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4083,11 +4083,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 六月 dibaca ろくがつ (rokugatsu) — 'Juni'. Pengecoh ろくげつ tidak merendaku, むがつ memakai kun 六=むっつ yang dipotong, dan はちがつ adalah bacaan 八月.",
-    "contentHash": "401f9c5ec95d93786afd4333bad5fc04e614b03d8b1bb4f3d0fe451030882ed1"
+    "contentHash": "5a58f8b403a0c2a169fccb4482a88e1afc7876276db2d0f253868f14865a255c"
   },
   {
     "contentKey": "QST-KAN-0170",
-    "lessonId": null,
+    "lessonId": "LES-KAN-001",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4108,11 +4108,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 七月 dibaca しちがつ (shichigatsu) — 'Juli'. Pengecoh しちげつ tidak merendaku, なながつ memakai kun 七=ななつ yang dipotong, dan はちがつ adalah bacaan 八月.",
-    "contentHash": "65e9c6d1b357e8a9cc7c84be73aab794992e98e1e5d5617db37db4a393d344a9"
+    "contentHash": "c4475feb3b6a7a327530257fd4f0f54d2d7179441f2db0793c2479d97baa0318"
   },
   {
     "contentKey": "QST-KAN-0171",
-    "lessonId": null,
+    "lessonId": "LES-KAN-002",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4133,11 +4133,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 八月 dibaca はちがつ (hachigatsu) — 'Agustus'. Pengecoh はちげつ tidak merendaku, やがつ memakai kun 八=やっつ yang dipotong, dan くがつ adalah bacaan 九月.",
-    "contentHash": "42befc363735b9659b999b1f139fe4b892c7581f31d5fe9efd73d0a5c8bf1429"
+    "contentHash": "f4e40a8cfc831510f12f05944f0fb92bf49509d6fac182688b6389bcc283879d"
   },
   {
     "contentKey": "QST-KAN-0172",
-    "lessonId": null,
+    "lessonId": "LES-KAN-017",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4158,7 +4158,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 九月 dibaca くがつ (kugatsu) — 'September'. Pengecoh きゅうがつ memakai bacaan on lain 九=きゅう (yang dipakai dalam 九人), くげつ tidak merendaku, dan ここのがつ memakai kun 九=ここのつ yang dipotong.",
-    "contentHash": "fe8a094f688e858e578e2886bd97bfa8508e5fa79a6c5fb6dcf253fc1b03a01a"
+    "contentHash": "0a42a35e037f1461c527cd99cf10c37cbd201664fca1a7e08a0f5f17293b0446"
   },
   {
     "contentKey": "QST-KAN-0173",
@@ -4312,7 +4312,7 @@
   },
   {
     "contentKey": "QST-KAN-0179",
-    "lessonId": null,
+    "lessonId": "LES-KAN-009",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4333,11 +4333,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 毎日 dibaca まいにち (mainichi) — 'setiap hari'. Pengecoh まいひ memakai bacaan kun 日=ひ, ごにち memakai kun 毎=ごと, dan こんにち adalah bacaan 今日, bukan 毎日.",
-    "contentHash": "8c2aa382ad80b0ae23a8ba675ece362314818028645e4bb8e3883dddd07d43a3"
+    "contentHash": "4ad589fe25b289dbb656731af66b11b1064e10fc7ae10c063be0004dbef4b66c"
   },
   {
     "contentKey": "QST-KAN-0180",
-    "lessonId": null,
+    "lessonId": "LES-KAN-010",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4358,7 +4358,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 何人 dibaca なんにん (nannin) — 'berapa orang'. Pengecoh なににん・なにひと memakai kun 何=なに apa adanya, sedangkan 何人 dibaca なんにん dengan bunyi n yang menyatu; なんじ adalah bacaan 何時.",
-    "contentHash": "ae7ecc89c6d94388e052838c1d7b6a0c59546cad88e69539cbb1c66bb96da944"
+    "contentHash": "2efd764ab2ef3f4af5c070e5b7778bb3bcf1dd6531f0d4e2458448587c8193d1"
   },
   {
     "contentKey": "QST-KAN-0181",
@@ -4412,7 +4412,7 @@
   },
   {
     "contentKey": "QST-KAN-0183",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4433,11 +4433,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 火曜日 dibaca かようび (kayōbi) — 'hari Selasa'. Pengecoh ひようび memakai kun 火=ひ, sedangkan すいようび dan もくようび adalah bacaan 水曜日 dan 木曜日.",
-    "contentHash": "6785caeb8cad3ba276db4decc146730dd91d82ba38e31f444f2c9cddc92a263f"
+    "contentHash": "b09a587d5bd431113a074392f1d03beda4ebb31b2aa266b9e911f5372d03de45"
   },
   {
     "contentKey": "QST-KAN-0184",
-    "lessonId": null,
+    "lessonId": "LES-KAN-004",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4458,11 +4458,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 木曜日 dibaca もくようび (mokuyōbi) — 'hari Kamis'. Pengecoh きようび memakai kun 木=き, sedangkan かようび dan すいようび adalah bacaan 火曜日 dan 水曜日.",
-    "contentHash": "b12385a5f4dbac3fc5f86c65d7c7f377d5dc57debad7f63f558930114a4edb85"
+    "contentHash": "4249ea769e80b2b6f4eadbe135b8ad39f87ec70d41bee4d1e59d3428be90b4ac"
   },
   {
     "contentKey": "QST-KAN-0185",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4483,11 +4483,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 金曜日 dibaca きんようび (kinyōbi) — 'hari Jumat'. Pengecoh かねようび memakai kun 金=かね, ぎんようび salah merendaku 金, dan すいようび adalah bacaan 水曜日.",
-    "contentHash": "cc566c0dc8bd8bdbb3ddfa50390f525edb771d3a9406e7acbd5e3f40da16d9bc"
+    "contentHash": "568eea2528ed698c1b0fea75d4d80cad1ead9329b863ad7384ee2d4187ede040"
   },
   {
     "contentKey": "QST-KAN-0186",
-    "lessonId": null,
+    "lessonId": "LES-KAN-004",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4508,11 +4508,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 土曜日 dibaca どようび (doyōbi) — 'hari Sabtu'. Pengecoh つちようび memakai kun 土=つち, sedangkan かようび dan すいようび adalah bacaan 火曜日 dan 水曜日.",
-    "contentHash": "3cb9eb7a139315f79bfd42ffb49be908d345767a35f51bbddb7a4a8b781b645e"
+    "contentHash": "13bc57a509b81aa317e8522144a6eece700dd0f682378c531ca5f580c826fce7"
   },
   {
     "contentKey": "QST-KAN-0187",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4533,11 +4533,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 富士山 dibaca ふじさん (Fujisan) — 'Gunung Fuji'. Pengecoh ふじやま memakai kun 山=やま, ふじかわ memakai bacaan 川, dan ふじせん memakai bacaan on 川=せん.",
-    "contentHash": "f41cfa6b71a37c2ad8955457053933687aa16bc9629cc2a7645c9b3b9149537b"
+    "contentHash": "3469df5f1185d09c047dae7d581e47d361b6deda1173984ee29b3e77a19b94f6"
   },
   {
     "contentKey": "QST-KAN-0188",
-    "lessonId": null,
+    "lessonId": "LES-KAN-004",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4558,11 +4558,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 川 dibaca かわ (kawa) — 'sungai'. Pengecoh せん adalah bacaan on 川, がわ adalah bentuk rendaku yang tidak dipakai sebagai kata mandiri, dan うみ adalah bacaan 海.",
-    "contentHash": "adbf07bbadf1f4405db5686ea531b61dfc3a54e20a913eab5b0942b14d801ac7"
+    "contentHash": "7c8281fbf9f941aaca279cdbc6119c74c52bc0bef7d6dbdc26f49aec920b6a3b"
   },
   {
     "contentKey": "QST-KAN-0189",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4583,11 +4583,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 海 dibaca うみ (umi) — 'laut'. Pengecoh かい adalah bacaan on 海, sedangkan そら dan あめ adalah bacaan 空 dan 雨.",
-    "contentHash": "eea55b4ef34b500c60f6dd6f75647d7925e2cd6ddc361b9734ffe4dc77c411f6"
+    "contentHash": "76a61f3afe7c2dbd03fd8de8569468741ffadd11f38faf5e5337b888f624daf2"
   },
   {
     "contentKey": "QST-KAN-0190",
-    "lessonId": null,
+    "lessonId": "LES-KAN-004",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4608,11 +4608,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 空 dibaca そら (sora) — 'langit'. Pengecoh くう adalah bacaan on 空 (seperti dalam 空港), sedangkan うみ dan あめ adalah bacaan 海 dan 雨.",
-    "contentHash": "18f41eec79ce634c0cd848a3b63d3e732d67120c3e085a7f1bf7c9e1ed9706dd"
+    "contentHash": "a9ebc5486cc2293a31c3192b2ca5fcc7a4137a8ce0553af88a9e58d6b6ce3578"
   },
   {
     "contentKey": "QST-KAN-0191",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4633,7 +4633,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 雨 dibaca あめ (ame) — 'hujan'. Pengecoh う adalah bacaan on 雨, sedangkan ゆき dan そら adalah bacaan 雪 dan 空.",
-    "contentHash": "3d580e219c6c59fb6ed3e4856fc1fc34ba06419e5b2e75398f8fac8d78e65fcd"
+    "contentHash": "fae0fafc3e4c20df6c5cb20546e4edb8b1aa00f5945b16d755ee1f213bb8913c"
   },
   {
     "contentKey": "QST-KAN-0192",
@@ -4962,7 +4962,7 @@
   },
   {
     "contentKey": "QST-KAN-0205",
-    "lessonId": null,
+    "lessonId": "LES-KAN-005",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -4983,7 +4983,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 心配 dibaca しんぱい (shinpai) — 'khawatir'. Pengecoh こころはい memakai kun 心=こころ, しんはい menukar bacaan 配=はい, dan あんしん adalah bacaan 安心 (tenang).",
-    "contentHash": "cd7c1f42ad0ccce8b35120d94271a81856d1b07675ed0f96a45d4c70097ee517"
+    "contentHash": "08f927e8c28cd0fa601484111c12026b6cbf01c53a56ce37153b72f5742690e1"
   },
   {
     "contentKey": "QST-KAN-0206",
@@ -5212,7 +5212,7 @@
   },
   {
     "contentKey": "QST-KAN-0215",
-    "lessonId": null,
+    "lessonId": "LES-KAN-014",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5233,7 +5233,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 走る dibaca はしる (hashiru) — 'berlari'. Pengecoh そう adalah bacaan on 走, あるく adalah bacaan 歩く (berjalan), dan はしれる adalah bentuk potensial 走れる.",
-    "contentHash": "e800faf99c14693b4f212e28c040a30e01504d0e99768d5788aca53b9f6c1399"
+    "contentHash": "58ed6dfa4ac5aace66e4c45783385202ab82ad2be88fa46636f4e7a7675f6ae5"
   },
   {
     "contentKey": "QST-KAN-0216",
@@ -5262,7 +5262,7 @@
   },
   {
     "contentKey": "QST-KAN-0217",
-    "lessonId": null,
+    "lessonId": "LES-KAN-020",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5283,11 +5283,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 起きる dibaca おきる (okiru) — 'bangun'. Pengecoh おこる adalah bacaan 起こる (terjadi) dengan kun lain dari kanji yang sama, き adalah bacaan on 起, dan ねる adalah bacaan 寝る (tidur) yang berlawanan.",
-    "contentHash": "18127b03806d534416b0b0ffe9e88f8fd126cf62f1a5c8c93235f17ffab64648"
+    "contentHash": "d433ee6ced1df193eba823b74cd29be1eb3069cf2b9e76ce291e2e7642f8937e"
   },
   {
     "contentKey": "QST-KAN-0218",
-    "lessonId": null,
+    "lessonId": "LES-KAN-013",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5308,11 +5308,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 寝る dibaca ねる (neru) — 'tidur'. Pengecoh しん adalah bacaan on 寝, ねぼう adalah bacaan 寝坊 (bangun kesiangan), dan おきる adalah bacaan 起きる (bangun) yang berlawanan.",
-    "contentHash": "815974ecb1b9e49d9b1a777b4cadbc745df26fa106dcfc11b358a82f5af785ea"
+    "contentHash": "55c15cba8ff1609b07c1f4b42d6765bfd2c99e07ecec9e3ca5a511aaf57a60c4"
   },
   {
     "contentKey": "QST-KAN-0219",
-    "lessonId": null,
+    "lessonId": "LES-KAN-014",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5333,7 +5333,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 働く dibaca はたらく (hataraku) — 'bekerja'. Pengecoh どう adalah bacaan on 働, あそぶ adalah bacaan 遊ぶ (bermain), dan はたらける adalah bentuk potensial 働ける.",
-    "contentHash": "9fe38b7a850e9eeb97d522078cd1c530c21fce9ab1687ed09e8d862816930e7d"
+    "contentHash": "bcdba5becb79d3c0552e3e22bb29341edca4f66a6ff9bbd737c02ea224eb079e"
   },
   {
     "contentKey": "QST-KAN-0220",
@@ -5387,7 +5387,7 @@
   },
   {
     "contentKey": "QST-KAN-0222",
-    "lessonId": null,
+    "lessonId": "LES-KAN-020",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5408,11 +5408,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 遊ぶ dibaca あそぶ (asobu) — 'bermain'. Pengecoh ゆう adalah bacaan on 遊, あそべる adalah bentuk potensial 遊べる, dan はたらく adalah bacaan 働く (bekerja).",
-    "contentHash": "009520323fa3d9bb8248a184b03043ff1233de629d6407b3303c6e4887984f1a"
+    "contentHash": "ee4f1e6ab14c55a410db32330444440d49d3230c6a7a4376a58414d987c23af8"
   },
   {
     "contentKey": "QST-KAN-0223",
-    "lessonId": null,
+    "lessonId": "LES-KAN-013",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5433,7 +5433,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 会う dibaca あう (au) — 'bertemu'. Pengecoh かい adalah bacaan on 会, あえる adalah bentuk potensial 会える, dan はなす adalah bacaan 話す (berbicara).",
-    "contentHash": "913cc9d220e7ac8957c51c873810fbd35596a40e931225b4891a19de99e415e6"
+    "contentHash": "db981510fe42a0cd58c3cb4e69bb494412aa28c6bb9cc8ea0ef3df2d99f5f726"
   },
   {
     "contentKey": "QST-KAN-0224",
@@ -5562,7 +5562,7 @@
   },
   {
     "contentKey": "QST-KAN-0229",
-    "lessonId": null,
+    "lessonId": "LES-KAN-007",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5583,11 +5583,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 広い dibaca ひろい (hiroi) — 'luas'. Pengecoh こうい memakai bacaan on 広=こう, ひろく adalah bentuk adverbia 広く, dan ちかい adalah bacaan 近い (dekat).",
-    "contentHash": "053f6f3ed3e1ae15b063714efb4785bcdd962bd3635bf871c79e300d8fef46f3"
+    "contentHash": "03a0ae6244ab02ef15a48a649e8b7f4e9a3164c6eed4212d4e7f04d5d68d9553"
   },
   {
     "contentKey": "QST-KAN-0230",
-    "lessonId": null,
+    "lessonId": "LES-KAN-007",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5608,11 +5608,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 近い dibaca ちかい (chikai) — 'dekat'. Pengecoh きんい memakai bacaan on 近=きん, ちかく adalah bentuk adverbia 近く, dan とおい adalah bacaan 遠い (jauh).",
-    "contentHash": "c80340c663ff446ef454875f751008381802498c3a27b6bce737186505dd1a05"
+    "contentHash": "23c063633b877a2e32025eb123f256cb4b00b2cada5dd648633596d24eb87144"
   },
   {
     "contentKey": "QST-KAN-0231",
-    "lessonId": null,
+    "lessonId": "LES-KAN-007",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5633,11 +5633,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 遠い dibaca とおい (tōi) — 'jauh'. Pengecoh えんい memakai bacaan on 遠=えん, とおく adalah bentuk adverbia 遠く, dan ちかい adalah bacaan 近い (dekat).",
-    "contentHash": "5e7f8b6025f2a9db0c3e35e6de3d69d207743e4c5e73a9606773d437d5b87e52"
+    "contentHash": "28f688b4b9f6e92b35d49b904cfe1b0ce6e1915151a43d3e2106765d7fc74670"
   },
   {
     "contentKey": "QST-KAN-0232",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5658,11 +5658,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 古い dibaca ふるい (furui) — 'tua / lama'. Pengecoh こい memakai bacaan on 古=こ, ふるく adalah bentuk adverbia 古く, dan あたらしい adalah bacaan 新しい (baru).",
-    "contentHash": "294040f68f480cc7c0c06c0777861e685a2cd708d7b147e3d99100967992de10"
+    "contentHash": "06eb88480ffdaaf985b13971ba5e04f85695dcadb7b1d9e280bb6aaf79c159aa"
   },
   {
     "contentKey": "QST-KAN-0233",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5683,11 +5683,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 明るい dibaca あかるい (akarui) — 'terang'. Pengecoh めいあかるい memakai bacaan on 明=めい apa adanya, くらい adalah bacaan 暗い (gelap) yang berlawanan, dan めい hanya bacaan on 明.",
-    "contentHash": "6816ce4b63c70fec95d841aad8ddec50eccba4779583d5957ec2607a66f21ec2"
+    "contentHash": "0ba47a75cf82a48c72a267bb100999acebf9613da9bb726347f8d5a443fdb862"
   },
   {
     "contentKey": "QST-KAN-0234",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5708,11 +5708,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 暗い dibaca くらい (kurai) — 'gelap'. Pengecoh あんい memakai bacaan on 暗=あん, あかるい adalah bacaan 明るい (terang) yang berlawanan, dan くらく adalah bentuk adverbia 暗く.",
-    "contentHash": "a637057168bc082100c97726ae5caaa4df61af8c26e05fabfddd42ddc756a1c7"
+    "contentHash": "7e5cd5e03529f7108e491969deca1cc6f77578e051f11db70a176b1ab9b003d9"
   },
   {
     "contentKey": "QST-KAN-0235",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5733,11 +5733,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 重い dibaca おもい (omoi) — 'berat'. Pengecoh じゅうい・ちょうい memakai dua bacaan on 重=じゅう・ちょう, dan かるい adalah bacaan 軽い (ringan) yang berlawanan.",
-    "contentHash": "b948950a7fd1ea98c713264c87f4abcefe53bdc3ecd0a42d0e7fd03ebe3a9be9"
+    "contentHash": "517b0d720992003d5495d1fecc72858c607ec36dd615bf655d661049e365fb05"
   },
   {
     "contentKey": "QST-KAN-0236",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5758,11 +5758,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 軽い dibaca かるい (karui) — 'ringan'. Pengecoh けいい memakai bacaan on 軽=けい, おもい adalah bacaan 重い (berat) yang berlawanan, dan かるく adalah bentuk adverbia 軽く.",
-    "contentHash": "ac8787c8f51350105c8ff00eb7258aa30a2b918b1ef5410b7c3d4ec079cbf7b7"
+    "contentHash": "4154254ff4e2aff139bea76679ed8487c68c3560c82fd5e79464733486687f1c"
   },
   {
     "contentKey": "QST-KAN-0237",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5783,11 +5783,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 早い dibaca はやい (hayai) — 'cepat / awal'. Pengecoh そうい memakai bacaan on 早=そう, はやく adalah bentuk adverbia 早く, dan おそい adalah bacaan 遅い (lambat) yang berlawanan.",
-    "contentHash": "0cbeadab9e0238e8f4ee324e3b96a7ea239259ade8e489c515f627798842c17a"
+    "contentHash": "974551dedebcff92b22e7b3333b9edb3a1c238c37ef1868594b01834b26ef634"
   },
   {
     "contentKey": "QST-KAN-0238",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5808,11 +5808,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 速い dibaca はやい (hayai) — 'cepat'. Pengecoh そうい memakai bacaan on 速=そく, はやく adalah bentuk adverbia 速く, dan おそい adalah bacaan 遅い (lambat) yang berlawanan. Hati-hati: 速い dan 早い sama-sama dibaca はやい, tetapi kanjinya berbeda.",
-    "contentHash": "872f9d9718cd1e9dd0a0584302c17345846f27552a5f6ea9af19a47e4d8163f1"
+    "contentHash": "f186f6ca7dadbfcb1c4783500308abf09ea0462c1b503452aef5788a3ab35a79"
   },
   {
     "contentKey": "QST-KAN-0239",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5833,11 +5833,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 遅い dibaca おそい (osoi) — 'lambat'. Pengecoh ちい memakai bacaan on 遅=ち, おそく adalah bentuk adverbia 遅く, dan はやい adalah bacaan 早い (cepat/awal) yang berlawanan.",
-    "contentHash": "aeedcb29f6346f3e8f7ea6c7da81ffd83d5970b1d324c6ac809fadcc8771b32c"
+    "contentHash": "0b3be47ead64bcf0049b5568d1cc4558d990aff573d948ea5a94fca08ee34bbb"
   },
   {
     "contentKey": "QST-KAN-0240",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5858,11 +5858,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 多い dibaca おおい (ōi) — 'banyak'. Pengecoh たい memakai bacaan on 多=た, おおく adalah bentuk adverbia 多く, dan たぶん adalah bacaan 多分 (mungkin), kata lain dengan kanji yang sama.",
-    "contentHash": "d0ba0c3d49a76ce4dd53e34a8e2c5f171f7463f51f8be4ec484e344691942993"
+    "contentHash": "417b8073848022baca8f909e755a676964e00c48600563c635626fe04794a303"
   },
   {
     "contentKey": "QST-KAN-0241",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5883,11 +5883,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 電車 dibaca でんしゃ (densha) — 'kereta listrik'. Pengecoh でんくるま mencampur on 電 dengan kun 車=くるま, でんわ adalah bacaan 電話 (telepon), dan くるま hanya bacaan 車 (mobil).",
-    "contentHash": "6d6c332cf4ee05f41b7c5ca7f4ac1db3bf2458fb1cde6930eb6e8f0ea010fde1"
+    "contentHash": "bee369a00b410ca8fe634b7fd82a32c9c002946a57c17bf9cb7e8f9fcbf869af"
   },
   {
     "contentKey": "QST-KAN-0242",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5908,11 +5908,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 車 dibaca くるま (kuruma) — 'mobil'. Pengecoh しゃ adalah bacaan on 車, sedangkan でんしゃ dan じどうしゃ adalah bacaan 電車 dan 自動車.",
-    "contentHash": "d07a1ea436842346efdd6ef2bb4964012f61ce68bbf24df40f2f9d6f9e1601f1"
+    "contentHash": "d3530fbadc47f8a415a5249ed2bb9678e385160d568eadaaba9f7ed3d27becaf"
   },
   {
     "contentKey": "QST-KAN-0243",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
@@ -5933,7 +5933,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kata 天気 dibaca てんき (tenki) — 'cuaca'. Pengecoh てんいき memakai kun 気=いき, げんき adalah bacaan 元気 (semangat/sehat), dan き hanya bacaan on 気.",
-    "contentHash": "00136c6e903c2fb8c0bb6395bd64bc768fd86e8761d412b0fb124a6f5ae5c03b"
+    "contentHash": "abe8882ac21685a5f296a36074e238ca3107b913d5ac67334b977b8d97e0b406"
   },
   {
     "contentKey": "QST-KAN-0244",
@@ -5987,7 +5987,7 @@
   },
   {
     "contentKey": "QST-KAN-0246",
-    "lessonId": null,
+    "lessonId": "LES-KAN-001",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6008,7 +6008,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 四 berarti 'empat'. Pengecoh lima・enam・tujuh adalah arti kanji angka tetangga 五・六・七.",
-    "contentHash": "b55de3eb3529d27f2d8b83236f89b38c9115b436d0d67b6e183bb15274a910c1"
+    "contentHash": "663dd4c84bed31358d505af8f88135e05eb9c2e6a4be7a5aa580da898985160c"
   },
   {
     "contentKey": "QST-KAN-0247",
@@ -6087,7 +6087,7 @@
   },
   {
     "contentKey": "QST-KAN-0250",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6108,11 +6108,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 火 berarti 'api / hari Selasa'. Pengecoh air・pohon / hari Kamis・tanah / hari Sabtu adalah arti kanji unsur hari 水・木・土.",
-    "contentHash": "abd591fa724ec42bfe0e1a4517073f3c68467499470fa66fed0295f83afe31a1"
+    "contentHash": "c860ef9fb46dc8de99c13bd843d60b8795549f6caad9264cfecb85fe1dd8ca35"
   },
   {
     "contentKey": "QST-KAN-0251",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6133,7 +6133,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 山 berarti 'gunung'. Pengecoh sungai・laut・langit adalah arti kanji 川・海・空.",
-    "contentHash": "6623303b9672b2f8bd310e4b113e79f870760c81941f3f558aac3a537f7d60a3"
+    "contentHash": "6209152f1ba0f6b805b145558a2894f822894c9a2f324b41c7d58cd3fedb63d3"
   },
   {
     "contentKey": "QST-KAN-0252",
@@ -6262,7 +6262,7 @@
   },
   {
     "contentKey": "QST-KAN-0257",
-    "lessonId": null,
+    "lessonId": "LES-KAN-013",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6283,11 +6283,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 聞 berarti 'mendengar'. Pengecoh melihat・berkata・membaca adalah arti kanji kata kerja 見・言・読; 見 dan 聞 bentuknya berdekatan sehingga mudah tertukar.",
-    "contentHash": "6938e1fc6bfbf4fb296439011f488fc5c36b1eae2bff577fa8924959d13f1b63"
+    "contentHash": "f90c74976efc8e092fc85b7d0343211620ed31e99703af60fb3e76084f3ec427"
   },
   {
     "contentKey": "QST-KAN-0258",
-    "lessonId": null,
+    "lessonId": "LES-KAN-014",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6308,7 +6308,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 走 berarti 'berlari'. Pengecoh pulang・bangun・tidur adalah arti kanji kata kerja rutinitas 帰・起・寝.",
-    "contentHash": "d88e0ab7777c7c587ebcc3586177e5c44fdb5392b8c31d8fc94142561562b9c6"
+    "contentHash": "e3a216735401bd47c02cc76f6cfadb0515beb55ce676f898d5d072428ed48037"
   },
   {
     "contentKey": "QST-KAN-0259",
@@ -6362,7 +6362,7 @@
   },
   {
     "contentKey": "QST-KAN-0261",
-    "lessonId": null,
+    "lessonId": "LES-KAN-007",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6383,11 +6383,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 広 berarti 'luas'. Pengecoh dekat・jauh・besar adalah arti kanji 近・遠・大; 近い dan 遠い adalah pasangan berlawanan yang sering tertukar dengan 広い.",
-    "contentHash": "8c72956a1205c5d6e446e4abb8af65bcba2b85df0b6c9e24344b6e9b18d88b37"
+    "contentHash": "a85eb2784ffa1c33b6e73de3e887d58047fd26dfe9fb0b2f6f7173fb7b857f94"
   },
   {
     "contentKey": "QST-KAN-0262",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6408,11 +6408,11 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 早 berarti 'cepat / awal'. Pengecoh lambat・baru・tua / lama adalah arti kanji 遅・新・古. Kanji ini berarti cepat / awal (seperti 早い はやい dan 早朝); hati-hati, kanji 速 juga dibaca はやい dalam kata 速い, sehingga makna dan bacaan tidak boleh tertukar antar keduanya.",
-    "contentHash": "7767003924797bd03245ab2d508159ff4852ed0095a14d3ed3ab28138f0e491e"
+    "contentHash": "5d1aefd6c44a4afea108c8f0a16bfc79ff9bd8f195b9d9d4445c541c50f1f9f2"
   },
   {
     "contentKey": "QST-KAN-0263",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
@@ -6433,7 +6433,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kanji 電 berarti 'listrik'. Pengecoh kendaraan / mobil・udara / semangat・buku / asal adalah arti kanji 車・気・本; 車 dan 気 muncul bersama 電 dalam kata 電車 dan 天気.",
-    "contentHash": "94ff6b5400e46c895ec289efd8336b85806dbab5bcf5dc29ae96d0f1bfe431d5"
+    "contentHash": "1907d374d722524af781dcb461eeb62f1eec08cf68e97e7ce154de2a7dadab62"
   },
   {
     "contentKey": "QST-KAN-0264",
@@ -6483,7 +6483,7 @@
   },
   {
     "contentKey": "QST-KAN-0266",
-    "lessonId": null,
+    "lessonId": "LES-KAN-002",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6502,7 +6502,7 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 五人 dibaca ごにん (gonin). Ini kata 五人 dengan bacaan ごにん; bacaan kun 五=いつつ tidak dipakai dalam kata hitung orang.",
-    "contentHash": "39212f847b3219e2f6ee29a84e4d421dc3e2fc8598ae204221666ce1a78b53ee"
+    "contentHash": "90ce0a0812b29215f37ac840f7dfba42232f4c19b5e0dacd7b55b1587d4650b2"
   },
   {
     "contentKey": "QST-KAN-0267",
@@ -6529,7 +6529,7 @@
   },
   {
     "contentKey": "QST-KAN-0268",
-    "lessonId": null,
+    "lessonId": "LES-KAN-009",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6549,7 +6549,7 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 毎週 dibaca まいしゅう (maishū). Ini kata 毎週 (setiap minggu), bukan 毎日.",
-    "contentHash": "fdf56df673ae4dd5ba16992cd93e9c34bfbd039c64756aece47482b16e4d452a"
+    "contentHash": "13e9fcf69204e51a6dae5477fb4e92cd134986708552e1c1ac8e5052aff157ff"
   },
   {
     "contentKey": "QST-KAN-0269",
@@ -6577,7 +6577,7 @@
   },
   {
     "contentKey": "QST-KAN-0270",
-    "lessonId": null,
+    "lessonId": "LES-KAN-003",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6596,7 +6596,7 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 海水 dibaca かいすい (kaisui). Ini kata 海水 dengan bacaan on かいすい, bukan gabungan kun うみみず.",
-    "contentHash": "833ccc73731bb06013e4f015d9f5fa9d7c97fcfb873fdacb819aa4a3ac5257c9"
+    "contentHash": "ebf5f0c9970be9f3614109e4433867ee6f0ae5799d31484ba7b7ba2dc960e059"
   },
   {
     "contentKey": "QST-KAN-0271",
@@ -6693,7 +6693,7 @@
   },
   {
     "contentKey": "QST-KAN-0275",
-    "lessonId": null,
+    "lessonId": "LES-KAN-013",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6712,7 +6712,7 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 聞く dibaca きく (kiku). Kata kerja 聞く dibaca きく dengan bacaan kun-nya.",
-    "contentHash": "0648f603b395d31be5dec64cc5570b835877f71b32692c0d3d4bf4798f03ce41"
+    "contentHash": "36b6d17d5f6ba76db3bdcb5d794500b3974a026643fcdc814e06d9ae5f8c1421"
   },
   {
     "contentKey": "QST-KAN-0276",
@@ -6808,7 +6808,7 @@
   },
   {
     "contentKey": "QST-KAN-0280",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6827,11 +6827,11 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 明日 dibaca あした (ashita). 明日 dibaca あした; bacaan 明=あか tidak dipakai dalam kata ini.",
-    "contentHash": "a016010bb9722db39a97f727d447a3f70026f0af4b36ad6edf704de66f39fff1"
+    "contentHash": "e6b7cd11236e72563e1bed12ad6f8dcb526278a2da10a51428745b4748dfef5d"
   },
   {
     "contentKey": "QST-KAN-0281",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6850,11 +6850,11 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 多分 dibaca たぶん (tabun). 多分 dibaca たぶん dan berarti mungkin, bukan kata sifat 多い (banyak).",
-    "contentHash": "3fced6f71cef808a2980417cf36790ae8c44634d78841bfeb7c8b8193855b1fb"
+    "contentHash": "7800f58438341361a6fbb022ea151301128a30ccc4f81dec03860b1d78866540"
   },
   {
     "contentKey": "QST-KAN-0282",
-    "lessonId": null,
+    "lessonId": "LES-KAN-015",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6874,11 +6874,11 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 自動車 dibaca じどうしゃ (jidōsha). Ini kata 自動車 dengan bacaan on じどうしゃ; bacaan kun 車=くるま hanya untuk kata 車 sendiri.",
-    "contentHash": "69fbaa470e4c29f0f306d74ab6abf03266c35f52897d2f08bee9f55ad014dc00"
+    "contentHash": "919a752923112ab3ea3de69342c2e531b119b5a075f6b1b5ea9f44d9b9946560"
   },
   {
     "contentKey": "QST-KAN-0283",
-    "lessonId": null,
+    "lessonId": "LES-KAN-016",
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
@@ -6897,6 +6897,6 @@
     ],
     "acceptedOrders": null,
     "explanation": "Kata 元気 dibaca げんき (genki). Ini kata 元気 dengan bacaan on げんき; bacaan kun 気=いき tidak dipakai dalam kata ini.",
-    "contentHash": "fd126df42f8c7913f978e02d97d3622ec30c49ed201a820da06ea269bac41ab2"
+    "contentHash": "93960d3aa160ad383979398d45bb02171cf607f1cce2921608e65225bc2791bf"
   }
 ]

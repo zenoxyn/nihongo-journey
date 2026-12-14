@@ -5,7 +5,7 @@
     "lessonId": null,
     "moduleId": "MOD-006",
     "title": "Simulasi Ujian N5 #1",
-    "instructions": "Kerjakan 4 bagian berurutan. Bagian menyimak (聴解) menggunakan naskah karena audio belum tersedia di dataset.",
+    "instructions": "Kerjakan 4 bagian berurutan. Bagian menyimak (聴解) memakai audio MP3; putar audio untuk setiap soal.",
     "disclaimer": "Simulasi ini adalah latihan orisinal berformat mirip N5. Skor di sini bukan skor resmi JLPT dan tidak memprediksi kelulusan.",
     "scoringNote": "Skor mentah = jumlah jawaban benar. JLPT resmi memakai skor skala dan batas minimum per bagian; simulasi ini tidak mereplikasinya.",
     "suggestedPassingRatio": 0.6,
@@ -132,7 +132,7 @@
       "QST-RL-0003",
       "QST-RL-0004"
     ],
-    "contentHash": "2275e5613664919c7bd5b0e01d206da6a90018fdaab4dd80f6720b6abf9337b7"
+    "contentHash": "b9f584c859f045ee9419b773eb43065df0adb759b52db971cf8206a150fd7fd7"
   },
   {
     "contentKey": "SIM-002",
@@ -140,7 +140,7 @@
     "lessonId": null,
     "moduleId": "MOD-006",
     "title": "Simulasi Ujian N5 #2",
-    "instructions": "Kerjakan 4 bagian berurutan. Bagian menyimak (聴解) menggunakan naskah karena audio belum tersedia di dataset.",
+    "instructions": "Kerjakan 4 bagian berurutan. Bagian menyimak (聴解) memakai audio MP3; putar audio untuk setiap soal.",
     "disclaimer": "Simulasi ini adalah latihan orisinal berformat mirip N5. Skor di sini bukan skor resmi JLPT dan tidak memprediksi kelulusan.",
     "scoringNote": "Skor mentah = jumlah jawaban benar. JLPT resmi memakai skor skala dan batas minimum per bagian; simulasi ini tidak mereplikasinya.",
     "suggestedPassingRatio": 0.6,
@@ -267,7 +267,7 @@
       "QST-RL-0014",
       "QST-RL-0015"
     ],
-    "contentHash": "0b944aae4b69da9abb0506aa02f22223f844f81f43b7b306d40b7bfc5a3d3941"
+    "contentHash": "071b959410530a433f8e860cdcb9481e1ac44354e162f12326e56442a2bc796e"
   },
   {
     "contentKey": "SIM-003",
@@ -275,7 +275,7 @@
     "lessonId": null,
     "moduleId": "MOD-006",
     "title": "Simulasi Ujian N5 #3",
-    "instructions": "Kerjakan 4 bagian berurutan. Bagian menyimak (聴解) menggunakan naskah karena audio belum tersedia di dataset.",
+    "instructions": "Kerjakan 4 bagian berurutan. Bagian menyimak (聴解) memakai audio MP3; putar audio untuk setiap soal.",
     "disclaimer": "Simulasi ini adalah latihan orisinal berformat mirip N5. Skor di sini bukan skor resmi JLPT dan tidak memprediksi kelulusan.",
     "scoringNote": "Skor mentah = jumlah jawaban benar. JLPT resmi memakai skor skala dan batas minimum per bagian; simulasi ini tidak mereplikasinya.",
     "suggestedPassingRatio": 0.6,
@@ -402,6 +402,6 @@
       "QST-RL-0024",
       "QST-RL-0025"
     ],
-    "contentHash": "792569d6c510c1512bafc14547c417e8129e05b477641c3de25e0d156a709c58"
+    "contentHash": "be28798162b55460c7e0d2ea447831477ea0caf5142bcfe2081cabf889c39209"
   }
 ]

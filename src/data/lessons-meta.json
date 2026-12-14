@@ -4568,6 +4568,34 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-010"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-080"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-081"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-082"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-083"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-084"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-085"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-104"
       }
     ],
     "prerequisites": [

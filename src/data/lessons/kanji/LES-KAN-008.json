@@ -32,6 +32,92 @@
             "まな.ぶ"
           ],
           "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-080",
+          "char": "校",
+          "meaning_id": "sekolah",
+          "onyomi": [
+            "コウ"
+          ],
+          "kunyomi": [],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-081",
+          "char": "生",
+          "meaning_id": "hidup / lahir",
+          "onyomi": [
+            "セイ",
+            "ショウ"
+          ],
+          "kunyomi": [
+            "い.きる",
+            "う.まれる",
+            "なま"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-082",
+          "char": "先",
+          "meaning_id": "duluan / sebelum",
+          "onyomi": [
+            "セン"
+          ],
+          "kunyomi": [
+            "さき"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-083",
+          "char": "語",
+          "meaning_id": "bahasa",
+          "onyomi": [
+            "ゴ"
+          ],
+          "kunyomi": [
+            "かた.る"
+          ],
+          "stroke_count": 14
+        },
+        {
+          "kanji_id": "KAN-084",
+          "char": "国",
+          "meaning_id": "negara",
+          "onyomi": [
+            "コク"
+          ],
+          "kunyomi": [
+            "くに"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-085",
+          "char": "文",
+          "meaning_id": "tulisan / kalimat",
+          "onyomi": [
+            "ブン"
+          ],
+          "kunyomi": [
+            "ふみ"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-104",
+          "char": "名",
+          "meaning_id": "nama",
+          "onyomi": [
+            "メイ",
+            "ミョウ"
+          ],
+          "kunyomi": [
+            "な"
+          ],
+          "stroke_count": 6
         }
       ]
     },
@@ -76,6 +162,34 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-010"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-080"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-081"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-082"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-083"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-084"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-085"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-104"
     }
   ],
   "prerequisites": [
@@ -85,5 +199,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "ddbf85eb807e4fad4862edd167c6025c9134ef4e898e59698d8f3424bca6e511"
+  "contentHash": "0f2eaae4a8dcd05c45968f052caddbc693597c6b26c5a1954d0dabb7f0b50490"
 }

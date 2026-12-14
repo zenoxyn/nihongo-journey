@@ -1,0 +1,40 @@
+{
+  "note": "Minimums for the OP material plan (audit/op-material-plan.md section 4). Decisions D-01 (pitch accent deferred) and D-05 (placement test out of scope) are recorded in audit/op-execution-board.md; pitch-waived targets are intentionally absent here.",
+  "countMinimums": {
+    "vocabulary_entries": 900,
+    "grammar_patterns": 72,
+    "reading_passages": 75,
+    "listening_scripts": 52,
+    "questions": 2600,
+    "kanji_entries": 135
+  },
+  "grammarMinExamplesPerPattern": 4,
+  "questionTypeMinimums": {
+    "multiple_choice": 450,
+    "fill_in_blank": 250,
+    "sentence_arrangement": 110,
+    "matching": 100,
+    "listening_comprehension": 156,
+    "reading_comprehension": 247,
+    "character_recognition": 150,
+    "typing_answer": 130,
+    "vocabulary_recall": 122,
+    "true_false": 132,
+    "reading": 46
+  },
+  "scorableDifficulty": {
+    "hardMinPctOfScorable": 10,
+    "hardMaxPctOfScorable": 15,
+    "easyMaxPctOfScorable": 45
+  },
+  "passages": {
+    "minListeningQuestionsPerScript": 3,
+    "minReadingQuestionsPerText": 2,
+    "simulations": 5,
+    "simulationQuestionIdsUniqueAcrossSims": true
+  },
+  "kanji": {
+    "usageNoteFilled": 135
+  },
+  "bridgePatternIds": ["GRA-028", "GRA-032", "GRA-038", "GRA-039"]
+}

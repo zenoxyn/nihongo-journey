@@ -70,6 +70,16 @@ test.describe('simulator N5 (WS5)', () => {
     }
   });
 
+  test('strict timer mode shows the per-section countdown on the attempt page', async ({ page }) => {
+    await page.goto(`/simulator/${SIM_ID}`);
+    await expect(page.getByRole('heading', { name: /Simulasi Ujian N5 #1/ })).toBeVisible();
+    await page.getByTestId('strict-timer-toggle').check();
+    await page.getByRole('link', { name: /Mulai Simulasi/ }).click();
+    await expect(page).toHaveURL(new RegExp(`/assessments/${SIM_ID}/attempt\\?strict=1$`));
+    await expect(page.getByTestId('strict-section-timer')).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByTestId('strict-section-timer')).toContainText(/Sisa bagian:/);
+  });
+
   test('empty submission shows per-section diagnosis and weakest-section recommendation', async ({
     page,
   }) => {

@@ -13,7 +13,7 @@ import {
   Send,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useLocation, useNavigate, useParams } from 'react-router';
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
 import { QuestionPresenter } from '@/src/components/QuestionPresenter';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
@@ -55,6 +55,8 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const [loaded, setLoaded] = useState<LoadedAttempt | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
+  const [sectionRemainingSeconds, setSectionRemainingSeconds] = useState<number | null>(null);
+  const [searchParams] = useSearchParams();
   const [confirmAbandon, setConfirmAbandon] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
@@ -174,6 +176,49 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   // Clamp activeIndex safely
   const safeIndex =
     orderedQuestions.length > 0 ? Math.min(activeIndex, orderedQuestions.length - 1) : 0;
+
+  // Strict per-section timer (opt-in via ?strict=1 from the simulator detail
+  // page): each section has an absolute deadline (startedAt + cumulative
+  // suggestedMinutes). Passing the current section's deadline jumps to the
+  // next section; the last section's deadline coincides with the overall
+  // attempt expiry above. Resume-safe because deadlines derive from the
+  // persisted startedAt, not from mount time.
+  const strictTimer =
+    searchParams.get('strict') === '1' && loaded?.assessment.assessmentType === 'simulation';
+  useEffect(() => {
+    if (!strictTimer || !loaded || loaded.attempt.status !== 'in_progress') {
+      return;
+    }
+    const sections = [...loaded.assessment.sections].sort((a, b) => a.position - b.position);
+    if (sections.length === 0) return;
+    const startMs = new Date(loaded.attempt.startedAt).getTime();
+    if (!Number.isFinite(startMs)) return;
+    const deadlines: number[] = [];
+    let accSec = 0;
+    for (const sec of sections) {
+      accSec += Math.max(1, sec.suggestedMinutes ?? 10) * 60;
+      deadlines.push(startMs + accSec * 1000);
+    }
+
+    const tick = () => {
+      const entry = orderedQuestions[safeIndex];
+      const pos = entry?.section?.position;
+      if (!pos) return;
+      const deadline = deadlines[pos - 1];
+      if (deadline === undefined) return;
+      const remaining = Math.max(0, Math.floor((deadline - Date.now()) / 1000));
+      setSectionRemainingSeconds(remaining);
+      if (remaining <= 0 && pos < sections.length) {
+        const nextIdx = orderedQuestions.findIndex((e) => e.section?.position === pos + 1);
+        if (nextIdx >= 0) {
+          setActiveIndex(nextIdx);
+          showToast(`Waktu Bagian ${pos} habis — lanjut ke bagian berikutnya.`, 'info');
+        }
+      }
+    };
+    const timer = setInterval(tick, 1000);
+    return () => clearInterval(timer);
+  }, [strictTimer, loaded, orderedQuestions, safeIndex, showToast]);
 
   // Persist the active question per in-progress attempt so a reload/resume
   // re-opens on the same question. Final attempts clear the key instead
@@ -349,18 +394,33 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
           Kembali
         </Link>
 
-        {!isFinal && remainingSeconds !== null && (
-          <div
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-xs sm:text-sm font-semibold tabular-nums ${
-              remainingSeconds < 180
-                ? 'theme-banner-danger'
-                : 'theme-card text-[var(--color-primary)]'
-            }`}
-          >
-            <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            <span>Sisa waktu: {formatTimer(remainingSeconds)}</span>
-          </div>
-        )}
+        <div className="flex items-center gap-2">
+          {strictTimer && !isFinal && sectionRemainingSeconds !== null && (
+            <div
+              data-testid="strict-section-timer"
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-xs sm:text-sm font-semibold tabular-nums ${
+                sectionRemainingSeconds < 60
+                  ? 'theme-banner-danger'
+                  : 'theme-card text-[var(--color-primary)]'
+              }`}
+            >
+              <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+              <span>Sisa bagian: {formatTimer(sectionRemainingSeconds)}</span>
+            </div>
+          )}
+          {!isFinal && remainingSeconds !== null && (
+            <div
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-xs sm:text-sm font-semibold tabular-nums ${
+                remainingSeconds < 180
+                  ? 'theme-banner-danger'
+                  : 'theme-card text-[var(--color-primary)]'
+              }`}
+            >
+              <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+              <span>Sisa waktu: {formatTimer(remainingSeconds)}</span>
+            </div>
+          )}
+        </div>
       </div>
 
       {/* Assessment Header */}

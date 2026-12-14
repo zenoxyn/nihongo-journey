@@ -23,6 +23,7 @@ export default function SimulatorDetailPage() {
   // to start with unresolved questions. Preload every question module and
   // the passages here so "Mulai Simulasi" can resolve all questionIds.
   const [questionsReady, setQuestionsReady] = useState(false);
+  const [strictTimer, setStrictTimer] = useState(false);
   useEffect(() => {
     let cancelled = false;
     void Promise.allSettled([
@@ -90,7 +91,7 @@ export default function SimulatorDetailPage() {
           </div>
           {questionsReady ? (
             <Link
-              to={`/assessments/${sim.contentKey}/attempt`}
+              to={`/assessments/${sim.contentKey}/attempt${strictTimer ? '?strict=1' : ''}`}
               state={{ from: `/simulator/${sim.contentKey}` }}
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-2.5 theme-btn-primary text-sm font-medium whitespace-nowrap shrink-0"
             >
@@ -116,6 +117,20 @@ export default function SimulatorDetailPage() {
           <span>Total: {sim.questionIds.length} soal</span>
         </div>
 
+        <label className="flex items-center gap-2.5 text-xs sm:text-sm text-[var(--color-text-secondary)] cursor-pointer pt-3 border-t theme-divider">
+          <input
+            type="checkbox"
+            data-testid="strict-timer-toggle"
+            checked={strictTimer}
+            onChange={(e) => setStrictTimer(e.target.checked)}
+            className="accent-[var(--color-primary)]"
+          />
+          <span>
+            Mode timer ketat per bagian — waktu tiap bagian dihitung mundur dan bagian terkunci
+            saat habis (seperti ujian sungguhan).
+          </span>
+        </label>
+
         {sim.disclaimer && (
           <div className="p-3 theme-banner-warning text-xs flex items-start gap-2">
             <Info className="w-4 h-4 shrink-0 mt-0.5" />
@@ -125,8 +140,8 @@ export default function SimulatorDetailPage() {
         <div className="p-3 theme-card-subtle text-xs text-[var(--color-text-secondary)] flex items-center gap-2">
           <Volume2 className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
           <span>
-            Latihan menyimak diputar lewat Text-to-Speech bawaan browser (disertai opsi tampilkan
-            naskah).
+            Latihan menyimak diputar lewat audio rekaman; bila file gagal dimuat, otomatis
+            beralih ke Text-to-Speech bawaan browser (disertai opsi tampilkan naskah).
           </span>
         </div>
       </header>

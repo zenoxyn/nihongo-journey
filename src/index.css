@@ -269,6 +269,15 @@
     font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
   }
 
+  /* Furigana ruby annotations (reading passages): keep the reading small
+     and muted so the base kanji text stays dominant. */
+  ruby rt {
+    font-size: 0.55em;
+    line-height: 1;
+    color: var(--color-text-secondary);
+    font-weight: 400;
+  }
+
   *:focus-visible {
     outline: 2px solid var(--color-primary);
     outline-offset: 2px;

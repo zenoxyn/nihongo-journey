@@ -28,6 +28,54 @@
           "romaji": "shiroi",
           "meaning_id": "putih",
           "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-430",
+          "word": "赤",
+          "reading": "あか",
+          "romaji": "aka",
+          "meaning_id": "merah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-431",
+          "word": "黒",
+          "reading": "くろ",
+          "romaji": "kuro",
+          "meaning_id": "hitam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-432",
+          "word": "青",
+          "reading": "あお",
+          "romaji": "ao",
+          "meaning_id": "biru",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-433",
+          "word": "黄色",
+          "reading": "きいろ",
+          "romaji": "kīro",
+          "meaning_id": "kuning",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-434",
+          "word": "緑",
+          "reading": "みどり",
+          "romaji": "midori",
+          "meaning_id": "hijau",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-435",
+          "word": "茶色",
+          "reading": "ちゃいろ",
+          "romaji": "chairo",
+          "meaning_id": "cokelat (warna)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +120,30 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-030"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-430"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-431"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-432"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-433"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-434"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-435"
     }
   ],
   "prerequisites": [
@@ -82,5 +154,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "9eff5f353ab95f61c8b2b5f32d7eb9a55c0093fc787cb70dbce68d2883a4a8ee"
+  "contentHash": "d289baa1bbd89ff63255645c514bb9757c26add2c38dbe15ca5e055af592917b"
 }

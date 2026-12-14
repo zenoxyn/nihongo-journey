@@ -116,6 +116,302 @@
           "romaji": "en",
           "meaning_id": "yen (mata uang Jepang)",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-370",
+          "word": "日本語",
+          "reading": "にほんご",
+          "romaji": "nihongo",
+          "meaning_id": "bahasa Jepang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-371",
+          "word": "英語",
+          "reading": "えいご",
+          "romaji": "eigo",
+          "meaning_id": "bahasa Inggris",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-372",
+          "word": "数学",
+          "reading": "すうがく",
+          "romaji": "sūgaku",
+          "meaning_id": "matematika",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-373",
+          "word": "理科",
+          "reading": "りか",
+          "romaji": "rika",
+          "meaning_id": "ilmu pengetahuan alam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-374",
+          "word": "社会",
+          "reading": "しゃかい",
+          "romaji": "shakai",
+          "meaning_id": "ilmu sosial",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-375",
+          "word": "歴史",
+          "reading": "れきし",
+          "romaji": "rekishi",
+          "meaning_id": "sejarah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-376",
+          "word": "体育",
+          "reading": "たいいく",
+          "romaji": "taiiku",
+          "meaning_id": "pendidikan jasmani",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-377",
+          "word": "美術",
+          "reading": "びじゅつ",
+          "romaji": "bijutsu",
+          "meaning_id": "seni rupa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-378",
+          "word": "図書室",
+          "reading": "としょしつ",
+          "romaji": "toshoshitsu",
+          "meaning_id": "ruang perpustakaan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-379",
+          "word": "体育館",
+          "reading": "たいいくかん",
+          "romaji": "taiikukan",
+          "meaning_id": "gedung olahraga",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-380",
+          "word": "校庭",
+          "reading": "こうてい",
+          "romaji": "kōtei",
+          "meaning_id": "halaman sekolah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-381",
+          "word": "廊下",
+          "reading": "ろうか",
+          "romaji": "rōka",
+          "meaning_id": "lorong / koridor",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-382",
+          "word": "黒板",
+          "reading": "こくばん",
+          "romaji": "kokuban",
+          "meaning_id": "papan tulis",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-383",
+          "word": "消しゴム",
+          "reading": "けしごむ",
+          "romaji": "keshigomu",
+          "meaning_id": "penghapus",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-384",
+          "word": "定規",
+          "reading": "じょうぎ",
+          "romaji": "jōgi",
+          "meaning_id": "penggaris",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-385",
+          "word": "単語",
+          "reading": "たんご",
+          "romaji": "tango",
+          "meaning_id": "kata / kosakata",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-386",
+          "word": "科目",
+          "reading": "かもく",
+          "romaji": "kamoku",
+          "meaning_id": "mata pelajaran",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-527",
+          "word": "果物",
+          "reading": "くだもの",
+          "romaji": "kudamono",
+          "meaning_id": "buah-buahan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-528",
+          "word": "バナナ",
+          "reading": "バナナ",
+          "romaji": "banana",
+          "meaning_id": "pisang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-529",
+          "word": "いちご",
+          "reading": "いちご",
+          "romaji": "ichigo",
+          "meaning_id": "stroberi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-530",
+          "word": "ぶどう",
+          "reading": "ぶどう",
+          "romaji": "budō",
+          "meaning_id": "anggur",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-531",
+          "word": "スイカ",
+          "reading": "スイカ",
+          "romaji": "suika",
+          "meaning_id": "semangka",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-532",
+          "word": "トマト",
+          "reading": "トマト",
+          "romaji": "tomato",
+          "meaning_id": "tomat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-533",
+          "word": "じゃがいも",
+          "reading": "じゃがいも",
+          "romaji": "jagaimo",
+          "meaning_id": "kentang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-534",
+          "word": "にんじん",
+          "reading": "にんじん",
+          "romaji": "ninjin",
+          "meaning_id": "wortel",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-535",
+          "word": "たまねぎ",
+          "reading": "たまねぎ",
+          "romaji": "tamanegi",
+          "meaning_id": "bawang bombai",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-536",
+          "word": "キャベツ",
+          "reading": "キャベツ",
+          "romaji": "kyabetsu",
+          "meaning_id": "kubis",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-537",
+          "word": "ジュース",
+          "reading": "ジュース",
+          "romaji": "jūsu",
+          "meaning_id": "jus",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-538",
+          "word": "紅茶",
+          "reading": "こうちゃ",
+          "romaji": "kōcha",
+          "meaning_id": "teh hitam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-539",
+          "word": "チーズ",
+          "reading": "チーズ",
+          "romaji": "chīzu",
+          "meaning_id": "keju",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-540",
+          "word": "ケーキ",
+          "reading": "ケーキ",
+          "romaji": "kēki",
+          "meaning_id": "kue",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-541",
+          "word": "アイスクリーム",
+          "reading": "アイスクリーム",
+          "romaji": "aisukurīmu",
+          "meaning_id": "es krim",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-542",
+          "word": "寿司",
+          "reading": "すし",
+          "romaji": "sushi",
+          "meaning_id": "sushi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-543",
+          "word": "塩",
+          "reading": "しお",
+          "romaji": "shio",
+          "meaning_id": "garam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-544",
+          "word": "砂糖",
+          "reading": "さとう",
+          "romaji": "satō",
+          "meaning_id": "gula",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-545",
+          "word": "醤油",
+          "reading": "しょうゆ",
+          "romaji": "shōyu",
+          "meaning_id": "kecap asin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-546",
+          "word": "豆腐",
+          "reading": "とうふ",
+          "romaji": "tōfu",
+          "meaning_id": "tahu",
+          "pos": "kata benda"
         }
       ]
     },
@@ -218,6 +514,154 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-070"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-370"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-371"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-372"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-373"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-374"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-375"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-376"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-377"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-378"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-379"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-380"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-381"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-382"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-383"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-384"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-385"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-386"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-527"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-528"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-529"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-530"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-531"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-532"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-533"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-534"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-535"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-536"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-537"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-538"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-539"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-540"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-541"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-542"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-543"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-544"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-545"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-546"
     }
   ],
   "prerequisites": [],
@@ -226,5 +670,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "ab2a800b4b7e1c9147b8cc30e54a157fe3012b5a4ba6dfd0a64db20971a62efc"
+  "contentHash": "871420a62a21a3f8f9cc3b1068335948c080666f0bdb6c3e917b9566814c8658"
 }

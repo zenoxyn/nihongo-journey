@@ -28,6 +28,70 @@
           "romaji": "ongaku",
           "meaning_id": "musik",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-422",
+          "word": "スポーツ",
+          "reading": "スポーツ",
+          "romaji": "supōtsu",
+          "meaning_id": "olahraga",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-423",
+          "word": "映画",
+          "reading": "えいが",
+          "romaji": "eiga",
+          "meaning_id": "film",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-424",
+          "word": "サッカー",
+          "reading": "サッカー",
+          "romaji": "sakkā",
+          "meaning_id": "sepak bola",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-425",
+          "word": "テニス",
+          "reading": "テニス",
+          "romaji": "tenisu",
+          "meaning_id": "tenis",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-426",
+          "word": "水泳",
+          "reading": "すいえい",
+          "romaji": "suiei",
+          "meaning_id": "renang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-427",
+          "word": "読書",
+          "reading": "どくしょ",
+          "romaji": "dokusho",
+          "meaning_id": "membaca buku",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-428",
+          "word": "写真",
+          "reading": "しゃしん",
+          "romaji": "shashin",
+          "meaning_id": "foto",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-429",
+          "word": "旅行",
+          "reading": "りょこう",
+          "romaji": "ryokō",
+          "meaning_id": "perjalanan wisata",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +136,38 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-037"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-422"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-423"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-424"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-425"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-426"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-427"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-428"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-429"
     }
   ],
   "prerequisites": [
@@ -82,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "68f33414f5553a66d926fd218fdc3154d69604663c9b305b3eb174892ec83173"
+  "contentHash": "fbac498f537e6a2cf60ed95e6e32fa656f64a46be5e82b235a0adfb6bbeb64c6"
 }

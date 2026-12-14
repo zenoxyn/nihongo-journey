@@ -20,6 +20,24 @@ test.describe('reading gloss (WS8)', () => {
     await expect(panel).toHaveCount(1);
   });
 
+  test('furigana renders above glossed words and can be turned off in Settings', async ({
+    page,
+  }) => {
+    await page.goto('/lessons/LES-RDG-001');
+
+    // Default on: glossed words carry their kana reading in <ruby><rt>.
+    const reading = page.locator('ruby rt').first();
+    await expect(reading).toBeVisible();
+    expect(((await reading.innerText()) ?? '').trim().length).toBeGreaterThan(0);
+
+    await page.goto('/settings');
+    await page.getByLabel(/Tampilkan Furigana/).uncheck();
+
+    await page.goto('/lessons/LES-RDG-001');
+    await expect(page.locator('button[data-gloss-surface]').first()).toBeVisible();
+    await expect(page.locator('ruby rt')).toHaveCount(0);
+  });
+
   test('new WS8 passages render at the end of the lesson after scrolling', async ({ page }) => {
     await page.goto('/lessons/LES-RDG-001');
 

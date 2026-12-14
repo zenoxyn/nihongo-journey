@@ -418,5 +418,245 @@
     "reading": "はやく ねた ほうが いい です。",
     "romaji": "Hayaku neta hō ga ii desu.",
     "translationId": "Lebih baik tidur lebih awal."
+  },
+  {
+    "contentKey": "GRA-040-EX-001",
+    "grammarPatternId": "GRA-040",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は寝る前に本を読みます。",
+    "reading": "わたし は ねる まえに ほん を よみます。",
+    "romaji": "Watashi wa neru mae ni hon o yomimasu.",
+    "translationId": "Saya membaca buku sebelum tidur."
+  },
+  {
+    "contentKey": "GRA-040-EX-002",
+    "grammarPatternId": "GRA-040",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "朝ごはんを食べる前に、手を洗います。",
+    "reading": "あさごはん を たべる まえに、て を あらいます。",
+    "romaji": "Asagohan o taberu mae ni, te o araimasu.",
+    "translationId": "Saya mencuci tangan sebelum makan pagi."
+  },
+  {
+    "contentKey": "GRA-041-EX-001",
+    "grammarPatternId": "GRA-041",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私はごはんを食べた後で、テレビを見ます。",
+    "reading": "わたし は ごはん を たべた あとで、テレビ を みます。",
+    "romaji": "Watashi wa gohan o tabeta ato de, terebi o mimasu.",
+    "translationId": "Saya menonton televisi setelah makan."
+  },
+  {
+    "contentKey": "GRA-041-EX-002",
+    "grammarPatternId": "GRA-041",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "学校から帰った後で、日本語を勉強します。",
+    "reading": "がっこう から かえった あとで、にほんご を べんきょう します。",
+    "romaji": "Gakkō kara kaetta ato de, nihongo o benkyō shimasu.",
+    "translationId": "Saya belajar bahasa Jepang setelah pulang dari sekolah."
+  },
+  {
+    "contentKey": "GRA-042-EX-001",
+    "grammarPatternId": "GRA-042",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は日本へ行くつもりです。",
+    "reading": "わたし は にほん へ いく つもり です。",
+    "romaji": "Watashi wa Nihon e iku tsumori desu.",
+    "translationId": "Saya berniat pergi ke Jepang."
+  },
+  {
+    "contentKey": "GRA-042-EX-002",
+    "grammarPatternId": "GRA-042",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "今日は家で勉強するつもりです。",
+    "reading": "きょう は いえ で べんきょう する つもり です。",
+    "romaji": "Kyō wa ie de benkyō suru tsumori desu.",
+    "translationId": "Hari ini saya berniat belajar di rumah."
+  },
+  {
+    "contentKey": "GRA-043-EX-001",
+    "grammarPatternId": "GRA-043",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "来週は日本旅行の予定です。",
+    "reading": "らいしゅう は にほん りょこう の よてい です。",
+    "romaji": "Raishū wa Nihon ryokō no yotei desu.",
+    "translationId": "Minggu depan ada rencana perjalanan ke Jepang."
+  },
+  {
+    "contentKey": "GRA-043-EX-002",
+    "grammarPatternId": "GRA-043",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "来月、日本へ行く予定です。",
+    "reading": "らいげつ、にほん へ いく よてい です。",
+    "romaji": "Raigetsu, Nihon e iku yotei desu.",
+    "translationId": "Bulan depan saya dijadwalkan pergi ke Jepang."
+  },
+  {
+    "contentKey": "GRA-044-EX-001",
+    "grammarPatternId": "GRA-044",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "日本語は難しいと思います。",
+    "reading": "にほんご は むずかしい と おもいます。",
+    "romaji": "Nihongo wa muzukashii to omoimasu.",
+    "translationId": "Saya pikir bahasa Jepang itu sulit."
+  },
+  {
+    "contentKey": "GRA-044-EX-002",
+    "grammarPatternId": "GRA-044",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "明日は雨が降ると思います。",
+    "reading": "あした は あめ が ふる と おもいます。",
+    "romaji": "Ashita wa ame ga furu to omoimasu.",
+    "translationId": "Saya pikir besok akan hujan."
+  },
+  {
+    "contentKey": "GRA-045-EX-001",
+    "grammarPatternId": "GRA-045",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "母は明日雨が降ると言います。",
+    "reading": "はは は あした あめ が ふる と いいます。",
+    "romaji": "Haha wa ashita ame ga furu to iimasu.",
+    "translationId": "Ibu saya mengatakan bahwa besok akan hujan."
+  },
+  {
+    "contentKey": "GRA-045-EX-002",
+    "grammarPatternId": "GRA-045",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "田中さんは明日来ないと聞きました。",
+    "reading": "たなかさん は あした こない と ききました。",
+    "romaji": "Tanaka san wa ashita konai to kikimashita.",
+    "translationId": "Saya mendengar bahwa Tanaka tidak datang besok."
+  },
+  {
+    "contentKey": "GRA-046-EX-001",
+    "grammarPatternId": "GRA-046",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は日本に行ったことがあります。",
+    "reading": "わたし は にっぽん に いった ことが あります。",
+    "romaji": "Watashi wa Nihon ni itta koto ga arimasu.",
+    "translationId": "Saya pernah pergi ke Jepang."
+  },
+  {
+    "contentKey": "GRA-046-EX-002",
+    "grammarPatternId": "GRA-046",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "姉は泳いだことがあります。",
+    "reading": "あね は およいだ ことが あります。",
+    "romaji": "Ane wa oyoida koto ga arimasu.",
+    "translationId": "Kakak perempuan saya pernah berenang."
+  },
+  {
+    "contentKey": "GRA-047-EX-001",
+    "grammarPatternId": "GRA-047",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "試験のために、毎日勉強します。",
+    "reading": "しけん の ために、まいにち べんきょう します。",
+    "romaji": "Shiken no tame ni, mainichi benkyō shimasu.",
+    "translationId": "Demi ujian, saya belajar setiap hari."
+  },
+  {
+    "contentKey": "GRA-047-EX-002",
+    "grammarPatternId": "GRA-047",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "日本語が上手になるために、練習します。",
+    "reading": "にっぽんご が じょうず に なる ために、れんしゅう します。",
+    "romaji": "Nihongo ga jōzu ni naru tame ni, renshū shimasu.",
+    "translationId": "Untuk menjadi mahir berbahasa Jepang, saya berlatih."
+  },
+  {
+    "contentKey": "GRA-048-EX-001",
+    "grammarPatternId": "GRA-048",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は友達に会いに行きます。",
+    "reading": "わたし は ともだち に あい に いきます。",
+    "romaji": "Watashi wa tomodachi ni ai ni ikimasu.",
+    "translationId": "Saya pergi untuk menemui teman."
+  },
+  {
+    "contentKey": "GRA-048-EX-002",
+    "grammarPatternId": "GRA-048",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "妹は映画を見に行きます。",
+    "reading": "いもうと は えいが を み に いきます。",
+    "romaji": "Imōto wa eiga o mi ni ikimasu.",
+    "translationId": "Adik perempuan saya pergi untuk menonton film."
+  },
+  {
+    "contentKey": "GRA-049-EX-001",
+    "grammarPatternId": "GRA-049",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は泳ぐことができます。",
+    "reading": "わたし は およぐ ことが できます。",
+    "romaji": "Watashi wa oyogu koto ga dekimasu.",
+    "translationId": "Saya bisa berenang."
+  },
+  {
+    "contentKey": "GRA-049-EX-002",
+    "grammarPatternId": "GRA-049",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "彼は日本語を話すことができます。",
+    "reading": "かれ は にっぽんご を はなす ことが できます。",
+    "romaji": "Kare wa Nihongo o hanasu koto ga dekimasu.",
+    "translationId": "Dia bisa berbicara bahasa Jepang."
+  },
+  {
+    "contentKey": "GRA-050-EX-001",
+    "grammarPatternId": "GRA-050",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "明日は雨でしょう。",
+    "reading": "あした は あめ でしょう。",
+    "romaji": "Ashita wa ame deshō.",
+    "translationId": "Besok mungkin akan hujan."
+  },
+  {
+    "contentKey": "GRA-050-EX-002",
+    "grammarPatternId": "GRA-050",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "この本は面白いでしょう。",
+    "reading": "この ほん は おもしろい でしょう。",
+    "romaji": "Kono hon wa omoshiroi deshō.",
+    "translationId": "Buku ini mungkin menarik."
+  },
+  {
+    "contentKey": "GRA-051-EX-001",
+    "grammarPatternId": "GRA-051",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "今日は昨日ほど暑くないです。",
+    "reading": "きょう は きのう ほど あつくない です。",
+    "romaji": "Kyō wa kinō hodo atsukunai desu.",
+    "translationId": "Hari ini tidak sepanas kemarin."
+  },
+  {
+    "contentKey": "GRA-051-EX-002",
+    "grammarPatternId": "GRA-051",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "勉強すればするほど、日本語が上手になります。",
+    "reading": "べんきょう すれば する ほど、にっぽんご が じょうず に なります。",
+    "romaji": "Benkyō sureba suru hodo, Nihongo ga jōzu ni narimasu.",
+    "translationId": "Semakin belajar, semakin mahir bahasa Jepang saya."
   }
 ]

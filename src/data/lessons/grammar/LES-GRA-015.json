@@ -26,6 +26,24 @@
           "name": "Ajakan dan keinginan: 〜ましょう / 〜たいです",
           "structure": "V-ましょう / V-たいです",
           "function": "Mengajak bersama atau menyatakan keinginan pembicara"
+        },
+        {
+          "grammar_id": "GRA-042",
+          "name": "〜つもりです: niat atau rencana pribadi",
+          "structure": "Kata kerja bentuk kamus・bentukない + つもりです = berniat untuk ...",
+          "function": "Menyatakan niat atau rencana pribadi pembicara"
+        },
+        {
+          "grammar_id": "GRA-043",
+          "name": "〜予定です: rencana atau jadwal",
+          "structure": "Nomina + の予定です / Kata kerja bentuk kamus・bentukない + 予定です = (sudah) dijadwalkan ...",
+          "function": "Menyatakan rencana atau jadwal yang sudah ditetapkan"
+        },
+        {
+          "grammar_id": "GRA-047",
+          "name": "Tujuan: 〜ために (demi/agar)",
+          "structure": "N のために / V-辞書形 ために、〜ます",
+          "function": "Menyatakan tujuan: demi ... / agar ..."
         }
       ]
     },
@@ -43,6 +61,24 @@
           "reading": "にほん へ いきたい です。",
           "romaji": "Nihon e ikitai desu.",
           "meaning_id": "Saya ingin pergi ke Jepang."
+        },
+        {
+          "japanese": "私は日本へ行くつもりです。",
+          "reading": "わたし は にほん へ いく つもり です。",
+          "romaji": "Watashi wa Nihon e iku tsumori desu.",
+          "meaning_id": "Saya berniat pergi ke Jepang."
+        },
+        {
+          "japanese": "来週は日本旅行の予定です。",
+          "reading": "らいしゅう は にほん りょこう の よてい です。",
+          "romaji": "Raishū wa Nihon ryokō no yotei desu.",
+          "meaning_id": "Minggu depan ada rencana perjalanan ke Jepang."
+        },
+        {
+          "japanese": "試験のために、毎日勉強します。",
+          "reading": "しけん の ために、まいにち べんきょう します。",
+          "romaji": "Shiken no tame ni, mainichi benkyō shimasu.",
+          "meaning_id": "Demi ujian, saya belajar setiap hari."
         }
       ]
     },
@@ -68,6 +104,18 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-017"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-042"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-043"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-047"
     }
   ],
   "prerequisites": [
@@ -77,5 +125,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "98fa274b0e6ea49649c2f12f8c7e0e7102e647b619fab78a39b36a352ee04f97"
+  "contentHash": "421fbf51ead5ec35cd3935c213f777473eab76a28511216124189e9409372376"
 }

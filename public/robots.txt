@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nihongo-journey-n5.vercel.app/sitemap.xml

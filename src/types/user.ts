@@ -23,6 +23,8 @@ export type ThemeMode = 'light' | 'dark' | 'system';
 export interface UserSettings {
   showRomaji: boolean;
   showReadingLine: boolean;
+  /** Inline <ruby> furigana above glossed words in reading passages. */
+  showFurigana: boolean;
   theme: ThemeMode;
   timezone: string;
   masteryThresholdPercent: number;

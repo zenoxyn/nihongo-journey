@@ -28,6 +28,54 @@
           "romaji": "doko",
           "meaning_id": "di mana",
           "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-436",
+          "word": "誰",
+          "reading": "だれ",
+          "romaji": "dare",
+          "meaning_id": "siapa",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-437",
+          "word": "何",
+          "reading": "なに",
+          "romaji": "nani",
+          "meaning_id": "apa",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-438",
+          "word": "いつ",
+          "reading": "いつ",
+          "romaji": "itsu",
+          "meaning_id": "kapan",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-439",
+          "word": "なぜ",
+          "reading": "なぜ",
+          "romaji": "naze",
+          "meaning_id": "mengapa",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-440",
+          "word": "どれ",
+          "reading": "どれ",
+          "romaji": "dore",
+          "meaning_id": "yang mana",
+          "pos": "kata tanya"
+        },
+        {
+          "vocab_id": "VOC-441",
+          "word": "どう",
+          "reading": "どう",
+          "romaji": "dō",
+          "meaning_id": "bagaimana",
+          "pos": "kata tanya"
         }
       ]
     },
@@ -72,6 +120,30 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-046"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-436"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-437"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-438"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-439"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-440"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-441"
     }
   ],
   "prerequisites": [
@@ -82,5 +154,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "cf9a507a3818abd6cb52c0611db1daaeb6772334812d3ec6dd232de421fba537"
+  "contentHash": "7fb74769d31474c86b2811670c43452fffa85f8d9a7d3d78b4d0267ce8f5e5a8"
 }

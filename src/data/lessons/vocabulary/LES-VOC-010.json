@@ -28,6 +28,62 @@
           "romaji": "sensei",
           "meaning_id": "guru / dosen",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-363",
+          "word": "大学生",
+          "reading": "だいがくせい",
+          "romaji": "daigakusei",
+          "meaning_id": "mahasiswa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-364",
+          "word": "高校生",
+          "reading": "こうこうせい",
+          "romaji": "kōkōsei",
+          "meaning_id": "siswa sekolah menengah atas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-365",
+          "word": "中学生",
+          "reading": "ちゅうがくせい",
+          "romaji": "chūgakusei",
+          "meaning_id": "siswa sekolah menengah pertama",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-366",
+          "word": "銀行員",
+          "reading": "ぎんこういん",
+          "romaji": "ginkōin",
+          "meaning_id": "pegawai bank",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-367",
+          "word": "警察官",
+          "reading": "けいさつかん",
+          "romaji": "keisatsukan",
+          "meaning_id": "polisi / petugas polisi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-368",
+          "word": "店員",
+          "reading": "てんいん",
+          "romaji": "tenin",
+          "meaning_id": "pramuniaga / karyawan toko",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-369",
+          "word": "運転手",
+          "reading": "うんてんしゅ",
+          "romaji": "untenshu",
+          "meaning_id": "pengemudi / sopir",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +128,34 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-016"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-363"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-364"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-365"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-366"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-367"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-368"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-369"
     }
   ],
   "prerequisites": [
@@ -82,5 +166,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "89776597a6af477f4997ca07582739ba2e5c744ac59f5258126204530dcee992"
+  "contentHash": "a942faa3b34308ec947435624fcd42f0ef6ed8dff9a05cde79f46c91d9f500e4"
 }

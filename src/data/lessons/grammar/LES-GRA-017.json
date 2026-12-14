@@ -26,6 +26,12 @@
           "name": "Kata kerja bentuk て",
           "structure": "V-て (Grup 1, 2, 3)",
           "function": "Membentuk dasar penghubung kalimat, permintaan, dan progresif"
+        },
+        {
+          "grammar_id": "GRA-046",
+          "name": "Pengalaman masa lalu: 〜たことがあります",
+          "structure": "V-た形 ことがあります",
+          "function": "Menyatakan pernah mengalami atau melakukan sesuatu"
         }
       ]
     },
@@ -43,6 +49,12 @@
           "reading": "あさ おきて、 かお を あらいます。",
           "romaji": "Asa okite, kao o araimasu.",
           "meaning_id": "Pagi bangun lalu mencuci muka."
+        },
+        {
+          "japanese": "私は日本に行ったことがあります。",
+          "reading": "わたし は にっぽん に いった ことが あります。",
+          "romaji": "Watashi wa Nihon ni itta koto ga arimasu.",
+          "meaning_id": "Saya pernah pergi ke Jepang."
         }
       ]
     },
@@ -170,6 +182,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-019"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-046"
     }
   ],
   "prerequisites": [
@@ -179,5 +195,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "518ee39728c3428a036ea04472293988ba502b1807bfc49aee7b55eab4c7ff44"
+  "contentHash": "e99386123f5573fb69f6770bc551e269e934d3b9306eea5b2093e1f14a7bfa1c"
 }

@@ -15,6 +15,8 @@ export const ThemeModeSchema = z.enum(['light', 'dark', 'system']);
 export const UserSettingsSchema = z.object({
   showRomaji: z.boolean(),
   showReadingLine: z.boolean(),
+  // Default true so settings/backups predating this field still parse.
+  showFurigana: z.boolean().default(true),
   theme: ThemeModeSchema.default('light'),
   timezone: z.string().refine(isValidTimezone, {
     message: 'Zona waktu IANA tidak valid',

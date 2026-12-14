@@ -551,6 +551,7 @@ function GlossedJapaneseText({
   const { settings } = useApp();
   const showReading = settings.showReadingLine && Boolean(reading) && reading !== text;
   const showRomajiLine = settings.showRomaji && Boolean(romaji);
+  const showFurigana = settings.showFurigana;
 
   return (
     <span className="inline-flex flex-col gap-0.5">
@@ -561,6 +562,10 @@ function GlossedJapaneseText({
           }
           const segmentKey = String(si);
           const isActive = activeSegmentKey === segmentKey;
+          const furigana =
+            showFurigana && segment.gloss.reading && segment.gloss.reading !== segment.text
+              ? segment.gloss.reading
+              : null;
           return (
             <button
               key={si}
@@ -572,7 +577,15 @@ function GlossedJapaneseText({
               onClick={() => onToggleGloss(segment, si)}
               className="bg-transparent p-0 font-[inherit] text-[inherit] cursor-pointer underline decoration-dotted decoration-[var(--color-muted)] underline-offset-4 hover:text-[var(--color-primary)]"
             >
-              {segment.text}
+              {furigana ? (
+                <ruby>
+                  {segment.text}
+                  {/* Hidden from AT: the whole-line reading below already announces it. */}
+                  <rt aria-hidden="true">{furigana}</rt>
+                </ruby>
+              ) : (
+                segment.text
+              )}
             </button>
           );
         })}

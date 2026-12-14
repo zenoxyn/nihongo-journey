@@ -3,7 +3,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
-import { REVIEW_CONFIG } from '@/src/config/review';
+import { formatIntervalHint, REVIEW_CONFIG } from '@/src/config/review';
 import {
   getExamplesByGrammar,
   getGrammarById,
@@ -455,7 +455,9 @@ export default function ReviewPage() {
                         }`}
                       >
                         <div className="text-sm font-semibold">{rule.label}</div>
-                        <div className="text-xs opacity-80">{rule.intervalHint}</div>
+                        <div className="text-xs opacity-80">
+                          {formatIntervalHint(currentCard, rating)}
+                        </div>
                       </button>
                     );
                   })}

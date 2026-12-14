@@ -33,6 +33,12 @@
           "name": "Kalimat nomina sopan: N1 は N2 です",
           "structure": "N1 は N2 です",
           "function": "Menyatakan N1 adalah N2 secara sopan"
+        },
+        {
+          "grammar_id": "GRA-050",
+          "name": "Dugaan sopan: 〜でしょう (mungkin ... / bukan?)",
+          "structure": "N / A-い / V-辞書形 でしょう",
+          "function": "Menyatakan dugaan sopan: mungkin ... / bukan?"
         }
       ]
     },
@@ -68,6 +74,12 @@
           "reading": "たなか さん は せんせい です。",
           "romaji": "Tanaka san wa sensei desu.",
           "meaning_id": "Tanaka adalah guru."
+        },
+        {
+          "japanese": "明日は雨でしょう。",
+          "reading": "あした は あめ でしょう。",
+          "romaji": "Ashita wa ame deshō.",
+          "meaning_id": "Besok mungkin akan hujan."
         }
       ]
     },
@@ -101,6 +113,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-002"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-050"
     }
   ],
   "prerequisites": [
@@ -111,5 +127,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "383edff216d8e61ee1ed4479f175924c22ea991f8b834716aa8559e0841ba6f1"
+  "contentHash": "14cc27ba1590b95c07b62ffa1ca78917e6bc85a6217af9d66a97470446763c29"
 }

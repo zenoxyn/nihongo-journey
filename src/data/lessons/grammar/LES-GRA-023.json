@@ -68,6 +68,18 @@
           "name": "Saran pengantar: 〜ほうがいい",
           "structure": "V-辞書形 / V-ない形 ほうがいい",
           "function": "Pengantar saran: lebih baik ... / sebaiknya ..."
+        },
+        {
+          "grammar_id": "GRA-040",
+          "name": "〜前に: sebelum melakukan sesuatu",
+          "structure": "Kata kerja bentuk kamus・bentukない + 前に / Nomina + の前に = sebelum ...",
+          "function": "Menyatakan 'sebelum melakukan ...'"
+        },
+        {
+          "grammar_id": "GRA-041",
+          "name": "〜後で: setelah melakukan sesuatu",
+          "structure": "Kata kerja bentuk た + 後で / Nomina + の後で = setelah ...",
+          "function": "Menyatakan 'setelah selesai melakukan ...'"
         }
       ]
     },
@@ -103,6 +115,18 @@
           "reading": "はやく ねた ほうが いい です。",
           "romaji": "Hayaku neta hō ga ii desu.",
           "meaning_id": "Lebih baik tidur lebih awal."
+        },
+        {
+          "japanese": "私は寝る前に本を読みます。",
+          "reading": "わたし は ねる まえに ほん を よみます。",
+          "romaji": "Watashi wa neru mae ni hon o yomimasu.",
+          "meaning_id": "Saya membaca buku sebelum tidur."
+        },
+        {
+          "japanese": "私はごはんを食べた後で、テレビを見ます。",
+          "reading": "わたし は ごはん を たべた あとで、テレビ を みます。",
+          "romaji": "Watashi wa gohan o tabeta ato de, terebi o mimasu.",
+          "meaning_id": "Saya menonton televisi setelah makan."
         }
       ]
     },
@@ -156,6 +180,14 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-039"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-040"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-041"
     }
   ],
   "prerequisites": [],
@@ -163,5 +195,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "62a75a13a61b552d5a2212228178f723bfcb5829cbdca8344aab797980ec86a6"
+  "contentHash": "b7d81e2c97edec8064406888f788ff789927f271eb4891831034044d7234ab7c"
 }

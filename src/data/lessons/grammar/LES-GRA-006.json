@@ -26,6 +26,12 @@
           "name": "Kata kerja bentuk ます, ません, ました",
           "structure": "V-ます / V-ません / V-ました / V-ませんでした",
           "function": "Menyatakan aksi sopan (kini, masa depan, lampau)"
+        },
+        {
+          "grammar_id": "GRA-048",
+          "name": "Tujuan pergi: 〜に行きます (pergi untuk ...)",
+          "structure": "V-ます形 tanpa ます + に行きます / に来ます / に帰ります",
+          "function": "Menyatakan pergi ke suatu tempat untuk melakukan sesuatu"
         }
       ]
     },
@@ -43,6 +49,12 @@
           "reading": "まいにち にほんご を べんきょう します。",
           "romaji": "Mainichi nihongo o benkyō shimasu.",
           "meaning_id": "Setiap hari saya belajar bahasa Jepang."
+        },
+        {
+          "japanese": "私は友達に会いに行きます。",
+          "reading": "わたし は ともだち に あい に いきます。",
+          "romaji": "Watashi wa tomodachi ni ai ni ikimasu.",
+          "meaning_id": "Saya pergi untuk menemui teman."
         }
       ]
     },
@@ -170,6 +182,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-008"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-048"
     }
   ],
   "prerequisites": [
@@ -179,5 +195,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "1e81baeace78a461f04f99176659330e70b67bc3edd6409383b0b14ac69497d5"
+  "contentHash": "d86465deddd088f1a7ef7412bc03c4df31ae74f544f89b48a1c1fa578130427a"
 }

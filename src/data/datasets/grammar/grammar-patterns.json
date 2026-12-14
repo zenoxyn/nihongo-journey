@@ -638,5 +638,209 @@
     "focusParticle": null,
     "status": "published",
     "contentHash": "c14a1dadc658da5c007af920d4bf14251ce8923a14c7f6b25296d0eea83b8874"
+  },
+  {
+    "contentKey": "GRA-040",
+    "name": "〜前に: sebelum melakukan sesuatu",
+    "structure": "Kata kerja bentuk kamus・bentukない + 前に / Nomina + の前に = sebelum ...",
+    "functionText": "Menyatakan 'sebelum melakukan ...'",
+    "levelCode": "L1",
+    "explanation": "Pola 〜前に menyatakan urutan waktu 'sebelum melakukan ...', yaitu kegiatan pada klausa utama terjadi lebih dulu daripada kegiatan yang diikuti 前に. Sebelum 前に dipakai kata kerja bentuk kamus untuk makna positif (寝る前に) dan bentukない untuk makna negatif (寝ない前に), sedangkan nomina memakai の前に. Klausa utama biasanya memakai bentuk sopan seperti ます atau です.",
+    "usageText": "Dipakai untuk menyatakan kegiatan yang dilakukan sebelum kegiatan lain, misalnya mencuci tangan sebelum makan atau membaca sebelum tidur.",
+    "notes": "Jangan memakai bentuk ます sebelum 前に.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum 前に, misalnya 食べます前に",
+      "Menghilangkan の setelah nomina sebelum 前に"
+    ],
+    "focusParticle": "前に",
+    "status": "published",
+    "contentHash": "339ca7b11d770e7fbd21a107d9a59aa322a6cbf6e588d3e386cc9ddb6af2b7f9"
+  },
+  {
+    "contentKey": "GRA-041",
+    "name": "〜後で: setelah melakukan sesuatu",
+    "structure": "Kata kerja bentuk た + 後で / Nomina + の後で = setelah ...",
+    "functionText": "Menyatakan 'setelah selesai melakukan ...'",
+    "levelCode": "L1",
+    "explanation": "Pola 〜後で menyatakan urutan waktu 'setelah melakukan ...', yaitu kegiatan pada klausa utama terjadi sesudah kegiatan yang diikuti 後で selesai. Sebelum 後で dipakai kata kerja bentuk lampau た (食べた後で), sedangkan nomina memakai の後で. Klausa utama biasanya memakai bentuk sopan seperti ます atau です.",
+    "usageText": "Dipakai untuk menyatakan kegiatan yang dilakukan sesudah kegiatan lain selesai, misalnya belajar setelah pulang dari sekolah.",
+    "notes": "Untuk nomina gunakan の後で.",
+    "commonMistakes": [
+      "Memakai bentuk kamus, bukan bentuk た, sebelum 後で",
+      "Menghilangkan の setelah nomina sebelum 後で"
+    ],
+    "focusParticle": "後で",
+    "status": "published",
+    "contentHash": "8c00752075cbd8927569022808b9585342a4ec5c1c669c83318b971b6c636d3d"
+  },
+  {
+    "contentKey": "GRA-042",
+    "name": "〜つもりです: niat atau rencana pribadi",
+    "structure": "Kata kerja bentuk kamus・bentukない + つもりです = berniat untuk ...",
+    "functionText": "Menyatakan niat atau rencana pribadi pembicara",
+    "levelCode": "L1",
+    "explanation": "Pola 〜つもりです menyatakan niat atau rencana pribadi pembicara. Untuk makna positif dipakai kata kerja bentuk kamus sebelum つもりです (行くつもりです), sedangkan untuk makna negatif dipakai bentukない (行かないつもりです). Pola ini menekankan tekad pembicara sendiri, bukan jadwal resmi yang sudah ditetapkan.",
+    "usageText": "Dipakai untuk menyatakan niat sendiri, misalnya berniat pergi ke Jepang atau berniat belajar di rumah.",
+    "notes": "Subjeknya biasanya pembicara sendiri, misalnya わたし.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum つもりです, misalnya 行きますつもりです",
+      "Memakai つもり untuk jadwal resmi yang sudah tetap"
+    ],
+    "focusParticle": "つもり",
+    "status": "published",
+    "contentHash": "f2d6fa7d4f9962e3ecd03d286222d2b1c88f69888663c4c3cc81b3f52b489d91"
+  },
+  {
+    "contentKey": "GRA-043",
+    "name": "〜予定です: rencana atau jadwal",
+    "structure": "Nomina + の予定です / Kata kerja bentuk kamus・bentukない + 予定です = (sudah) dijadwalkan ...",
+    "functionText": "Menyatakan rencana atau jadwal yang sudah ditetapkan",
+    "levelCode": "L1",
+    "explanation": "Pola 〜予定です menyatakan rencana atau jadwal yang sudah ditetapkan sebelumnya. Untuk nomina dipakai bentuk の予定です, sedangkan kata kerja memakai bentuk kamus untuk rencana positif dan bentukない untuk rencana negatif sebelum 予定です. Pola ini menekankan jadwal yang cukup pasti, berbeda dengan niat pribadi pada 〜つもりです.",
+    "usageText": "Dipakai untuk menyampaikan jadwal, misalnya rencana perjalanan, pertemuan, atau ujian.",
+    "notes": "Untuk nomina jangan lupa の sebelum 予定です.",
+    "commonMistakes": [
+      "Menghilangkan の setelah nomina, misalnya 明日予定です",
+      "Memakai bentuk ます sebelum 予定です, misalnya 行きます予定です"
+    ],
+    "focusParticle": "予定です",
+    "status": "published",
+    "contentHash": "7f7bdf9840831297098151b612b4617cbcb5c021914d5465b6f5e74ee1727cd2"
+  },
+  {
+    "contentKey": "GRA-044",
+    "name": "〜と思います: saya pikir ...",
+    "structure": "Kalimat bentuk biasa + と思います = saya pikir (bahwa) ...",
+    "functionText": "Menyatakan pendapat pembicara: 'saya pikir ...'",
+    "levelCode": "L1",
+    "explanation": "Pola 〜と思います dipakai untuk menyatakan pendapat atau perkiraan pembicara, seperti 'saya pikir ...'. Sebelum と思います dipakai bentuk biasa, misalnya kata kerja bentuk kamus atau bentukない dan kata sifat-i apa adanya. Partikel と menandai isi pikiran, sedangkan 思います berarti 'berpikir' atau 'berpendapat'.",
+    "usageText": "Dipakai untuk menyampaikan pendapat secara sopan, misalnya tentang pelajaran atau cuaca.",
+    "notes": "Isi pikiran memakai bentuk biasa, bukan bentuk ます.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum と思います, misalnya 難しいですと思います",
+      "Menghilangkan と sebelum 思います"
+    ],
+    "focusParticle": "と思います",
+    "status": "published",
+    "contentHash": "dd02ff863ae0111e99d05bb8bc84ee610656a9ef40c55a30960f4e68e18e36b0"
+  },
+  {
+    "contentKey": "GRA-045",
+    "name": "〜と言います / 〜と聞きました: mengutip ucapan orang lain",
+    "structure": "Kalimat bentuk biasa + と言います / と聞きました = (seseorang) berkata bahwa ... / saya dengar bahwa ...",
+    "functionText": "Mengutip ucapan atau informasi dari orang lain",
+    "levelCode": "L1",
+    "explanation": "Partikel と sebelum 言います atau 聞きました menandai isi ucapan atau informasi yang dikutip. Sebelum と dipakai bentuk biasa, misalnya kata kerja bentuk kamus, bentukない, atau bentuk lampau た. 〜と言います berarti seseorang mengatakan hal itu, sedangkan 〜と聞きました berarti pembicara mendengar hal itu dari orang lain.",
+    "usageText": "Dipakai untuk menyampaikan kabar atau ucapan orang lain, misalnya tentang cuaca atau kehadiran seseorang.",
+    "notes": "Isi kutipan memakai bentuk biasa, bukan bentuk ます.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum と, misalnya 降りますと言います",
+      "Menghilangkan と sebelum 言います atau 聞きました"
+    ],
+    "focusParticle": "と",
+    "status": "published",
+    "contentHash": "1f598d07c71ef09650a8c6a9a614f319c987a1e0da12bd2fb1e47a5241b53f34"
+  },
+  {
+    "contentKey": "GRA-046",
+    "name": "Pengalaman masa lalu: 〜たことがあります",
+    "structure": "V-た形 ことがあります",
+    "functionText": "Menyatakan pernah mengalami atau melakukan sesuatu",
+    "levelCode": "L1",
+    "explanation": "Pola ini dibentuk dari bentuk lampau kata kerja (bentuk た) ditambah ことがあります dan berarti pernah ... . Pola ini menyatakan pengalaman pada masa lampau, bukan aksi yang sedang berlangsung saat ini. Untuk menanyakan pengalaman, tambahkan か di akhir kalimat, misalnya 行ったことがありますか.",
+    "usageText": "Dipakai untuk menceritakan pengalaman yang pernah dialami pembicara atau orang lain.",
+    "notes": "Bentuk negatifnya 〜たことがありません berarti belum pernah.",
+    "commonMistakes": [
+      "Memakai bentuk kamus sebelum ことがあります",
+      "Memakai pola ini untuk aksi yang sedang berlangsung sekarang"
+    ],
+    "focusParticle": "ことがあります",
+    "status": "published",
+    "contentHash": "4be2d4002c1944a3055c7d4685a3186dc27db913344449a9619f8cbd88067ba6"
+  },
+  {
+    "contentKey": "GRA-047",
+    "name": "Tujuan: 〜ために (demi/agar)",
+    "structure": "N のために / V-辞書形 ために、〜ます",
+    "functionText": "Menyatakan tujuan: demi ... / agar ...",
+    "levelCode": "L1",
+    "explanation": "ために berarti demi atau agar dan diletakkan di awal kalimat, sebelum aksi utama. Untuk kata benda, bentuknya N のために; untuk kata kerja, gunakan bentuk kamus langsung sebelum ために. Makna kalimatnya adalah melakukan aksi utama dengan tujuan yang disebutkan sebelumnya.",
+    "usageText": "Dipakai untuk menjelaskan alasan bertujuan, misalnya demi ujian atau agar menjadi mahir.",
+    "notes": "Untuk kata benda, jangan lupa の sebelum ために.",
+    "commonMistakes": [
+      "Lupa の setelah kata benda sebelum ために",
+      "Memakai bentuk ます sebelum ために"
+    ],
+    "focusParticle": "ために",
+    "status": "published",
+    "contentHash": "6669d05c1ccbb46f999767fbff29c5a348b3c97995a073fc57590918b6147aaa"
+  },
+  {
+    "contentKey": "GRA-048",
+    "name": "Tujuan pergi: 〜に行きます (pergi untuk ...)",
+    "structure": "V-ます形 tanpa ます + に行きます / に来ます / に帰ります",
+    "functionText": "Menyatakan pergi ke suatu tempat untuk melakukan sesuatu",
+    "levelCode": "L1",
+    "explanation": "Pola ini memakai batang ます kata kerja (bentuk ます tanpa ます) ditambah に lalu kata kerja gerak seperti 行きます, 来ます, atau 帰ります. に pada pola ini menunjukkan tujuan aksi, bukan tujuan tempat. Contoh: 買いに行きます berarti pergi untuk membeli.",
+    "usageText": "Dipakai untuk menyebutkan kegiatan yang dilakukan di tempat tujuan.",
+    "notes": "Jangan memakai bentuk kamus penuh sebelum に; selalu pakai batang ます.",
+    "commonMistakes": [
+      "Memakai bentuk kamus penuh sebelum に行きます",
+      "Lupa に antara batang ます dan 行きます"
+    ],
+    "focusParticle": "に行きます",
+    "status": "published",
+    "contentHash": "6bc752a034d4a3f5f5203b90cbf4c4c3b3a9c9f193fc5b96dadd14f1c9c0f99d"
+  },
+  {
+    "contentKey": "GRA-049",
+    "name": "Kemampuan: 〜ことができます (bisa ...)",
+    "structure": "V-辞書形 ことができます",
+    "functionText": "Menyatakan bisa atau mampu melakukan sesuatu",
+    "levelCode": "L1",
+    "explanation": "Pola ini dibentuk dari bentuk kamus kata kerja ditambah ことが できます dan berarti bisa atau mampu. Pola ini lebih formal dan umum daripada bentuk kemampuan tunggal seperti 泳げます. Makna subjeknya adalah orang yang mampu melakukan aksi tersebut.",
+    "usageText": "Dipakai untuk menyatakan kemampuan dalam situasi sopan atau resmi.",
+    "notes": "Bentuk negatifnya 〜ことができません berarti tidak bisa.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum ことができます",
+      "Menghilangkan が pada ことができます"
+    ],
+    "focusParticle": "ことができます",
+    "status": "published",
+    "contentHash": "4549b5ad509278ec6779ecc76e7452c97385a7f4e1793737b9a3ea68174b95d1"
+  },
+  {
+    "contentKey": "GRA-050",
+    "name": "Dugaan sopan: 〜でしょう (mungkin ... / bukan?)",
+    "structure": "N / A-い / V-辞書形 でしょう",
+    "functionText": "Menyatakan dugaan sopan: mungkin ... / bukan?",
+    "levelCode": "L1",
+    "explanation": "でしょう adalah bentuk sopan dari だろう dan dipakai untuk menyatakan dugaan atau meminta persetujuan secara halus. Bentuk ini melekat pada bentuk biasa kata benda, kata sifat-i, dan kata kerja, menggantikan です atau ます. Dengan intonasi naik, pola ini juga berarti bukan? atau ya kan?",
+    "usageText": "Dipakai saat pembicara tidak sepenuhnya yakin atau ingin persetujuan lawan bicara dengan sopan.",
+    "notes": "Jangan memakai です atau ます langsung sebelum でしょう.",
+    "commonMistakes": [
+      "Memakai bentuk sopan ます sebelum でしょう",
+      "Memakai です sebelum でしょう sehingga menjadi ...ですでしょう"
+    ],
+    "focusParticle": "でしょう",
+    "status": "published",
+    "contentHash": "7236e4ac76ede6463ca04c3b7cb507dec4a2bf3ae317baafbedb978ba058c052"
+  },
+  {
+    "contentKey": "GRA-051",
+    "name": "Perbandingan sejauh: 〜ほど (se ... / makin ...)",
+    "structure": "A は B ほど Adj-くないです / V-ば V ほど、〜ます",
+    "functionText": "Menyatakan tidak sebanding atau makin ... makin ...",
+    "levelCode": "L1",
+    "explanation": "ほど setelah kata benda berarti sejauh atau sebanding dan sering dipasangkan dengan bentuk negatif, misalnya 昨日ほど暑くない berarti tidak sepanas kemarin. Pola lain adalah kata kerja bentuk ば ditambah kata kerja yang sama dan ほど, yang berarti makin ... makin .... Dalam pola negatif, Adj-くない atau Adjではありません dipakai setelah ほど.",
+    "usageText": "Dipakai untuk membandingkan tingkat hal dan untuk menyatakan perubahan yang makin terasa.",
+    "notes": "Pada pola perbandingan biasa, ほど hampir selalu diikuti bentuk negatif.",
+    "commonMistakes": [
+      "Memakai bentuk positif setelah ほど pada pola perbandingan",
+      "Menghilangkan ない pada pola Bほど Adjない"
+    ],
+    "focusParticle": "ほど",
+    "status": "published",
+    "contentHash": "a69c9c3ed1b1a4a9201a17de5927fd6010b73b5df21f45e4d0ff70be4ffba9a9"
   }
 ]

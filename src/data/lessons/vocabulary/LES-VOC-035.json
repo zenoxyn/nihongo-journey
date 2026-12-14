@@ -28,6 +28,70 @@
           "romaji": "itsumo",
           "meaning_id": "selalu",
           "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-442",
+          "word": "よく",
+          "reading": "よく",
+          "romaji": "yoku",
+          "meaning_id": "sering",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-443",
+          "word": "ときどき",
+          "reading": "ときどき",
+          "romaji": "tokidoki",
+          "meaning_id": "kadang-kadang",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-444",
+          "word": "たまに",
+          "reading": "たまに",
+          "romaji": "tamani",
+          "meaning_id": "sesekali",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-445",
+          "word": "あまり",
+          "reading": "あまり",
+          "romaji": "amari",
+          "meaning_id": "tidak terlalu",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-446",
+          "word": "全然",
+          "reading": "ぜんぜん",
+          "romaji": "zenzen",
+          "meaning_id": "sama sekali tidak",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-447",
+          "word": "もっと",
+          "reading": "もっと",
+          "romaji": "motto",
+          "meaning_id": "lebih lagi",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-448",
+          "word": "少し",
+          "reading": "すこし",
+          "romaji": "sukoshi",
+          "meaning_id": "sedikit",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-449",
+          "word": "ゆっくり",
+          "reading": "ゆっくり",
+          "romaji": "yukkuri",
+          "meaning_id": "perlahan-lahan",
+          "pos": "kata keterangan"
         }
       ]
     },
@@ -72,6 +136,38 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-042"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-442"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-443"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-444"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-445"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-446"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-447"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-448"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-449"
     }
   ],
   "prerequisites": [
@@ -82,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "ca6f73361e2bdec39289b8fb7da3946bc2d25358584a4c0df8a79c161eeee4fb"
+  "contentHash": "4c2c323f9fa7c663c169e0c5f7a89e36677a082c69747df191a216c9f4e1b80e"
 }

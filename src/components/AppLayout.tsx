@@ -27,7 +27,7 @@ import {
   X,
 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, ScrollRestoration } from 'react-router';
+import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router';
 import { useApp } from '@/src/context/AppContext';
 import { type AppThemeId, THEME_LIST, useTheme } from '@/src/theme';
 
@@ -131,6 +131,47 @@ export function AppLayout() {
     document.addEventListener('keydown', onKeyDown);
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [quickThemeOpen]);
+
+  // Per-route document title (the SPA shell ships one static <title>).
+  const location = useLocation();
+  useEffect(() => {
+    const path = location.pathname;
+    const prefixes: Array<[string, string]> = [
+      ['/grammar/cheat-sheet', 'Cheat Sheet Grammar'],
+      ['/lessons/', 'Lesson'],
+      ['/modules/', 'Modul'],
+      ['/vocabulary/', 'Detail Kosakata'],
+      ['/kanji/', 'Detail Kanji'],
+      ['/grammar/', 'Detail Tata Bahasa'],
+      ['/personal-vocabulary/', 'Kosakata Pribadi'],
+      ['/simulator/', 'Simulasi JLPT N5'],
+      ['/assessments/', 'Latihan Soal'],
+      ['/attempts/', 'Percobaan Latihan'],
+    ];
+    const exact: Record<string, string> = {
+      '/': 'Nihongo Journey — Belajar Bahasa Jepang N5',
+      '/path': 'Jalur Belajar',
+      '/dictionary': 'Kamus',
+      '/kana': 'Hiragana & Katakana',
+      '/grammar': 'Tata Bahasa',
+      '/writing': 'Latihan Menulis',
+      '/personal-vocabulary': 'Kosakata Pribadi',
+      '/review': 'Review SRS',
+      '/mistakes': 'Buku Salah',
+      '/conjugation': 'Latihan Konjugasi',
+      '/dictation': 'Latihan Dengar',
+      '/practice': 'Latihan Tambahan',
+      '/simulator': 'Simulasi JLPT N5',
+      '/progress': 'Progres Belajar',
+      '/settings': 'Pengaturan',
+    };
+    const label = exact[path] ?? prefixes.find(([prefix]) => path.startsWith(prefix))?.[1];
+    document.title = label
+      ? label === exact['/']
+        ? label
+        : `${label} — Nihongo Journey`
+      : 'Nihongo Journey — Belajar Bahasa Jepang N5';
+  }, [location.pathname]);
 
   const totalXp = services.xp.getTotalXp();
   const rpgLevel = Math.floor(totalXp / 100) + 1;

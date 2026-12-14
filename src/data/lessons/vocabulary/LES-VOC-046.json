@@ -116,6 +116,438 @@
           "romaji": "yuki",
           "meaning_id": "salju",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-283",
+          "word": "コンビニ",
+          "reading": "コンビニ",
+          "romaji": "konbini",
+          "meaning_id": "minimarket",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-284",
+          "word": "スーパー",
+          "reading": "スーパー",
+          "romaji": "sūpā",
+          "meaning_id": "pasar swalayan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-285",
+          "word": "デパート",
+          "reading": "デパート",
+          "romaji": "depāto",
+          "meaning_id": "toko serba ada besar",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-286",
+          "word": "ホテル",
+          "reading": "ホテル",
+          "romaji": "hoteru",
+          "meaning_id": "hotel",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-287",
+          "word": "本屋",
+          "reading": "ほんや",
+          "romaji": "honya",
+          "meaning_id": "toko buku",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-288",
+          "word": "薬屋",
+          "reading": "くすりや",
+          "romaji": "kusuriya",
+          "meaning_id": "apotek",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-289",
+          "word": "会社",
+          "reading": "かいしゃ",
+          "romaji": "kaisha",
+          "meaning_id": "perusahaan / kantor",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-290",
+          "word": "映画館",
+          "reading": "えいがかん",
+          "romaji": "eigakan",
+          "meaning_id": "bioskop",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-291",
+          "word": "喫茶店",
+          "reading": "きっさてん",
+          "romaji": "kissaten",
+          "meaning_id": "kedai kopi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-292",
+          "word": "美術館",
+          "reading": "びじゅつかん",
+          "romaji": "bijutsukan",
+          "meaning_id": "museum seni",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-293",
+          "word": "飛行機",
+          "reading": "ひこうき",
+          "romaji": "hikōki",
+          "meaning_id": "pesawat terbang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-294",
+          "word": "船",
+          "reading": "ふね",
+          "romaji": "fune",
+          "meaning_id": "kapal",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-295",
+          "word": "新幹線",
+          "reading": "しんかんせん",
+          "romaji": "shinkansen",
+          "meaning_id": "kereta peluru",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-296",
+          "word": "地下鉄",
+          "reading": "ちかてつ",
+          "romaji": "chikatetsu",
+          "meaning_id": "kereta bawah tanah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-297",
+          "word": "バス停",
+          "reading": "ばすてい",
+          "romaji": "basutei",
+          "meaning_id": "halte bus",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-298",
+          "word": "道",
+          "reading": "みち",
+          "romaji": "michi",
+          "meaning_id": "jalan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-299",
+          "word": "港",
+          "reading": "みなと",
+          "romaji": "minato",
+          "meaning_id": "pelabuhan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-300",
+          "word": "島",
+          "reading": "しま",
+          "romaji": "shima",
+          "meaning_id": "pulau",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-318",
+          "word": "空",
+          "reading": "そら",
+          "romaji": "sora",
+          "meaning_id": "langit",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-319",
+          "word": "太陽",
+          "reading": "たいよう",
+          "romaji": "taiyō",
+          "meaning_id": "matahari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-320",
+          "word": "月",
+          "reading": "つき",
+          "romaji": "tsuki",
+          "meaning_id": "bulan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-321",
+          "word": "星",
+          "reading": "ほし",
+          "romaji": "hoshi",
+          "meaning_id": "bintang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-322",
+          "word": "風",
+          "reading": "かぜ",
+          "romaji": "kaze",
+          "meaning_id": "angin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-323",
+          "word": "雲",
+          "reading": "くも",
+          "romaji": "kumo",
+          "meaning_id": "awan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-324",
+          "word": "森",
+          "reading": "もり",
+          "romaji": "mori",
+          "meaning_id": "hutan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-325",
+          "word": "木",
+          "reading": "き",
+          "romaji": "ki",
+          "meaning_id": "pohon",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-326",
+          "word": "自然",
+          "reading": "しぜん",
+          "romaji": "shizen",
+          "meaning_id": "alam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-327",
+          "word": "湖",
+          "reading": "みずうみ",
+          "romaji": "mizūmi",
+          "meaning_id": "danau",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-328",
+          "word": "台風",
+          "reading": "たいふう",
+          "romaji": "taifū",
+          "meaning_id": "topan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-329",
+          "word": "牛",
+          "reading": "うし",
+          "romaji": "ushi",
+          "meaning_id": "sapi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-330",
+          "word": "豚",
+          "reading": "ぶた",
+          "romaji": "buta",
+          "meaning_id": "babi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-331",
+          "word": "ひつじ",
+          "reading": "ひつじ",
+          "romaji": "hitsuji",
+          "meaning_id": "domba",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-332",
+          "word": "にわとり",
+          "reading": "にわとり",
+          "romaji": "niwatori",
+          "meaning_id": "ayam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-333",
+          "word": "猿",
+          "reading": "さる",
+          "romaji": "saru",
+          "meaning_id": "monyet",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-334",
+          "word": "熊",
+          "reading": "くま",
+          "romaji": "kuma",
+          "meaning_id": "beruang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-335",
+          "word": "きつね",
+          "reading": "きつね",
+          "romaji": "kitsune",
+          "meaning_id": "rubah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-336",
+          "word": "うさぎ",
+          "reading": "うさぎ",
+          "romaji": "usagi",
+          "meaning_id": "kelinci",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-337",
+          "word": "象",
+          "reading": "ぞう",
+          "romaji": "zō",
+          "meaning_id": "gajah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-338",
+          "word": "虎",
+          "reading": "とら",
+          "romaji": "tora",
+          "meaning_id": "harimau",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-339",
+          "word": "頭",
+          "reading": "あたま",
+          "romaji": "atama",
+          "meaning_id": "kepala",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-340",
+          "word": "顔",
+          "reading": "かお",
+          "romaji": "kao",
+          "meaning_id": "wajah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-341",
+          "word": "鼻",
+          "reading": "はな",
+          "romaji": "hana",
+          "meaning_id": "hidung",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-342",
+          "word": "首",
+          "reading": "くび",
+          "romaji": "kubi",
+          "meaning_id": "leher",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-343",
+          "word": "肩",
+          "reading": "かた",
+          "romaji": "kata",
+          "meaning_id": "bahu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-344",
+          "word": "胸",
+          "reading": "むね",
+          "romaji": "mune",
+          "meaning_id": "dada",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-345",
+          "word": "背中",
+          "reading": "せなか",
+          "romaji": "senaka",
+          "meaning_id": "punggung",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-346",
+          "word": "腕",
+          "reading": "うで",
+          "romaji": "ude",
+          "meaning_id": "lengan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-347",
+          "word": "体",
+          "reading": "からだ",
+          "romaji": "karada",
+          "meaning_id": "tubuh",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-348",
+          "word": "お腹",
+          "reading": "おなか",
+          "romaji": "onaka",
+          "meaning_id": "perut",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-349",
+          "word": "指",
+          "reading": "ゆび",
+          "romaji": "yubi",
+          "meaning_id": "jari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-350",
+          "word": "髪",
+          "reading": "かみ",
+          "romaji": "kami",
+          "meaning_id": "rambut",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-351",
+          "word": "歯",
+          "reading": "は",
+          "romaji": "ha",
+          "meaning_id": "gigi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-525",
+          "word": "晴れ",
+          "reading": "はれ",
+          "romaji": "hare",
+          "meaning_id": "cuaca cerah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-526",
+          "word": "曇り",
+          "reading": "くもり",
+          "romaji": "kumori",
+          "meaning_id": "mendung (berawan)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -218,6 +650,222 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-172"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-283"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-284"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-285"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-286"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-287"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-288"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-289"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-290"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-291"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-292"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-293"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-294"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-295"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-296"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-297"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-298"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-299"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-300"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-318"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-319"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-320"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-321"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-322"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-323"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-324"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-325"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-326"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-327"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-328"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-329"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-330"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-331"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-332"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-333"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-334"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-335"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-336"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-337"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-338"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-339"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-340"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-341"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-342"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-343"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-344"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-345"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-346"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-347"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-348"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-349"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-350"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-351"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-525"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-526"
     }
   ],
   "prerequisites": [],
@@ -226,5 +874,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "41c3cb85b13343e71380e3f495e936880789a05f11b710d701a48c04c22fd588"
+  "contentHash": "1c6a8ad06888162e9dea93c5d386ef91cf1dc804c5a09e050d8a94c0cc9fb793"
 }

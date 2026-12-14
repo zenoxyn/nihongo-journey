@@ -26,6 +26,18 @@
           "name": "Partikel を, と, dan や",
           "structure": "N を V / N1 と N2 / N1 や N2",
           "function": "Menandai objek langsung dan daftar kata benda"
+        },
+        {
+          "grammar_id": "GRA-044",
+          "name": "〜と思います: saya pikir ...",
+          "structure": "Kalimat bentuk biasa + と思います = saya pikir (bahwa) ...",
+          "function": "Menyatakan pendapat pembicara: 'saya pikir ...'"
+        },
+        {
+          "grammar_id": "GRA-045",
+          "name": "〜と言います / 〜と聞きました: mengutip ucapan orang lain",
+          "structure": "Kalimat bentuk biasa + と言います / と聞きました = (seseorang) berkata bahwa ... / saya dengar bahwa ...",
+          "function": "Mengutip ucapan atau informasi dari orang lain"
         }
       ]
     },
@@ -43,6 +55,18 @@
           "reading": "みず を のみます。",
           "romaji": "Mizu o nomimasu.",
           "meaning_id": "Saya minum air."
+        },
+        {
+          "japanese": "日本語は難しいと思います。",
+          "reading": "にほんご は むずかしい と おもいます。",
+          "romaji": "Nihongo wa muzukashii to omoimasu.",
+          "meaning_id": "Saya pikir bahasa Jepang itu sulit."
+        },
+        {
+          "japanese": "母は明日雨が降ると言います。",
+          "reading": "はは は あした あめ が ふる と いいます。",
+          "romaji": "Haha wa ashita ame ga furu to iimasu.",
+          "meaning_id": "Ibu saya mengatakan bahwa besok akan hujan."
         }
       ]
     },
@@ -68,6 +92,14 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-009"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-044"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-045"
     }
   ],
   "prerequisites": [
@@ -77,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "d19368595302b38e32294f36953032654698854c6ced47d2f85e51f2b01aae6b"
+  "contentHash": "324fa3a33fc21bfeb456bf89607f7cf72bd96b56c800906f634af6f934f0e653"
 }

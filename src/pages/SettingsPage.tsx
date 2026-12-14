@@ -325,6 +325,30 @@ export default function SettingsPage() {
             className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-primary)]"
           />
         </label>
+
+        <label className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer pt-4 border-t theme-divider">
+          <div>
+            <div className="text-sm font-medium text-[var(--color-text)]">
+              Tampilkan Furigana (Bacaan per Kata)
+            </div>
+            <p className="text-xs text-[var(--color-text-secondary)]">
+              Bacaan kana tepat di atas setiap kata berkanji pada teks membaca, supaya bunyi
+              kanji terbaca tanpa menebak. Ketuk kata tetap menampilkan artinya.
+            </p>
+          </div>
+          <input
+            type="checkbox"
+            checked={settings.showFurigana}
+            onChange={(e) => {
+              updateSettings({ showFurigana: e.target.checked });
+              showToast(
+                e.target.checked ? 'Furigana ditampilkan.' : 'Furigana disembunyikan.',
+                'info'
+              );
+            }}
+            className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-primary)]"
+          />
+        </label>
       </section>
 
       {/* Mastery Threshold & Timezone */}

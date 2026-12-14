@@ -1,4 +1,4 @@
-import { REVIEW_CONFIG } from '@/src/config/review';
+import { computeNextIntervalDays, REVIEW_CONFIG } from '@/src/config/review';
 import { getLessonById } from '@/src/content/contentRegistry';
 import type { LocalStorageAdapter } from '@/src/persistence';
 import type { ReviewCard, ReviewLog, ReviewRating, ReviewTargetType } from '@/src/types/user';
@@ -155,17 +155,21 @@ export class ReviewScheduler {
     }
     const card = cards[idx];
     const rule = REVIEW_CONFIG.ratings[rating];
+    // Adaptive growth (see computeNextIntervalDays): repeat successful
+    // ratings stretch the interval instead of resetting to a flat base,
+    // while 'again' drops back to the learning step.
+    const nextIntervalDays = computeNextIntervalDays(card, rating);
     const dueAfter =
       'delayMinutes' in rule && rule.delayMinutes
         ? addMinutesUtc(nowUtc, rule.delayMinutes)
-        : addDaysUtc(nowUtc, rule.intervalDays);
+        : addDaysUtc(nowUtc, nextIntervalDays);
 
     const updatedCard: ReviewCard = {
       ...card,
       state: rule.stateAfter,
       dueAt: dueAfter,
       lastReviewedAt: nowUtc,
-      intervalDays: rule.intervalDays,
+      intervalDays: nextIntervalDays,
       reviewCount: card.reviewCount + 1,
       lapseCount: rating === 'again' ? card.lapseCount + 1 : card.lapseCount,
     };
@@ -177,7 +181,7 @@ export class ReviewScheduler {
       reviewedAt: nowUtc,
       dueBefore: card.dueAt,
       dueAfter,
-      intervalDaysAfter: rule.intervalDays,
+      intervalDaysAfter: nextIntervalDays,
       stateAfter: rule.stateAfter,
       durationMs,
     };

@@ -5,6 +5,7 @@ export function JapaneseText({
   reading,
   romaji,
   romajiIsContent = false,
+  hideRomaji = false,
   className = 'text-lg font-medium text-[var(--color-text)]',
   readingClassName = 'text-xs text-[var(--color-text-secondary)]',
   romajiClassName = 'text-xs text-[var(--color-muted)]',
@@ -13,13 +14,20 @@ export function JapaneseText({
   reading?: string | null;
   romaji?: string | null;
   romajiIsContent?: boolean;
+  /** Romaji fade (F8): caller hides romaji for advanced material. */
+  hideRomaji?: boolean;
   className?: string;
   readingClassName?: string;
   romajiClassName?: string;
 }) {
   const { settings } = useApp();
   const showReading = settings.showReadingLine && Boolean(reading) && reading !== text;
-  const showRomajiLine = settings.showRomaji && !romajiIsContent && Boolean(romaji);
+  const showRomajiLine =
+    settings.showRomaji &&
+    settings.romajiMode !== 'never' &&
+    !hideRomaji &&
+    !romajiIsContent &&
+    Boolean(romaji);
 
   return (
     <span className="inline-flex flex-col gap-0.5">
@@ -48,14 +56,18 @@ export function JapaneseText({
 export function RomajiText({
   romaji,
   isContent = false,
+  hideRomaji = false,
   className = 'text-sm text-[var(--color-text-secondary)]',
 }: {
   romaji?: string | null;
   isContent?: boolean;
+  hideRomaji?: boolean;
   className?: string;
 }) {
   const { settings } = useApp();
   if (!romaji) return null;
-  if (!isContent && !settings.showRomaji) return null;
+  if (!isContent && (!settings.showRomaji || settings.romajiMode === 'never' || hideRomaji)) {
+    return null;
+  }
   return <span className={className}>{romaji}</span>;
 }

@@ -102,3 +102,23 @@ test('[Furigana] settings lama tanpa field showFurigana tetap valid dan mendapat
   assert.equal(settings.showFurigana, true);
   assert.equal(settings.showReadingLine, false);
 });
+
+test('[RomajiMode] settings lama tanpa field romajiMode tetap valid dan mendapat default auto', () => {
+  const legacy = {
+    showRomaji: true,
+    showReadingLine: true,
+    showFurigana: true,
+    theme: 'light',
+    timezone: 'Asia/Jakarta',
+    masteryThresholdPercent: 80,
+    schemaVersion: 1,
+  };
+  assert.equal(UserSettingsSchema.parse(legacy).romajiMode, 'auto');
+
+  const backend = createMemoryStorage();
+  backend.setItem(STORAGE_KEYS.SETTINGS, JSON.stringify(legacy));
+  const storage = new LocalStorageAdapter(backend);
+  const settings = storage.getSettings();
+  assert.equal(settings.romajiMode, 'auto');
+  assert.equal(settings.showRomaji, true);
+});

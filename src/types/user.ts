@@ -20,8 +20,16 @@ export const CURRENT_SCHEMA_VERSION = 1;
 
 export type ThemeMode = 'light' | 'dark' | 'system';
 
+export type RomajiMode = 'auto' | 'always' | 'never';
+
 export interface UserSettings {
   showRomaji: boolean;
+  /**
+   * Romaji fade (F8): 'auto' hides romaji lines on advanced (L3) passages,
+   * 'always' follows showRomaji everywhere, 'never' hides romaji lines
+   * everywhere (content romaji in questions is unaffected).
+   */
+  romajiMode: RomajiMode;
   showReadingLine: boolean;
   /** Inline <ruby> furigana above glossed words in reading passages. */
   showFurigana: boolean;

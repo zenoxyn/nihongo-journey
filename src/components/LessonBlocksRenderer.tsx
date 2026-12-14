@@ -543,6 +543,7 @@ function GlossedJapaneseText({
   text,
   reading,
   romaji,
+  hideRomaji = false,
   segments,
   activeSegmentKey,
   onToggleGloss,
@@ -551,6 +552,7 @@ function GlossedJapaneseText({
   text: string;
   reading?: string | null;
   romaji?: string | null;
+  hideRomaji?: boolean;
   segments: GlossSegment[];
   activeSegmentKey: string | null;
   onToggleGloss: (segment: GlossSegment, segmentIndex: number) => void;
@@ -558,7 +560,8 @@ function GlossedJapaneseText({
 }) {
   const { settings } = useApp();
   const showReading = settings.showReadingLine && Boolean(reading) && reading !== text;
-  const showRomajiLine = settings.showRomaji && Boolean(romaji);
+  const showRomajiLine =
+    settings.showRomaji && settings.romajiMode !== 'never' && !hideRomaji && Boolean(romaji);
   const showFurigana = settings.showFurigana;
 
   return (
@@ -642,6 +645,8 @@ function PassageCard({
   const isListeningPassage = Boolean(p.audio_path) || p.audio_status === 'script_only';
   // Glossing applies to reading passages only; listening scripts render as before.
   const glossEnabled = String(p.id ?? '').startsWith('RDG-');
+  const { settings } = useApp();
+  const hideRomaji = settings.romajiMode === 'auto' && String(p.level ?? '') === 'L3';
 
   const toggleGloss = (lineIndex: number, segment: GlossSegment, segmentIndex: number) => {
     const gloss = segment.gloss;
@@ -720,6 +725,7 @@ function PassageCard({
                   text={japanese}
                   reading={line.reading}
                   romaji={line.romaji}
+                  hideRomaji={hideRomaji}
                   segments={glossSegments}
                   activeSegmentKey={
                     lineActiveGloss
@@ -736,6 +742,7 @@ function PassageCard({
                   text={japanese}
                   reading={line.reading}
                   romaji={line.romaji}
+                  hideRomaji={hideRomaji}
                 />
               )}
               {lineActiveGloss && (

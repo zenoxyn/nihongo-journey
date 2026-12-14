@@ -39,6 +39,7 @@ import {
 
 export const DEFAULT_USER_SETTINGS: UserSettings = {
   showRomaji: true,
+  romajiMode: 'auto',
   showReadingLine: true,
   showFurigana: true,
   theme: 'light',

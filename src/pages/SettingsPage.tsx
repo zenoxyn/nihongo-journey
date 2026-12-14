@@ -350,6 +350,40 @@ export default function SettingsPage() {
           />
         </label>
 
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-4 border-t theme-divider">
+          <div>
+            <label htmlFor="romaji-mode" className="text-sm font-medium text-[var(--color-text)]">
+              Mode Romaji
+            </label>
+            <p className="text-xs text-[var(--color-text-secondary)]">
+              Otomatis menyembunyikan romaji pada materi lanjutan (level L3) agar bacaan kana
+              terlatih; soal yang menguji romaji tetap menampilkan opsi romaji.
+            </p>
+          </div>
+          <select
+            id="romaji-mode"
+            aria-label="Mode Romaji"
+            value={settings.romajiMode ?? 'auto'}
+            onChange={(e) => {
+              const mode = e.target.value as typeof settings.romajiMode;
+              updateSettings({ romajiMode: mode });
+              showToast(
+                mode === 'auto'
+                  ? 'Mode romaji otomatis (sembunyi di materi L3).'
+                  : mode === 'always'
+                    ? 'Romaji selalu ditampilkan (sesuai sakelar di atas).'
+                    : 'Romaji disembunyikan di semua materi.',
+                'info'
+              );
+            }}
+            className="w-full sm:w-auto px-2.5 sm:px-3 py-2 text-sm theme-input"
+          >
+            <option value="auto">Otomatis (fade di L3)</option>
+            <option value="always">Selalu tampilkan</option>
+            <option value="never">Jangan tampilkan</option>
+          </select>
+        </div>
+
         <label
           htmlFor="toggle-reading-line"
           aria-label="Tampilkan Baris Bacaan (Kana)"

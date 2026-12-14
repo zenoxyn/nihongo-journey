@@ -109,6 +109,8 @@ export interface VocabularyEntry {
   searchText: string;
   status: 'published';
   contentHash: string;
+  /** Pitch-accent nucleus index (0 = heiban); absent until a verified dataset is bundled. */
+  pitchAccent?: number | null;
 }
 
 export interface KanjiExampleWord {

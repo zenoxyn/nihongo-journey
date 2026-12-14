@@ -117,6 +117,13 @@ export default function VocabularyDetailPage() {
               />
             </div>
             <div className="text-xl font-semibold text-[var(--color-text)]">{entry.meaningId}</div>
+            {entry.pitchAccent !== null && entry.pitchAccent !== undefined && (
+              <div className="text-xs text-[var(--color-text-secondary)] tabular-nums">
+                Aksen: pola {entry.pitchAccent}
+                {entry.pitchAccent === 0 ? ' (heiban — semua nada datar)' : ''}
+                {entry.pitchAccent === 1 ? ' (atamadaka — jatuh setelah suku pertama)' : ''}
+              </div>
+            )}
           </div>
 
           <div className="flex flex-col sm:flex-row gap-2 w-full sm:w-auto shrink-0">

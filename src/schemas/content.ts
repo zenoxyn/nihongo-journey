@@ -115,6 +115,9 @@ export const VocabularyEntrySchema = z.object({
   searchText: z.string().min(1),
   status: z.literal('published'),
   contentHash: z.string().min(1),
+  // Pitch-accent nucleus index (0 = heiban). Optional: no verified-license
+  // accent dataset is bundled yet (waiver D-01), so entries omit it.
+  pitchAccent: z.number().int().min(0).nullable().optional(),
 });
 
 export const KanjiEntrySchema = z.object({

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-14T16:23:22.748Z",
-  "manifestHash": "b4327aa23d8776b2e65310c1b71b0060db4d27383b5be60d4845f1817850038b",
+  "generatedAt": "2026-12-14T16:24:03.380Z",
+  "manifestHash": "ef069d3f21fc70058e0e4dd6b44df6891a4780610cbd01d39fa48a80c01de563",
   "counts": {
     "modules": 6,
     "units": 50,
@@ -36,7 +36,7 @@
     "datasets/examinations/simulations-n5.json": "fb852632976919e912873d917f2b25e98cab1951c2345e5a2fdc967accea2e75",
     "datasets/grammar/grammar-examples.json": "2bf9c70dce677aa493dc54cf95c481e9db089081771a4091f9ee0819a0f3ecd2",
     "datasets/grammar/grammar-patterns.json": "d1dfe790962e6a8cdd55bd1c436c59095f5d889fc687559e7810837a3f6f5c84",
-    "datasets/kanji/kanji.json": "cfe7a4f397a54379082776adf07f18f52a41a64334915d184f566877d2ed04d5",
+    "datasets/kanji/kanji.json": "ba62b4763c34d4d2995d463a99bee8d13f92e53e73e35f3d18c2fe2c6ef0ea1b",
     "datasets/questions/listening-scripts.json": "00e29d890d6a1f4415f253e6252990dcb3fd09096ba7e6e6c56f8ccf805c2b45",
     "datasets/questions/questions-module-01.json": "56a0f507196fb13e1ed873c61b6f87d6acf63a36891f9e64d07cd67d17e945fd",
     "datasets/questions/questions-module-02.json": "981a5a8aa708dced5f1708d39299a6f5d23819ce041737c8d278cbf457845b7b",

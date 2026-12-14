@@ -5,6 +5,7 @@ import { ThemeDashboardAccent } from '@/src/components/ThemeVisuals';
 import { useApp } from '@/src/context/AppContext';
 import {
   calculateStreak,
+  computePacing,
   getLessonDisplayState,
   getLocalDateString,
   getRecommendedLessons,
@@ -46,21 +47,27 @@ export default function DashboardPage() {
   const recent = services.progress.getRecentActivity(5);
 
   const targetExamDate = getTargetExamDate();
-  const targetCountdownText = ((): string | null => {
+  const daysToTarget = ((): number | null => {
     if (!targetExamDate) return null;
     const parseDate = (value: string): number => {
       const [y, m, d] = value.split('-').map(Number);
       return Date.UTC(y, m - 1, d);
     };
     const todayLocal = getLocalDateString(nowUtc, settings.timezone);
-    const daysRemaining = Math.round(
-      (parseDate(targetExamDate) - parseDate(todayLocal)) / 86_400_000
-    );
-    if (daysRemaining > 0)
-      return `${daysRemaining} hari lagi menuju ujian JLPT (${targetExamDate}).`;
-    if (daysRemaining === 0) return `Hari ini! Ujian JLPT adalah hari ini (${targetExamDate}).`;
-    return `Sudah lewat ${-daysRemaining} hari sejak tanggal target ujian (${targetExamDate}).`;
+    return Math.round((parseDate(targetExamDate) - parseDate(todayLocal)) / 86_400_000);
   })();
+  const targetCountdownText = ((): string | null => {
+    if (!targetExamDate || daysToTarget === null) return null;
+    if (daysToTarget > 0)
+      return `${daysToTarget} hari lagi menuju ujian JLPT (${targetExamDate}).`;
+    if (daysToTarget === 0) return `Hari ini! Ujian JLPT adalah hari ini (${targetExamDate}).`;
+    return `Sudah lewat ${-daysToTarget} hari sejak tanggal target ujian (${targetExamDate}).`;
+  })();
+  const pacing = computePacing({
+    remainingLessons: global.totalLessons - global.completedLessons,
+    daysLeft: daysToTarget,
+    dueNow: dueCounts.dueNow,
+  });
 
   const primaryLesson = recommended[0];
 
@@ -176,6 +183,36 @@ export default function DashboardPage() {
           )}
         </div>
       </section>
+
+      {/* Ritme harian menuju tanggal ujian (F6 pacing planner) */}
+      {!modeBaru && pacing && (
+        <section
+          data-testid="pacing-card"
+          className="theme-card p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4"
+        >
+          <p className="flex-1 text-xs sm:text-sm text-[var(--color-text-secondary)] tabular-nums">
+            <span className="font-medium text-[var(--color-text)]">Ritme menuju ujian: </span>
+            {pacing.remainingLessons === 0
+              ? 'semua lesson selesai — fokus review & simulasi sampai hari ujian.'
+              : `±${pacing.lessonsPerDay} lesson/hari selama ${pacing.daysLeft} hari (${pacing.remainingLessons} lesson tersisa)`}
+            {pacing.dueReviewsToday > 0 && (
+              <>
+                {' · '}
+                <Link to="/review" className="font-medium text-[var(--color-primary)] hover:underline">
+                  {pacing.dueReviewsToday} review jatuh tempo hari ini
+                </Link>
+              </>
+            )}
+            .
+          </p>
+          <Link
+            to="/weakness-drill"
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 theme-btn-secondary text-xs font-medium whitespace-nowrap shrink-0"
+          >
+            Latih Kelemahan →
+          </Link>
+        </section>
+      )}
 
       {/* Kartu review jatuh tempo (hanya mode aktif, hanya bila ada yang jatuh tempo) */}
       {!modeBaru && dueCounts.dueNow > 0 && (

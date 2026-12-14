@@ -15,6 +15,7 @@ export * from './ReviewScheduler';
 export * from './SettingsService';
 export * from './SpeechService';
 export * from './StreakCalculator';
+export * from './StudyPlanner';
 export * from './StudySessionHelpers';
 export * from './timezone';
 export * from './WritingProgressService';

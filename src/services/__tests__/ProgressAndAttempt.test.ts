@@ -97,21 +97,21 @@ test('AttemptService enforces single in_progress attempt, instant practice feedb
   );
   assert.equal(saved.savedResponse.isCorrect, true);
 
-  // BR-010: Simulation lazy expiry after 50 minutes
+  // BR-010: Simulation lazy expiry after 90 minutes (official N5 duration)
   const sim = attempts.startOrResume('SIM-001', t0);
   assert.ok(sim.attempt.expiresAt !== null);
   assert.equal(sim.assessment.sections.length, 4);
 
-  // Answer first 20 scorable questions (>= 50% of 37)
-  for (const r of sim.responses.slice(0, 20)) {
+  // Answer first 35 scorable questions (>= 50% of 70)
+  for (const r of sim.responses.slice(0, 35)) {
     attempts.saveResponse(sim.attempt.id, r.questionId, r.questionSnapshot.correctAnswer, 1000, '2026-11-20T03:10:00.000Z');
   }
 
-  // Simulate time jumping past 50 minutes (e.g. +60 min)
-  const afterTimeout = attempts.getAttemptById(sim.attempt.id, '2026-11-20T04:00:00.000Z')!;
+  // Simulate time jumping past 90 minutes (e.g. +91 min)
+  const afterTimeout = attempts.getAttemptById(sim.attempt.id, '2026-11-20T04:31:00.000Z')!;
   assert.equal(afterTimeout.attempt.status, 'expired');
   assert.equal(afterTimeout.attempt.submittedAt, sim.attempt.expiresAt);
-  assert.equal(afterTimeout.attempt.correctCount, 20);
+  assert.equal(afterTimeout.attempt.correctCount, 35);
   assert.ok(xp.getTotalXp() >= 25);
 });
 

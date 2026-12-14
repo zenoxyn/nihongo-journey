@@ -293,10 +293,10 @@ test('[4 Expiry] 1 detik sebelum expiresAt masih in_progress', () => {
   const { attempts } = createServices();
   const t0 = '2026-11-20T03:00:00.000Z';
   const loaded = attempts.startOrResume('SIM-001', t0);
-  // SIM-001 suggestedMinutes = 50.
-  assert.equal(loaded.attempt.expiresAt, '2026-11-20T03:50:00.000Z');
+  // SIM-001 suggestedMinutes = 90 (official N5 total duration).
+  assert.equal(loaded.attempt.expiresAt, '2026-11-20T04:30:00.000Z');
 
-  const before = attempts.getAttemptById(loaded.attempt.id, '2026-11-20T03:49:59.000Z')!;
+  const before = attempts.getAttemptById(loaded.attempt.id, '2026-11-20T04:29:59.000Z')!;
   assert.equal(before.attempt.status, 'in_progress');
   assert.equal(before.attempt.submittedAt, null);
   // Belum dimutasikan ke expired di storage.
@@ -320,7 +320,7 @@ test('[4 Expiry] submit tepat sesudah expiresAt -> expired, bukan submitted', ()
   const loaded = attempts.startOrResume('SIM-001', t0);
   const expiresAt = loaded.attempt.expiresAt!;
 
-  const submitted = attempts.submitAttempt(loaded.attempt.id, '2026-11-20T03:50:01.000Z');
+  const submitted = attempts.submitAttempt(loaded.attempt.id, '2026-11-20T04:30:01.000Z');
   assert.equal(submitted.attempt.status, 'expired');
   assert.equal(submitted.attempt.submittedAt, expiresAt);
 });
@@ -348,9 +348,9 @@ test('[4 Abandon] abandonAttempt: in_progress -> abandoned, lalu startOrResume m
 // 5. XP simulasi expired berbatas.
 //    AttemptService.finalizeAttempt (AttemptService.ts:285-287,361-370):
 //    syarat XP simulasi adalah answeredScorableCount / scorableCount >= 0.5
-//    (TERJAWAB, bukan benar). SIM-001 punya 40 soal scorable (setelah
-//    rebalance WS5), jadi minimum terjawab yang lolos adalah 40/2 = 20,
-//    dan 19 gagal.
+//    (TERJAWAB, bukan benar). SIM-001 punya 70 soal scorable (setelah
+//    rebalance OP), jadi minimum terjawab yang lolos adalah 70/2 = 35,
+//    dan 34 gagal.
 // ---------------------------------------------------------------------------
 
 function runExpiredSimulation(answeredCount: number, mode: 'correct' | 'wrong') {
@@ -375,12 +375,12 @@ function runExpiredSimulation(answeredCount: number, mode: 'correct' | 'wrong') 
   return { xp, expiredAttempt: expired.attempt, scorableCount: scorableResponses.length };
 }
 
-test('[5 XP simulasi expired] tepat di minimum terjawab (20/40, semua salah) -> XP 25 masuk', () => {
+test('[5 XP simulasi expired] tepat di minimum terjawab (35/70, semua salah) -> XP 25 masuk', () => {
   assert.equal(XP_CONFIG.SIMULATION_SUBMITTED, 25);
-  const minAnswered = Math.ceil(40 / 2); // 20
+  const minAnswered = Math.ceil(70 / 2); // 35
   const { xp, expiredAttempt, scorableCount } = runExpiredSimulation(minAnswered, 'wrong');
 
-  assert.equal(scorableCount, 40);
+  assert.equal(scorableCount, 70);
   assert.equal(expiredAttempt.status, 'expired');
   // Semua jawaban salah: correctCount=0 membuktikan syaratnya "terjawab", bukan "benar".
   assert.equal(expiredAttempt.correctCount, 0);
@@ -390,13 +390,13 @@ test('[5 XP simulasi expired] tepat di minimum terjawab (20/40, semua salah) -> 
   assert.equal(simEvents[0].xp, 25);
 });
 
-test('[5 XP simulasi expired] satu soal di bawah minimum terjawab (19/40, semua benar) -> XP tidak masuk', () => {
-  const belowMin = Math.ceil(40 / 2) - 1; // 19
+test('[5 XP simulasi expired] satu soal di bawah minimum terjawab (34/70, semua benar) -> XP tidak masuk', () => {
+  const belowMin = Math.ceil(70 / 2) - 1; // 34
   const { xp, expiredAttempt, scorableCount } = runExpiredSimulation(belowMin, 'correct');
 
-  assert.equal(scorableCount, 40);
+  assert.equal(scorableCount, 70);
   assert.equal(expiredAttempt.status, 'expired');
-  assert.equal(expiredAttempt.correctCount, 19);
+  assert.equal(expiredAttempt.correctCount, 34);
   assert.equal(xp.getTotalXp(), 0);
   assert.equal(xp.getEvents().filter((e) => e.eventType === 'attempt_submitted').length, 0);
 });

@@ -630,6 +630,7 @@ function PassageCard({
 }) {
   // One active gloss at a time within this passage block.
   const [activeGloss, setActiveGloss] = useState<ActiveGloss | null>(null);
+  const [scriptVisible, setScriptVisible] = useState(true);
   const glossPanelId = `${useId().replace(/[^a-zA-Z0-9_-]/g, '')}-gloss-panel`;
 
   const passageLines = (p.lines as Array<Record<string, string | null>>) ?? [];
@@ -638,6 +639,7 @@ function PassageCard({
     lines: passageLines,
   });
   const passageKey = `lesson-passage-${String(p.id ?? index)}`;
+  const isListeningPassage = Boolean(p.audio_path) || p.audio_status === 'script_only';
   // Glossing applies to reading passages only; listening scripts render as before.
   const glossEnabled = String(p.id ?? '').startsWith('RDG-');
 
@@ -681,12 +683,23 @@ function PassageCard({
           segments={segments}
           audioPath={String(p.audio_path)}
           compact
+          showScriptToggle
+          scriptVisible={scriptVisible}
+          onToggleScript={() => setScriptVisible((v) => !v)}
         />
       )}
       {!p.audio_path && p.audio_status === 'script_only' && segments.length > 0 && (
-        <ListeningAudioPlayer speechId={passageKey} segments={segments} compact />
+        <ListeningAudioPlayer
+          speechId={passageKey}
+          segments={segments}
+          compact
+          showScriptToggle
+          scriptVisible={scriptVisible}
+          onToggleScript={() => setScriptVisible((v) => !v)}
+        />
       )}
 
+      {(!isListeningPassage || scriptVisible) && (
       <div className="space-y-2.5">
         {passageLines.map((line, li) => {
           const japanese = String(line.japanese ?? '');
@@ -746,6 +759,7 @@ function PassageCard({
           );
         })}
       </div>
+      )}
     </div>
   );
 }

@@ -1,5 +1,5 @@
 import { Eye, EyeOff, Square, Volume2, VolumeX } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   SPEECH_RATE_OPTIONS,
   speechController,
@@ -145,6 +145,11 @@ export function ListeningAudioPlayer({
   const isThisPlaying = status === 'playing' && activeId === speechId;
   const thisError = error?.id === speechId ? error : null;
   const [audioError, setAudioError] = useState(false);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    if (audioRef.current) audioRef.current.playbackRate = rate;
+  }, [rate]);
 
   useEffect(() => {
     return () => {
@@ -193,13 +198,46 @@ export function ListeningAudioPlayer({
           )}
         </div>
         <audio
+          ref={audioRef}
           controls
           preload="metadata"
           src={audioPath}
           data-testid={`listening-audio-${speechId}`}
           onError={() => setAudioError(true)}
+          onLoadedMetadata={(e) => {
+            e.currentTarget.playbackRate = rate;
+          }}
           className="w-full"
         />
+        <div
+          role="group"
+          aria-label="Kecepatan audio rekaman"
+          data-testid={`listening-speed-${speechId}`}
+          className="inline-flex items-center gap-1"
+        >
+          <span className="text-[11px] font-medium text-[var(--color-muted)] mr-0.5">Kecepatan</span>
+          {SPEECH_RATE_OPTIONS.map((opt) => {
+            const active = Math.abs(rate - opt.value) < 0.01;
+            return (
+              <button
+                key={opt.value}
+                type="button"
+                aria-pressed={active}
+                onClick={() => {
+                  setRate(opt.value);
+                  if (audioRef.current) audioRef.current.playbackRate = opt.value;
+                }}
+                className={`px-2 py-1 rounded-md text-[11px] font-semibold tabular-nums border transition-colors ${
+                  active
+                    ? 'bg-[var(--color-primary)] text-[var(--color-primary-contrast)] border-[var(--color-primary)]'
+                    : 'border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-secondary)] hover:text-[var(--color-text)]'
+                }`}
+              >
+                {opt.label}
+              </button>
+            );
+          })}
+        </div>
       </div>
     );
   }

@@ -32,6 +32,18 @@
           "name": "Pengalaman masa lalu: 〜たことがあります",
           "structure": "V-た形 ことがあります",
           "function": "Menyatakan pernah mengalami atau melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-056",
+          "name": "〜ながら: sambil ...",
+          "structure": "V-ます形 tanpa ます + ながら、V2-ます = sambil melakukan V1, melakukan V2",
+          "function": "Menyatakan dua aksi yang dilakukan bersamaan: sambil ..."
+        },
+        {
+          "grammar_id": "GRA-060",
+          "name": "〜てしまいます: menyelesaikan sesuatu / sampai melakukan tanpa disengaja",
+          "structure": "Kata kerja bentuk て + しまいます",
+          "function": "Menyatakan menyelesaikan suatu aksi atau melakukan sesuatu tanpa disengaja hingga selesai"
         }
       ]
     },
@@ -55,6 +67,18 @@
           "reading": "わたし は にっぽん に いった ことが あります。",
           "romaji": "Watashi wa Nihon ni itta koto ga arimasu.",
           "meaning_id": "Saya pernah pergi ke Jepang."
+        },
+        {
+          "japanese": "音楽を聞きながら勉強します。",
+          "reading": "おんがく を ききながら べんきょう します。",
+          "romaji": "Ongaku o kikinagara benkyō shimasu.",
+          "meaning_id": "Saya belajar sambil mendengarkan musik."
+        },
+        {
+          "japanese": "私は財布を忘れてしまいます。",
+          "reading": "わたし は さいふ を わすれてしまいます。",
+          "romaji": "Watashi wa saifu o wasurete shimaimasu.",
+          "meaning_id": "Saya lupa membawa dompet saya."
         }
       ]
     },
@@ -186,6 +210,14 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-046"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-056"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-060"
     }
   ],
   "prerequisites": [
@@ -195,5 +227,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "e99386123f5573fb69f6770bc551e269e934d3b9306eea5b2093e1f14a7bfa1c"
+  "contentHash": "a97a5b1071544aebcad433740943b592daca1ffbc48fd9dbbd6c9c3ea4c0949c"
 }

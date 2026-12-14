@@ -548,6 +548,142 @@
           "romaji": "kumori",
           "meaning_id": "mendung (berawan)",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-619",
+          "word": "予約",
+          "reading": "よやく",
+          "romaji": "yoyaku",
+          "meaning_id": "reservasi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-620",
+          "word": "地図",
+          "reading": "ちず",
+          "romaji": "chizu",
+          "meaning_id": "peta",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-621",
+          "word": "荷物",
+          "reading": "にもつ",
+          "romaji": "nimotsu",
+          "meaning_id": "barang bawaan / paket",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-622",
+          "word": "受付",
+          "reading": "うけつけ",
+          "romaji": "uketsuke",
+          "meaning_id": "meja resepsionis",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-623",
+          "word": "案内",
+          "reading": "あんない",
+          "romaji": "annai",
+          "meaning_id": "informasi / panduan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-624",
+          "word": "料金",
+          "reading": "りょうきん",
+          "romaji": "ryōkin",
+          "meaning_id": "tarif / biaya",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-625",
+          "word": "割引",
+          "reading": "わりびき",
+          "romaji": "waribiki",
+          "meaning_id": "diskon",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-627",
+          "word": "お釣り",
+          "reading": "おつり",
+          "romaji": "otsuri",
+          "meaning_id": "uang kembalian",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-629",
+          "word": "会員",
+          "reading": "かいいん",
+          "romaji": "kaiin",
+          "meaning_id": "anggota",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-632",
+          "word": "道案内",
+          "reading": "みちあんない",
+          "romaji": "michiannai",
+          "meaning_id": "petunjuk arah",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-638",
+          "word": "郵便",
+          "reading": "ゆうびん",
+          "romaji": "yūbin",
+          "meaning_id": "layanan pos",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-639",
+          "word": "パスポート",
+          "reading": "パスポート",
+          "romaji": "pasupōto",
+          "meaning_id": "paspor",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-640",
+          "word": "スーツケース",
+          "reading": "スーツケース",
+          "romaji": "sūtsukēsu",
+          "meaning_id": "koper",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-641",
+          "word": "時刻表",
+          "reading": "じこくひょう",
+          "romaji": "jikokuhyō",
+          "meaning_id": "jadwal transportasi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-642",
+          "word": "駐車場",
+          "reading": "ちゅうしゃじょう",
+          "romaji": "chūshajō",
+          "meaning_id": "tempat parkir",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-643",
+          "word": "窓口",
+          "reading": "まどぐち",
+          "romaji": "madoguchi",
+          "meaning_id": "loket layanan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-644",
+          "word": "事務所",
+          "reading": "じむしょ",
+          "romaji": "jimusho",
+          "meaning_id": "kantor",
+          "pos": "kata benda"
         }
       ]
     },
@@ -866,6 +1002,74 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-526"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-619"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-620"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-621"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-622"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-623"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-624"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-625"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-627"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-629"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-632"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-638"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-639"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-640"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-641"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-642"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-643"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-644"
     }
   ],
   "prerequisites": [],
@@ -874,5 +1078,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "1c6a8ad06888162e9dea93c5d386ef91cf1dc804c5a09e050d8a94c0cc9fb793"
+  "contentHash": "e6ceae5bf40948e4f4e5afc96c34e69a757470be0c4f2e9c3025dbbfb5944dfa"
 }

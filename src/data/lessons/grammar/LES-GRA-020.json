@@ -32,6 +32,12 @@
           "name": "Perbandingan sejauh: 〜ほど (se ... / makin ...)",
           "structure": "A は B ほど Adj-くないです / V-ば V ほど、〜ます",
           "function": "Menyatakan tidak sebanding atau makin ... makin ..."
+        },
+        {
+          "grammar_id": "GRA-054",
+          "name": "〜くらい・ぐらい: kira-kira ...",
+          "structure": "Jumlah・waktu・jarak + くらい／ぐらい + Predikat = kira-kira ...",
+          "function": "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ..."
         }
       ]
     },
@@ -55,6 +61,12 @@
           "reading": "きょう は きのう ほど あつくない です。",
           "romaji": "Kyō wa kinō hodo atsukunai desu.",
           "meaning_id": "Hari ini tidak sepanas kemarin."
+        },
+        {
+          "japanese": "学校まで五分くらいかかります。",
+          "reading": "がっこう まで ごふん くらい かかります。",
+          "romaji": "Gakkō made gofun kurai kakarimasu.",
+          "meaning_id": "Sampai sekolah kira-kira butuh lima menit."
         }
       ]
     },
@@ -84,6 +96,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-051"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-054"
     }
   ],
   "prerequisites": [
@@ -93,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "0feff761ccfe0a7adee17c2e8a264af886354a1b747a7a648814c0c0674672b3"
+  "contentHash": "ef8dbfd3886c8b2ff164d5182e6cb35184bfeac4446104e418de31a768c6195d"
 }

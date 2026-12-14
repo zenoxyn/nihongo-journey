@@ -34,6 +34,126 @@
             "か"
           ],
           "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-103",
+          "char": "風",
+          "meaning_id": "angin",
+          "onyomi": [
+            "フウ"
+          ],
+          "kunyomi": [
+            "かぜ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-108",
+          "char": "夏",
+          "meaning_id": "musim panas",
+          "onyomi": [
+            "カ"
+          ],
+          "kunyomi": [
+            "なつ"
+          ],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-109",
+          "char": "冬",
+          "meaning_id": "musim dingin",
+          "onyomi": [
+            "トウ"
+          ],
+          "kunyomi": [
+            "ふゆ"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-114",
+          "char": "雪",
+          "meaning_id": "salju",
+          "onyomi": [
+            "セツ"
+          ],
+          "kunyomi": [
+            "ゆき"
+          ],
+          "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-115",
+          "char": "島",
+          "meaning_id": "pulau",
+          "onyomi": [
+            "トウ"
+          ],
+          "kunyomi": [
+            "しま"
+          ],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-116",
+          "char": "森",
+          "meaning_id": "hutan",
+          "onyomi": [
+            "シン"
+          ],
+          "kunyomi": [
+            "もり"
+          ],
+          "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-119",
+          "char": "鳥",
+          "meaning_id": "burung",
+          "onyomi": [
+            "チョウ"
+          ],
+          "kunyomi": [
+            "とり"
+          ],
+          "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-120",
+          "char": "魚",
+          "meaning_id": "ikan",
+          "onyomi": [
+            "ギョ"
+          ],
+          "kunyomi": [
+            "さかな"
+          ],
+          "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-121",
+          "char": "馬",
+          "meaning_id": "kuda",
+          "onyomi": [
+            "バ"
+          ],
+          "kunyomi": [
+            "うま"
+          ],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-122",
+          "char": "豚",
+          "meaning_id": "babi",
+          "onyomi": [
+            "トン"
+          ],
+          "kunyomi": [
+            "ぶた"
+          ],
+          "stroke_count": 11
         }
       ]
     },
@@ -78,6 +198,46 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-005"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-103"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-108"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-109"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-114"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-115"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-116"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-119"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-120"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-121"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-122"
     }
   ],
   "prerequisites": [
@@ -87,5 +247,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "add2267e236221a36316ba8b884624459be984521605fe41b11f86c09b1e6734"
+  "contentHash": "3357cd97d486098749401a4dfea89e2a955c939c11cb10064171f8ad57d8a8c7"
 }

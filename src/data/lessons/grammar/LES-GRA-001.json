@@ -39,6 +39,18 @@
           "name": "Dugaan sopan: 〜でしょう (mungkin ... / bukan?)",
           "structure": "N / A-い / V-辞書形 でしょう",
           "function": "Menyatakan dugaan sopan: mungkin ... / bukan?"
+        },
+        {
+          "grammar_id": "GRA-057",
+          "name": "〜んです: menjelaskan alasan atau keadaan sebenarnya",
+          "structure": "Kata kerja bentuk kamus・bentuk た・kata sifat + んです / Nomina + なんです",
+          "function": "Menjelaskan alasan atau memberikan informasi dengan nada 'sebenarnya...'"
+        },
+        {
+          "grammar_id": "GRA-058",
+          "name": "〜かもしれません: mungkin (kemungkinan)",
+          "structure": "Kata kerja bentuk kamus・kata sifat + かもしれません / Nomina + かもしれません",
+          "function": "Menyatakan kemungkinan atau dugaan 'mungkin...'"
         }
       ]
     },
@@ -80,6 +92,18 @@
           "reading": "あした は あめ でしょう。",
           "romaji": "Ashita wa ame deshō.",
           "meaning_id": "Besok mungkin akan hujan."
+        },
+        {
+          "japanese": "今日は電車が遅れたんです。",
+          "reading": "きょう は でんしゃ が おくれた んです。",
+          "romaji": "Kyō wa densha ga okureta ndesu.",
+          "meaning_id": "Sebenarnya hari ini keretanya terlambat."
+        },
+        {
+          "japanese": "明日は雨かもしれません。",
+          "reading": "あした は あめ かもしれません。",
+          "romaji": "Ashita wa ame kamoshiremasen.",
+          "meaning_id": "Besok mungkin akan hujan."
         }
       ]
     },
@@ -117,6 +141,14 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-050"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-057"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-058"
     }
   ],
   "prerequisites": [
@@ -127,5 +159,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "14cc27ba1590b95c07b62ffa1ca78917e6bc85a6217af9d66a97470446763c29"
+  "contentHash": "34012f6e4ad4430973c0bea6ae799e80fdb2bf0db2b93a29eeb3b193846141e5"
 }

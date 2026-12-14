@@ -139,6 +139,31 @@
             "かた.る"
           ],
           "stroke_count": 14
+        },
+        {
+          "kanji_id": "KAN-104",
+          "char": "名",
+          "meaning_id": "nama",
+          "onyomi": [
+            "メイ",
+            "ミョウ"
+          ],
+          "kunyomi": [
+            "な"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-135",
+          "char": "来",
+          "meaning_id": "datang",
+          "onyomi": [
+            "ライ"
+          ],
+          "kunyomi": [
+            "く.る"
+          ],
+          "stroke_count": 7
         }
       ]
     },
@@ -233,6 +258,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-083"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-104"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-135"
     }
   ],
   "prerequisites": [],
@@ -240,5 +273,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "4f958c94fa70b05110c462db70365ebfc4f5df85ccb4b8768310e587915b5f23"
+  "contentHash": "99badaaaac09c89392a94751a808f14d2f16d79d6de8f385b139ce406f4adaf0"
 }

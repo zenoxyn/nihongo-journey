@@ -26,6 +26,18 @@
           "name": "Partikel から dan まで",
           "structure": "Titik awal から Titik akhir まで",
           "function": "Menyatakan rentang waktu atau tempat (dari ... sampai ...)"
+        },
+        {
+          "grammar_id": "GRA-052",
+          "name": "〜しか〜ない: hanya ...",
+          "structure": "N しか + V-ない形 (〜ません) = hanya N / tidak ada selain N",
+          "function": "Menyatakan hanya ... dan tidak ada yang lain"
+        },
+        {
+          "grammar_id": "GRA-053",
+          "name": "〜だけ: hanya / saja",
+          "structure": "N だけ + V-ます = hanya N yang ...",
+          "function": "Menyatakan hanya ... / saja tanpa mengubah bentuk kalimat"
         }
       ]
     },
@@ -43,6 +55,18 @@
           "reading": "がっこう は はちじ から さんじ まで です。",
           "romaji": "Gakkō wa hachiji kara sanji made desu.",
           "meaning_id": "Sekolah dari jam delapan sampai jam tiga."
+        },
+        {
+          "japanese": "水しか飲みません。",
+          "reading": "みず しか のみません。",
+          "romaji": "Mizu shika nomimasen.",
+          "meaning_id": "Saya hanya minum air."
+        },
+        {
+          "japanese": "私は日本語だけ勉強します。",
+          "reading": "わたし は にほんご だけ べんきょう します。",
+          "romaji": "Watashi wa nihongo dake benkyō shimasu.",
+          "meaning_id": "Saya hanya belajar bahasa Jepang."
         }
       ]
     },
@@ -68,6 +92,14 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-011"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-052"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-053"
     }
   ],
   "prerequisites": [
@@ -77,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "1a46047353b2ea16fffe39187e5c35e2423704b2c561f403de09e6a5de46c761"
+  "contentHash": "deec3fb0eb8f08bdc9bcc52dba1017a3083d409b54f8b47733ae9fecbe118c0d"
 }

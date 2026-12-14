@@ -120,6 +120,32 @@
             "や"
           ],
           "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-105",
+          "char": "店",
+          "meaning_id": "toko",
+          "onyomi": [
+            "テン"
+          ],
+          "kunyomi": [
+            "みせ"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-134",
+          "char": "間",
+          "meaning_id": "antara / jeda",
+          "onyomi": [
+            "カン",
+            "ケン"
+          ],
+          "kunyomi": [
+            "あいだ",
+            "ま"
+          ],
+          "stroke_count": 12
         }
       ]
     },
@@ -205,6 +231,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-053"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-105"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-134"
     }
   ],
   "prerequisites": [],
@@ -212,5 +246,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "23a53a18c521aa219804108a668555fc8870854d563e27709f097f1d3dd6c448"
+  "contentHash": "a294138fde14ffc96ab248998fe8e3204a4adf6ed4b8408ed17cef488741ebb4"
 }

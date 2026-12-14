@@ -138,6 +138,74 @@
             "よる"
           ],
           "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-101",
+          "char": "晩",
+          "meaning_id": "malam / petang",
+          "onyomi": [
+            "バン"
+          ],
+          "kunyomi": [],
+          "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-107",
+          "char": "昼",
+          "meaning_id": "siang",
+          "onyomi": [
+            "チュウ"
+          ],
+          "kunyomi": [
+            "ひる"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-110",
+          "char": "秒",
+          "meaning_id": "detik",
+          "onyomi": [
+            "ビョウ"
+          ],
+          "kunyomi": [],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-124",
+          "char": "春",
+          "meaning_id": "musim semi",
+          "onyomi": [
+            "シュン"
+          ],
+          "kunyomi": [
+            "はる"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-125",
+          "char": "秋",
+          "meaning_id": "musim gugur",
+          "onyomi": [
+            "シュウ"
+          ],
+          "kunyomi": [
+            "あき"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-127",
+          "char": "暇",
+          "meaning_id": "waktu luang",
+          "onyomi": [
+            "カ"
+          ],
+          "kunyomi": [
+            "ひま"
+          ],
+          "stroke_count": 13
         }
       ]
     },
@@ -231,6 +299,30 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-036"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-101"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-107"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-110"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-124"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-125"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-127"
     }
   ],
   "prerequisites": [],
@@ -238,5 +330,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "217f2f9282099b647ce727f63eca22a32e6d14eb376eceaaa473ac04d8366fb5"
+  "contentHash": "c2e7511fb8db8844801c359c98e0d4be2b946f95ae1be854120810869eb8c4f9"
 }

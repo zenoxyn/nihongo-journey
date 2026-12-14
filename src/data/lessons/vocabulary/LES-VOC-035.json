@@ -92,6 +92,102 @@
           "romaji": "yukkuri",
           "meaning_id": "perlahan-lahan",
           "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-722",
+          "word": "しょっちゅう",
+          "reading": "しょっちゅう",
+          "romaji": "shocchū",
+          "meaning_id": "sering sekali",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-723",
+          "word": "たいてい",
+          "reading": "たいてい",
+          "romaji": "taitei",
+          "meaning_id": "biasanya",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-724",
+          "word": "ほとんど",
+          "reading": "ほとんど",
+          "romaji": "hotondo",
+          "meaning_id": "hampir semuanya / hampir selalu",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-725",
+          "word": "かなり",
+          "reading": "かなり",
+          "romaji": "kanari",
+          "meaning_id": "cukup / agak (cukup banyak)",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-726",
+          "word": "すごく",
+          "reading": "すごく",
+          "romaji": "sugoku",
+          "meaning_id": "sangat (akrab)",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-727",
+          "word": "たくさん",
+          "reading": "たくさん",
+          "romaji": "takusan",
+          "meaning_id": "banyak",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-728",
+          "word": "ぜひ",
+          "reading": "ぜひ",
+          "romaji": "zehi",
+          "meaning_id": "pasti / sebaiknya (ajakan)",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-729",
+          "word": "すぐに",
+          "reading": "すぐに",
+          "romaji": "suguni",
+          "meaning_id": "segera",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-730",
+          "word": "早く",
+          "reading": "はやく",
+          "romaji": "hayaku",
+          "meaning_id": "cepat / lebih awal",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-731",
+          "word": "一緒に",
+          "reading": "いっしょに",
+          "romaji": "isshoni",
+          "meaning_id": "bersama",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-732",
+          "word": "きちんと",
+          "reading": "きちんと",
+          "romaji": "kichinto",
+          "meaning_id": "dengan rapi / dengan benar",
+          "pos": "kata keterangan"
+        },
+        {
+          "vocab_id": "VOC-733",
+          "word": "はっきり",
+          "reading": "はっきり",
+          "romaji": "hakkiri",
+          "meaning_id": "dengan jelas",
+          "pos": "kata keterangan"
         }
       ]
     },
@@ -168,6 +264,54 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-449"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-722"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-723"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-724"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-725"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-726"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-727"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-728"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-729"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-730"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-731"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-732"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-733"
     }
   ],
   "prerequisites": [
@@ -178,5 +322,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "4c2c323f9fa7c663c169e0c5f7a89e36677a082c69747df191a216c9f4e1b80e"
+  "contentHash": "8bcffe81a6e8e26e8677f3fb037beaf88fe7c253e20a3885d59a774c3efea96c"
 }

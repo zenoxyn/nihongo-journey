@@ -26,6 +26,12 @@
           "name": "Partikel の, も, dan は/が",
           "structure": "N1 の N2 / N も / Topik は Subjek が",
           "function": "Kepemilikan, kesamaan, topik vs fokus"
+        },
+        {
+          "grammar_id": "GRA-055",
+          "name": "〜も〜も: ... dan juga ...",
+          "structure": "N1 も N2 も + Predikat = baik N1 maupun N2 / N1 dan N2 sama-sama ...",
+          "function": "Menyatakan kedua hal sama-sama berlaku: ... dan juga ..."
         }
       ]
     },
@@ -43,6 +49,12 @@
           "reading": "これ は わたし の ほん です。",
           "romaji": "Kore wa watashi no hon desu.",
           "meaning_id": "Ini buku saya."
+        },
+        {
+          "japanese": "私は猫も犬も好きです。",
+          "reading": "わたし は ねこ も いぬ も すき です。",
+          "romaji": "Watashi wa neko mo inu mo suki desu.",
+          "meaning_id": "Saya menyukai kucing dan juga anjing."
         }
       ]
     },
@@ -68,6 +80,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-007"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-055"
     }
   ],
   "prerequisites": [
@@ -77,5 +93,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "f86cd1f93d073199f109c996bb65e09e829859b3206a410b2e1f87ee514288a9"
+  "contentHash": "fe10c70ca0eb6f8e6caad39e9541cb8357ea52bc58389f688224fdcb28762320"
 }

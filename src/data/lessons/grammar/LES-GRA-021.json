@@ -26,6 +26,12 @@
           "name": "Alasan dan kontras: 〜から / 〜が",
           "structure": "Alasan から、Hasil / Kalimat1 が、Kalimat2",
           "function": "Menyatakan sebab-akibat atau pertentangan halus"
+        },
+        {
+          "grammar_id": "GRA-059",
+          "name": "〜のに: padahal / meskipun",
+          "structure": "Kata kerja bentuk kamus・kata sifat-i + のに / Nomina + なのに",
+          "function": "Menyatakan pertentangan 'padahal...' atau 'walaupun...'"
         }
       ]
     },
@@ -43,6 +49,12 @@
           "reading": "じかん が ない から、 タクシー で いきます。",
           "romaji": "Jikan ga nai kara, takushī de ikimasu.",
           "meaning_id": "Karena tidak ada waktu, saya naik taksi."
+        },
+        {
+          "japanese": "今日は暑いのに、彼はコートを着ています。",
+          "reading": "きょう は あつい のに、かれ は コート を きて います。",
+          "romaji": "Kyō wa atsui noni, kare wa kōto o kite imasu.",
+          "meaning_id": "Padahal hari ini panas, dia memakai mantel."
         }
       ]
     },
@@ -68,6 +80,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-023"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-059"
     }
   ],
   "prerequisites": [
@@ -77,5 +93,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "4ecb5d3029518c8698a4d532658e8ed6a0f6bd87de046f876f886fd479e74079"
+  "contentHash": "802fb6d95e3b22df763ff57586049a8f5d79556f0ccc429d38d9381b7c81fc69"
 }

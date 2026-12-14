@@ -32,6 +32,12 @@
           "name": "Kemampuan: 〜ことができます (bisa ...)",
           "structure": "V-辞書形 ことができます",
           "function": "Menyatakan bisa atau mampu melakukan sesuatu"
+        },
+        {
+          "grammar_id": "GRA-061",
+          "name": "〜はどうですか: bagaimana dengan...?",
+          "structure": "Nomina + はどうですか",
+          "function": "Menanyakan pendapat atau menawarkan pilihan 'bagaimana dengan...?'"
         }
       ]
     },
@@ -55,6 +61,12 @@
           "reading": "わたし は およぐ ことが できます。",
           "romaji": "Watashi wa oyogu koto ga dekimasu.",
           "meaning_id": "Saya bisa berenang."
+        },
+        {
+          "japanese": "明日はどうですか。",
+          "reading": "あした はどうですか。",
+          "romaji": "Ashita wa dō desu ka.",
+          "meaning_id": "Bagaimana dengan besok?"
         }
       ]
     },
@@ -84,6 +96,10 @@
     {
       "targetType": "grammar",
       "targetId": "GRA-049"
+    },
+    {
+      "targetType": "grammar",
+      "targetId": "GRA-061"
     }
   ],
   "prerequisites": [
@@ -93,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "96f1f921320d2d7578c47106b557a69b5f7d6f93ca6122d07968eaa24ba06b5a"
+  "contentHash": "4fd60be8be774098b53c82f4db8e87af7c6df536243b62528e182c5091d7143e"
 }

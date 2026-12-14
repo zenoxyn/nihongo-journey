@@ -412,6 +412,326 @@
           "romaji": "tōfu",
           "meaning_id": "tahu",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-618",
+          "word": "住所",
+          "reading": "じゅうしょ",
+          "romaji": "jūsho",
+          "meaning_id": "alamat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-626",
+          "word": "残り",
+          "reading": "のこり",
+          "romaji": "nokori",
+          "meaning_id": "sisa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-628",
+          "word": "レシート",
+          "reading": "レシート",
+          "romaji": "reshīto",
+          "meaning_id": "struk pembayaran",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-630",
+          "word": "日記",
+          "reading": "にっき",
+          "romaji": "nikki",
+          "meaning_id": "buku harian",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-631",
+          "word": "電話番号",
+          "reading": "でんわばんごう",
+          "romaji": "denwabangō",
+          "meaning_id": "nomor telepon",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-633",
+          "word": "はがき",
+          "reading": "はがき",
+          "romaji": "hagaki",
+          "meaning_id": "kartu pos",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-634",
+          "word": "名刺",
+          "reading": "めいし",
+          "romaji": "meishi",
+          "meaning_id": "kartu nama",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-635",
+          "word": "書類",
+          "reading": "しょるい",
+          "romaji": "shorui",
+          "meaning_id": "dokumen",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-636",
+          "word": "申し込み",
+          "reading": "もうしこみ",
+          "romaji": "mōshikomi",
+          "meaning_id": "permohonan / pendaftaran",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-637",
+          "word": "メモ",
+          "reading": "メモ",
+          "romaji": "memo",
+          "meaning_id": "memo / catatan kecil",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-674",
+          "word": "味噌汁",
+          "reading": "みそしる",
+          "romaji": "misoshiru",
+          "meaning_id": "sup miso",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-675",
+          "word": "うどん",
+          "reading": "うどん",
+          "romaji": "udon",
+          "meaning_id": "udon",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-676",
+          "word": "そば",
+          "reading": "そば",
+          "romaji": "soba",
+          "meaning_id": "soba",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-677",
+          "word": "ラーメン",
+          "reading": "ラーメン",
+          "romaji": "rāmen",
+          "meaning_id": "ramen",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-678",
+          "word": "カレー",
+          "reading": "カレー",
+          "romaji": "karē",
+          "meaning_id": "kari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-679",
+          "word": "ピザ",
+          "reading": "ピザ",
+          "romaji": "piza",
+          "meaning_id": "pizza",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-680",
+          "word": "パスタ",
+          "reading": "パスタ",
+          "romaji": "pasuta",
+          "meaning_id": "pasta",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-681",
+          "word": "サラダ",
+          "reading": "サラダ",
+          "romaji": "sarada",
+          "meaning_id": "salad",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-682",
+          "word": "おにぎり",
+          "reading": "おにぎり",
+          "romaji": "onigiri",
+          "meaning_id": "onigiri / bola nasi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-683",
+          "word": "牛肉",
+          "reading": "ぎゅうにく",
+          "romaji": "gyūniku",
+          "meaning_id": "daging sapi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-684",
+          "word": "豚肉",
+          "reading": "ぶたにく",
+          "romaji": "butaniku",
+          "meaning_id": "daging babi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-685",
+          "word": "鶏肉",
+          "reading": "とりにく",
+          "romaji": "toriniku",
+          "meaning_id": "daging ayam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-686",
+          "word": "えび",
+          "reading": "えび",
+          "romaji": "ebi",
+          "meaning_id": "udang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-687",
+          "word": "味噌",
+          "reading": "みそ",
+          "romaji": "miso",
+          "meaning_id": "miso",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-688",
+          "word": "油",
+          "reading": "あぶら",
+          "romaji": "abura",
+          "meaning_id": "minyak",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-689",
+          "word": "酢",
+          "reading": "す",
+          "romaji": "su",
+          "meaning_id": "cuka",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-690",
+          "word": "胡椒",
+          "reading": "こしょう",
+          "romaji": "koshō",
+          "meaning_id": "merica",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-691",
+          "word": "チョコレート",
+          "reading": "チョコレート",
+          "romaji": "chokorēto",
+          "meaning_id": "cokelat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-692",
+          "word": "クッキー",
+          "reading": "クッキー",
+          "romaji": "kukkī",
+          "meaning_id": "biskuit",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-693",
+          "word": "お菓子",
+          "reading": "おかし",
+          "romaji": "okashi",
+          "meaning_id": "camilan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-694",
+          "word": "ヨーグルト",
+          "reading": "ヨーグルト",
+          "romaji": "yōguruto",
+          "meaning_id": "yogurt",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-695",
+          "word": "バター",
+          "reading": "バター",
+          "romaji": "batā",
+          "meaning_id": "mentega",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-696",
+          "word": "ジャム",
+          "reading": "ジャム",
+          "romaji": "jamu",
+          "meaning_id": "selai",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-697",
+          "word": "はちみつ",
+          "reading": "はちみつ",
+          "romaji": "hachimitsu",
+          "meaning_id": "madu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-698",
+          "word": "ビール",
+          "reading": "ビール",
+          "romaji": "bīru",
+          "meaning_id": "bir",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-699",
+          "word": "緑茶",
+          "reading": "りょくちゃ",
+          "romaji": "ryokucha",
+          "meaning_id": "teh hijau",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-700",
+          "word": "料理",
+          "reading": "りょうり",
+          "romaji": "ryōri",
+          "meaning_id": "masakan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-701",
+          "word": "鍋",
+          "reading": "なべ",
+          "romaji": "nabe",
+          "meaning_id": "panci",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-702",
+          "word": "フライパン",
+          "reading": "フライパン",
+          "romaji": "furaipan",
+          "meaning_id": "wajan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-703",
+          "word": "包丁",
+          "reading": "ほうちょう",
+          "romaji": "hōchō",
+          "meaning_id": "pisau dapur",
+          "pos": "kata benda"
         }
       ]
     },
@@ -662,6 +982,166 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-546"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-618"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-626"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-628"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-630"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-631"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-633"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-634"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-635"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-636"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-637"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-674"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-675"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-676"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-677"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-678"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-679"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-680"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-681"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-682"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-683"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-684"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-685"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-686"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-687"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-688"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-689"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-690"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-691"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-692"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-693"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-694"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-695"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-696"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-697"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-698"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-699"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-700"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-701"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-702"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-703"
     }
   ],
   "prerequisites": [],
@@ -670,5 +1150,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "871420a62a21a3f8f9cc3b1068335948c080666f0bdb6c3e917b9566814c8658"
+  "contentHash": "e96d10a72ed78d1980f9785663048f514d0979907ee3fbe13f8d8fc921914165"
 }

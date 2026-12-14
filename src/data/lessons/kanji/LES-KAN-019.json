@@ -156,6 +156,118 @@
             "かお"
           ],
           "stroke_count": 18
+        },
+        {
+          "kanji_id": "KAN-102",
+          "char": "夫",
+          "meaning_id": "suami",
+          "onyomi": [
+            "フ",
+            "フウ"
+          ],
+          "kunyomi": [
+            "おっと"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-111",
+          "char": "誰",
+          "meaning_id": "siapa",
+          "onyomi": [
+            "スイ"
+          ],
+          "kunyomi": [
+            "だれ"
+          ],
+          "stroke_count": 15
+        },
+        {
+          "kanji_id": "KAN-112",
+          "char": "私",
+          "meaning_id": "saya",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "わたし",
+            "わたくし"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-126",
+          "char": "口",
+          "meaning_id": "mulut",
+          "onyomi": [
+            "コウ",
+            "ク"
+          ],
+          "kunyomi": [
+            "くち"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-128",
+          "char": "兄",
+          "meaning_id": "kakak laki-laki",
+          "onyomi": [
+            "ケイ",
+            "キョウ"
+          ],
+          "kunyomi": [
+            "あに"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-129",
+          "char": "姉",
+          "meaning_id": "kakak perempuan",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "あね"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-130",
+          "char": "弟",
+          "meaning_id": "adik laki-laki",
+          "onyomi": [
+            "テイ"
+          ],
+          "kunyomi": [
+            "おとうと"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-131",
+          "char": "妹",
+          "meaning_id": "adik perempuan",
+          "onyomi": [
+            "マイ"
+          ],
+          "kunyomi": [
+            "いもうと"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-132",
+          "char": "妻",
+          "meaning_id": "istri",
+          "onyomi": [
+            "サイ"
+          ],
+          "kunyomi": [
+            "つま"
+          ],
+          "stroke_count": 8
         }
       ]
     },
@@ -254,6 +366,42 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-065"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-102"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-111"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-112"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-126"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-128"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-129"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-130"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-131"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-132"
     }
   ],
   "prerequisites": [],
@@ -261,5 +409,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "442af88a85dadc7fe246c0bc6c86781178cdc1b2cd2abe3664a94f9a3f72027e"
+  "contentHash": "2fdf17009d65974a41497d48be03a4c7f5250bf7dd4bc5c55a7d1663f05efc82"
 }

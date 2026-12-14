@@ -65,10 +65,10 @@ All content is stored as structured JSON in `src/data/`.
 | Units | 50 |
 | Lessons | 128 |
 | Kana characters | 220 |
-| Vocabulary entries | 557 |
-| Kanji entries | 100 |
-| Grammar patterns | 51 |
-| Questions | 1082 |
+| Vocabulary entries | 733 |
+| Kanji entries | 135 |
+| Grammar patterns | 61 |
+| Questions | 1151 |
 | Assessment questions | 271 |
 | Reading texts | 30 |
 | Listening scripts | 27 |

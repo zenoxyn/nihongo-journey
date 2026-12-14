@@ -32,6 +32,76 @@
             "あたら.しい"
           ],
           "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-106",
+          "char": "牛",
+          "meaning_id": "sapi",
+          "onyomi": [
+            "ギュウ"
+          ],
+          "kunyomi": [
+            "うし"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-113",
+          "char": "船",
+          "meaning_id": "kapal",
+          "onyomi": [
+            "セン"
+          ],
+          "kunyomi": [
+            "ふね"
+          ],
+          "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-117",
+          "char": "犬",
+          "meaning_id": "anjing",
+          "onyomi": [
+            "ケン"
+          ],
+          "kunyomi": [
+            "いぬ"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-118",
+          "char": "猫",
+          "meaning_id": "kucing",
+          "onyomi": [
+            "ビョウ"
+          ],
+          "kunyomi": [
+            "ねこ"
+          ],
+          "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-123",
+          "char": "肉",
+          "meaning_id": "daging",
+          "onyomi": [
+            "ニク"
+          ],
+          "kunyomi": [
+            "しし"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-133",
+          "char": "茶",
+          "meaning_id": "teh",
+          "onyomi": [
+            "チャ"
+          ],
+          "kunyomi": [],
+          "stroke_count": 9
         }
       ]
     },
@@ -76,6 +146,30 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-017"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-106"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-113"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-117"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-118"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-123"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-133"
     }
   ],
   "prerequisites": [
@@ -85,5 +179,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "8eba6486e4339d99885cccdc7ea3242395617c07b02c8b04c6cf23649ab85f01"
+  "contentHash": "8d43412c9549705463d4da8ce6e43ecd227ce2ec9f772ce6035a3c2063d5bfb2"
 }

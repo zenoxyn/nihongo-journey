@@ -116,6 +116,9 @@ export const PersonalVocabularySchema = z.object({
   reading: z.string().nullable(),
   meaningId: z.string().min(1, 'Arti bahasa Indonesia wajib diisi'),
   notes: z.string().nullable(),
+  // User-written example sentence ("Kalimatku", F10). Default null so
+  // entries/backups predating this field still parse.
+  ownSentence: z.string().nullable().default(null),
   vocabularyEntryId: z.string().nullable(),
   deletedAt: z.string().nullable(),
   createdAt: z.string().min(1),

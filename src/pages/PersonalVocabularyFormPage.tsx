@@ -17,6 +17,7 @@ export default function PersonalVocabularyFormPage() {
   const [reading, setReading] = useState(existing?.reading ?? '');
   const [meaningId, setMeaningId] = useState(existing?.meaningId ?? '');
   const [notes, setNotes] = useState(existing?.notes ?? '');
+  const [ownSentence, setOwnSentence] = useState(existing?.ownSentence ?? '');
   const [error, setError] = useState<string | null>(null);
 
   if (isEdit && !existing) {
@@ -41,10 +42,10 @@ export default function PersonalVocabularyFormPage() {
     const now = new Date().toISOString();
     try {
       if (isEdit && id) {
-        services.personalVocab.update(id, { word, reading, meaningId, notes }, now);
+        services.personalVocab.update(id, { word, reading, meaningId, notes, ownSentence }, now);
         showToast('Kosakata pribadi diperbarui.', 'success');
       } else {
-        services.personalVocab.create({ word, reading, meaningId, notes }, now);
+        services.personalVocab.create({ word, reading, meaningId, notes, ownSentence }, now);
         showToast('Kosakata pribadi ditambahkan & didaftarkan ke Review SRS.', 'success');
       }
       bumpRevision();
@@ -139,6 +140,26 @@ export default function PersonalVocabularyFormPage() {
             placeholder="Contoh kalimat atau konteks penggunaan..."
             className="w-full px-3.5 py-2.5 theme-input text-sm"
           />
+        </div>
+
+        <div className="space-y-1">
+          <label
+            htmlFor="pv-own-sentence"
+            className="block text-xs font-medium text-[var(--color-text-secondary)]"
+          >
+            Kalimat Contoh Buatanmu
+          </label>
+          <textarea
+            id="pv-own-sentence"
+            rows={2}
+            value={ownSentence}
+            onChange={(e) => setOwnSentence(e.target.value)}
+            placeholder="Contoh: 私は桜が好きです。"
+            className="w-full px-3.5 py-2.5 theme-input text-sm"
+          />
+          <p className="text-[11px] text-[var(--color-muted)]">
+            Kalimatmu tampil di kartu review agar kata lebih mudah diingat dalam konteks.
+          </p>
         </div>
 
         <div className="grid grid-cols-2 sm:flex sm:justify-end gap-2 pt-2">

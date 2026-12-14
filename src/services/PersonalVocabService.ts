@@ -9,6 +9,7 @@ export interface CreatePersonalVocabInput {
   reading?: string | null;
   meaningId: string;
   notes?: string | null;
+  ownSentence?: string | null;
   vocabularyEntryId?: string | null;
   enrollInReview?: boolean;
 }
@@ -38,6 +39,7 @@ export class PersonalVocabService {
       reading: input.reading?.trim() || null,
       meaningId: input.meaningId.trim(),
       notes: input.notes?.trim() || null,
+      ownSentence: input.ownSentence?.trim() || null,
       vocabularyEntryId: input.vocabularyEntryId ?? null,
       deletedAt: null,
       createdAt: nowUtc,
@@ -54,7 +56,9 @@ export class PersonalVocabService {
 
   update(
     id: string,
-    patch: Partial<Pick<CreatePersonalVocabInput, 'word' | 'reading' | 'meaningId' | 'notes'>>,
+    patch: Partial<
+      Pick<CreatePersonalVocabInput, 'word' | 'reading' | 'meaningId' | 'notes' | 'ownSentence'>
+    >,
     nowUtc: string
   ): PersonalVocabulary {
     const list = this.storage.getPersonalVocab();
@@ -69,6 +73,8 @@ export class PersonalVocabService {
       reading: patch.reading !== undefined ? patch.reading?.trim() || null : existing.reading,
       meaningId: patch.meaningId !== undefined ? patch.meaningId.trim() : existing.meaningId,
       notes: patch.notes !== undefined ? patch.notes?.trim() || null : existing.notes,
+      ownSentence:
+        patch.ownSentence !== undefined ? patch.ownSentence?.trim() || null : existing.ownSentence,
       updatedAt: nowUtc,
     });
     this.storage.savePersonalVocab(list.map((p, i) => (i === idx ? updated : p)));

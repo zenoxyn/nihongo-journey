@@ -127,6 +127,8 @@ export interface PersonalVocabulary {
   reading: string | null;
   meaningId: string;
   notes: string | null;
+  /** Kalimat contoh buatan pengguna sendiri (F10), tampil di kartu review. */
+  ownSentence: string | null;
   vocabularyEntryId: string | null;
   deletedAt: string | null;
   createdAt: string;

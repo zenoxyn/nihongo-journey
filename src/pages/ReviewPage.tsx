@@ -211,7 +211,7 @@ export default function ReviewPage() {
           front: pv.word,
           reading: pv.reading,
           romaji: null,
-          meaning: `${pv.meaningId}${pv.notes ? ` · ${pv.notes}` : ''}`,
+          meaning: `${pv.meaningId}${pv.ownSentence ? ` · Contohku: ${pv.ownSentence}` : ''}${pv.notes ? ` · ${pv.notes}` : ''}`,
         };
       }
     }

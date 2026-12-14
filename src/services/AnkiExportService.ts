@@ -55,6 +55,7 @@ export interface AnkiKanjiLike {
 export interface AnkiPersonalVocabularyLike {
   word: string;
   meaningId: string;
+  ownSentence?: string | null;
 }
 
 export interface AnkiGrammarLike {
@@ -128,7 +129,7 @@ export function createAnkiResolvers(deps: AnkiResolverDeps): AnkiCardResolvers {
     personal: (card) => {
       const pv = deps.getPersonalVocabularyById?.(card.targetId);
       if (!pv) return null;
-      return { front: pv.word, back: pv.meaningId };
+      return { front: pv.word, back: joinNonEmpty([pv.meaningId, pv.ownSentence], '\n') };
     },
     grammar: (card) => {
       const g = deps.getGrammarById?.(card.targetId);

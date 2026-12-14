@@ -95,6 +95,12 @@ export default function PersonalVocabularyPage() {
                 <div className="text-sm font-medium text-[var(--color-text)]">
                   {item.meaningId}
                 </div>
+                {item.ownSentence && (
+                  <div className="text-xs text-[var(--color-text-secondary)]">
+                    <span className="text-[var(--color-muted)]">Kalimatku: </span>
+                    <span lang="ja">{item.ownSentence}</span>
+                  </div>
+                )}
                 {item.notes && <div className="text-xs text-[var(--color-muted)]">{item.notes}</div>}
               </div>
 

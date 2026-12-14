@@ -70,7 +70,7 @@ export function QuestionPresenter({
       : 'Pilihan jawaban';
 
   return (
-    <div className="theme-card p-3.5 sm:p-6 space-y-3.5 sm:space-y-5">
+    <div className="theme-card p-3.5 sm:p-4 space-y-3 sm:space-y-4">
       {/* Header metadata */}
       <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--color-muted)]">
         <span className="font-medium uppercase tracking-wider">
@@ -94,7 +94,7 @@ export function QuestionPresenter({
 
       {/* Linked passage or inline context */}
       {passage && showContextScript && (
-        <div className="p-4 theme-card-subtle space-y-2.5">
+        <div className="p-3 theme-card-subtle space-y-2.5 max-h-44 sm:max-h-56 overflow-y-auto">
           <div className="text-xs font-semibold text-[var(--color-primary)]">
             {passage.title}
           </div>
@@ -117,7 +117,7 @@ export function QuestionPresenter({
       )}
 
       {!passage && inlineContext && showContextScript && (
-        <div className="p-4 theme-card-subtle space-y-2">
+        <div className="p-3 theme-card-subtle space-y-2 max-h-44 sm:max-h-56 overflow-y-auto">
           {Boolean(inlineContext.title) && (
             <div className="text-xs font-semibold text-[var(--color-primary)]">
               {String(inlineContext.title)}
@@ -142,7 +142,7 @@ export function QuestionPresenter({
       )}
 
       {/* Prompt */}
-      <div className="text-sm sm:text-lg font-medium text-[var(--color-text)] leading-snug sm:leading-relaxed">
+      <div className="text-sm sm:text-base font-medium text-[var(--color-text)] leading-snug sm:leading-snug">
         {snap.prompt}
       </div>
 
@@ -312,7 +312,7 @@ export function QuestionPresenter({
         'matching',
         'sentence_arrangement',
       ].includes(snap.questionType) && (
-        <div className="space-y-2.5" role="radiogroup" aria-label={choiceGroupLabel}>
+        <div className="grid gap-2 sm:grid-cols-2" role="radiogroup" aria-label={choiceGroupLabel}>
           {choiceList.map((opt, idx) => {
             const selected = item.response === opt;
             const isAnswerKey = revealFeedback && String(snap.correctAnswer) === opt;
@@ -324,7 +324,7 @@ export function QuestionPresenter({
                 aria-checked={selected}
                 disabled={disabled}
                 onClick={() => onAnswer(opt)}
-                className={`w-full flex items-center gap-2.5 sm:gap-3 p-2.5 sm:p-3.5 rounded-lg border text-left transition-colors ${
+                className={`w-full min-w-0 flex items-center gap-2.5 sm:gap-3 p-2.5 sm:p-3 rounded-lg border text-left transition-colors ${
                   isAnswerKey
                     ? 'theme-banner-success'
                     : selected

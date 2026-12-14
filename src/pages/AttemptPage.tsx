@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   Clock,
   Flag,
-  Info,
   LayoutGrid,
   List,
   RotateCcw,
@@ -341,7 +340,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   };
 
   return (
-    <div className="space-y-3.5 sm:space-y-6">
+    <div className="space-y-3 sm:space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2.5">
         <Link
           to={backHref}
@@ -366,27 +365,29 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
       </div>
 
       {/* Assessment Header */}
-      <header className="theme-card p-3 sm:p-6 space-y-2 sm:space-y-3">
-        <div className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
+      <header className="theme-card p-3 sm:p-4 space-y-1.5 sm:space-y-2">
+        <div className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-[var(--color-primary)]">
           {assessment.contentKey} · {formatAssessmentType(assessment.assessmentType)}
         </div>
-        <h1 className="text-base sm:text-2xl font-bold text-[var(--color-text)] theme-display leading-snug">
+        <h1
+          title={assessment.title}
+          className="text-base sm:text-lg font-bold text-[var(--color-text)] theme-display leading-tight line-clamp-1"
+        >
           {assessment.title}
         </h1>
         {assessment.instructions && (
-          <p className="hidden sm:block text-sm text-[var(--color-text-secondary)]">
+          <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] line-clamp-2">
             {assessment.instructions}
           </p>
         )}
         {assessment.disclaimer && (
-          <div className="hidden sm:flex p-3 theme-card-subtle text-xs text-[var(--color-text-secondary)] items-start gap-2">
-            <Info className="w-4 h-4 text-[var(--color-primary)] shrink-0 mt-0.5" />
-            <span>{assessment.disclaimer}</span>
-          </div>
+          <p className="text-[11px] text-[var(--color-text-secondary)] line-clamp-2">
+            {assessment.disclaimer}
+          </p>
         )}
 
         {!isFinal && (
-          <div className="pt-2 border-t theme-divider flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--color-text-secondary)] tabular-nums">
+          <div className="pt-1.5 border-t theme-divider flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--color-text-secondary)] tabular-nums">
             <span aria-live="polite" aria-atomic="true">
               Terjawab: {answeredCount}/{scorableResponses.length} · Ditandai: {flaggedIds.length}
             </span>
@@ -650,7 +651,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
             />
 
             {/* Per-Question Navigation & Flag Bar */}
-            <div className="theme-card p-3 sm:p-4 grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-2.5">
+            <div className="theme-card p-3 sm:p-4 grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-2.5 sticky bottom-16 lg:bottom-4 z-30 shadow-sm">
               <button
                 type="button"
                 disabled={safeIndex === 0}

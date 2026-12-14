@@ -8,21 +8,21 @@
   :root[data-theme="default"],
   :root[data-theme="default"][data-theme-mode="light"] {
     color-scheme: light;
-    --color-bg: #F8FAFC;
-    --color-surface: #FFFFFF;
-    --color-surface-subtle: #F1F5F9;
-    --color-surface-elevated: #FFFFFF;
-    --color-primary: #2563EB;
-    --color-primary-hover: #1D4ED8;
+    --color-bg: #FBF7EF;
+    --color-surface: #FFFEF9;
+    --color-surface-subtle: #F3ECDD;
+    --color-surface-elevated: #FFFEF9;
+    --color-primary: #35398F;
+    --color-primary-hover: #2A2E73;
     --color-primary-contrast: #FFFFFF;
-    --color-primary-soft: rgba(37, 99, 235, 0.08);
-    --color-secondary: #64748B;
-    --color-accent: #2563EB;
-    --color-text: #0F172A;
-    --color-text-secondary: #475569;
-    --color-muted: #5A6B7D;
-    --color-border: #E2E8F0;
-    --color-border-strong: #CBD5E1;
+    --color-primary-soft: rgba(53, 57, 143, 0.08);
+    --color-secondary: #6B6455;
+    --color-accent: #B7351A;
+    --color-text: #211D19;
+    --color-text-secondary: #57503F;
+    --color-muted: #6E6653;
+    --color-border: #E3D9C4;
+    --color-border-strong: #C9BBA0;
     --color-success: #15803D;
     --color-success-bg: #F0FDF4;
     --color-success-border: #BBF7D0;
@@ -33,37 +33,38 @@
     --color-danger-bg: #FEF2F2;
     --color-danger-border: #FECACA;
     --color-danger-btn: #DC2626;
-    --color-sidebar-bg: #FFFFFF;
-    --color-sidebar-active-bg: #2563EB;
+    --color-sidebar-bg: #FFFEF9;
+    --color-sidebar-active-bg: #35398F;
     --color-sidebar-active-text: #FFFFFF;
-    --color-header-bg: rgba(255, 255, 255, 0.94);
-    --color-progress-track: #E2E8F0;
+    --color-header-bg: rgba(255, 254, 249, 0.94);
+    --color-progress-track: #E9E0CC;
     --radius-card: 0.75rem;
     --radius-control: 0.5rem;
-    --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
-    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --shadow-card: 0 1px 2px rgba(60, 45, 20, 0.06);
+    --font-display: 'Shippori Mincho', 'Noto Sans JP', 'Hiragino Mincho ProN', serif;
     --font-interface: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-japanese: 'Noto Sans JP', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
-    --bg-pattern: none;
+    --bg-pattern: radial-gradient(circle at 85% 10%, rgba(183, 53, 26, 0.05), transparent 45%),
+      radial-gradient(circle at 15% 90%, rgba(53, 57, 143, 0.05), transparent 45%);
   }
 
   :root[data-theme="default"][data-theme-mode="dark"] {
     color-scheme: dark;
-    --color-bg: #0B1120;
-    --color-surface: #111827;
-    --color-surface-subtle: #1E293B;
-    --color-surface-elevated: #1E293B;
-    --color-primary: #60A5FA;
-    --color-primary-hover: #93C5FD;
-    --color-primary-contrast: #0B1120;
-    --color-primary-soft: rgba(96, 165, 250, 0.14);
-    --color-secondary: #94A3B8;
-    --color-accent: #60A5FA;
-    --color-text: #F8FAFC;
-    --color-text-secondary: #CBD5E1;
-    --color-muted: #94A3B8;
-    --color-border: #1E293B;
-    --color-border-strong: #334155;
+    --color-bg: #171410;
+    --color-surface: #211D18;
+    --color-surface-subtle: #2A251E;
+    --color-surface-elevated: #2A251E;
+    --color-primary: #A5ACEE;
+    --color-primary-hover: #BDC2F5;
+    --color-primary-contrast: #171410;
+    --color-primary-soft: rgba(165, 172, 238, 0.14);
+    --color-secondary: #8A8171;
+    --color-accent: #F0836B;
+    --color-text: #F5EFE3;
+    --color-text-secondary: #D8CDB8;
+    --color-muted: #A89C85;
+    --color-border: #383126;
+    --color-border-strong: #554A38;
     --color-success: #4ADE80;
     --color-success-bg: #0F291E;
     --color-success-border: #1E5A3D;
@@ -74,13 +75,14 @@
     --color-danger-bg: #2E1418;
     --color-danger-border: #7F1D1D;
     --color-danger-btn: #DC2626;
-    --color-sidebar-bg: #0F172A;
-    --color-sidebar-active-bg: #60A5FA;
-    --color-sidebar-active-text: #0B1120;
-    --color-header-bg: rgba(15, 23, 42, 0.94);
-    --color-progress-track: #1E293B;
-    --shadow-card: 0 6px 18px rgba(2, 6, 23, 0.45);
-    --bg-pattern: none;
+    --color-sidebar-bg: #1D1914;
+    --color-sidebar-active-bg: #A5ACEE;
+    --color-sidebar-active-text: #171410;
+    --color-header-bg: rgba(23, 20, 16, 0.94);
+    --color-progress-track: #383126;
+    --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.45);
+    --bg-pattern: radial-gradient(circle at 85% 10%, rgba(240, 131, 107, 0.08), transparent 45%),
+      radial-gradient(circle at 15% 90%, rgba(165, 172, 238, 0.07), transparent 45%);
   }
 
   /* =========================================================

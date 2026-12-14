@@ -326,7 +326,7 @@ export function AppLayout() {
                 <span className="flex items-center gap-2.5 min-w-0">
                   <Palette className="w-4 h-4 shrink-0 text-[var(--color-primary)]" aria-hidden="true" />
                   <span className="truncate">
-                    Tema: {themeId === 'travel' ? 'Travel' : themeId === 'rpg' ? 'RPG' : 'Default'}
+                    Tema: {themeId === 'travel' ? 'Travel' : themeId === 'rpg' ? 'RPG' : 'Washi'}
                   </span>
                 </span>
               </button>

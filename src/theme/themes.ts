@@ -76,11 +76,11 @@ const BASE_MENU_LABELS = {
 export const THEME_DEFINITIONS: Record<AppThemeId, ThemeDefinition> = {
   default: {
     id: 'default',
-    name: 'Default',
-    tagline: 'Fokus, Bersih, & Terstruktur',
-    description: 'Clean, modern, and focused learning experience.',
-    swatches: ['#F8FAFC', '#FFFFFF', '#2563EB', '#0F172A'],
-    darkSwatches: ['#0B1120', '#111827', '#60A5FA', '#F8FAFC'],
+    name: 'Washi Klasik',
+    tagline: 'Kertas, Tinta, dan Fokus',
+    description: 'Warm washi paper with indigo ink and vermillion accents.',
+    swatches: ['#FBF7EF', '#FFFEF9', '#35398F', '#B7351A'],
+    darkSwatches: ['#171410', '#211D18', '#A5ACEE', '#F0836B'],
     labels: {
       ...BASE_MENU_LABELS,
       brandSubtitle: 'Belajar Bahasa Jepang Mandiri',

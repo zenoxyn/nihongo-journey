@@ -14,6 +14,7 @@ import type { LessonProgress } from '@/src/types/user';
 import { AchievementService } from './AchievementService';
 import {
   applyContentCompleted,
+  applyEvaluationSubmitted,
   applyLessonOpened,
   isLessonMastered,
 } from './MasteryEvaluator';
@@ -84,6 +85,60 @@ export class ProgressService {
     const prev = idx >= 0 ? list[idx] : undefined;
     const wasCompleted = Boolean(prev?.completedAt);
     const updated = applyContentCompleted(prev, lesson, nowUtc);
+    const next = idx >= 0 ? list.map((p, i) => (i === idx ? updated : p)) : [...list, updated];
+    this.storage.saveProgress(next);
+
+    const newlyCompleted = !wasCompleted && updated.completedAt !== null;
+    let xpAwarded = 0;
+    if (newlyCompleted) {
+      const settings = this.storage.getSettings();
+      const ev = this.xpService.awardIfNew({
+        eventType: 'lesson_completed',
+        xp: XP_CONFIG.LESSON_COMPLETED,
+        idempotencyKey: `lesson_completed:${lessonId}`,
+        sourceType: 'lesson',
+        sourceId: lessonId,
+        occurredAt: nowUtc,
+        timezone: settings.timezone,
+      });
+      if (ev) xpAwarded += ev.xp;
+      this.achievementService.evaluateAndUnlock(nowUtc);
+    }
+
+    return { progress: updated, newlyCompleted, xpAwarded };
+  }
+
+  /**
+   * Record an evaluation result for a lesson (mirroring AttemptService's
+   * lesson_evaluation finalization) and complete the lesson. Used by the
+   * placement test, where there is no real attempt: the caller may pass a
+   * synthetic attemptId or null (bestAttemptId then stays unchanged).
+   * XP is the same idempotent `lesson_completed` award as
+   * markContentCompleted — it is never double-awarded.
+   */
+  markEvaluated(
+    lessonId: string,
+    percent: number,
+    nowUtc: string,
+    attemptId: string | null = null
+  ): {
+    progress: LessonProgress;
+    newlyCompleted: boolean;
+    xpAwarded: number;
+  } {
+    const lesson = getLessonById(lessonId);
+    if (!lesson) {
+      throw new Error(`Lesson ${lessonId} tidak ditemukan`);
+    }
+    const list = this.storage.getProgress();
+    const idx = list.findIndex((p) => p.lessonId === lessonId);
+    const prev = idx >= 0 ? list[idx] : undefined;
+    const wasCompleted = Boolean(prev?.completedAt);
+    // Same evaluation fields as a real evaluation submit, then content
+    // completion so `completedAt` is set via applyContentCompleted's rule
+    // (hasEvaluation lessons complete once evaluationSubmittedAt is set).
+    const afterEvaluation = applyEvaluationSubmitted(prev, lesson, attemptId, percent, nowUtc);
+    const updated = applyContentCompleted(afterEvaluation, lesson, nowUtc);
     const next = idx >= 0 ? list.map((p, i) => (i === idx ? updated : p)) : [...list, updated];
     this.storage.saveProgress(next);
 

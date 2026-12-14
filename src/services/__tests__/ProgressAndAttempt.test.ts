@@ -164,3 +164,28 @@ test('AttemptService defers instant practice feedback on matching until all 3 pa
   assert.equal(afterThreeWrong.savedResponse.isCorrect, false);
 });
 
+test('ProgressService.markEvaluated completes a hasEvaluation lesson (placement path)', () => {
+  const { progress } = createServices();
+  const t1 = '2026-11-20T06:00:00.000Z';
+
+  // Without an evaluation record, content completion alone must not complete
+  // a hasEvaluation lesson — markEvaluated records it, then completes.
+  const res = progress.markEvaluated('LES-WS-001', 88, t1);
+  assert.equal(res.newlyCompleted, true);
+  assert.equal(res.xpAwarded, 20);
+  assert.ok(res.progress.completedAt !== null);
+  assert.ok(res.progress.contentCompletedAt !== null);
+  assert.ok(res.progress.evaluationSubmittedAt !== null);
+  assert.equal(res.progress.bestEvaluationPercent, 88);
+
+  // Re-applying is idempotent for XP/completion, but a better score raises best.
+  const again = progress.markEvaluated('LES-WS-001', 95, '2026-11-20T07:00:00.000Z');
+  assert.equal(again.newlyCompleted, false);
+  assert.equal(again.xpAwarded, 0);
+  assert.equal(again.progress.bestEvaluationPercent, 95);
+
+  const stored = progress.getLessonProgress('LES-WS-001')!;
+  assert.equal(stored.status, 'completed');
+  assert.equal(stored.bestEvaluationPercent, 95);
+});
+

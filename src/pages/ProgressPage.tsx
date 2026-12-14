@@ -75,7 +75,11 @@ export default function ProgressPage() {
     })),
     categoryByQuestionId
   );
-  const weakSkills = pickWeakSkills(masteryMap);
+  const weakSkillsMin3 = pickWeakSkills(masteryMap, { minAttempts: 3, limit: 3 });
+  const weakSkills =
+    weakSkillsMin3.length > 0
+      ? weakSkillsMin3
+      : pickWeakSkills(masteryMap, { minAttempts: 1, limit: 3 });
 
   const targetExamDate = getTargetExamDate();
   const targetCountdownText = ((): string | null => {

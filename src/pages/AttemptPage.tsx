@@ -40,6 +40,33 @@ interface AttemptPageProps {
   mode?: 'practice' | 'evaluation' | 'assessment' | 'attempt';
 }
 
+export function getStrictAttemptStorageKey(attemptId: string): string {
+  return `nihongo:strict-attempt:${attemptId}`;
+}
+
+function readStrictAttemptFlag(attemptId: string): boolean {
+  if (!attemptId) return false;
+  try {
+    return window.sessionStorage.getItem(getStrictAttemptStorageKey(attemptId)) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function writeStrictAttemptFlag(attemptId: string): void {
+  if (!attemptId) return;
+  try {
+    window.sessionStorage.setItem(getStrictAttemptStorageKey(attemptId), '1');
+  } catch {
+    // Ignore storage errors (private mode / quota)
+  }
+}
+
+function remainingForDeadline(deadline: number | undefined): number | null {
+  if (deadline === undefined) return null;
+  return Math.max(0, Math.floor((deadline - Date.now()) / 1000));
+}
+
 export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const { lessonId, assessmentId: paramAssessmentId, attemptId } = useParams();
   const navigate = useNavigate();
@@ -57,10 +84,27 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
   const [sectionRemainingSeconds, setSectionRemainingSeconds] = useState<number | null>(null);
   const [searchParams] = useSearchParams();
+  const strictParam = searchParams.get('strict') === '1';
   const [confirmAbandon, setConfirmAbandon] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const [flaggedIds, setFlaggedIds] = useState<string[]>([]);
   const [reviewShowAll, setReviewShowAll] = useState(false);
+
+  // Absolute per-section deadlines (startedAt + cumulative suggestedMinutes),
+  // shared by the strict effect, the render-derived chip, the answer lock,
+  // and the palette. Derived from the persisted startedAt, so resume-safe.
+  const sectionDeadlines = useMemo<readonly number[]>(() => {
+    if (!loaded || loaded.assessment.assessmentType !== 'simulation') return [];
+    if (loaded.assessment.sections.length === 0) return [];
+    const startMs = new Date(loaded.attempt.startedAt).getTime();
+    if (!Number.isFinite(startMs)) return [];
+    const sections = [...loaded.assessment.sections].sort((a, b) => a.position - b.position);
+    let accSec = 0;
+    return sections.map((sec) => {
+      accSec += Math.max(1, sec.suggestedMinutes ?? 10) * 60;
+      return startMs + accSec * 1000;
+    });
+  }, [loaded]);
 
   // Load or start attempt. Questions/passages are lazy-loaded per module and
   // must be registered before AttemptService resolves them synchronously
@@ -70,6 +114,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
 
     const applyLoaded = (res: LoadedAttempt) => {
       if (cancelled) return;
+      if (strictParam) writeStrictAttemptFlag(res.attempt.id);
       setLoaded(res);
       if (res.attempt.status === 'in_progress') {
         // Resume on the question the user left open, clamped to the count.
@@ -137,7 +182,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
     return () => {
       cancelled = true;
     };
-  }, [attemptId, resolvedAssessmentId, services, storage]);
+  }, [attemptId, resolvedAssessmentId, services, storage, strictParam]);
 
   // Simulation countdown timer (lazy expiry enforcement)
   useEffect(() => {
@@ -178,33 +223,29 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
     orderedQuestions.length > 0 ? Math.min(activeIndex, orderedQuestions.length - 1) : 0;
 
   // Strict per-section timer (opt-in via ?strict=1 from the simulator detail
-  // page): each section has an absolute deadline (startedAt + cumulative
-  // suggestedMinutes). Passing the current section's deadline jumps to the
-  // next section; the last section's deadline coincides with the overall
-  // attempt expiry above. Resume-safe because deadlines derive from the
-  // persisted startedAt, not from mount time.
+  // page, persisted per attempt in sessionStorage so resume via
+  // /attempts/:id restores it): each section has an absolute deadline
+  // (startedAt + cumulative suggestedMinutes, see sectionDeadlines above).
+  // Passing the current section's deadline jumps to the next section; the
+  // last section's deadline coincides with the overall attempt expiry above.
+  // Resume-safe because deadlines derive from the persisted startedAt, not
+  // from mount time. Note: no synchronous tick() here — the chip derives its
+  // value in render (below) to stay lint-clean.
   const strictTimer =
-    searchParams.get('strict') === '1' && loaded?.assessment.assessmentType === 'simulation';
+    (strictParam || (loaded ? readStrictAttemptFlag(loaded.attempt.id) : false)) &&
+    loaded?.assessment.assessmentType === 'simulation';
   useEffect(() => {
     if (!strictTimer || !loaded || loaded.attempt.status !== 'in_progress') {
       return;
     }
     const sections = [...loaded.assessment.sections].sort((a, b) => a.position - b.position);
-    if (sections.length === 0) return;
-    const startMs = new Date(loaded.attempt.startedAt).getTime();
-    if (!Number.isFinite(startMs)) return;
-    const deadlines: number[] = [];
-    let accSec = 0;
-    for (const sec of sections) {
-      accSec += Math.max(1, sec.suggestedMinutes ?? 10) * 60;
-      deadlines.push(startMs + accSec * 1000);
-    }
+    if (sections.length === 0 || sectionDeadlines.length === 0) return;
 
     const tick = () => {
       const entry = orderedQuestions[safeIndex];
       const pos = entry?.section?.position;
       if (!pos) return;
-      const deadline = deadlines[pos - 1];
+      const deadline = sectionDeadlines[pos - 1];
       if (deadline === undefined) return;
       const remaining = Math.max(0, Math.floor((deadline - Date.now()) / 1000));
       setSectionRemainingSeconds(remaining);
@@ -218,7 +259,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
     };
     const timer = setInterval(tick, 1000);
     return () => clearInterval(timer);
-  }, [strictTimer, loaded, orderedQuestions, safeIndex, showToast]);
+  }, [strictTimer, loaded, orderedQuestions, safeIndex, showToast, sectionDeadlines]);
 
   // Persist the active question per in-progress attempt so a reload/resume
   // re-opens on the same question. Final attempts clear the key instead
@@ -281,6 +322,22 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const flaggedSet = new Set(flaggedIds);
   const currentIsFlagged = activeEntry ? flaggedSet.has(activeEntry.item.questionId) : false;
 
+  // Render-derived section remaining (strict, loaded): computed from the
+  // same absolute deadlines so the chip is never stale/1s-delayed; the tick
+  // state remains only as a fallback.
+  const derivedSectionRemainingSeconds: number | null =
+    strictTimer && activeEntry?.section
+      ? remainingForDeadline(sectionDeadlines[activeEntry.section.position - 1])
+      : null;
+  const displayedSectionRemainingSeconds =
+    derivedSectionRemainingSeconds ?? sectionRemainingSeconds;
+
+  const isSectionLocked = (position: number | undefined): boolean => {
+    if (!strictTimer || isFinal || position === undefined) return false;
+    const deadline = sectionDeadlines[position - 1];
+    return deadline !== undefined && Date.now() >= deadline;
+  };
+
   const nextLesson = assessment.lessonId ? getNextLessonById(assessment.lessonId) : null;
   const lessonProgress = assessment.lessonId
     ? services.progress.getLessonProgress(assessment.lessonId)
@@ -292,6 +349,13 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   };
 
   const handleAnswer = (questionId: string, value: unknown) => {
+    if (strictTimer && !isFinal) {
+      const entry = orderedQuestions.find((e) => e.item.questionId === questionId);
+      if (isSectionLocked(entry?.section?.position)) {
+        showToast('Bagian ini sudah terkunci.', 'info');
+        return;
+      }
+    }
     let res: ReturnType<typeof services.attempts.saveResponse>;
     try {
       res = services.attempts.saveResponse(
@@ -348,6 +412,9 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
       showToast(storageErrorMessage(err), 'error');
       return;
     }
+    if (strictTimer || readStrictAttemptFlag(attempt.id)) {
+      writeStrictAttemptFlag(next.attempt.id);
+    }
     setLoaded(next);
     setActiveIndex(
       next.attempt.status === 'in_progress'
@@ -395,17 +462,17 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
         </Link>
 
         <div className="flex items-center gap-2">
-          {strictTimer && !isFinal && sectionRemainingSeconds !== null && (
+          {strictTimer && !isFinal && displayedSectionRemainingSeconds !== null && (
             <div
               data-testid="strict-section-timer"
               className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-xs sm:text-sm font-semibold tabular-nums ${
-                sectionRemainingSeconds < 60
+                displayedSectionRemainingSeconds < 60
                   ? 'theme-banner-danger'
                   : 'theme-card text-[var(--color-primary)]'
               }`}
             >
               <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-              <span>Sisa bagian: {formatTimer(sectionRemainingSeconds)}</span>
+              <span>Sisa bagian: {formatTimer(displayedSectionRemainingSeconds)}</span>
             </div>
           )}
           {!isFinal && remainingSeconds !== null && (
@@ -800,6 +867,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
                 );
                 const isFlagged = flaggedSet.has(entry.item.questionId);
                 const isScorable = entry.item.questionSnapshot.questionType !== 'flashcard';
+                const isSectionLockedTile = isSectionLocked(entry.section?.position);
 
                 let tileStyle =
                   'bg-[var(--color-surface)] border-[var(--color-border)] text-[var(--color-text-secondary)] hover:border-[var(--color-primary)]';
@@ -817,15 +885,17 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
                   <button
                     key={entry.item.id}
                     type="button"
+                    disabled={isSectionLockedTile}
+                    aria-disabled={isSectionLockedTile || undefined}
                     onClick={() => setActiveIndex(idx)}
                     data-testid={`nav-question-${entry.displayNumber}`}
                     aria-label={`Soal ${entry.displayNumber}${isFlagged ? ' (ditandai)' : ''}${
                       isAnswered ? ' (terjawab)' : ''
-                    }`}
+                    }${isSectionLockedTile ? ' (terkunci)' : ''}`}
                     aria-current={isActive ? 'step' : undefined}
                     className={`relative h-10 sm:h-9 rounded-lg border text-xs tabular-nums transition-colors flex items-center justify-center ${tileStyle} ${
                       isActive ? 'ring-2 ring-[var(--color-primary)] ring-offset-1 ring-offset-[var(--color-surface)] font-bold' : ''
-                    }`}
+                    } ${isSectionLockedTile ? 'opacity-40 cursor-not-allowed' : ''}`}
                   >
                     {entry.displayNumber}
                     {isFlagged && (

@@ -94,7 +94,7 @@ function PlacementQuestionItem({
     <QuestionPresenter
       item={presenterItem}
       revealFeedback={isCorrect !== null}
-      disabled={false}
+      disabled={isCorrect !== null}
       onAnswer={handleAnswer}
     />
   );
@@ -112,7 +112,7 @@ export default function PlacementPage() {
 
   useEffect(() => {
     let cancelled = false;
-    void Promise.all([
+    void Promise.allSettled([
       loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]),
       loadPassages(),
     ]).then(() => {
@@ -162,14 +162,18 @@ export default function PlacementPage() {
       ? scorePlacement(session.map((item, i) => ({ moduleId: item.moduleId, correct: results[i] ?? false })))
       : null;
 
-  const applyModuleCompleted = (moduleId: string) => {
+  const applyModuleCompleted = (moduleId: string, percent: number) => {
     try {
       const nowUtc = new Date().toISOString();
       let marked = 0;
       for (const lesson of getLessonsByModule(moduleId)) {
-        const existing = services.progress.getLessonProgress(lesson.contentKey);
-        if (existing?.completedAt) continue;
-        const res = services.progress.markContentCompleted(lesson.contentKey, nowUtc);
+        // hasEvaluation lessons only complete after an evaluation is
+        // recorded (see applyContentCompleted), so route them through
+        // markEvaluated with the module percent; other lessons complete
+        // on content completion alone.
+        const res = lesson.hasEvaluation
+          ? services.progress.markEvaluated(lesson.contentKey, percent, nowUtc)
+          : services.progress.markContentCompleted(lesson.contentKey, nowUtc);
         if (res.newlyCompleted) marked++;
       }
       bumpRevision();
@@ -245,7 +249,7 @@ export default function PlacementPage() {
                 {r.eligibleToSkip && !appliedModules.has(r.moduleId) && (
                   <button
                     type="button"
-                    onClick={() => applyModuleCompleted(r.moduleId)}
+                    onClick={() => applyModuleCompleted(r.moduleId, r.percent)}
                     data-testid={`placement-apply-${r.moduleId}`}
                     className="theme-btn-secondary inline-flex items-center px-3 py-1.5 text-xs font-medium"
                   >

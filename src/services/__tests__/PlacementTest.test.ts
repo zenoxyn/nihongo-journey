@@ -81,6 +81,27 @@ test('scorePlacement: semua lolos merekomendasikan MOD-006', () => {
   assert.equal(outcome.recommendedModuleId, 'MOD-006');
 });
 
+test('scorePlacement: sampel kecil (<4 soal) tidak eligible meski 100%', () => {
+  const answers = [
+    // MOD-001: 3/3 benar — terlalu sedikit untuk dinyatakan lolos
+    ...Array.from({ length: 3 }, () => ({ moduleId: 'MOD-001', correct: true })),
+    // MOD-002: 4/4 benar — memenuhi sampel minimum
+    ...Array.from({ length: 4 }, () => ({ moduleId: 'MOD-002', correct: true })),
+  ];
+  const outcome = scorePlacement(answers);
+  const mod1 = outcome.results.find((r) => r.moduleId === 'MOD-001');
+  const mod2 = outcome.results.find((r) => r.moduleId === 'MOD-002');
+  assert.equal(mod1?.total, 3);
+  assert.equal(mod1?.percent, 100);
+  assert.equal(mod1?.eligibleToSkip, false);
+  assert.equal(mod2?.total, 4);
+  assert.equal(mod2?.percent, 100);
+  assert.equal(mod2?.eligibleToSkip, true);
+  // Sampel kecil membuat MOD-001 jadi titik mulai, bukan MOD-003 dst.
+  assert.equal(outcome.recommendedModuleId, 'MOD-001');
+  assert.equal(outcome.allPassed, false);
+});
+
 test('scorePlacement: tepat 75% (6/8) eligible untuk dilewati', () => {
   const answers = Array.from({ length: 8 }, (_, i) => ({
     moduleId: 'MOD-003',

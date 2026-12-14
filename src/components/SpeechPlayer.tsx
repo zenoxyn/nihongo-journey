@@ -146,10 +146,13 @@ export function ListeningAudioPlayer({
   const thisError = error?.id === speechId ? error : null;
   const [audioError, setAudioError] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  // MP3 speed is local per player instance (initialized from the shared
+  // controller rate); the TTS branch below still uses the shared rate.
+  const [mp3Rate, setMp3Rate] = useState(rate);
 
   useEffect(() => {
-    if (audioRef.current) audioRef.current.playbackRate = rate;
-  }, [rate]);
+    if (audioRef.current) audioRef.current.playbackRate = mp3Rate;
+  }, [mp3Rate]);
 
   useEffect(() => {
     return () => {
@@ -205,7 +208,7 @@ export function ListeningAudioPlayer({
           data-testid={`listening-audio-${speechId}`}
           onError={() => setAudioError(true)}
           onLoadedMetadata={(e) => {
-            e.currentTarget.playbackRate = rate;
+            e.currentTarget.playbackRate = mp3Rate;
           }}
           className="w-full"
         />
@@ -217,14 +220,14 @@ export function ListeningAudioPlayer({
         >
           <span className="text-[11px] font-medium text-[var(--color-muted)] mr-0.5">Kecepatan</span>
           {SPEECH_RATE_OPTIONS.map((opt) => {
-            const active = Math.abs(rate - opt.value) < 0.01;
+            const active = Math.abs(mp3Rate - opt.value) < 0.01;
             return (
               <button
                 key={opt.value}
                 type="button"
                 aria-pressed={active}
                 onClick={() => {
-                  setRate(opt.value);
+                  setMp3Rate(opt.value);
                   if (audioRef.current) audioRef.current.playbackRate = opt.value;
                 }}
                 className={`px-2 py-1 rounded-md text-[11px] font-semibold tabular-nums border transition-colors ${

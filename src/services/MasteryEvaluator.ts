@@ -66,7 +66,7 @@ export function applyContentCompleted(
 export function applyEvaluationSubmitted(
   existing: LessonProgress | undefined,
   lesson: Lesson,
-  attemptId: string,
+  attemptId: string | null,
   scorePercent: number,
   nowUtc: string
 ): LessonProgress {
@@ -75,7 +75,7 @@ export function applyEvaluationSubmitted(
   const prevBest = base.bestEvaluationPercent;
   const isNewBest = prevBest === null || scorePercent > prevBest;
   const bestEvaluationPercent = isNewBest ? scorePercent : prevBest;
-  const bestAttemptId = isNewBest ? attemptId : base.bestAttemptId;
+  const bestAttemptId = isNewBest && attemptId !== null ? attemptId : base.bestAttemptId;
 
   const shouldComplete = !lesson.hasEvaluation || base.contentCompletedAt !== null;
   const completedAt = shouldComplete ? (base.completedAt ?? nowUtc) : base.completedAt;

@@ -7,6 +7,7 @@ import {
   getKanaById,
   getKanjiById,
   getVocabularyById,
+  loadVocabulary,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { isValidTimezone } from '@/src/schemas/user';
@@ -116,7 +117,8 @@ export default function SettingsPage() {
     }
   };
 
-  const handleExportAnki = () => {
+  const handleExportAnki = async () => {
+    await loadVocabulary();
     const cards = services.review.getActiveCards();
     const resolvers = createAnkiResolvers({
       getVocabularyById,
@@ -147,7 +149,8 @@ export default function SettingsPage() {
     }
   };
 
-  const handleExportAnkiCloze = () => {
+  const handleExportAnkiCloze = async () => {
+    await loadVocabulary();
     const enrolledVocab = services.review
       .getActiveCards()
       .filter((c) => c.targetType === 'vocabulary')

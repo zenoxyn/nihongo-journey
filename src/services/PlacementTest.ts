@@ -7,6 +7,12 @@
  * adalah 75% — modul di bawahnya adalah rekomendasi titik mulai.
  * Modul persiapan ujian (MOD-006) tidak dites; bila semua modul lolos,
  * rekomendasinya adalah MOD-006 (simulasi).
+ *
+ * Stratifikasi difficulty bersifat best-effort: bila pool sebuah modul tidak
+ * memiliki cukup soal choice medium/hard, kuota tier yang kosong di-backfill
+ * dari tier lain milik modul yang sama sampai 8 soal (atau habis). Dalam
+ * praktiknya pool MOD-001 hanya berisi soal easy, jadi sesi MOD-001
+ * terisi dari backfill easy tersebut, bukan 3/3/2 yang ketat.
  */
 
 export const PLACEMENT_MODULE_IDS = ['MOD-001', 'MOD-002', 'MOD-003', 'MOD-004', 'MOD-005'] as const;
@@ -124,7 +130,7 @@ export function scorePlacement(
       total: own.length,
       correct,
       percent,
-      eligibleToSkip: own.length > 0 && percent >= PLACEMENT_SKIP_THRESHOLD_PERCENT,
+      eligibleToSkip: own.length >= 4 && percent >= PLACEMENT_SKIP_THRESHOLD_PERCENT,
     };
   });
   const firstBelow = results.find((r) => !r.eligibleToSkip);

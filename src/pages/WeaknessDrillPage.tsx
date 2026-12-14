@@ -91,7 +91,7 @@ function WeaknessQuestion({
     <QuestionPresenter
       item={presenterItem}
       revealFeedback={isCorrect !== null}
-      disabled={false}
+      disabled={isCorrect !== null}
       onAnswer={handleAnswer}
     />
   );
@@ -109,7 +109,7 @@ export default function WeaknessDrillPage() {
 
   useEffect(() => {
     let cancelled = false;
-    void Promise.all([
+    void Promise.allSettled([
       loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]),
       loadPassages(),
     ]).then(() => {

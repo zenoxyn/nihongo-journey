@@ -6,7 +6,7 @@
     "grammar_patterns": 61,
     "grammar_examples": 194,
     "questions": 1809,
-    "reading_passages": 45,
+    "reading_passages": 60,
     "listening_scripts": 40,
     "lessons": 128,
     "simulations": 3
@@ -35,7 +35,7 @@
       "ctr": 14,
       "conj": 1
     },
-    "categories": 38,
+    "categories": 14,
     "unlinkedToLesson": [
       "VOC-734",
       "VOC-735",
@@ -211,10 +211,10 @@
       "sentences": 8,
       "dialogue": 5,
       "paragraph": 5,
-      "diary": 5,
+      "diary": 9,
       "notice": 14,
-      "email": 2,
-      "announcement": 1
+      "email": 8,
+      "announcement": 6
     },
     "readingBelow2Questions": [
       "RDG-003",
@@ -222,7 +222,22 @@
       "RDG-009",
       "RDG-012",
       "RDG-015",
-      "RDG-018"
+      "RDG-018",
+      "RDG-046",
+      "RDG-047",
+      "RDG-048",
+      "RDG-049",
+      "RDG-050",
+      "RDG-051",
+      "RDG-052",
+      "RDG-053",
+      "RDG-054",
+      "RDG-055",
+      "RDG-056",
+      "RDG-057",
+      "RDG-058",
+      "RDG-059",
+      "RDG-060"
     ],
     "listeningBelow3Questions": [
       "LST-002",

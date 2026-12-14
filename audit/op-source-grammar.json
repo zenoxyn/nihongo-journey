@@ -1,0 +1,547 @@
+{
+  "fetchedAt": "2026-12-14",
+  "sourceUrl": "https://jlptsensei.com/jlpt-n5-grammar-list/",
+  "titles": [
+    {
+      "number": 1,
+      "title": "cha ikenai / ja ikenai",
+      "japanesePattern": "ちゃいけない・じゃいけない",
+      "meaningEn": "must not do (spoken Japanese)"
+    },
+    {
+      "number": 2,
+      "title": "da / desu",
+      "japanesePattern": "だ / です",
+      "meaningEn": "to be (am, is, are, were, used to)"
+    },
+    {
+      "number": 3,
+      "title": "dake",
+      "japanesePattern": "だけ",
+      "meaningEn": "only; just; as much as ~"
+    },
+    {
+      "number": 4,
+      "title": "darou",
+      "japanesePattern": "だろう",
+      "meaningEn": "I think; it seems; probably; right?"
+    },
+    {
+      "number": 5,
+      "title": "de",
+      "japanesePattern": "で",
+      "meaningEn": "in; at; on; by; with; via ~"
+    },
+    {
+      "number": 6,
+      "title": "demo",
+      "japanesePattern": "でも",
+      "meaningEn": "but; however; though ~"
+    },
+    {
+      "number": 7,
+      "title": "deshou",
+      "japanesePattern": "でしょう",
+      "meaningEn": "I think; it seems; probably; right?"
+    },
+    {
+      "number": 8,
+      "title": "donna",
+      "japanesePattern": "どんな",
+      "meaningEn": "what kind of; what sort of"
+    },
+    {
+      "number": 9,
+      "title": "doushite",
+      "japanesePattern": "どうして",
+      "meaningEn": "why; for what reason; how"
+    },
+    {
+      "number": 10,
+      "title": "douyatte",
+      "japanesePattern": "どうやって",
+      "meaningEn": "how; in what way; by what means​"
+    },
+    {
+      "number": 11,
+      "title": "ga",
+      "japanesePattern": "が",
+      "meaningEn": "subject marker; however; but ~"
+    },
+    {
+      "number": 12,
+      "title": "ga arimasu",
+      "japanesePattern": "があります",
+      "meaningEn": "there is; is (non-living things)"
+    },
+    {
+      "number": 13,
+      "title": "ga hoshii",
+      "japanesePattern": "がほしい",
+      "meaningEn": "to want something"
+    },
+    {
+      "number": 14,
+      "title": "ga imasu",
+      "japanesePattern": "がいます",
+      "meaningEn": "there is; to be; is (living things)"
+    },
+    {
+      "number": 15,
+      "title": "hou ga ii",
+      "japanesePattern": "ほうがいい",
+      "meaningEn": "had better; it'd be better to; should ~"
+    },
+    {
+      "number": 16,
+      "title": "i-adjectives",
+      "japanesePattern": "い-adjectives",
+      "meaningEn": "i-adjectives"
+    },
+    {
+      "number": 17,
+      "title": "ichiban",
+      "japanesePattern": "一番（いちばん）",
+      "meaningEn": "the most; the best"
+    },
+    {
+      "number": 18,
+      "title": "issho ni",
+      "japanesePattern": "一緒に（いっしょに）",
+      "meaningEn": "together"
+    },
+    {
+      "number": 19,
+      "title": "itsumo",
+      "japanesePattern": "いつも",
+      "meaningEn": "always; usually; habitually"
+    },
+    {
+      "number": 20,
+      "title": "janai / dewa nai",
+      "japanesePattern": "じゃない・ではない",
+      "meaningEn": "to not be (am not; is not; are not)"
+    },
+    {
+      "number": 21,
+      "title": "ka",
+      "japanesePattern": "か",
+      "meaningEn": "question particle"
+    },
+    {
+      "number": 22,
+      "title": "ka~ka",
+      "japanesePattern": "か～か",
+      "meaningEn": "or"
+    },
+    {
+      "number": 23,
+      "title": "kara",
+      "japanesePattern": "から",
+      "meaningEn": "because; since; from"
+    },
+    {
+      "number": 24,
+      "title": "kata",
+      "japanesePattern": "方（かた）",
+      "meaningEn": "the way of doing something; how to do ~"
+    },
+    {
+      "number": 25,
+      "title": "kedo",
+      "japanesePattern": "けど",
+      "meaningEn": "but; however; although ~"
+    },
+    {
+      "number": 26,
+      "title": "keredo mo",
+      "japanesePattern": "けれども",
+      "meaningEn": "but; however; although ~"
+    },
+    {
+      "number": 27,
+      "title": "mada",
+      "japanesePattern": "まだ",
+      "meaningEn": "still; not yet"
+    },
+    {
+      "number": 28,
+      "title": "mada ~te imasen",
+      "japanesePattern": "まだ～ていません",
+      "meaningEn": "have not yet ~"
+    },
+    {
+      "number": 29,
+      "title": "made",
+      "japanesePattern": "まで",
+      "meaningEn": "until; as far as; to (an extent); even ~"
+    },
+    {
+      "number": 30,
+      "title": "mae ni",
+      "japanesePattern": "前に（まえに）",
+      "meaningEn": "before; in front of ~"
+    },
+    {
+      "number": 31,
+      "title": "masen ka",
+      "japanesePattern": "ませんか",
+      "meaningEn": "would you; do you want to; shall we ~"
+    },
+    {
+      "number": 32,
+      "title": "mashou",
+      "japanesePattern": "ましょう",
+      "meaningEn": "let's ~; shall we ~"
+    },
+    {
+      "number": 33,
+      "title": "mashouka",
+      "japanesePattern": "ましょうか",
+      "meaningEn": "shall I ~; used to offer help to the listener"
+    },
+    {
+      "number": 34,
+      "title": "mo",
+      "japanesePattern": "も",
+      "meaningEn": "too; also; as well"
+    },
+    {
+      "number": 35,
+      "title": "mou",
+      "japanesePattern": "もう",
+      "meaningEn": "already; anymore; again; other"
+    },
+    {
+      "number": 36,
+      "title": "na-adjectives",
+      "japanesePattern": "な-adjectives",
+      "meaningEn": "na-adjectives"
+    },
+    {
+      "number": 37,
+      "title": "naa",
+      "japanesePattern": "なあ",
+      "meaningEn": "sentence ending particle; confirmation; admiration, etc"
+    },
+    {
+      "number": 38,
+      "title": "naide",
+      "japanesePattern": "ないで",
+      "meaningEn": "without doing ~; to do [B] without doing [A]"
+    },
+    {
+      "number": 39,
+      "title": "naide kudasai",
+      "japanesePattern": "ないでください",
+      "meaningEn": "please don't do ~"
+    },
+    {
+      "number": 40,
+      "title": "naito ikenai",
+      "japanesePattern": "ないといけない",
+      "meaningEn": "must do; have an obligation to do ~"
+    },
+    {
+      "number": 41,
+      "title": "naku temo ii",
+      "japanesePattern": "なくてもいい",
+      "meaningEn": "don't have to"
+    },
+    {
+      "number": 42,
+      "title": "nakucha",
+      "japanesePattern": "なくちゃ",
+      "meaningEn": "must do; need to; gotta do ~"
+    },
+    {
+      "number": 43,
+      "title": "nakute wa ikenai",
+      "japanesePattern": "なくてはいけない",
+      "meaningEn": "must do; need to do"
+    },
+    {
+      "number": 44,
+      "title": "nakute wa naranai",
+      "japanesePattern": "なくてはならない",
+      "meaningEn": "must do; need to do ~"
+    },
+    {
+      "number": 45,
+      "title": "naru",
+      "japanesePattern": "なる",
+      "meaningEn": "to become"
+    },
+    {
+      "number": 46,
+      "title": "ndesu",
+      "japanesePattern": "んです",
+      "meaningEn": "to explain something; show emphasis"
+    },
+    {
+      "number": 47,
+      "title": "ne",
+      "japanesePattern": "ね",
+      "meaningEn": "isn't it? right? eh?"
+    },
+    {
+      "number": 48,
+      "title": "ni",
+      "japanesePattern": "に",
+      "meaningEn": "destination particle; in; at; on; to"
+    },
+    {
+      "number": 49,
+      "title": "ni iku",
+      "japanesePattern": "に行く（にいく）",
+      "meaningEn": "go to do ~"
+    },
+    {
+      "number": 50,
+      "title": "ni suru",
+      "japanesePattern": "にする",
+      "meaningEn": "to decide on"
+    },
+    {
+      "number": 51,
+      "title": "ni/e",
+      "japanesePattern": "に/へ",
+      "meaningEn": "to (indicates direction / destination)"
+    },
+    {
+      "number": 52,
+      "title": "no",
+      "japanesePattern": "の",
+      "meaningEn": "possessive particle"
+    },
+    {
+      "number": 53,
+      "title": "no desu",
+      "japanesePattern": "のです",
+      "meaningEn": "to explain something; show emphasis"
+    },
+    {
+      "number": 54,
+      "title": "no ga heta",
+      "japanesePattern": "のが下手（のがへた）",
+      "meaningEn": "to be bad at doing something"
+    },
+    {
+      "number": 55,
+      "title": "no ga jouzu",
+      "japanesePattern": "のが上手（のがじょうず）",
+      "meaningEn": "to be good at"
+    },
+    {
+      "number": 56,
+      "title": "no ga suki",
+      "japanesePattern": "のが好き（のがすき）",
+      "meaningEn": "to like doing something"
+    },
+    {
+      "number": 57,
+      "title": "no naka de [A] ga ichiban",
+      "japanesePattern": "の中で[A]が一番（のなかで[A]がいちばん）",
+      "meaningEn": "out of this group, [A] is best"
+    },
+    {
+      "number": 58,
+      "title": "node",
+      "japanesePattern": "ので",
+      "meaningEn": "because of; given that; since ~"
+    },
+    {
+      "number": 59,
+      "title": "o / go",
+      "japanesePattern": "お / ご",
+      "meaningEn": "polite marker; honorific prefix particle"
+    },
+    {
+      "number": 60,
+      "title": "o / wo",
+      "japanesePattern": "を",
+      "meaningEn": "object marker particle"
+    },
+    {
+      "number": 61,
+      "title": "o kudasai",
+      "japanesePattern": "をください",
+      "meaningEn": "please give me ~"
+    },
+    {
+      "number": 62,
+      "title": "shikashi",
+      "japanesePattern": "しかし",
+      "meaningEn": "but; however ~"
+    },
+    {
+      "number": 63,
+      "title": "sore kara",
+      "japanesePattern": "それから",
+      "meaningEn": "and; and then; after that; since then"
+    },
+    {
+      "number": 64,
+      "title": "soshite",
+      "japanesePattern": "そして",
+      "meaningEn": "and; and then; thus; and now ~"
+    },
+    {
+      "number": 65,
+      "title": "sugiru",
+      "japanesePattern": "すぎる",
+      "meaningEn": "too much"
+    },
+    {
+      "number": 66,
+      "title": "ta koto ga aru",
+      "japanesePattern": "たことがある",
+      "meaningEn": "to have done something before"
+    },
+    {
+      "number": 67,
+      "title": "tai",
+      "japanesePattern": "たい",
+      "meaningEn": "want to do something"
+    },
+    {
+      "number": 68,
+      "title": "tari~tari",
+      "japanesePattern": "たり～たり",
+      "meaningEn": "do such things as A and B"
+    },
+    {
+      "number": 69,
+      "title": "te aru",
+      "japanesePattern": "てある",
+      "meaningEn": "is/has been done (resulting state)"
+    },
+    {
+      "number": 70,
+      "title": "te iru",
+      "japanesePattern": "ている",
+      "meaningEn": "ongoing action or current state"
+    },
+    {
+      "number": 71,
+      "title": "te kara",
+      "japanesePattern": "てから",
+      "meaningEn": "after doing ~"
+    },
+    {
+      "number": 72,
+      "title": "te kudasai",
+      "japanesePattern": "てください",
+      "meaningEn": "please do"
+    },
+    {
+      "number": 73,
+      "title": "te wa ikenai",
+      "japanesePattern": "てはいけない",
+      "meaningEn": "must not; may not; cannot"
+    },
+    {
+      "number": 74,
+      "title": "temo ii desu",
+      "japanesePattern": "てもいいです",
+      "meaningEn": "is OK to ~; is alright to ~; may I ~?"
+    },
+    {
+      "number": 75,
+      "title": "to",
+      "japanesePattern": "と",
+      "meaningEn": "and; with; as; connecting particle"
+    },
+    {
+      "number": 76,
+      "title": "toki",
+      "japanesePattern": "とき",
+      "meaningEn": "when; at this time"
+    },
+    {
+      "number": 77,
+      "title": "totemo",
+      "japanesePattern": "とても",
+      "meaningEn": "very; awfully; exceedingly​"
+    },
+    {
+      "number": 78,
+      "title": "tsumori",
+      "japanesePattern": "つもり",
+      "meaningEn": "plan to ~; intend to ~"
+    },
+    {
+      "number": 79,
+      "title": "wa - topic marker",
+      "japanesePattern": "は",
+      "meaningEn": "topic marker"
+    },
+    {
+      "number": 80,
+      "title": "wa ~yori... desu",
+      "japanesePattern": "は〜より・・・です",
+      "meaningEn": "[Noun-1] is more ~ than [Noun-2]"
+    },
+    {
+      "number": 81,
+      "title": "wa dou desu ka",
+      "japanesePattern": "はどうですか",
+      "meaningEn": "how about; how is"
+    },
+    {
+      "number": 82,
+      "title": "ya",
+      "japanesePattern": "や",
+      "meaningEn": "and; or; connecting particle"
+    },
+    {
+      "number": 83,
+      "title": "yo",
+      "japanesePattern": "よ",
+      "meaningEn": "you know; emphasis (ending particle)"
+    },
+    {
+      "number": 84,
+      "title": "yori ~hou ga",
+      "japanesePattern": "より～ほうが",
+      "meaningEn": "[2] is more than [1]"
+    }
+  ],
+  "candidateMissing": [
+    {
+      "sourceTitle": "ichiban",
+      "japanesePattern": "一番（いちばん）",
+      "reasoning": "Superlative 'the most; the best'. Current comparison patterns GRA-022 (〜より / どちらが) and GRA-051 (〜ほど) cover comparative forms, but no current pattern teaches 一番 as the superlative marker."
+    },
+    {
+      "sourceTitle": "ka~ka",
+      "japanesePattern": "か～か",
+      "reasoning": "Alternative-choice 'or' (AかBか). Current listing patterns GRA-009 (を・と・や) and GRA-055 (〜も〜も) enumerate items; neither covers the か〜か alternative-choice frame."
+    },
+    {
+      "sourceTitle": "kata",
+      "japanesePattern": "方（かた）",
+      "reasoning": "'The way of doing something' (verb stem + 方). No current pattern covers 〜方; the closest are GRA-049 (〜ことができます, ability) and GRA-017 (〜ましょう / 〜たいです, invitation/desire), which express different functions."
+    },
+    {
+      "sourceTitle": "ni suru",
+      "japanesePattern": "にする",
+      "reasoning": "'To decide on / choose' (e.g. これにする). No current pattern covers 〜にする; the closest are GRA-042 (〜つもりです, personal intention) and GRA-043 (〜予定です, schedule/plans), different functions."
+    },
+    {
+      "sourceTitle": "no naka de [A] ga ichiban",
+      "japanesePattern": "の中で[A]が一番（のなかで[A]がいちばん）",
+      "reasoning": "Superlative-within-group frame ('out of this group, [A] is best'). Same gap as 'ichiban' above: GRA-022 / GRA-051 cover comparison with より / ほど, but not the の中で〜が一番 superlative frame."
+    },
+    {
+      "sourceTitle": "o / go",
+      "japanesePattern": "お / ご",
+      "reasoning": "Polite/honorific prefix お・ご (e.g. お金, ご飯). No current pattern teaches the お/ご prefix; GRA-002 covers polite sentence structure with です only."
+    },
+    {
+      "sourceTitle": "te aru",
+      "japanesePattern": "てある",
+      "reasoning": "Resultant-state aspect 'is/has been done (resulting state)'. GRA-020 covers 〜ています (ongoing action/current state) and GRA-060 covers 〜てしまいます, but てある's resulting-state meaning is a distinct て-auxiliary use with no named counterpart."
+    }
+  ]
+}

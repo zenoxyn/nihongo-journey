@@ -1,0 +1,1652 @@
+{
+  "fetchedTotal": 644,
+  "matched": 409,
+  "missing": [
+    {
+      "word": "危ない",
+      "kana": "あぶない",
+      "romaji": "abunai",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "dangerous"
+    },
+    {
+      "word": "上げる",
+      "kana": "あげる",
+      "romaji": "ageru",
+      "typeEn": "Verb, Ichidan verb, Transitive verb",
+      "meaningEn": "to raise; to elevate; to give"
+    },
+    {
+      "word": "開く",
+      "kana": "あく",
+      "romaji": "aku",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to open (e.g. doors, business, etc)"
+    },
+    {
+      "word": "アパート",
+      "kana": "アパート",
+      "romaji": "apaato",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "apartment"
+    },
+    {
+      "word": "後",
+      "kana": "あと",
+      "romaji": "ato",
+      "typeEn": "Noun",
+      "meaningEn": "behind; after; remainder; left; also"
+    },
+    {
+      "word": "番号",
+      "kana": "ばんごう",
+      "romaji": "bangou",
+      "typeEn": "Noun",
+      "meaningEn": "number"
+    },
+    {
+      "word": "勉強",
+      "kana": "べんきょう",
+      "romaji": "benkyou",
+      "typeEn": "Noun, Suru verb",
+      "meaningEn": "to study"
+    },
+    {
+      "word": "ボールペン",
+      "kana": "ボールペン",
+      "romaji": "boorupen",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "ball-point pen"
+    },
+    {
+      "word": "ボタン",
+      "kana": "ボタン",
+      "romaji": "botan",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "button"
+    },
+    {
+      "word": "文章",
+      "kana": "ぶんしょう",
+      "romaji": "bunshou",
+      "typeEn": "Noun",
+      "meaningEn": "sentence"
+    },
+    {
+      "word": "病気",
+      "kana": "びょうき",
+      "romaji": "byouki",
+      "typeEn": "Noun",
+      "meaningEn": "illness; disease; sickness"
+    },
+    {
+      "word": "茶碗",
+      "kana": "ちゃわん",
+      "romaji": "chawan",
+      "typeEn": "Noun",
+      "meaningEn": "rice bowl; tea cup; teacup"
+    },
+    {
+      "word": "違う",
+      "kana": "ちがう",
+      "romaji": "chigau",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to differ"
+    },
+    {
+      "word": "小さな",
+      "kana": "ちいさな",
+      "romaji": "chiisana",
+      "typeEn": "Pre-noun adjectival",
+      "meaningEn": "small; little; tiny​"
+    },
+    {
+      "word": "ちょっと",
+      "kana": "ちょっと",
+      "romaji": "chotto",
+      "typeEn": "Adverb",
+      "meaningEn": "a little"
+    },
+    {
+      "word": "丁度",
+      "kana": "ちょうど",
+      "romaji": "choudo",
+      "typeEn": "Adverb",
+      "meaningEn": "exactly"
+    },
+    {
+      "word": "大好き",
+      "kana": "だいすき",
+      "romaji": "daisuki",
+      "typeEn": "Adjective, な-adjective",
+      "meaningEn": "love; like; like very much"
+    },
+    {
+      "word": "だんだん",
+      "kana": "だんだん",
+      "romaji": "dandan",
+      "typeEn": "Adverb",
+      "meaningEn": "gradually"
+    },
+    {
+      "word": "出口",
+      "kana": "でぐち",
+      "romaji": "deguchi",
+      "typeEn": "Noun",
+      "meaningEn": "exit; gateway; way out"
+    },
+    {
+      "word": "動物",
+      "kana": "どうぶつ",
+      "romaji": "doubutsu",
+      "typeEn": "Noun",
+      "meaningEn": "animal"
+    },
+    {
+      "word": "どうも",
+      "kana": "どうも",
+      "romaji": "doumo",
+      "typeEn": "Adverb",
+      "meaningEn": "thank you; thanks"
+    },
+    {
+      "word": "絵",
+      "kana": "え",
+      "romaji": "e",
+      "typeEn": "Noun",
+      "meaningEn": "picture"
+    },
+    {
+      "word": "ええ",
+      "kana": "ええ",
+      "romaji": "ee",
+      "typeEn": "Noun",
+      "meaningEn": "yes; that is correct; right"
+    },
+    {
+      "word": "エレベーター",
+      "kana": "エレベーター",
+      "romaji": "erebeetaa",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "elevator"
+    },
+    {
+      "word": "フィルム",
+      "kana": "フィルム",
+      "romaji": "firumu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "film"
+    },
+    {
+      "word": "フォーク",
+      "kana": "フォーク",
+      "romaji": "fooku",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "fork"
+    },
+    {
+      "word": "降る",
+      "kana": "ふる",
+      "romaji": "furu",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to fall"
+    },
+    {
+      "word": "二つ",
+      "kana": "ふたつ",
+      "romaji": "futatsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "two; 2"
+    },
+    {
+      "word": "太い",
+      "kana": "ふとい",
+      "romaji": "futoi",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "fat; thick"
+    },
+    {
+      "word": "二日",
+      "kana": "ふつか",
+      "romaji": "futsuka",
+      "typeEn": "Noun",
+      "meaningEn": "the second day of the month / 2 days"
+    },
+    {
+      "word": "外国",
+      "kana": "がいこく",
+      "romaji": "gaikoku",
+      "typeEn": "Noun",
+      "meaningEn": "foreign country"
+    },
+    {
+      "word": "外国人",
+      "kana": "がいこくじん",
+      "romaji": "gaikokujin",
+      "typeEn": "Noun",
+      "meaningEn": "foreigner; foreign citizen; foreign national; alien; non-Japanese"
+    },
+    {
+      "word": "玄関",
+      "kana": "げんかん",
+      "romaji": "genkan",
+      "typeEn": "Noun",
+      "meaningEn": "entrance"
+    },
+    {
+      "word": "ギター",
+      "kana": "ギター",
+      "romaji": "gitaa",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "guitar"
+    },
+    {
+      "word": "グラム",
+      "kana": "グラム",
+      "romaji": "guramu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "gram"
+    },
+    {
+      "word": "灰皿",
+      "kana": "はいざら",
+      "romaji": "haizara",
+      "typeEn": "Noun",
+      "meaningEn": "ashtray"
+    },
+    {
+      "word": "初めて",
+      "kana": "はじめて",
+      "romaji": "hajimete",
+      "typeEn": "Adverb",
+      "meaningEn": "for the first time"
+    },
+    {
+      "word": "半",
+      "kana": "はん",
+      "romaji": "han",
+      "typeEn": "Noun",
+      "meaningEn": "half; semi-; half-past"
+    },
+    {
+      "word": "話",
+      "kana": "はなし",
+      "romaji": "hanashi",
+      "typeEn": "Noun",
+      "meaningEn": "talk; speech; chat; conversation​"
+    },
+    {
+      "word": "半分",
+      "kana": "はんぶん",
+      "romaji": "hanbun",
+      "typeEn": "Noun",
+      "meaningEn": "half"
+    },
+    {
+      "word": "晴れる",
+      "kana": "はれる",
+      "romaji": "hareru",
+      "typeEn": "Verb, Ichidan verb, Intransitive verb",
+      "meaningEn": "to be sunny"
+    },
+    {
+      "word": "二十歳",
+      "kana": "はたち",
+      "romaji": "hatachi",
+      "typeEn": "Noun",
+      "meaningEn": "20 years old; twenty years old"
+    },
+    {
+      "word": "二十日",
+      "kana": "はつか",
+      "romaji": "hatsuka",
+      "typeEn": "Noun",
+      "meaningEn": "twentieth day of the month / 20 days"
+    },
+    {
+      "word": "辺",
+      "kana": "へん",
+      "romaji": "hen",
+      "typeEn": "Noun",
+      "meaningEn": "area"
+    },
+    {
+      "word": "左",
+      "kana": "ひだり",
+      "romaji": "hidari",
+      "typeEn": "Noun",
+      "meaningEn": "left; left hand side"
+    },
+    {
+      "word": "東",
+      "kana": "ひがし",
+      "romaji": "higashi",
+      "typeEn": "Noun",
+      "meaningEn": "east"
+    },
+    {
+      "word": "引く",
+      "kana": "ひく",
+      "romaji": "hiku",
+      "typeEn": "Verb, Godan verb, Transitive verb",
+      "meaningEn": "to pull"
+    },
+    {
+      "word": "弾く",
+      "kana": "ひく",
+      "romaji": "hiku",
+      "typeEn": "Verb, Godan verb, Transitive verb",
+      "meaningEn": "to play"
+    },
+    {
+      "word": "低い",
+      "kana": "ひくい",
+      "romaji": "hikui",
+      "typeEn": "い-adjective",
+      "meaningEn": "short,low"
+    },
+    {
+      "word": "人",
+      "kana": "ひと",
+      "romaji": "hito",
+      "typeEn": "Noun",
+      "meaningEn": "person; human"
+    },
+    {
+      "word": "ほか",
+      "kana": "ほか",
+      "romaji": "hoka",
+      "typeEn": "Noun",
+      "meaningEn": "other (place, thing, person); the rest"
+    },
+    {
+      "word": "本当",
+      "kana": "ほんとう",
+      "romaji": "hontou",
+      "typeEn": "Noun, Adjective, な-adjective",
+      "meaningEn": "truth; reality; actuality; fact"
+    },
+    {
+      "word": "欲しい",
+      "kana": "ほしい",
+      "romaji": "hoshii",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "want"
+    },
+    {
+      "word": "細い",
+      "kana": "ほそい",
+      "romaji": "hosoi",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "thin; slender"
+    },
+    {
+      "word": "一番",
+      "kana": "いちばん",
+      "romaji": "ichiban",
+      "typeEn": "Noun, Adverb",
+      "meaningEn": "number one; first; 1st, first place​; best; most​"
+    },
+    {
+      "word": "一日",
+      "kana": "いちにち",
+      "romaji": "ichinichi",
+      "typeEn": "Noun, Adverbial Noun",
+      "meaningEn": "one day, all day"
+    },
+    {
+      "word": "いかが",
+      "kana": "いかが",
+      "romaji": "ikaga",
+      "typeEn": "Adverb",
+      "meaningEn": "how; in what way; how about​"
+    },
+    {
+      "word": "池",
+      "kana": "いけ",
+      "romaji": "ike",
+      "typeEn": "Noun",
+      "meaningEn": "pond"
+    },
+    {
+      "word": "いくら",
+      "kana": "いくら",
+      "romaji": "ikura",
+      "typeEn": "Noun, Adverb",
+      "meaningEn": "how much?; how many?​"
+    },
+    {
+      "word": "今",
+      "kana": "いま",
+      "romaji": "ima",
+      "typeEn": "Noun, Adverbial Noun",
+      "meaningEn": "now; the present time; soon"
+    },
+    {
+      "word": "入口",
+      "kana": "いりぐち",
+      "romaji": "iriguchi",
+      "typeEn": "Noun",
+      "meaningEn": "entrance; entry; gate"
+    },
+    {
+      "word": "色",
+      "kana": "いろ",
+      "romaji": "iro",
+      "typeEn": "Noun",
+      "meaningEn": "colour; color"
+    },
+    {
+      "word": "色々",
+      "kana": "いろいろ",
+      "romaji": "iroiro",
+      "typeEn": "Noun, Adjective, な-adjective, Adverb",
+      "meaningEn": "various"
+    },
+    {
+      "word": "一緒",
+      "kana": "いっしょ",
+      "romaji": "issho",
+      "typeEn": "Noun",
+      "meaningEn": "together; at the same time; same; identical"
+    },
+    {
+      "word": "痛い",
+      "kana": "いたい",
+      "romaji": "itai",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "painful; sore​"
+    },
+    {
+      "word": "五日",
+      "kana": "いつか",
+      "romaji": "itsuka",
+      "typeEn": "Noun",
+      "meaningEn": "the fifth day of the month / 5 days"
+    },
+    {
+      "word": "五つ",
+      "kana": "いつつ",
+      "romaji": "itsutsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "five; 5"
+    },
+    {
+      "word": "嫌",
+      "kana": "いや",
+      "romaji": "iya",
+      "typeEn": "Noun, Adjective, な-adjective",
+      "meaningEn": "unpleasant"
+    },
+    {
+      "word": "じゃあ",
+      "kana": "じゃあ",
+      "romaji": "jaa",
+      "typeEn": "Conjunction",
+      "meaningEn": "then; well; so; well then"
+    },
+    {
+      "word": "字引",
+      "kana": "じびき",
+      "romaji": "jibiki",
+      "typeEn": "Noun",
+      "meaningEn": "dictionary"
+    },
+    {
+      "word": "自分",
+      "kana": "じぶん",
+      "romaji": "jibun",
+      "typeEn": "Pronoun",
+      "meaningEn": "myself; yourself; oneself; himself; herself; i; me"
+    },
+    {
+      "word": "自動車",
+      "kana": "じどうしゃ",
+      "romaji": "jidousha",
+      "typeEn": "Noun",
+      "meaningEn": "automobile; motorcar; motor vehicle; car"
+    },
+    {
+      "word": "花瓶",
+      "kana": "かびん",
+      "romaji": "kabin",
+      "typeEn": "Noun",
+      "meaningEn": "a vase"
+    },
+    {
+      "word": "角",
+      "kana": "かど",
+      "romaji": "kado",
+      "typeEn": "Noun",
+      "meaningEn": "a corner; angle​"
+    },
+    {
+      "word": "階段",
+      "kana": "かいだん",
+      "romaji": "kaidan",
+      "typeEn": "Noun",
+      "meaningEn": "stairs; stairway; staircase"
+    },
+    {
+      "word": "買い物",
+      "kana": "かいもの",
+      "romaji": "kaimono",
+      "typeEn": "Noun",
+      "meaningEn": "shopping; purchased goods"
+    },
+    {
+      "word": "掛かる",
+      "kana": "かかる",
+      "romaji": "kakaru",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to take (a resource, e.g. time or money)"
+    },
+    {
+      "word": "カメラ",
+      "kana": "カメラ",
+      "romaji": "kamera",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "camera"
+    },
+    {
+      "word": "カップ",
+      "kana": "カップ",
+      "romaji": "kappu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "cup"
+    },
+    {
+      "word": "カレンダー",
+      "kana": "カレンダー",
+      "romaji": "karendaa",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "calendar"
+    },
+    {
+      "word": "家庭",
+      "kana": "かてい",
+      "romaji": "katei",
+      "typeEn": "Noun",
+      "meaningEn": "household"
+    },
+    {
+      "word": "可愛い",
+      "kana": "かわいい",
+      "romaji": "kawaii",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "cute"
+    },
+    {
+      "word": "警官",
+      "kana": "けいかん",
+      "romaji": "keikan",
+      "typeEn": "Noun",
+      "meaningEn": "policeman; police officer"
+    },
+    {
+      "word": "結婚",
+      "kana": "けっこん",
+      "romaji": "kekkon",
+      "typeEn": "Noun, Suru verb",
+      "meaningEn": "marriage"
+    },
+    {
+      "word": "結構",
+      "kana": "けっこう",
+      "romaji": "kekkou",
+      "typeEn": "Noun, Adverbial Noun, Adjective, な-adjective, Adverb",
+      "meaningEn": "splendid, enough"
+    },
+    {
+      "word": "消える",
+      "kana": "きえる",
+      "romaji": "kieru",
+      "typeEn": "Verb, Ichidan verb, Intransitive verb",
+      "meaningEn": "to disappear"
+    },
+    {
+      "word": "キログラム",
+      "kana": "キログラム",
+      "romaji": "kiro guramu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "kilogram"
+    },
+    {
+      "word": "キロメートル",
+      "kana": "キロメートル",
+      "romaji": "kiro meetoru",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "kilometer"
+    },
+    {
+      "word": "北",
+      "kana": "きた",
+      "romaji": "kita",
+      "typeEn": "Noun",
+      "meaningEn": "north"
+    },
+    {
+      "word": "汚い",
+      "kana": "きたない",
+      "romaji": "kitanai",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "dirty"
+    },
+    {
+      "word": "声",
+      "kana": "こえ",
+      "romaji": "koe",
+      "typeEn": "Noun",
+      "meaningEn": "voice"
+    },
+    {
+      "word": "九日",
+      "kana": "ここのか",
+      "romaji": "kokonoka",
+      "typeEn": "Noun",
+      "meaningEn": "ninth day of the month / 9 days"
+    },
+    {
+      "word": "九つ",
+      "kana": "ここのつ",
+      "romaji": "kokonotsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "nine; 9"
+    },
+    {
+      "word": "困る",
+      "kana": "こまる",
+      "romaji": "komaru",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to be troubled"
+    },
+    {
+      "word": "今月",
+      "kana": "こんげつ",
+      "romaji": "kongetsu",
+      "typeEn": "Noun",
+      "meaningEn": "this month"
+    },
+    {
+      "word": "こんな",
+      "kana": "こんな",
+      "romaji": "konna",
+      "typeEn": "Pre-noun adjectival",
+      "meaningEn": "such; like this​"
+    },
+    {
+      "word": "コピー",
+      "kana": "コピー",
+      "romaji": "kopii",
+      "typeEn": "Noun, Suru verb, Katakana",
+      "meaningEn": "copy; photocopy"
+    },
+    {
+      "word": "コップ",
+      "kana": "コップ",
+      "romaji": "koppu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "glass (drinking vessel); tumbler​"
+    },
+    {
+      "word": "交番",
+      "kana": "こうばん",
+      "romaji": "kouban",
+      "typeEn": "Noun",
+      "meaningEn": "police box"
+    },
+    {
+      "word": "交差点",
+      "kana": "こうさてん",
+      "romaji": "kousaten",
+      "typeEn": "Noun",
+      "meaningEn": "intersection"
+    },
+    {
+      "word": "下さい",
+      "kana": "ください",
+      "romaji": "kudasai",
+      "typeEn": "Expression",
+      "meaningEn": "please"
+    },
+    {
+      "word": "曇る",
+      "kana": "くもる",
+      "romaji": "kumoru",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to become cloudy, to become dim"
+    },
+    {
+      "word": "国",
+      "kana": "くに",
+      "romaji": "kuni",
+      "typeEn": "Noun",
+      "meaningEn": "country; state; region"
+    },
+    {
+      "word": "クラス",
+      "kana": "クラス",
+      "romaji": "kurasu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "class"
+    },
+    {
+      "word": "薬",
+      "kana": "くすり",
+      "romaji": "kusuri",
+      "typeEn": "Noun",
+      "meaningEn": "medicine"
+    },
+    {
+      "word": "兄弟",
+      "kana": "きょうだい",
+      "romaji": "kyoudai",
+      "typeEn": "Noun",
+      "meaningEn": "siblings; brothers and sisters​; mate"
+    },
+    {
+      "word": "マッチ",
+      "kana": "マッチ",
+      "romaji": "macchi",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "match"
+    },
+    {
+      "word": "町",
+      "kana": "まち",
+      "romaji": "machi",
+      "typeEn": "Noun",
+      "meaningEn": "town; block; neighborhood"
+    },
+    {
+      "word": "前",
+      "kana": "まえ",
+      "romaji": "mae",
+      "typeEn": "Noun, Suffix",
+      "meaningEn": "previous; before; in front; ago"
+    },
+    {
+      "word": "万年筆",
+      "kana": "まんねんひつ",
+      "romaji": "mannenhitsu",
+      "typeEn": "Noun",
+      "meaningEn": "fountain pen"
+    },
+    {
+      "word": "丸い",
+      "kana": "まるい",
+      "romaji": "marui",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "round,circular"
+    },
+    {
+      "word": "真っ直ぐ",
+      "kana": "まっすぐ",
+      "romaji": "massugu",
+      "typeEn": "Noun, Adjective, な-adjective, Adverb",
+      "meaningEn": "straight ahead,direct"
+    },
+    {
+      "word": "不味い",
+      "kana": "まずい",
+      "romaji": "mazui",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "unpleasant"
+    },
+    {
+      "word": "メートル",
+      "kana": "メートル",
+      "romaji": "meetoru",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "metre; meter"
+    },
+    {
+      "word": "磨く",
+      "kana": "みがく",
+      "romaji": "migaku",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to polish; to shine; to brush (e.g. teeth)"
+    },
+    {
+      "word": "右",
+      "kana": "みぎ",
+      "romaji": "migi",
+      "typeEn": "Noun",
+      "meaningEn": "right; right hand side"
+    },
+    {
+      "word": "三日",
+      "kana": "みっか",
+      "romaji": "mikka",
+      "typeEn": "Noun",
+      "meaningEn": "the third day of the month / 3 days"
+    },
+    {
+      "word": "南",
+      "kana": "みなみ",
+      "romaji": "minami",
+      "typeEn": "Noun",
+      "meaningEn": "south"
+    },
+    {
+      "word": "三つ",
+      "kana": "みっつ",
+      "romaji": "mittsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "three; 3"
+    },
+    {
+      "word": "門",
+      "kana": "もん",
+      "romaji": "mon",
+      "typeEn": "Noun",
+      "meaningEn": "gate"
+    },
+    {
+      "word": "物",
+      "kana": "もの",
+      "romaji": "mono",
+      "typeEn": "Noun",
+      "meaningEn": "thing"
+    },
+    {
+      "word": "もう一度",
+      "kana": "もういちど",
+      "romaji": "mouichido",
+      "typeEn": "Expression",
+      "meaningEn": "once more; again"
+    },
+    {
+      "word": "六日",
+      "kana": "むいか",
+      "romaji": "muika",
+      "typeEn": "Noun",
+      "meaningEn": "sixth day of the month / 6 days"
+    },
+    {
+      "word": "向こう",
+      "kana": "むこう",
+      "romaji": "mukou",
+      "typeEn": "Noun",
+      "meaningEn": "over there"
+    },
+    {
+      "word": "村",
+      "kana": "むら",
+      "romaji": "mura",
+      "typeEn": "Noun",
+      "meaningEn": "village"
+    },
+    {
+      "word": "六つ",
+      "kana": "むっつ",
+      "romaji": "muttsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "six; 6"
+    },
+    {
+      "word": "ナイフ",
+      "kana": "ナイフ",
+      "romaji": "naifu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "knife"
+    },
+    {
+      "word": "中",
+      "kana": "なか",
+      "romaji": "naka",
+      "typeEn": "Noun",
+      "meaningEn": "inside; in; within; center"
+    },
+    {
+      "word": "無くす",
+      "kana": "なくす",
+      "romaji": "nakusu",
+      "typeEn": "Verb, Godan verb, Transitive verb",
+      "meaningEn": "to lose (something)"
+    },
+    {
+      "word": "七つ",
+      "kana": "ななつ",
+      "romaji": "nanatsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "seven; 7"
+    },
+    {
+      "word": "七日",
+      "kana": "なのか",
+      "romaji": "nanoka",
+      "typeEn": "Noun",
+      "meaningEn": "seventh day of the month / 7 days"
+    },
+    {
+      "word": "並べる",
+      "kana": "ならべる",
+      "romaji": "naraberu",
+      "typeEn": "Verb, Ichidan verb, Transitive verb",
+      "meaningEn": "to line up,to set up"
+    },
+    {
+      "word": "並ぶ",
+      "kana": "ならぶ",
+      "romaji": "narabu",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to line up,to stand in a line"
+    },
+    {
+      "word": "西",
+      "kana": "にし",
+      "romaji": "nishi",
+      "typeEn": "Noun",
+      "meaningEn": "west"
+    },
+    {
+      "word": "庭",
+      "kana": "にわ",
+      "romaji": "niwa",
+      "typeEn": "Noun",
+      "meaningEn": "garden"
+    },
+    {
+      "word": "飲み物",
+      "kana": "のみもの",
+      "romaji": "nomimono",
+      "typeEn": "Noun",
+      "meaningEn": "drink; beverage"
+    },
+    {
+      "word": "温い",
+      "kana": "ぬるい",
+      "romaji": "nurui",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "luke warm"
+    },
+    {
+      "word": "ニュース",
+      "kana": "ニュース",
+      "romaji": "nyuusu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "news"
+    },
+    {
+      "word": "伯母さん",
+      "kana": "おばさん",
+      "romaji": "obasan",
+      "typeEn": "Noun",
+      "meaningEn": "aunt; old lady"
+    },
+    {
+      "word": "お弁当",
+      "kana": "おべんとう",
+      "romaji": "obentou",
+      "typeEn": "Noun",
+      "meaningEn": "lunch box; Japanese box lunch"
+    },
+    {
+      "word": "伯父さん",
+      "kana": "おじさん",
+      "romaji": "ojisan",
+      "typeEn": "Noun",
+      "meaningEn": "uncle; old man; mister"
+    },
+    {
+      "word": "お金",
+      "kana": "おかね",
+      "romaji": "okane",
+      "typeEn": "Noun",
+      "meaningEn": "money"
+    },
+    {
+      "word": "奥さん",
+      "kana": "おくさん",
+      "romaji": "okusan",
+      "typeEn": "Noun",
+      "meaningEn": "wife; your wife; his wife"
+    },
+    {
+      "word": "お巡りさん",
+      "kana": "おまわりさん",
+      "romaji": "omawari san",
+      "typeEn": "Noun",
+      "meaningEn": "police officer (friendly term for policeman)"
+    },
+    {
+      "word": "面白い",
+      "kana": "おもしろい",
+      "romaji": "omoshiroi",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "interesting"
+    },
+    {
+      "word": "同じ",
+      "kana": "おなじ",
+      "romaji": "onaji",
+      "typeEn": "Noun, Adverb",
+      "meaningEn": "same"
+    },
+    {
+      "word": "お姉さん",
+      "kana": "おねえさん",
+      "romaji": "oneesan",
+      "typeEn": "Noun",
+      "meaningEn": "elder sister; young lady; miss; ma'am"
+    },
+    {
+      "word": "お兄さん",
+      "kana": "おにいさん",
+      "romaji": "oniisan",
+      "typeEn": "Noun",
+      "meaningEn": "older brother; elder brother; young man; buddy"
+    },
+    {
+      "word": "女",
+      "kana": "おんな",
+      "romaji": "onna",
+      "typeEn": "Noun, Prefix",
+      "meaningEn": "woman; female sex"
+    },
+    {
+      "word": "女の子",
+      "kana": "おんなのこ",
+      "romaji": "onnanoko",
+      "typeEn": "Noun, Expression",
+      "meaningEn": "girl; daughter; young women"
+    },
+    {
+      "word": "大きな",
+      "kana": "おおきな",
+      "romaji": "ookina",
+      "typeEn": "Pre-noun adjectival",
+      "meaningEn": "big; large; great​"
+    },
+    {
+      "word": "大勢",
+      "kana": "おおぜい",
+      "romaji": "oozei",
+      "typeEn": "Noun",
+      "meaningEn": "crowd of people; great number of people"
+    },
+    {
+      "word": "お酒",
+      "kana": "おさけ",
+      "romaji": "osake",
+      "typeEn": "Noun",
+      "meaningEn": "alcohol"
+    },
+    {
+      "word": "お手洗い",
+      "kana": "おてあらい",
+      "romaji": "otearai",
+      "typeEn": "Noun",
+      "meaningEn": "toilet; restroom; lavatory; bathroom"
+    },
+    {
+      "word": "男",
+      "kana": "おとこ",
+      "romaji": "otoko",
+      "typeEn": "Noun",
+      "meaningEn": "man; male"
+    },
+    {
+      "word": "男の子",
+      "kana": "おとこのこ",
+      "romaji": "otokonoko",
+      "typeEn": "Noun, Expression",
+      "meaningEn": "boy; male child; baby boy"
+    },
+    {
+      "word": "大人",
+      "kana": "おとな",
+      "romaji": "otona",
+      "typeEn": "Noun",
+      "meaningEn": "adult"
+    },
+    {
+      "word": "一昨年",
+      "kana": "おととし",
+      "romaji": "ototoshi",
+      "typeEn": "Noun",
+      "meaningEn": "year before last"
+    },
+    {
+      "word": "パーティー",
+      "kana": "パーティー",
+      "romaji": "paatii",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "party"
+    },
+    {
+      "word": "ページ",
+      "kana": "ページ",
+      "romaji": "peeji",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "page"
+    },
+    {
+      "word": "ペン",
+      "kana": "ペン",
+      "romaji": "pen",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "pen"
+    },
+    {
+      "word": "ペット",
+      "kana": "ペット",
+      "romaji": "petto",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "pet"
+    },
+    {
+      "word": "ポケット",
+      "kana": "ポケット",
+      "romaji": "poketto",
+      "typeEn": "Noun",
+      "meaningEn": "pocket"
+    },
+    {
+      "word": "ポスト",
+      "kana": "ポスト",
+      "romaji": "posuto",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "post"
+    },
+    {
+      "word": "プール",
+      "kana": "プール",
+      "romaji": "puuru",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "swimming pool"
+    },
+    {
+      "word": "ラジオ",
+      "kana": "ラジオ",
+      "romaji": "rajiio",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "radio"
+    },
+    {
+      "word": "レコード",
+      "kana": "レコード",
+      "romaji": "rekoodo",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "record"
+    },
+    {
+      "word": "練習",
+      "kana": "れんしゅう",
+      "romaji": "renshuu",
+      "typeEn": "Noun, Verb, Suru verb",
+      "meaningEn": "practice; practicing"
+    },
+    {
+      "word": "留学生",
+      "kana": "りゅうがくせい",
+      "romaji": "ryuugakusei",
+      "typeEn": "Noun",
+      "meaningEn": "overseas student; exchange student"
+    },
+    {
+      "word": "さあ",
+      "kana": "さあ",
+      "romaji": "saa",
+      "typeEn": "Conjunction",
+      "meaningEn": "well…"
+    },
+    {
+      "word": "先",
+      "kana": "さき",
+      "romaji": "saki",
+      "typeEn": "Noun, Prefix, Suffix",
+      "meaningEn": "previous; prior; first; earlier"
+    },
+    {
+      "word": "咲く",
+      "kana": "さく",
+      "romaji": "saku",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to bloom"
+    },
+    {
+      "word": "作文",
+      "kana": "さくぶん",
+      "romaji": "sakubun",
+      "typeEn": "Noun",
+      "meaningEn": "writing; composition"
+    },
+    {
+      "word": "散歩",
+      "kana": "さんぽ",
+      "romaji": "sanpo",
+      "typeEn": "Noun, Verb, Suru verb",
+      "meaningEn": "walk; stroll"
+    },
+    {
+      "word": "再来年",
+      "kana": "さらいねん",
+      "romaji": "sarainen",
+      "typeEn": "Noun",
+      "meaningEn": "year after next"
+    },
+    {
+      "word": "差す",
+      "kana": "さす",
+      "romaji": "sasu",
+      "typeEn": "Verb, Godan verb, Transitive verb",
+      "meaningEn": "to stretch out hands, to raise an umbrella"
+    },
+    {
+      "word": "背",
+      "kana": "せ",
+      "romaji": "se",
+      "typeEn": "Noun",
+      "meaningEn": "height; stature; back; spine"
+    },
+    {
+      "word": "背広",
+      "kana": "せびろ",
+      "romaji": "sebiro",
+      "typeEn": "Noun",
+      "meaningEn": "business suit"
+    },
+    {
+      "word": "生徒",
+      "kana": "せいと",
+      "romaji": "seito",
+      "typeEn": "Noun",
+      "meaningEn": "pupil; student"
+    },
+    {
+      "word": "洗濯",
+      "kana": "せんたく",
+      "romaji": "sentaku",
+      "typeEn": "Noun, Suru verb",
+      "meaningEn": "washing; laundry"
+    },
+    {
+      "word": "シャワー",
+      "kana": "シャワー",
+      "romaji": "shawaa",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "shower"
+    },
+    {
+      "word": "仕事",
+      "kana": "しごと",
+      "romaji": "shigoto",
+      "typeEn": "Noun, Verb, Suru verb",
+      "meaningEn": "work; job; business"
+    },
+    {
+      "word": "閉まる",
+      "kana": "しまる",
+      "romaji": "shimaru",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to close, to be closed"
+    },
+    {
+      "word": "新聞",
+      "kana": "しんぶん",
+      "romaji": "shinbun",
+      "typeEn": "Noun",
+      "meaningEn": "newspaper"
+    },
+    {
+      "word": "白",
+      "kana": "しろ",
+      "romaji": "shiro",
+      "typeEn": "Noun",
+      "meaningEn": "white; innocence; innocent person"
+    },
+    {
+      "word": "下",
+      "kana": "した",
+      "romaji": "shita",
+      "typeEn": "Noun",
+      "meaningEn": "below; down; under; bottom"
+    },
+    {
+      "word": "食堂",
+      "kana": "しょくどう",
+      "romaji": "shokudou",
+      "typeEn": "Noun",
+      "meaningEn": "cafeteria; dining room"
+    },
+    {
+      "word": "それでは",
+      "kana": "それでは",
+      "romaji": "sore dewa",
+      "typeEn": "Expression",
+      "meaningEn": "in that situation"
+    },
+    {
+      "word": "外",
+      "kana": "そと",
+      "romaji": "soto",
+      "typeEn": "Noun",
+      "meaningEn": "outside; exterior;"
+    },
+    {
+      "word": "掃除",
+      "kana": "そうじ",
+      "romaji": "souji",
+      "typeEn": "Noun, Suru verb",
+      "meaningEn": "to clean, to sweep"
+    },
+    {
+      "word": "スプーン",
+      "kana": "スプーン",
+      "romaji": "supuun",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "spoon"
+    },
+    {
+      "word": "ストーブ",
+      "kana": "ストーブ",
+      "romaji": "sutoobu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "heater; stove"
+    },
+    {
+      "word": "吸う",
+      "kana": "すう",
+      "romaji": "suu",
+      "typeEn": "Verb, Godan verb, Transitive verb",
+      "meaningEn": "to smoke, to suck"
+    },
+    {
+      "word": "たばこ",
+      "kana": "たばこ",
+      "romaji": "tabako",
+      "typeEn": "Noun",
+      "meaningEn": "tobacco; cigarette"
+    },
+    {
+      "word": "食べ物",
+      "kana": "たべもの",
+      "romaji": "tabemono",
+      "typeEn": "Noun",
+      "meaningEn": "food"
+    },
+    {
+      "word": "多分",
+      "kana": "たぶん",
+      "romaji": "tabun",
+      "typeEn": "Adjective, な-adjective, Adverb",
+      "meaningEn": "perhaps; probably"
+    },
+    {
+      "word": "大変",
+      "kana": "たいへん",
+      "romaji": "taihen",
+      "typeEn": "Noun, Adjective, な-adjective, Adverb",
+      "meaningEn": "very; greatly; terribly; serious; difficult"
+    },
+    {
+      "word": "大使館",
+      "kana": "たいしかん",
+      "romaji": "taishikan",
+      "typeEn": "Noun",
+      "meaningEn": "embassy"
+    },
+    {
+      "word": "縦",
+      "kana": "たて",
+      "romaji": "tate",
+      "typeEn": "Noun",
+      "meaningEn": "length,height"
+    },
+    {
+      "word": "建物",
+      "kana": "たてもの",
+      "romaji": "tatemono",
+      "typeEn": "Noun",
+      "meaningEn": "building"
+    },
+    {
+      "word": "テープ",
+      "kana": "テープ",
+      "romaji": "teepu",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "tape"
+    },
+    {
+      "word": "テープレコーダー",
+      "kana": "テープレコーダー",
+      "romaji": "teepu rekoodaa",
+      "typeEn": "Noun, Katakana",
+      "meaningEn": "tape recorder"
+    },
+    {
+      "word": "テスト",
+      "kana": "テスト",
+      "romaji": "tesuto",
+      "typeEn": "Noun, Suru verb, Katakana",
+      "meaningEn": "examination; quiz; test"
+    },
+    {
+      "word": "戸",
+      "kana": "と",
+      "romaji": "to",
+      "typeEn": "Noun",
+      "meaningEn": "Japanese style door"
+    },
+    {
+      "word": "飛ぶ",
+      "kana": "とぶ",
+      "romaji": "tobu",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to fly; to hop"
+    },
+    {
+      "word": "時",
+      "kana": "とき",
+      "romaji": "toki",
+      "typeEn": "Noun",
+      "meaningEn": "time; moment; occasion; chance"
+    },
+    {
+      "word": "所",
+      "kana": "ところ",
+      "romaji": "tokoro",
+      "typeEn": "Noun, Suffix",
+      "meaningEn": "place"
+    },
+    {
+      "word": "止まる",
+      "kana": "とまる",
+      "romaji": "tomaru",
+      "typeEn": "Verb, Godan verb, Intransitive verb",
+      "meaningEn": "to stop; to come to a halt"
+    },
+    {
+      "word": "隣",
+      "kana": "となり",
+      "romaji": "tonari",
+      "typeEn": "Noun",
+      "meaningEn": "next door to"
+    },
+    {
+      "word": "十日",
+      "kana": "とおか",
+      "romaji": "tooka",
+      "typeEn": "Noun",
+      "meaningEn": "tenth day of the month / 10 days"
+    },
+    {
+      "word": "年",
+      "kana": "とし",
+      "romaji": "toshi",
+      "typeEn": "Noun",
+      "meaningEn": "year; age"
+    },
+    {
+      "word": "次",
+      "kana": "つぎ",
+      "romaji": "tsugi",
+      "typeEn": "Noun",
+      "meaningEn": "next"
+    },
+    {
+      "word": "一日",
+      "kana": "ついたち",
+      "romaji": "tsuitachi",
+      "typeEn": "Noun",
+      "meaningEn": "first day of the month"
+    },
+    {
+      "word": "詰まらない",
+      "kana": "つまらない",
+      "romaji": "tsumaranai",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "boring"
+    },
+    {
+      "word": "勤める",
+      "kana": "つとめる",
+      "romaji": "tsutomeru",
+      "typeEn": "Verb, Ichidan verb, Transitive verb",
+      "meaningEn": "to work for someone"
+    },
+    {
+      "word": "上",
+      "kana": "うえ",
+      "romaji": "ue",
+      "typeEn": "Noun, Suffix",
+      "meaningEn": "above; up; over; top; surface"
+    },
+    {
+      "word": "後ろ",
+      "kana": "うしろ",
+      "romaji": "ushiro",
+      "typeEn": "Noun",
+      "meaningEn": "back; behind; rear"
+    },
+    {
+      "word": "歌",
+      "kana": "うた",
+      "romaji": "uta",
+      "typeEn": "Noun",
+      "meaningEn": "song"
+    },
+    {
+      "word": "ワイシャツ",
+      "kana": "ワイシャツ",
+      "romaji": "wai shatsu",
+      "typeEn": "Noun, Katakana, Wasei",
+      "meaningEn": "shirt"
+    },
+    {
+      "word": "悪い",
+      "kana": "わるい",
+      "romaji": "warui",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "bad; poor; undesirable"
+    },
+    {
+      "word": "八百屋",
+      "kana": "やおや",
+      "romaji": "yaoya",
+      "typeEn": "Noun",
+      "meaningEn": "greengrocer; fruit and vegetable shop; versatile"
+    },
+    {
+      "word": "やる",
+      "kana": "やる",
+      "romaji": "yaru",
+      "typeEn": "Verb, Godan verb, Transitive verb",
+      "meaningEn": "to do"
+    },
+    {
+      "word": "休み",
+      "kana": "やすみ",
+      "romaji": "yasumi",
+      "typeEn": "Noun",
+      "meaningEn": "rest; vacation; holiday"
+    },
+    {
+      "word": "八つ",
+      "kana": "やっつ",
+      "romaji": "yattsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "eight: 8"
+    },
+    {
+      "word": "良い",
+      "kana": "よい/いい",
+      "romaji": "yoi/ii",
+      "typeEn": "Adjective, い-adjective",
+      "meaningEn": "good"
+    },
+    {
+      "word": "四日",
+      "kana": "よっか",
+      "romaji": "yokka",
+      "typeEn": "Noun",
+      "meaningEn": "fourth day of the month / 4 days"
+    },
+    {
+      "word": "横",
+      "kana": "よこ",
+      "romaji": "yoko",
+      "typeEn": "Noun",
+      "meaningEn": "beside,side,width"
+    },
+    {
+      "word": "四つ",
+      "kana": "よつ",
+      "romaji": "yotsu",
+      "typeEn": "Noun, Numeric",
+      "meaningEn": "four; 4"
+    },
+    {
+      "word": "洋服",
+      "kana": "ようふく",
+      "romaji": "youfuku",
+      "typeEn": "Noun",
+      "meaningEn": "western clothes"
+    },
+    {
+      "word": "八日",
+      "kana": "ようか",
+      "romaji": "youka",
+      "typeEn": "Noun",
+      "meaningEn": "eighth day of the month / 8 days"
+    },
+    {
+      "word": "昨夜",
+      "kana": "ゆうべ",
+      "romaji": "yuube",
+      "typeEn": "Noun",
+      "meaningEn": "last night"
+    },
+    {
+      "word": "夕飯",
+      "kana": "ゆうはん",
+      "romaji": "yuuhan",
+      "typeEn": "Noun",
+      "meaningEn": "evening meal"
+    },
+    {
+      "word": "雑誌",
+      "kana": "ざっし",
+      "romaji": "zasshi",
+      "typeEn": "Noun",
+      "meaningEn": "magazine"
+    },
+    {
+      "word": "全部",
+      "kana": "ぜんぶ",
+      "romaji": "zenbu",
+      "typeEn": "Noun, Adverbial Noun",
+      "meaningEn": "all"
+    },
+    {
+      "word": "ゼロ",
+      "kana": "ゼロ",
+      "romaji": "zero",
+      "typeEn": "Noun",
+      "meaningEn": "zero"
+    }
+  ],
+  "notes": "Normalization: trim only (leading/trailing whitespace stripped from every compared string on both sides; no case folding, no kana/romaji conversion, no punctuation or long-vowel normalization). Matched rule: fetched kana (trimmed) equals an existing entry kana, OR fetched word (trimmed) equals an existing entry word or kanjiForm. Existing dataset at final diff time: 767 entries in src/data/datasets/vocabulary/vocabulary.json (the file gained 34 entries from an earlier 733 during this task via a parallel merge commit; this diff was regenerated against the current file). JLPT Sensei rows whose kana cell is empty in the source HTML (110 rows, where the word itself is written in kana/katakana) were recorded in source-vocab-raw.json with kana = word; the diff therefore matches those rows via kana as well as via word. Fetched rows preserve source order (numbered 1..644 on the site)."
+}

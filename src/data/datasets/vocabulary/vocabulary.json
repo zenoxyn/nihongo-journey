@@ -141,7 +141,7 @@
     "posCode": "pn",
     "posLabel": "kata ganti",
     "verbGroup": null,
-    "category": "Perkenalan diri",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "私は学生です。",
     "exampleReading": "わたし は がくせい です。",
@@ -149,9 +149,9 @@
     "exampleTranslationId": "Saya adalah pelajar.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "私 私 わたし watashi watashi saya perkenalan diri",
+    "searchText": "私 私 わたし watashi watashi saya salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "e203ed2f3e20b2b0393c8e11963f17e1a628976c88dc9b49601d31ef70758575"
+    "contentHash": "bf27031ba13ff5640058454cc8c849705b4afa6cf5db93c120b85ccd969923b3"
   },
   {
     "contentKey": "VOC-008",
@@ -163,7 +163,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Perkenalan diri",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "お名前は何ですか。",
     "exampleReading": "おなまえ は なん です か。",
@@ -171,9 +171,9 @@
     "exampleTranslationId": "Siapa nama Anda?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "名前 名前 なまえ namae namae nama perkenalan diri",
+    "searchText": "名前 名前 なまえ namae namae nama salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "7d9f4b79174463e6035062418c9a608441d475232b0ee78e79b8c9906f743e6b"
+    "contentHash": "0b8876e5855e59255ada9aad7075c5653d195bba97cee6c1dafc2e6097ea3f6a"
   },
   {
     "contentKey": "VOC-009",
@@ -185,7 +185,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "一時に会いましょう。",
     "exampleReading": "いちじ に あいましょう。",
@@ -193,9 +193,9 @@
     "exampleTranslationId": "Mari bertemu jam satu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "一 一 いち ichi ichi satu angka",
+    "searchText": "一 一 いち ichi ichi satu angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "9c4d72819b633f0bd0a1f2f5ea4f5bf66da0eacca2a744f9b7e31a2210f20316"
+    "contentHash": "f331ca8270a20330535b03d8ef307aef69c2eaff9fbeacf18603bfcb04c59e4f"
   },
   {
     "contentKey": "VOC-010",
@@ -207,7 +207,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "二月に行きます。",
     "exampleReading": "にがつ に いきます。",
@@ -215,9 +215,9 @@
     "exampleTranslationId": "Saya pergi pada bulan Februari.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "二 二 に ni ni dua angka",
+    "searchText": "二 二 に ni ni dua angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "00099e5249c9200450f46d25fbc6f0adcb29524d7e579b03406cdf08cfba1a02"
+    "contentHash": "3e30e71dd96e0f630fd3c8b6f68e25ef3c1b2b56bd2375e9aee088ee94aafb06"
   },
   {
     "contentKey": "VOC-011",
@@ -295,7 +295,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "私の家族は四人です。",
     "exampleReading": "わたし の かぞく は よにん です。",
@@ -303,9 +303,9 @@
     "exampleTranslationId": "Keluarga saya empat orang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "家族 家族 かぞく kazoku kazoku keluarga keluarga",
+    "searchText": "家族 家族 かぞく kazoku kazoku keluarga keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "15be9ff5e32e72cae49c9ba611d3e6262ba401682751d7086127486a8b2e5c11"
+    "contentHash": "191c99dd414ebdc883658016dee598eee37a9b5ee37a4c59b51269b8449c9524"
   },
   {
     "contentKey": "VOC-015",
@@ -317,7 +317,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "母は料理が上手です。",
     "exampleReading": "はは は りょうり が じょうず です。",
@@ -325,9 +325,9 @@
     "exampleTranslationId": "Ibu saya pandai memasak.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "母 母 はは haha haha ibu (sendiri) keluarga",
+    "searchText": "母 母 はは haha haha ibu (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "4fad8d1dae828c1b7f353d792cb3cd8821bd06a860c486a628b520ac50571607"
+    "contentHash": "92fa2eaa1111f33ac648582ec02e587787f063b122bd36768fbe2253c79a19e8"
   },
   {
     "contentKey": "VOC-016",
@@ -339,7 +339,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "田中さんは先生です。",
     "exampleReading": "たなか さん は せんせい です。",
@@ -347,9 +347,9 @@
     "exampleTranslationId": "Tanaka adalah guru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "先生 先生 せんせい sensei sensei guru / dosen orang dan pekerjaan",
+    "searchText": "先生 先生 せんせい sensei sensei guru / dosen keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "0f7874a8fb7a4b47edaf2a0a2f1ee228c3a773f321fc93d5ee58af4242592417"
+    "contentHash": "eea5080c2e1f9897f68de9e22a7066a0969260b2a31b0316272c7f77589a612d"
   },
   {
     "contentKey": "VOC-017",
@@ -361,7 +361,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "兄は会社員です。",
     "exampleReading": "あに は かいしゃいん です。",
@@ -369,9 +369,9 @@
     "exampleTranslationId": "Kakak laki-laki saya pegawai kantor.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "会社員 会社員 かいしゃいん kaishain kaishain pegawai perusahaan orang dan pekerjaan",
+    "searchText": "会社員 会社員 かいしゃいん kaishain kaishain pegawai perusahaan keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "73c3c48ba45a924cab06f91255fe0cb27b203e304aa973873ef6b07441a4ca07"
+    "contentHash": "beba0d34cf1e4cef6bb47ce036ea81fd8e4960b0c7706b9dd1c709c932f7861a"
   },
   {
     "contentKey": "VOC-018",
@@ -383,7 +383,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Sekolah dan pendidikan",
+    "category": "Sekolah dan belajar",
     "levelCode": "L1",
     "exampleJp": "学校は八時からです。",
     "exampleReading": "がっこう は はちじ から です。",
@@ -391,9 +391,9 @@
     "exampleTranslationId": "Sekolah mulai dari jam delapan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "学校 学校 がっこう gakkō gakko sekolah sekolah dan pendidikan",
+    "searchText": "学校 学校 がっこう gakkō gakko sekolah sekolah dan belajar",
     "status": "published",
-    "contentHash": "81502787cba0776c7f0e313fc6f745fd7b9fb395de9f6aa4f30ebcac43d1fcd4"
+    "contentHash": "9972d7f16cd88566b364abd39607e1034d50fb092c40fd6ab1333ed97bd78c20"
   },
   {
     "contentKey": "VOC-019",
@@ -405,7 +405,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Sekolah dan pendidikan",
+    "category": "Sekolah dan belajar",
     "levelCode": "L1",
     "exampleJp": "私は大学生です。",
     "exampleReading": "わたし は だいがくせい です。",
@@ -413,9 +413,9 @@
     "exampleTranslationId": "Saya mahasiswa.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "学生 学生 がくせい gakusei gakusei pelajar / mahasiswa sekolah dan pendidikan",
+    "searchText": "学生 学生 がくせい gakusei gakusei pelajar / mahasiswa sekolah dan belajar",
     "status": "published",
-    "contentHash": "11b920a3dd66f912fa354209099b3dbf6b461b3be90590243170c8d6d7ae0d5a"
+    "contentHash": "2bee454f0f7d6ace0338bf7cdad2c2f908602164068ed91cecc1731d8ad09d40"
   },
   {
     "contentKey": "VOC-020",
@@ -427,7 +427,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Rumah dan ruangan",
+    "category": "Rumah dan benda harian",
     "levelCode": "L1",
     "exampleJp": "部屋に机があります。",
     "exampleReading": "へや に つくえ が あります。",
@@ -435,9 +435,9 @@
     "exampleTranslationId": "Di kamar ada meja.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "部屋 部屋 へや heya heya kamar rumah dan ruangan",
+    "searchText": "部屋 部屋 へや heya heya kamar rumah dan benda harian",
     "status": "published",
-    "contentHash": "6a48ca4789921e3619f4f8bb3238a50a957caaebf8530b4ebdc5432b3f43aa01"
+    "contentHash": "654b38783377abe5e0204964e5ed907bc617993a9383a435a3791ea570a0df84"
   },
   {
     "contentKey": "VOC-021",
@@ -449,7 +449,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Rumah dan ruangan",
+    "category": "Rumah dan benda harian",
     "levelCode": "L2",
     "exampleJp": "母は台所にいます。",
     "exampleReading": "はは は だいどころ に います。",
@@ -457,9 +457,9 @@
     "exampleTranslationId": "Ibu ada di dapur.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "台所 台所 だいどころ daidokoro daidokoro dapur rumah dan ruangan",
+    "searchText": "台所 台所 だいどころ daidokoro daidokoro dapur rumah dan benda harian",
     "status": "published",
-    "contentHash": "1e1620a6b62190bfa5db5d45191b41a311261a93a585dae69bd8f401ab3b2c24"
+    "contentHash": "6f9df3218f44791f6ad2655a758110abeb4b72559004f4f398985e1436909879"
   },
   {
     "contentKey": "VOC-022",
@@ -471,7 +471,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Benda sehari-hari",
+    "category": "Rumah dan benda harian",
     "levelCode": "L1",
     "exampleJp": "日本語の本を読みます。",
     "exampleReading": "にほんご の ほん を よみます。",
@@ -479,9 +479,9 @@
     "exampleTranslationId": "Saya membaca buku bahasa Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "本 本 ほん hon hon buku benda sehari-hari",
+    "searchText": "本 本 ほん hon hon buku rumah dan benda harian",
     "status": "published",
-    "contentHash": "d09c706c1fce45b0545df98c8c793d23efda4bd081bdf351884007175042da99"
+    "contentHash": "b6d930ab9a26ec45f3b2c22d9b6b2af32312f2bdf0e5a063de4c8916339fb388"
   },
   {
     "contentKey": "VOC-023",
@@ -493,7 +493,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Benda sehari-hari",
+    "category": "Rumah dan benda harian",
     "levelCode": "L1",
     "exampleJp": "これは私の傘です。",
     "exampleReading": "これ は わたし の かさ です。",
@@ -501,9 +501,9 @@
     "exampleTranslationId": "Ini payung saya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "傘 傘 かさ kasa kasa payung benda sehari-hari",
+    "searchText": "傘 傘 かさ kasa kasa payung rumah dan benda harian",
     "status": "published",
-    "contentHash": "5f3333a8bf0d0c850aa3d0875a9b0512bbe2f6504a9c2f6f7ea673eabf727bca"
+    "contentHash": "b8f7a2b9a85df2b0d10cb9ae634efb14d1b4c3eaa8d0612b821a4e0a8cfb17a4"
   },
   {
     "contentKey": "VOC-024",
@@ -559,7 +559,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Tempat",
+    "category": "Tempat dan transportasi",
     "levelCode": "L1",
     "exampleJp": "駅の前で待ちます。",
     "exampleReading": "えき の まえ で まちます。",
@@ -567,9 +567,9 @@
     "exampleTranslationId": "Saya menunggu di depan stasiun.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "駅 駅 えき eki eki stasiun tempat",
+    "searchText": "駅 駅 えき eki eki stasiun tempat dan transportasi",
     "status": "published",
-    "contentHash": "8d872c23f05e7ebdcabaeb16957b7632742da851a46be0f3ccac7a2ea53a7031"
+    "contentHash": "96cebf1e6af430c513809b9ad36ae7c7a65b7ad128b63fc3a525d2402e7d253a"
   },
   {
     "contentKey": "VOC-027",
@@ -581,7 +581,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Tempat",
+    "category": "Tempat dan transportasi",
     "levelCode": "L2",
     "exampleJp": "友達は図書館で勉強します。",
     "exampleReading": "ともだち は としょかん で べんきょう します。",
@@ -589,9 +589,9 @@
     "exampleTranslationId": "Teman belajar di perpustakaan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "図書館 図書館 としょかん toshokan toshokan perpustakaan tempat",
+    "searchText": "図書館 図書館 としょかん toshokan toshokan perpustakaan tempat dan transportasi",
     "status": "published",
-    "contentHash": "bf3618c3674ed0ab3d106341274c012503ec13ce45c3eddab1132457236a9c30"
+    "contentHash": "900519230501f286b876da25f12eed96177ebad97c44db69fcd63dfdd020e15d"
   },
   {
     "contentKey": "VOC-028",
@@ -603,7 +603,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Transportasi",
+    "category": "Tempat dan transportasi",
     "levelCode": "L2",
     "exampleJp": "電車で会社へ行きます。",
     "exampleReading": "でんしゃ で かいしゃ へ いきます。",
@@ -611,9 +611,9 @@
     "exampleTranslationId": "Saya pergi ke kantor naik kereta.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "電車 電車 でんしゃ densha densha kereta listrik transportasi",
+    "searchText": "電車 電車 でんしゃ densha densha kereta listrik tempat dan transportasi",
     "status": "published",
-    "contentHash": "57db85d95d638e88970e4acdef7aa97c23750df95227a9aeea580307a866cae6"
+    "contentHash": "15792853d4aacfe7bb10630980014842fefa5c12299086ae8032827d8157c088"
   },
   {
     "contentKey": "VOC-029",
@@ -625,7 +625,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Cuaca dan musim",
+    "category": "Alam, cuaca, hewan, dan tubuh",
     "levelCode": "L2",
     "exampleJp": "今日はいい天気ですね。",
     "exampleReading": "きょう は いい てんき です ね。",
@@ -633,9 +633,9 @@
     "exampleTranslationId": "Hari ini cuacanya bagus ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "天気 天気 てんき tenki tenki cuaca cuaca dan musim",
+    "searchText": "天気 天気 てんき tenki tenki cuaca alam, cuaca, hewan, dan tubuh",
     "status": "published",
-    "contentHash": "0b825ea7496b1508d98aef383f844af8d42042cb0ab08eb8fdbf9955b44ba57c"
+    "contentHash": "a92086d58c19174cc99ef845e24133115adf2ef6421deffaa99826037c8fd320"
   },
   {
     "contentKey": "VOC-030",
@@ -647,7 +647,7 @@
     "posCode": "adj-i",
     "posLabel": "kata sifat-i",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L2",
     "exampleJp": "白いシャツを買いました。",
     "exampleReading": "しろい シャツ を かいました。",
@@ -655,9 +655,9 @@
     "exampleTranslationId": "Saya membeli kemeja putih.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "白い 白い しろい shiroi shiroi putih warna",
+    "searchText": "白い 白い しろい shiroi shiroi putih hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "5f87413ad7570a27f08f69b23a4491f86aff544b9e2deb3873e76c2fedd6a2b1"
+    "contentHash": "f65db64a7dfe34506c19dd9be3bcb5cd766e74bb423251051a35479502b3104f"
   },
   {
     "contentKey": "VOC-031",
@@ -669,7 +669,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hewan",
+    "category": "Alam, cuaca, hewan, dan tubuh",
     "levelCode": "L2",
     "exampleJp": "いすの下に猫がいます。",
     "exampleReading": "いす の した に ねこ が います。",
@@ -677,9 +677,9 @@
     "exampleTranslationId": "Ada kucing di bawah kursi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "猫 猫 ねこ neko neko kucing hewan",
+    "searchText": "猫 猫 ねこ neko neko kucing alam, cuaca, hewan, dan tubuh",
     "status": "published",
-    "contentHash": "5767b1b1c2d418b36c24e43415cf3e73ad06b74ee05b2e3aa868c9a64ce946aa"
+    "contentHash": "5a38745011b9e2ef4930c56096e804b75846d6905c4c4a5f6b493d47c46ed924"
   },
   {
     "contentKey": "VOC-032",
@@ -691,7 +691,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Tubuh",
+    "category": "Alam, cuaca, hewan, dan tubuh",
     "levelCode": "L2",
     "exampleJp": "目が疲れました。",
     "exampleReading": "め が つかれました。",
@@ -699,9 +699,9 @@
     "exampleTranslationId": "Mata saya lelah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "目 目 め me me mata tubuh",
+    "searchText": "目 目 め me me mata alam, cuaca, hewan, dan tubuh",
     "status": "published",
-    "contentHash": "3d05693a8e1562dc5951f22b782c3fa294cf289542d456eaef98c4f3c10ace00"
+    "contentHash": "10fad4bf98d7b1b71de9baa1496e1b40078d7f1190a78bbacb5bccef77d6ffcd"
   },
   {
     "contentKey": "VOC-033",
@@ -713,7 +713,7 @@
     "posCode": "v",
     "posLabel": "kata kerja",
     "verbGroup": "1",
-    "category": "Kata kerja dasar",
+    "category": "Kata kerja harian",
     "levelCode": "L1",
     "exampleJp": "日本へ行きます。",
     "exampleReading": "にほん へ いきます。",
@@ -721,9 +721,9 @@
     "exampleTranslationId": "Saya pergi ke Jepang.",
     "usageNote": "Bentuk て adalah 行って (itte).",
     "reviewNote": null,
-    "searchText": "行く 行く いく iku iku pergi kata kerja dasar",
+    "searchText": "行く 行く いく iku iku pergi kata kerja harian",
     "status": "published",
-    "contentHash": "77dd1ed19219035eb401a0a0dee61b645304abdc78ff9212e17404fe23b46c48"
+    "contentHash": "0e3fe3dc9e96675d3cc90364537267df01853b50a4d8041e3f0dc4109db0a62d"
   },
   {
     "contentKey": "VOC-034",
@@ -735,7 +735,7 @@
     "posCode": "v",
     "posLabel": "kata kerja",
     "verbGroup": "2",
-    "category": "Kata kerja dasar",
+    "category": "Kata kerja harian",
     "levelCode": "L1",
     "exampleJp": "昼ごはんを食べます。",
     "exampleReading": "ひるごはん を たべます。",
@@ -743,9 +743,9 @@
     "exampleTranslationId": "Saya makan siang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "食べる 食べる たべる taberu taberu makan kata kerja dasar",
+    "searchText": "食べる 食べる たべる taberu taberu makan kata kerja harian",
     "status": "published",
-    "contentHash": "da6c03a52d4a3c60b4a4401139962623edaa481286ada74e92359d9caaad07db"
+    "contentHash": "afb5538f6357cb68243bf32acda71e94adb1ed685bf6f8da1f28d02d2dffc22c"
   },
   {
     "contentKey": "VOC-035",
@@ -757,7 +757,7 @@
     "posCode": "v",
     "posLabel": "kata kerja",
     "verbGroup": "1",
-    "category": "Kata kerja dasar",
+    "category": "Kata kerja harian",
     "levelCode": "L1",
     "exampleJp": "水を飲みます。",
     "exampleReading": "みず を のみます。",
@@ -765,9 +765,9 @@
     "exampleTranslationId": "Saya minum air.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "飲む 飲む のむ nomu nomu minum kata kerja dasar",
+    "searchText": "飲む 飲む のむ nomu nomu minum kata kerja harian",
     "status": "published",
-    "contentHash": "d43bfe57d0305046a12967aeda13aec56a3c7d1ac72a7af9eb1eb211af49e8d4"
+    "contentHash": "fa2043b74709d3386b30e945677ccb5c7af6b048cf1d048fbc6ed4971a2bac4d"
   },
   {
     "contentKey": "VOC-036",
@@ -779,7 +779,7 @@
     "posCode": "v",
     "posLabel": "kata kerja",
     "verbGroup": "3",
-    "category": "Kata kerja dasar",
+    "category": "Kata kerja harian",
     "levelCode": "L2",
     "exampleJp": "毎日日本語を勉強します。",
     "exampleReading": "まいにち にほんご を べんきょう します。",
@@ -787,9 +787,9 @@
     "exampleTranslationId": "Setiap hari saya belajar bahasa Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "勉強する 勉強する べんきょうする benkyō suru benkyo suru belajar kata kerja dasar",
+    "searchText": "勉強する 勉強する べんきょうする benkyō suru benkyo suru belajar kata kerja harian",
     "status": "published",
-    "contentHash": "38079fe9887b3973736a64272d584ffdceb3487cc56cd5f11e69c1a529c7012d"
+    "contentHash": "af5eedd6e42a658a97a0a99c9c73c3efba628b16a42d7a12e8dc7fc45b791b02"
   },
   {
     "contentKey": "VOC-037",
@@ -801,7 +801,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L2",
     "exampleJp": "趣味は音楽を聞くことです。",
     "exampleReading": "しゅみ は おんがく を きく こと です。",
@@ -809,9 +809,9 @@
     "exampleTranslationId": "Hobi saya mendengarkan musik.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "音楽 音楽 おんがく ongaku ongaku musik hobi",
+    "searchText": "音楽 音楽 おんがく ongaku ongaku musik hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "65c88603e00745118eba7f25f8da53ff1dcc9fedab395b8a794a11578e3ec31d"
+    "contentHash": "d2582433b83fff9f36ab0a53a09f7a008de2f3cabd2e0e368575b36d208d274f"
   },
   {
     "contentKey": "VOC-038",
@@ -823,7 +823,7 @@
     "posCode": "adj-i",
     "posLabel": "kata sifat-i",
     "verbGroup": null,
-    "category": "Kata sifat-i",
+    "category": "Kata sifat",
     "levelCode": "L2",
     "exampleJp": "この部屋は大きいです。",
     "exampleReading": "この へや は おおきい です。",
@@ -831,9 +831,9 @@
     "exampleTranslationId": "Kamar ini besar.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "大きい 大きい おおきい ōkii okii besar kata sifat-i",
+    "searchText": "大きい 大きい おおきい ōkii okii besar kata sifat",
     "status": "published",
-    "contentHash": "8b1f740f2c781a09def6f0b46a19e6c8d4fce3789235d7ceda502ec296035211"
+    "contentHash": "dc74ce5dd455cd79e3308146580262af57f987f008779e4a34828f7f5d749f11"
   },
   {
     "contentKey": "VOC-039",
@@ -845,7 +845,7 @@
     "posCode": "adj-i",
     "posLabel": "kata sifat-i",
     "verbGroup": null,
-    "category": "Kata sifat-i",
+    "category": "Kata sifat",
     "levelCode": "L2",
     "exampleJp": "新しい靴を買いました。",
     "exampleReading": "あたらしい くつ を かいました。",
@@ -853,9 +853,9 @@
     "exampleTranslationId": "Saya membeli sepatu baru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "新しい 新しい あたらしい atarashii atarashii baru kata sifat-i",
+    "searchText": "新しい 新しい あたらしい atarashii atarashii baru kata sifat",
     "status": "published",
-    "contentHash": "a2c7b24b798b4e0ee806be6a5768707b9f6689679ab1fedd456397bfb0417372"
+    "contentHash": "119474819305cea444653304f8c960ac5787c6b18e9ccc70cfbbb9b03a836c08"
   },
   {
     "contentKey": "VOC-040",
@@ -867,7 +867,7 @@
     "posCode": "adj-i",
     "posLabel": "kata sifat-i",
     "verbGroup": null,
-    "category": "Kata sifat-i",
+    "category": "Kata sifat",
     "levelCode": "L2",
     "exampleJp": "この時計は高いです。",
     "exampleReading": "この とけい は たかい です。",
@@ -875,9 +875,9 @@
     "exampleTranslationId": "Jam tangan ini mahal.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "高い 高い たかい takai takai tinggi / mahal kata sifat-i",
+    "searchText": "高い 高い たかい takai takai tinggi / mahal kata sifat",
     "status": "published",
-    "contentHash": "0d75d8fe8a59ea34b84f036648668d8f91416699e7e9baa6d4e59ce3aeda3b51"
+    "contentHash": "9b6b7b39127e9dc801ab5fcf359bad8002d75c1a567ad067b88a85a8a95a8a9e"
   },
   {
     "contentKey": "VOC-041",
@@ -889,7 +889,7 @@
     "posCode": "adj-na",
     "posLabel": "kata sifat-na",
     "verbGroup": null,
-    "category": "Kata sifat-na",
+    "category": "Kata sifat",
     "levelCode": "L2",
     "exampleJp": "図書館は静かです。",
     "exampleReading": "としょかん は しずか です。",
@@ -897,9 +897,9 @@
     "exampleTranslationId": "Perpustakaan itu tenang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "静か 静か しずか shizuka shizuka tenang / sepi kata sifat-na",
+    "searchText": "静か 静か しずか shizuka shizuka tenang / sepi kata sifat",
     "status": "published",
-    "contentHash": "be7c4147ebec3db9d775ae606cbb23ac8db79fcfd91586defe314c9ed8c104f9"
+    "contentHash": "7da5f4a5b19b1f8aaeaa24278389a6b67f735dccaec1490e869ee6c1395bcfda"
   },
   {
     "contentKey": "VOC-042",
@@ -911,7 +911,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L2",
     "exampleJp": "いつも七時に起きます。",
     "exampleReading": "いつも しちじ に おきます。",
@@ -919,9 +919,9 @@
     "exampleTranslationId": "Saya selalu bangun jam tujuh.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いつも  いつも itsumo itsumo selalu kata keterangan",
+    "searchText": "いつも  いつも itsumo itsumo selalu kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "6823418f447900584384cdb14fe1074a2988c5d1a82a2cdc2146681bc27b7cb1"
+    "contentHash": "dfa28724b908e9bae37eab539bd874aefc74ff77308f9df136519e6953f16fd7"
   },
   {
     "contentKey": "VOC-043",
@@ -933,7 +933,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L2",
     "exampleJp": "日本語はとても面白いです。",
     "exampleReading": "にほんご は とても おもしろい です。",
@@ -941,9 +941,9 @@
     "exampleTranslationId": "Bahasa Jepang sangat menarik.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "とても  とても totemo totemo sangat kata keterangan",
+    "searchText": "とても  とても totemo totemo sangat kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "7d450a3b2b34d22af52abff4bc3b1c93c2702d437c7e057b725e73c89f8f5acb"
+    "contentHash": "f2abb69f0a7a12cef9b70df3a756cff25bdfb3a49cd5e5f2b94caefbb2d9f009"
   },
   {
     "contentKey": "VOC-044",
@@ -955,7 +955,7 @@
     "posCode": "pn",
     "posLabel": "kata tunjuk",
     "verbGroup": null,
-    "category": "Kata tunjuk",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L2",
     "exampleJp": "これは辞書です。",
     "exampleReading": "これ は じしょ です。",
@@ -963,9 +963,9 @@
     "exampleTranslationId": "Ini adalah kamus.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "これ  これ kore kore ini (benda dekat pembicara) kata tunjuk",
+    "searchText": "これ  これ kore kore ini (benda dekat pembicara) kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "6ad30a849181f836f91ce9e7d22f8f4f77646b0223d10724b7d67c69cdf5eab3"
+    "contentHash": "e5261cd17e9d08677886957fcdfcb217d083dfe81ea1e40834871d06574f978d"
   },
   {
     "contentKey": "VOC-045",
@@ -977,7 +977,7 @@
     "posCode": "pn",
     "posLabel": "kata tunjuk",
     "verbGroup": null,
-    "category": "Kata tunjuk",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L2",
     "exampleJp": "ここは教室です。",
     "exampleReading": "ここ は きょうしつ です。",
@@ -985,9 +985,9 @@
     "exampleTranslationId": "Di sini adalah ruang kelas.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ここ  ここ koko koko di sini kata tunjuk",
+    "searchText": "ここ  ここ koko koko di sini kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "3673c3f45564e8c158ff5b8eb32ab27b22dccd0b1a5344014e924d2ec2415350"
+    "contentHash": "6c4b07d24bd5df5220381009f88bb518032c8d467f7b71b822799e331848d2f0"
   },
   {
     "contentKey": "VOC-046",
@@ -999,7 +999,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L2",
     "exampleJp": "トイレはどこですか。",
     "exampleReading": "トイレ は どこ です か。",
@@ -1007,9 +1007,9 @@
     "exampleTranslationId": "Toilet di mana?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "どこ  どこ doko doko di mana kata tanya",
+    "searchText": "どこ  どこ doko doko di mana kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "4e50a48d819114303d61cafbf4a09ebfcb03ce1a84038b5ce4029c00b00632fd"
+    "contentHash": "32a0bf399f5838120a2b47477f17690d84a35ef7f21e35d653e0d8830bc676b4"
   },
   {
     "contentKey": "VOC-047",
@@ -1021,7 +1021,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Kata bantu hitung",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "りんごを一つください。",
     "exampleReading": "りんご を ひとつ ください。",
@@ -1029,9 +1029,9 @@
     "exampleTranslationId": "Tolong satu apel.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "一つ 一つ ひとつ hitotsu hitotsu satu buah kata bantu hitung",
+    "searchText": "一つ 一つ ひとつ hitotsu hitotsu satu buah angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "496e60840aa0339e7587d1972da42f09c05b2a482ffc4e161f6d727fdf1ad680"
+    "contentHash": "1fc41fc86e956f4d38c70ed35edaa3e5cd69308701eafe5c6d907a3c20c5aa52"
   },
   {
     "contentKey": "VOC-048",
@@ -1043,7 +1043,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Kata bantu hitung",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "一人で日本へ行きました。",
     "exampleReading": "ひとり で にほん へ いきました。",
@@ -1051,9 +1051,9 @@
     "exampleTranslationId": "Saya pergi ke Jepang sendirian.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "一人 一人 ひとり hitori hitori satu orang / sendirian kata bantu hitung",
+    "searchText": "一人 一人 ひとり hitori hitori satu orang / sendirian angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "008cf0d5b4a70f2f5ef386d06913e211d916ec4bce540362d16dff7f95d6042c"
+    "contentHash": "4f44bdfc5074d8a44d2a0b6a2ad7efbc16ea1a155984767925cfad7bae42d1d6"
   },
   {
     "contentKey": "VOC-049",
@@ -1065,7 +1065,7 @@
     "posCode": "conj",
     "posLabel": "kata penghubung",
     "verbGroup": null,
-    "category": "Kata penghubung dan kata lain",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L3",
     "exampleJp": "朝ごはんを食べました。そして、学校へ行きました。",
     "exampleReading": "あさごはん を たべました。そして、 がっこう へ いきました。",
@@ -1073,9 +1073,9 @@
     "exampleTranslationId": "Saya makan sarapan. Lalu pergi ke sekolah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "そして  そして soshite soshite lalu / kemudian / dan kata penghubung dan kata lain",
+    "searchText": "そして  そして soshite soshite lalu / kemudian / dan kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "c969de1d62fdc7a778aba71135768957b9872d76d762ff55844a7de70aa210c7"
+    "contentHash": "31f00415f13bad4d62967ea3dc700ee68bc9bd5b9537d421646a5d9d36199ce7"
   },
   {
     "contentKey": "VOC-050",
@@ -1087,7 +1087,7 @@
     "posCode": "adj-na",
     "posLabel": "kata sifat-na",
     "verbGroup": null,
-    "category": "Kata sifat-na",
+    "category": "Kata sifat",
     "levelCode": "L1",
     "exampleJp": "私は元気です。",
     "exampleReading": "わたし は げんき です。",
@@ -1095,9 +1095,9 @@
     "exampleTranslationId": "Saya sehat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "元気 元気 げんき genki genki sehat / bersemangat kata sifat-na",
+    "searchText": "元気 元気 げんき genki genki sehat / bersemangat kata sifat",
     "status": "published",
-    "contentHash": "31b717e639283d488567feff2497353cf34b772f266140c59bf131bc27e43be2"
+    "contentHash": "91936ab58727b9fb7c991e423eda3169274f1358d39274c1f8e0ed44b0e77626"
   },
   {
     "contentKey": "VOC-051",
@@ -1153,7 +1153,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "三時に起きます。",
     "exampleReading": "さんじ に おきます。",
@@ -1161,9 +1161,9 @@
     "exampleTranslationId": "Saya bangun jam tiga.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "三 三 さん san san tiga angka dan kata bantu bilangan lanjutan",
+    "searchText": "三 三 さん san san tiga angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "e3814cef6ada957e61872a0541dea8cb1acb91bd660375c6678276c86c997362"
+    "contentHash": "894677e9c2e8c9f48c940d2ba4237553d65979b8d194180b1941bc312ed0464e"
   },
   {
     "contentKey": "VOC-054",
@@ -1175,7 +1175,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "四月に桜を見ます。",
     "exampleReading": "しがつ に さくら を みます。",
@@ -1183,9 +1183,9 @@
     "exampleTranslationId": "Pada April saya melihat bunga sakura.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "四 四 し shi shi empat angka dan kata bantu bilangan lanjutan",
+    "searchText": "四 四 し shi shi empat angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "d4e06c0d84e5a04d50edad352f15f32d891d026871262962fde85ecb7dc33595"
+    "contentHash": "e1ef96732a7205771cfceabf49c044103c3cafe3e3deecf5ea6ea15c7e9ee75d"
   },
   {
     "contentKey": "VOC-055",
@@ -1197,7 +1197,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "五時に帰ります。",
     "exampleReading": "ごじ に かえります。",
@@ -1205,9 +1205,9 @@
     "exampleTranslationId": "Saya pulang jam lima.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "五 五 ご go go lima angka dan kata bantu bilangan lanjutan",
+    "searchText": "五 五 ご go go lima angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "3bd705b20125515408821982406192710110c170a4a77d556505406967bbd80b"
+    "contentHash": "0e72ac7700a78d06b33b789582d4e76ac8d12a68d025857e43382c92df505ad0"
   },
   {
     "contentKey": "VOC-056",
@@ -1219,7 +1219,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "ここに六人います。",
     "exampleReading": "ここに ろくにん います。",
@@ -1227,9 +1227,9 @@
     "exampleTranslationId": "Di sini ada enam orang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "六 六 ろく roku roku enam angka dan kata bantu bilangan lanjutan",
+    "searchText": "六 六 ろく roku roku enam angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "e16c24c0e1a5757dc921b18f68bdcdafbb26730073c869ec30d77c889f3c4e77"
+    "contentHash": "856896fe84d61cb7b66c93e1981ee928d842526941aceb9aa374a367d5ffa984"
   },
   {
     "contentKey": "VOC-057",
@@ -1241,7 +1241,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "七時に寝ます。",
     "exampleReading": "しちじ に ねます。",
@@ -1249,9 +1249,9 @@
     "exampleTranslationId": "Saya tidur jam tujuh.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "七 七 しち shichi shichi tujuh angka dan kata bantu bilangan lanjutan",
+    "searchText": "七 七 しち shichi shichi tujuh angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "636d563b788d5783af553bf450f396c446ba7dc8e5968268150bbfa3966cc14f"
+    "contentHash": "cc4c25a6f7500be250198f2635530250c210d62f78b065c53ca4c6ff911ffd5c"
   },
   {
     "contentKey": "VOC-058",
@@ -1263,7 +1263,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "八時半に会いましょう。",
     "exampleReading": "はちじはん に あいましょう。",
@@ -1271,9 +1271,9 @@
     "exampleTranslationId": "Mari bertemu pukul delapan tiga puluh.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "八 八 はち hachi hachi delapan angka dan kata bantu bilangan lanjutan",
+    "searchText": "八 八 はち hachi hachi delapan angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "e090ea930d1af959aa07562003b95b276e2b4ecf45e855b2f7258dd7d782941c"
+    "contentHash": "6f5962f9546c5e692698b5a25d63fd684478beb85abe5da9cfd3cd7f2c3b64ab"
   },
   {
     "contentKey": "VOC-059",
@@ -1285,7 +1285,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "九時に会社へ行きます。",
     "exampleReading": "くじ に かいしゃ へ いきます。",
@@ -1293,9 +1293,9 @@
     "exampleTranslationId": "Saya pergi ke kantor jam sembilan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "九 九 きゅう kyū kyu sembilan angka dan kata bantu bilangan lanjutan",
+    "searchText": "九 九 きゅう kyū kyu sembilan angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "e20adc0315086ce88ba0fe0e05759047d5e00c02f29ad57bd410e2d04eaf241f"
+    "contentHash": "40416256dc7c9e9789eb9fb785caefaba0aa72c47048e7658d7247bf96c252b1"
   },
   {
     "contentKey": "VOC-060",
@@ -1307,7 +1307,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L1",
     "exampleJp": "十円を拾いました。",
     "exampleReading": "じゅうえん を ひろいました。",
@@ -1315,9 +1315,9 @@
     "exampleTranslationId": "Saya memungut uang sepuluh yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "十 十 じゅう jū ju sepuluh angka dan kata bantu bilangan lanjutan",
+    "searchText": "十 十 じゅう jū ju sepuluh angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "08aad8e6642f6338cdf4332887c01c724158d091ca14dd01d4116c47256ee778"
+    "contentHash": "b452845a6f13ca96eb3a6fb1df53a678ac286fa92e71abbb2879d3eab56ff416"
   },
   {
     "contentKey": "VOC-061",
@@ -1329,7 +1329,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "十一時に帰ります。",
     "exampleReading": "じゅういちじ に かえります。",
@@ -1337,9 +1337,9 @@
     "exampleTranslationId": "Saya pulang jam sebelas.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "十一 十一 じゅういち jūichi juichi sebelas angka dan kata bantu bilangan lanjutan",
+    "searchText": "十一 十一 じゅういち jūichi juichi sebelas angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "a61fe3d39d7767abc77da50984153724974a9303692493777c90c3f6d55f3d9a"
+    "contentHash": "a6717be991ace3604842d1e57ea9418324314117052b706ec425bd7c401145d0"
   },
   {
     "contentKey": "VOC-062",
@@ -1351,7 +1351,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "十二時です。",
     "exampleReading": "じゅうにじ です。",
@@ -1359,9 +1359,9 @@
     "exampleTranslationId": "Sekarang jam dua belas.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "十二 十二 じゅうに jūni juni dua belas angka dan kata bantu bilangan lanjutan",
+    "searchText": "十二 十二 じゅうに jūni juni dua belas angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "13527dd71e03cc5cba3e9a8ee6b1e252b52cad808bcc81c19b0edb6be145d1f3"
+    "contentHash": "52a265e9eb17f6e18b760c2aad6f4fb36c8ca5e7c61dd33f3ba95796269de8a2"
   },
   {
     "contentKey": "VOC-063",
@@ -1373,7 +1373,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "二十円ください。",
     "exampleReading": "にじゅうえん ください。",
@@ -1381,9 +1381,9 @@
     "exampleTranslationId": "Tolong dua puluh yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "二十 二十 にじゅう nijū niju dua puluh angka dan kata bantu bilangan lanjutan",
+    "searchText": "二十 二十 にじゅう nijū niju dua puluh angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "bf3adc968a197212d1f32841c151daa346a07689cefae7a8acfb26ef86b6f36a"
+    "contentHash": "0330496e1b70195d9cf864e450ddff45c65c7f968ce2a1476bfacd0f54c4bfde"
   },
   {
     "contentKey": "VOC-064",
@@ -1395,7 +1395,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "二十一日に会いましょう。",
     "exampleReading": "にじゅういちにち に あいましょう。",
@@ -1403,9 +1403,9 @@
     "exampleTranslationId": "Mari bertemu tanggal dua puluh satu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "二十一 二十一 にじゅういち nijūichi nijuichi dua puluh satu angka dan kata bantu bilangan lanjutan",
+    "searchText": "二十一 二十一 にじゅういち nijūichi nijuichi dua puluh satu angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "de2af9d22b228fcf8d77859aa0f43e0ffb0423b73ced4bf5dc5d4380e32a9dd7"
+    "contentHash": "177cfbd8c3d38cec3e2caed82df4bc4077da31c72e6a68b71c52f9ba78f60ad3"
   },
   {
     "contentKey": "VOC-065",
@@ -1417,7 +1417,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "三十円の切符です。",
     "exampleReading": "さんじゅうえん の きっぷ です。",
@@ -1425,9 +1425,9 @@
     "exampleTranslationId": "Ini tiket tiga puluh yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "三十 三十 さんじゅう sanjū sanju tiga puluh angka dan kata bantu bilangan lanjutan",
+    "searchText": "三十 三十 さんじゅう sanjū sanju tiga puluh angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "6cd334f7575dde36b9176818e3c7e8a03b429515671063e27c4f20d8aeb2a8e3"
+    "contentHash": "7bbafc00d5824717de6bc69621ae2cd9ae58cdce60c5842eea80e86b310ffc80"
   },
   {
     "contentKey": "VOC-066",
@@ -1439,7 +1439,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "三十一日まで働きます。",
     "exampleReading": "さんじゅういちにち まで はたらきます。",
@@ -1447,9 +1447,9 @@
     "exampleTranslationId": "Saya bekerja sampai tanggal tiga puluh satu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "三十一 三十一 さんじゅういち sanjūichi sanjuichi tiga puluh satu angka dan kata bantu bilangan lanjutan",
+    "searchText": "三十一 三十一 さんじゅういち sanjūichi sanjuichi tiga puluh satu angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "753b77f48e121896035edeb16477bddf82864b87f719c14f8bf267c57102e04b"
+    "contentHash": "00dead26aa5ede907d801a40c95cb814438da81ae4378b5c0a53c706c8f110f9"
   },
   {
     "contentKey": "VOC-067",
@@ -1461,7 +1461,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "百円を持っています。",
     "exampleReading": "ひゃくえん を もっています。",
@@ -1469,9 +1469,9 @@
     "exampleTranslationId": "Saya membawa seratus yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "百 百 ひゃく hyaku hyaku seratus angka dan kata bantu bilangan lanjutan",
+    "searchText": "百 百 ひゃく hyaku hyaku seratus angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "98caeb0e65a42a59f5afdb86f36fc92ae75fa3f34335c9c9e9d69e848ff06703"
+    "contentHash": "fa92ae4ab20edbd79e00cb95719a8a95156d8c221c1381e5976e72fc0fa417f4"
   },
   {
     "contentKey": "VOC-068",
@@ -1483,7 +1483,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "千円札をください。",
     "exampleReading": "せんえんさつ を ください。",
@@ -1491,9 +1491,9 @@
     "exampleTranslationId": "Tolong selembar uang seribu yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "千 千 せん sen sen seribu angka dan kata bantu bilangan lanjutan",
+    "searchText": "千 千 せん sen sen seribu angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "2c73e253e42398d5eb2cbc1cc7fdd0d3265c04cafda5ac3967ba2626f8f231a1"
+    "contentHash": "8de0215109742dc808e32ec34d05914d8ae3190df8c24655b7c640c352ae9a4a"
   },
   {
     "contentKey": "VOC-069",
@@ -1505,7 +1505,7 @@
     "posCode": "num",
     "posLabel": "angka",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "一万円を貯金します。",
     "exampleReading": "いちまんえん を ちょきん します。",
@@ -1513,9 +1513,9 @@
     "exampleTranslationId": "Saya menabung sepuluh ribu yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "万 万 まん man man sepuluh ribu angka dan kata bantu bilangan lanjutan",
+    "searchText": "万 万 まん man man sepuluh ribu angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "6fed7915c45d33d8c2d7afca5187119cbaab7cf79c6bd2b006986d637df8d0ac"
+    "contentHash": "8840bb9826c9a9eb850ca6b8de92466052ddf5cdd28c34c51da259efd656ad9b"
   },
   {
     "contentKey": "VOC-070",
@@ -1527,7 +1527,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "百円玉をください。",
     "exampleReading": "ひゃくえんだま を ください。",
@@ -1535,9 +1535,9 @@
     "exampleTranslationId": "Tolong koin seratus yen.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "円 円 えん en en yen (mata uang Jepang) angka dan kata bantu bilangan lanjutan",
+    "searchText": "円 円 えん en en yen (mata uang Jepang) angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "9dc813bff63a4f5676e3fe5363a29e1d170fac04298627be6cdc01af34bda451"
+    "contentHash": "8ea916b68f91b8463a85c1c1fbbcc22b36238822af75a4b70c6ed3f0638f6021"
   },
   {
     "contentKey": "VOC-071",
@@ -1549,7 +1549,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "三名の学生が来ました。",
     "exampleReading": "さんめい の がくせい が きました。",
@@ -1557,9 +1557,9 @@
     "exampleTranslationId": "Tiga siswa datang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "名 名 めい mei mei kata bantu bilangan untuk orang (sopan) angka dan kata bantu bilangan lanjutan",
+    "searchText": "名 名 めい mei mei kata bantu bilangan untuk orang (sopan) angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "f6a0361f0fb9e49ff6fe0dee67d7d40cb06c90f9162adf764a511c9f7fe2d688"
+    "contentHash": "5cfbdb7fbe2ccd2a9b2a3e278cf92549d20774bf44234892a788dd5338f5a1d1"
   },
   {
     "contentKey": "VOC-072",
@@ -1571,7 +1571,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "切符を二枚ください。",
     "exampleReading": "きっぷ を にまい ください。",
@@ -1579,9 +1579,9 @@
     "exampleTranslationId": "Tolong dua tiket.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "枚 枚 まい mai mai kata bantu bilangan untuk benda pipih / tipis angka dan kata bantu bilangan lanjutan",
+    "searchText": "枚 枚 まい mai mai kata bantu bilangan untuk benda pipih / tipis angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "59a633d1a471685ac988754356b0dd744f6d854ef95360fc5c516cfb9a77fa3b"
+    "contentHash": "5350f9052b15dd7c498a9208ffcbdedeaf4802e56e08196afc24ad5177d6cc82"
   },
   {
     "contentKey": "VOC-073",
@@ -1593,7 +1593,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "猫を一匹飼っています。",
     "exampleReading": "ねこ を いっぴき かっています。",
@@ -1601,9 +1601,9 @@
     "exampleTranslationId": "Saya memelihara seekor kucing.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "匹 匹 ひき hiki hiki kata bantu bilangan untuk hewan kecil angka dan kata bantu bilangan lanjutan",
+    "searchText": "匹 匹 ひき hiki hiki kata bantu bilangan untuk hewan kecil angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "5e006b147cc2ef565ca0509d0f4d17b44c18176a9c30d9b75fb85398e01e0b37"
+    "contentHash": "95a3d2739d8899bf499e4d71947226806799997151619df4202833dc388caf47"
   },
   {
     "contentKey": "VOC-074",
@@ -1615,7 +1615,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "三階に住んでいます。",
     "exampleReading": "さんかい に すんで います。",
@@ -1623,9 +1623,9 @@
     "exampleTranslationId": "Saya tinggal di lantai tiga.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "階 階 かい kai kai kata bantu bilangan untuk lantai / tingkat angka dan kata bantu bilangan lanjutan",
+    "searchText": "階 階 かい kai kai kata bantu bilangan untuk lantai / tingkat angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "8e48781e573e362abda5db1a8ed2b3c2799b3046c075882d62d26fb7762c5cc3"
+    "contentHash": "61cb47228618b67d40361fb4a99d815579e2afd5bf12ac9d6ff71de741e9f64e"
   },
   {
     "contentKey": "VOC-075",
@@ -1637,7 +1637,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "五分前に着きました。",
     "exampleReading": "ごふんまえ に つきました。",
@@ -1645,9 +1645,9 @@
     "exampleTranslationId": "Saya tiba lima menit yang lalu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "分 分 ふん fun fun kata bantu bilangan untuk menit angka dan kata bantu bilangan lanjutan",
+    "searchText": "分 分 ふん fun fun kata bantu bilangan untuk menit angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "2fcb93ab3bc8c3faf5e248b840287a415146c2aadfef2843863804cff031299b"
+    "contentHash": "920037d1fb76a26493f2996d0bf68bbc5a3959ef539c219495bd89111a2a940a"
   },
   {
     "contentKey": "VOC-076",
@@ -1659,7 +1659,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "時間が少しあります。",
     "exampleReading": "じかん が すこし あります。",
@@ -1667,9 +1667,9 @@
     "exampleTranslationId": "Saya punya sedikit waktu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "時間 時間 じかん jikan jikan waktu / jam (lama waktu) angka dan kata bantu bilangan lanjutan",
+    "searchText": "時間 時間 じかん jikan jikan waktu / jam (lama waktu) angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "45a256ef0af4d0edb5a4bc3f969a23007e5bf601cef8d60fa705ac5ec2af3c01"
+    "contentHash": "825c1bb88695e5475d1bdcd7339fdc9cdd7daf5c9a092983cfd932b83ae30d27"
   },
   {
     "contentKey": "VOC-077",
@@ -1681,7 +1681,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L2",
     "exampleJp": "りんごはいくつありますか。",
     "exampleReading": "りんご は いくつ あります か。",
@@ -1689,9 +1689,9 @@
     "exampleTranslationId": "Ada berapa apel?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いくつ  いくつ ikutsu ikutsu berapa banyak / berapa buah angka dan kata bantu bilangan lanjutan",
+    "searchText": "いくつ  いくつ ikutsu ikutsu berapa banyak / berapa buah angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "c5f2dc2af9b738249606da2943fb5d198c6327004fb870615e0bdabe02e7609b"
+    "contentHash": "ae2de74b335bd18dbb7fbddc9ad6bdefb84c8920e8c05a0538ad080e8b428002"
   },
   {
     "contentKey": "VOC-078",
@@ -1703,7 +1703,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "鉛筆を一本ください。",
     "exampleReading": "えんぴつ を いっぽん ください。",
@@ -1711,9 +1711,9 @@
     "exampleTranslationId": "Tolong satu pensil.",
     "usageNote": "本 dipakai untuk benda panjang, misalnya pensil dan botol.",
     "reviewNote": null,
-    "searchText": "一本 一本 いっぽん ippon ippon satu benda panjang (kata bantu 本) angka dan kata bantu bilangan lanjutan",
+    "searchText": "一本 一本 いっぽん ippon ippon satu benda panjang (kata bantu 本) angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "d273ee5c148706875b8a04092579060b13706859dc02204e9120e26157d065d7"
+    "contentHash": "9b38bf2dcc0dcc026984ea47cd61650e219f78cf3e5f1c9688aeacedd39a7e2a"
   },
   {
     "contentKey": "VOC-079",
@@ -1725,7 +1725,7 @@
     "posCode": "ctr",
     "posLabel": "kata bantu hitung",
     "verbGroup": null,
-    "category": "Angka dan kata bantu bilangan lanjutan",
+    "category": "Angka dan kata bantu bilangan",
     "levelCode": "L3",
     "exampleJp": "子供が二人います。",
     "exampleReading": "こども が ふたり います。",
@@ -1733,9 +1733,9 @@
     "exampleTranslationId": "Ada dua anak.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "二人 二人 ふたり futari futari dua orang angka dan kata bantu bilangan lanjutan",
+    "searchText": "二人 二人 ふたり futari futari dua orang angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "4a164f385315cae066ab97ea73967e798bad88362d87c41a8c58456ae827be4c"
+    "contentHash": "fb6e263f0d6fc5b86e13ec022d300228ad5f4997d4f2bd2084143cca8abce475"
   },
   {
     "contentKey": "VOC-080",
@@ -2957,7 +2957,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "父は医者です。",
     "exampleReading": "ちち は いしゃ です。",
@@ -2965,9 +2965,9 @@
     "exampleTranslationId": "Ayah saya dokter.",
     "usageNote": "父は自分の父について言うときに使います。",
     "reviewNote": null,
-    "searchText": "父 父 ちち chichi chichi ayah (sendiri) keluarga dan orang",
+    "searchText": "父 父 ちち chichi chichi ayah (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "80167008e139f7b3582f6cdc82c666bdae530ab1cde85eb4dc7584c4997fbdfe"
+    "contentHash": "5a7baec09815fc4be405dec7936e9ec2562332df6e6f1c01ce27d97d673240aa"
   },
   {
     "contentKey": "VOC-136",
@@ -2979,7 +2979,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "お父さんは会社員です。",
     "exampleReading": "おとうさん は かいしゃいん です。",
@@ -2987,9 +2987,9 @@
     "exampleTranslationId": "Ayah adalah pegawai perusahaan.",
     "usageNote": "お父さんは、相手の父や丁寧に言うときに使います。",
     "reviewNote": null,
-    "searchText": "お父さん お父さん おとうさん otōsan otosan ayah (sopan) keluarga dan orang",
+    "searchText": "お父さん お父さん おとうさん otōsan otosan ayah (sopan) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "14b73ae36b94910ba163e9a66e3fbdf6ceb39b66c03d1d47657227c9fff9012f"
+    "contentHash": "86e7493bccd5179b8d319c560e2ed99ffdd72cd062c25a471c1c838f206c894b"
   },
   {
     "contentKey": "VOC-137",
@@ -3001,7 +3001,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "お母さんは先生です。",
     "exampleReading": "おかあさん は せんせい です。",
@@ -3009,9 +3009,9 @@
     "exampleTranslationId": "Ibu adalah guru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お母さん お母さん おかあさん okāsan okasan ibu (sopan) keluarga dan orang",
+    "searchText": "お母さん お母さん おかあさん okāsan okasan ibu (sopan) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "63d55c433593864f49fbdcdce5b67680da0a97944db9c3fb3968aec2c2ee4ecb"
+    "contentHash": "05d78f0374f53fe7ec92d356f7466eff8f5b0c9a3962d7528268edd281ee76dd"
   },
   {
     "contentKey": "VOC-138",
@@ -3023,7 +3023,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "兄は大学生です。",
     "exampleReading": "あに は だいがくせい です。",
@@ -3031,9 +3031,9 @@
     "exampleTranslationId": "Kakak laki-laki saya mahasiswa.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "兄 兄 あに ani ani kakak laki-laki (sendiri) keluarga dan orang",
+    "searchText": "兄 兄 あに ani ani kakak laki-laki (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "48c2e749145ec4bc53e999be90c914cceae538d97fd42179f4d0bb2ded4146cb"
+    "contentHash": "e57af0fd2b21d3fa27422ac167868662e0d2ffe231d867369478826561399ac3"
   },
   {
     "contentKey": "VOC-139",
@@ -3045,7 +3045,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "姉は東京に住んでいます。",
     "exampleReading": "あね は とうきょう に すんで います。",
@@ -3053,9 +3053,9 @@
     "exampleTranslationId": "Kakak perempuan saya tinggal di Tokyo.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "姉 姉 あね ane ane kakak perempuan (sendiri) keluarga dan orang",
+    "searchText": "姉 姉 あね ane ane kakak perempuan (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "f55cc3cf08da3aeb53c55c019e3990cbdcb925bf95d6d352c149c5254fa8c10f"
+    "contentHash": "fa359de3c7640fb9e23784fb2cfbafb2606ee352f29d9e862cb932f439f051f2"
   },
   {
     "contentKey": "VOC-140",
@@ -3067,7 +3067,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "弟は高校生です。",
     "exampleReading": "おとうと は こうこうせい です。",
@@ -3075,9 +3075,9 @@
     "exampleTranslationId": "Adik laki-laki saya siswa SMA.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "弟 弟 おとうと otōto ototo adik laki-laki (sendiri) keluarga dan orang",
+    "searchText": "弟 弟 おとうと otōto ototo adik laki-laki (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "786b25fa275f76f1d54b65fe2a6f18b3769ebb39f68575b594e3bd7fd97476ca"
+    "contentHash": "6c99755d4b510afa174f5e08c5485bee4a66fa5aa386859ca7c2a25b6f886709"
   },
   {
     "contentKey": "VOC-141",
@@ -3089,7 +3089,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "妹は中学生です。",
     "exampleReading": "いもうと は ちゅうがくせい です。",
@@ -3097,9 +3097,9 @@
     "exampleTranslationId": "Adik perempuan saya siswa SMP.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "妹 妹 いもうと imōto imoto adik perempuan (sendiri) keluarga dan orang",
+    "searchText": "妹 妹 いもうと imōto imoto adik perempuan (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "6c67d347e6198f87c5eba18483a4a6b35c968c26604ff30ff1819054c14f2f1a"
+    "contentHash": "acbfa1b699e1280c5a67085ea219481f3ebc6ae9ea93a6f5a988a4da97984c85"
   },
   {
     "contentKey": "VOC-142",
@@ -3111,7 +3111,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "子供が公園で遊びます。",
     "exampleReading": "こども が こうえん で あそびます。",
@@ -3119,9 +3119,9 @@
     "exampleTranslationId": "Anak bermain di taman.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "子供 子供 こども kodomo kodomo anak keluarga dan orang",
+    "searchText": "子供 子供 こども kodomo kodomo anak keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "b51ecb493ae2e7e800c09be0a4207ed974aa765c9a779fca26eefdea580da9db"
+    "contentHash": "63f09fac3a1fad2f6c9974e49b6da456653015c35501e0ba13f0b952005750c6"
   },
   {
     "contentKey": "VOC-143",
@@ -3133,7 +3133,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "友達と映画を見ます。",
     "exampleReading": "ともだち と えいが を みます。",
@@ -3141,9 +3141,9 @@
     "exampleTranslationId": "Saya menonton film bersama teman.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "友達 友達 ともだち tomodachi tomodachi teman keluarga dan orang",
+    "searchText": "友達 友達 ともだち tomodachi tomodachi teman keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "fb5e0cf6dea977133fc9cf8587f84977cdcbe3e8099748645aad23ab5f1c11c1"
+    "contentHash": "e46f5da944ffb08c8c91bca49e39a514ed99ad8df60022e07182a9e0ed8a6cbe"
   },
   {
     "contentKey": "VOC-144",
@@ -3155,7 +3155,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L2",
     "exampleJp": "医者になりたいです。",
     "exampleReading": "いしゃ に なりたい です。",
@@ -3163,9 +3163,9 @@
     "exampleTranslationId": "Saya ingin menjadi dokter.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "医者 医者 いしゃ isha isha dokter keluarga dan orang",
+    "searchText": "医者 医者 いしゃ isha isha dokter keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "0e2096981c070c9db14b8b39141659d78b4f33048fc0325f4a3d69efe6d93153"
+    "contentHash": "d783fc30b0313dac2d8197419cf6d82834ba60a1e139ceb9131214e4e4ac5164"
   },
   {
     "contentKey": "VOC-145",
@@ -3177,7 +3177,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L2",
     "exampleJp": "姉は看護師です。",
     "exampleReading": "あね は かんごし です。",
@@ -3185,9 +3185,9 @@
     "exampleTranslationId": "Kakak perempuan saya perawat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "看護師 看護師 かんごし kangoshi kangoshi perawat keluarga dan orang",
+    "searchText": "看護師 看護師 かんごし kangoshi kangoshi perawat keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "2231c5a6ee102b3e1bd185776f34cc1630bd21586ff0c2bf08b4d1f701157558"
+    "contentHash": "31e2fb816c3f3fdd2b21c7bcd472bfff1c16ba0fced334fce05c35dde4a03db6"
   },
   {
     "contentKey": "VOC-146",
@@ -3199,7 +3199,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L2",
     "exampleJp": "彼女は歌手です。",
     "exampleReading": "かのじょ は かしゅ です。",
@@ -3207,9 +3207,9 @@
     "exampleTranslationId": "Dia adalah penyanyi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "歌手 歌手 かしゅ kashu kashu penyanyi keluarga dan orang",
+    "searchText": "歌手 歌手 かしゅ kashu kashu penyanyi keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "55e2a0cb08533e6e110acb289741c589f19b59dbb9a49c8bc9a82882a3fb70ac"
+    "contentHash": "80865034848e4fdee9c205c9787ce5f263b0f96d0b47c57cbebb09281b215208"
   },
   {
     "contentKey": "VOC-147",
@@ -4673,7 +4673,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "ありがとう、助かりました。",
     "exampleReading": "ありがとう、 たすかりました。",
@@ -4681,9 +4681,9 @@
     "exampleTranslationId": "Terima kasih, tertolong sekali.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ありがとう  ありがとう arigatō arigato terima kasih (akrab) ungkapan sehari-hari",
+    "searchText": "ありがとう  ありがとう arigatō arigato terima kasih (akrab) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "d375365658f6aea02df9b05c04d54ae914da31576acaca8602ad56b83e19e13b"
+    "contentHash": "d6e00669a80f5605b56c749f36d3f0fb3d4d25a04b764e3b6fbfd6d05f3fc4d0"
   },
   {
     "contentKey": "VOC-214",
@@ -4695,7 +4695,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "ごめんなさい、遅れました。",
     "exampleReading": "ごめんなさい、 おくれました。",
@@ -4703,9 +4703,9 @@
     "exampleTranslationId": "Maaf, saya terlambat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ごめんなさい  ごめんなさい gomennasai gomennasai maaf (sopan) ungkapan sehari-hari",
+    "searchText": "ごめんなさい  ごめんなさい gomennasai gomennasai maaf (sopan) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "2fe933c522e935d4fe9c2594d872482e00dec0ecce7f061f96265cdfe6aeef08"
+    "contentHash": "644628b7bf569e90e9a6a0f7e0478c635b0e4ab3523a0fe0e63b04539c1472be"
   },
   {
     "contentKey": "VOC-215",
@@ -4717,7 +4717,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "切符をお願いします。",
     "exampleReading": "きっぷ を おねがいします。",
@@ -4725,9 +4725,9 @@
     "exampleTranslationId": "Tolong tiketnya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お願いします お願いします おねがいします onegaishimasu onegaishimasu tolong / saya mohon (sopan) ungkapan sehari-hari",
+    "searchText": "お願いします お願いします おねがいします onegaishimasu onegaishimasu tolong / saya mohon (sopan) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "6b1321114c4c47cfda5e9f1431cccc0fc033e644fa6d6521ec2ff04c1c48456d"
+    "contentHash": "7d8d7dce1dce21522e9c658df2e6aa2face6eaaf63d2c4af06f0e5849149a61c"
   },
   {
     "contentKey": "VOC-216",
@@ -4739,7 +4739,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "はじめまして。よろしくお願いします。",
     "exampleReading": "はじめまして。 よろしく おねがいします。",
@@ -4747,9 +4747,9 @@
     "exampleTranslationId": "Senang berkenalan. Mohon bantuannya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "よろしくお願いします よろしくお願いします よろしくおねがいします yoroshiku onegaishimasu yoroshiku onegaishimasu mohon bantuannya / senang berkenalan ungkapan sehari-hari",
+    "searchText": "よろしくお願いします よろしくお願いします よろしくおねがいします yoroshiku onegaishimasu yoroshiku onegaishimasu mohon bantuannya / senang berkenalan salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "82a66da44616afc5e08fbf348b2be2b4c74fcf57ba1aef7e828cf9d4c38efefe"
+    "contentHash": "168fd1801e5b866c5d0766e3cc08ee60e8d313cc7348f40d5e632e4e8565df74"
   },
   {
     "contentKey": "VOC-217",
@@ -4761,7 +4761,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "はじめまして、私はアリです。",
     "exampleReading": "はじめまして、 わたし は アリ です。",
@@ -4769,9 +4769,9 @@
     "exampleTranslationId": "Senang berkenalan, saya Ari.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "はじめまして  はじめまして hajimemashite hajimemashite senang berkenalan (pertama bertemu) ungkapan sehari-hari",
+    "searchText": "はじめまして  はじめまして hajimemashite hajimemashite senang berkenalan (pertama bertemu) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "ee1ff2ad5d7675fd5c3346f377cff6089dbc95ec8295034e46f6af54b9e821c6"
+    "contentHash": "9956a822160354d80a28e2aa685f702d3271d00c138a594956a73f69d05bba1a"
   },
   {
     "contentKey": "VOC-218",
@@ -4783,7 +4783,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "いただきます。",
     "exampleReading": "いただきます。",
@@ -4791,9 +4791,9 @@
     "exampleTranslationId": "Selamat makan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いただきます  いただきます itadakimasu itadakimasu selamat makan (sebelum makan) ungkapan sehari-hari",
+    "searchText": "いただきます  いただきます itadakimasu itadakimasu selamat makan (sebelum makan) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "40785785d3aeb6f8baec84ad4a75f18c9b84f897a02068e34a192fda0fcdd292"
+    "contentHash": "ddd80f5dabd0834a476f510bfe7c0954e45c6e40ba94e557097c006ce4268ff0"
   },
   {
     "contentKey": "VOC-219",
@@ -4805,7 +4805,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L2",
     "exampleJp": "ごちそうさまでした。おいしかったです。",
     "exampleReading": "ごちそうさまでした。 おいしかった です。",
@@ -4813,9 +4813,9 @@
     "exampleTranslationId": "Terima kasih atas makanannya. Enak sekali.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ごちそうさまでした  ごちそうさまでした gochisōsama deshita gochisosama deshita terima kasih atas makanannya (sesudah makan) ungkapan sehari-hari",
+    "searchText": "ごちそうさまでした  ごちそうさまでした gochisōsama deshita gochisosama deshita terima kasih atas makanannya (sesudah makan) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "fe212ee13182484b569d88032ed7aef6c2a20201274e158b19458ddaec84574f"
+    "contentHash": "8d3fa532085b41b3a4b573fc7e30dd328225e6b7acbb68a77a2ca8bd449f096d"
   },
   {
     "contentKey": "VOC-220",
@@ -4827,7 +4827,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "おやすみなさい、また明日。",
     "exampleReading": "おやすみなさい、 また あした。",
@@ -4835,9 +4835,9 @@
     "exampleTranslationId": "Selamat tidur, sampai besok.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "おやすみなさい  おやすみなさい oyasuminasai oyasuminasai selamat tidur ungkapan sehari-hari",
+    "searchText": "おやすみなさい  おやすみなさい oyasuminasai oyasuminasai selamat tidur salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "5051b071d16ef80a01b61b1c50e618ba45e8a8516d7e804b500c4063ac34e86a"
+    "contentHash": "2751bb1c9b02f54fcc55b9ec04eea9f1ccfd65cb8ccde84664995055b3236f25"
   },
   {
     "contentKey": "VOC-221",
@@ -7731,7 +7731,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "祖父は日本にいます。",
     "exampleReading": "そふ は にほん に います。",
@@ -7739,9 +7739,9 @@
     "exampleTranslationId": "Kakek saya ada di Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "祖父 祖父 そふ sofu sofu kakek (sendiri) keluarga dan orang",
+    "searchText": "祖父 祖父 そふ sofu sofu kakek (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "ea9c0b35a604e19028d73b26c50b2691d9f7dcf7e9721d4832dd3ef5937c7cc4"
+    "contentHash": "0f9b5cacbf7aeabb0b3a1f704f8d12668a6eb984cb1e03a3bc4f77365819eef0"
   },
   {
     "contentKey": "VOC-353",
@@ -7753,7 +7753,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "祖母は料理が上手です。",
     "exampleReading": "そぼ は りょうり が じょうず です。",
@@ -7761,9 +7761,9 @@
     "exampleTranslationId": "Nenek saya pandai memasak.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "祖母 祖母 そぼ sobo sobo nenek (sendiri) keluarga dan orang",
+    "searchText": "祖母 祖母 そぼ sobo sobo nenek (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "15de2f28e84da7668e91aa9fcab555ee3664dc7435aae32c7be25fa85b94193a"
+    "contentHash": "f52fcbfec3e0fcf543c2f7ccc3b46ff6d1f9ddf58ddf0d78283c4d1fa2fe86ce"
   },
   {
     "contentKey": "VOC-354",
@@ -7775,7 +7775,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "おじいさんは公園にいます。",
     "exampleReading": "おじいさん は こうえん に います。",
@@ -7783,9 +7783,9 @@
     "exampleTranslationId": "Kakek ada di taman.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "おじいさん  おじいさん ojīsan ojisan kakek (sopan) keluarga dan orang",
+    "searchText": "おじいさん  おじいさん ojīsan ojisan kakek (sopan) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "4c4dd1c9faeb0ea1f5e442e21b50cfac327a116bf54a388d7764dd0ae965c6ff"
+    "contentHash": "1278069206985ff97db2dfb5717c1924380ce6f8f655a7081a4aff92b8623b99"
   },
   {
     "contentKey": "VOC-355",
@@ -7797,7 +7797,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "おばあさんは家にいます。",
     "exampleReading": "おばあさん は いえ に います。",
@@ -7805,9 +7805,9 @@
     "exampleTranslationId": "Nenek ada di rumah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "おばあさん  おばあさん obāsan obasan nenek (sopan) keluarga dan orang",
+    "searchText": "おばあさん  おばあさん obāsan obasan nenek (sopan) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "5892ac17fcf78aeaef739ab86720cd30fb3ce65f7aa2d5237f1320604c71eb42"
+    "contentHash": "c61cb94f3d68cf1af0ae4c24343f6762c92c77f36c1eb0c1abe29d6725c23f6d"
   },
   {
     "contentKey": "VOC-356",
@@ -7819,7 +7819,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "両親は東京に住んでいます。",
     "exampleReading": "りょうしん は とうきょう に すんで います。",
@@ -7827,9 +7827,9 @@
     "exampleTranslationId": "Kedua orang tua saya tinggal di Tokyo.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "両親 両親 りょうしん ryōshin ryoshin kedua orang tua keluarga dan orang",
+    "searchText": "両親 両親 りょうしん ryōshin ryoshin kedua orang tua keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "217a1081a44eacd3c86f484c10b2a0302cd351fa65252544df6ce4131761c5ef"
+    "contentHash": "73eb63370ec51e116200d34cf4b90abfad53d150ea4ffe8a0e2fb87edd63aebb"
   },
   {
     "contentKey": "VOC-357",
@@ -7841,7 +7841,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "息子は学生です。",
     "exampleReading": "むすこ は がくせい です。",
@@ -7849,9 +7849,9 @@
     "exampleTranslationId": "Anak laki-laki saya pelajar.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "息子 息子 むすこ musuko musuko anak laki-laki (sendiri) keluarga dan orang",
+    "searchText": "息子 息子 むすこ musuko musuko anak laki-laki (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "64b3921c67c595618a5ea654205fcba1a55d39b4ee7740a17ad55caf6c5b768f"
+    "contentHash": "00fcc6030a59ef47fca3f74922627d10f852e7068eedfbcf75fd97b545754a9d"
   },
   {
     "contentKey": "VOC-358",
@@ -7863,7 +7863,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "娘は大学生です。",
     "exampleReading": "むすめ は だいがくせい です。",
@@ -7871,9 +7871,9 @@
     "exampleTranslationId": "Anak perempuan saya mahasiswa.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "娘 娘 むすめ musume musume anak perempuan (sendiri) keluarga dan orang",
+    "searchText": "娘 娘 むすめ musume musume anak perempuan (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "04d8dea442c06811e18f3e3d648e68f50872d6d1dfea8ec1b73f6f5211bf3f49"
+    "contentHash": "11124e51e4ab47f5e568f1df2045f65e978550732ca94ddad45abdf195304f15"
   },
   {
     "contentKey": "VOC-359",
@@ -7885,7 +7885,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "赤ちゃんは寝ています。",
     "exampleReading": "あかちゃん は ねて います。",
@@ -7893,9 +7893,9 @@
     "exampleTranslationId": "Bayi sedang tidur.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "赤ちゃん 赤ちゃん あかちゃん akachan akachan bayi keluarga dan orang",
+    "searchText": "赤ちゃん 赤ちゃん あかちゃん akachan akachan bayi keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "487795046b83d971d0a8b94b9fdd9ae8cde922ccdefb53266ba9e44f2e95b599"
+    "contentHash": "a24e4d42d5debd9a115237fc772b3aac1fea9f8bc6fc6d9dfa7cf096650dd375"
   },
   {
     "contentKey": "VOC-360",
@@ -7907,7 +7907,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "夫は会社員です。",
     "exampleReading": "おっと は かいしゃいん です。",
@@ -7915,9 +7915,9 @@
     "exampleTranslationId": "Suami saya pegawai perusahaan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "夫 夫 おっと otto otto suami (sendiri) keluarga dan orang",
+    "searchText": "夫 夫 おっと otto otto suami (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "cabfe8f61c8bec052a9db4e45dd9582b8755201062d0e7ecdfc7166d02bd1863"
+    "contentHash": "3bd74b0b2492c61e2fe152ad7ea5b94134aee138450036eee3c10c10ee910c32"
   },
   {
     "contentKey": "VOC-361",
@@ -7929,7 +7929,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "妻は先生です。",
     "exampleReading": "つま は せんせい です。",
@@ -7937,9 +7937,9 @@
     "exampleTranslationId": "Istri saya guru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "妻 妻 つま tsuma tsuma istri (sendiri) keluarga dan orang",
+    "searchText": "妻 妻 つま tsuma tsuma istri (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "ccb579854647f3f2da9f271549184199c280998e5fa1c77e171d3d322ec14a4a"
+    "contentHash": "533120cdfda1552dfd1dcb3e70eaa4bf5e0404c5abde6f2ee6e29469fdbfd918"
   },
   {
     "contentKey": "VOC-362",
@@ -7951,7 +7951,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Keluarga dan orang",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "夫婦は日本人です。",
     "exampleReading": "ふうふ は にほんじん です。",
@@ -7959,9 +7959,9 @@
     "exampleTranslationId": "Suami istri itu orang Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "夫婦 夫婦 ふうふ fūfu fufu suami istri keluarga dan orang",
+    "searchText": "夫婦 夫婦 ふうふ fūfu fufu suami istri keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "7a27e21bb6e329392fb516424b6d6ddd044f4b2dce45ff156989af2827900251"
+    "contentHash": "bb33880643e5addac254f59954ebbddec5eb885a14dbb7af891d8153da023999"
   },
   {
     "contentKey": "VOC-363",
@@ -7973,7 +7973,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "姉は大学生です。",
     "exampleReading": "あね は だいがくせい です。",
@@ -7981,9 +7981,9 @@
     "exampleTranslationId": "Kakak perempuan saya mahasiswa.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "大学生 大学生 だいがくせい daigakusei daigakusei mahasiswa orang dan pekerjaan",
+    "searchText": "大学生 大学生 だいがくせい daigakusei daigakusei mahasiswa keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "3e3d6f372e3a880ab0e576db5daf7afe460b6bef406909dda20e21e0003aff46"
+    "contentHash": "969a747c6cd07bf4d330aab090848c26859bcc66865b0776c93518ab313426d4"
   },
   {
     "contentKey": "VOC-364",
@@ -7995,7 +7995,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "弟は高校生です。",
     "exampleReading": "おとうと は こうこうせい です。",
@@ -8003,9 +8003,9 @@
     "exampleTranslationId": "Adik laki-laki saya siswa SMA.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "高校生 高校生 こうこうせい kōkōsei kokosei siswa sekolah menengah atas orang dan pekerjaan",
+    "searchText": "高校生 高校生 こうこうせい kōkōsei kokosei siswa sekolah menengah atas keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "81381e880555feeb70730af785f2fa54977a567eb6dba21c3dbf7ab45e42508e"
+    "contentHash": "2c1f70c85d008dda0f2691f8fb6248fbebef82b84676c5b81b21c0e2a197c28f"
   },
   {
     "contentKey": "VOC-365",
@@ -8017,7 +8017,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "妹は中学生です。",
     "exampleReading": "いもうと は ちゅうがくせい です。",
@@ -8025,9 +8025,9 @@
     "exampleTranslationId": "Adik perempuan saya siswa SMP.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "中学生 中学生 ちゅうがくせい chūgakusei chugakusei siswa sekolah menengah pertama orang dan pekerjaan",
+    "searchText": "中学生 中学生 ちゅうがくせい chūgakusei chugakusei siswa sekolah menengah pertama keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "e945a4311db5ee5ba7096164cd44df59fcf8d7308e4349de291b130b4352e1b1"
+    "contentHash": "71d73494e00203f40d162f41d5ad1bd9c294901113a3d75f7aa45f349491ffa6"
   },
   {
     "contentKey": "VOC-366",
@@ -8039,7 +8039,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "父は銀行員です。",
     "exampleReading": "ちち は ぎんこういん です。",
@@ -8047,9 +8047,9 @@
     "exampleTranslationId": "Ayah saya pegawai bank.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "銀行員 銀行員 ぎんこういん ginkōin ginkoin pegawai bank orang dan pekerjaan",
+    "searchText": "銀行員 銀行員 ぎんこういん ginkōin ginkoin pegawai bank keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "f5e2b0e4f650fcb8fb726402173511c1678b7db4c5c4f819f57b182622d5cb56"
+    "contentHash": "9e6d7b87fe2c8b1373bf6cbae3333caa9bc1fe6c97fa3ea326887bae27cd0584"
   },
   {
     "contentKey": "VOC-367",
@@ -8061,7 +8061,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "彼は警察官です。",
     "exampleReading": "かれ は けいさつかん です。",
@@ -8069,9 +8069,9 @@
     "exampleTranslationId": "Dia adalah polisi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "警察官 警察官 けいさつかん keisatsukan keisatsukan polisi / petugas polisi orang dan pekerjaan",
+    "searchText": "警察官 警察官 けいさつかん keisatsukan keisatsukan polisi / petugas polisi keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "f5ab8b1021687ff407f31f6a2b89758ad28ee0f7340d72b68fca396c5dc63bd0"
+    "contentHash": "c93b0ef2f368108f133bb49a48fa91ef37e2892f38aef1ed88677b0dd9d51a67"
   },
   {
     "contentKey": "VOC-368",
@@ -8083,7 +8083,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "姉は店員です。",
     "exampleReading": "あね は てんいん です。",
@@ -8091,9 +8091,9 @@
     "exampleTranslationId": "Kakak perempuan saya karyawan toko.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "店員 店員 てんいん tenin tenin pramuniaga / karyawan toko orang dan pekerjaan",
+    "searchText": "店員 店員 てんいん tenin tenin pramuniaga / karyawan toko keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "e1b70be03cf006302c45a9b6ed951372daca07408c79d7184289be06be42796e"
+    "contentHash": "91378364e6b9d8d3a7928872a4216fe584a2d54ad2e45772f7167394f78efd35"
   },
   {
     "contentKey": "VOC-369",
@@ -8105,7 +8105,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Orang dan pekerjaan",
+    "category": "Keluarga, orang, dan pekerjaan",
     "levelCode": "L1",
     "exampleJp": "兄は運転手です。",
     "exampleReading": "あに は うんてんしゅ です。",
@@ -8113,9 +8113,9 @@
     "exampleTranslationId": "Kakak laki-laki saya sopir.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "運転手 運転手 うんてんしゅ untenshu untenshu pengemudi / sopir orang dan pekerjaan",
+    "searchText": "運転手 運転手 うんてんしゅ untenshu untenshu pengemudi / sopir keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "e05cbb70c281b5e52f0e339154ef7752b44572dd7bd57e6997d7198d21c53b09"
+    "contentHash": "7e416c056c7f7a33c0b867683c8afd2a56ce8404de2a65df2267f723abd0d1f9"
   },
   {
     "contentKey": "VOC-370",
@@ -9271,7 +9271,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "スポーツを見るのが好きです。",
     "exampleReading": "スポーツ を みる の が すき です。",
@@ -9279,9 +9279,9 @@
     "exampleTranslationId": "Saya suka menonton olahraga.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "スポーツ  スポーツ supōtsu supotsu olahraga hobi",
+    "searchText": "スポーツ  スポーツ supōtsu supotsu olahraga hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "b8c2425804de7475574d80231aa15761deaae961e611fd172bd8cadbaee6cddd"
+    "contentHash": "f7768c371e5c404613ddcfed8f2e9b52e76c3840a5230b54692eb0fdfe8d7c70"
   },
   {
     "contentKey": "VOC-423",
@@ -9293,7 +9293,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "映画を見ました。",
     "exampleReading": "えいが を みました。",
@@ -9301,9 +9301,9 @@
     "exampleTranslationId": "Saya menonton film.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "映画 映画 えいが eiga eiga film hobi",
+    "searchText": "映画 映画 えいが eiga eiga film hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "89f9d410ce5f8680c5aa1bcae060f7a19edaff87ffdc40251c51247a4e887088"
+    "contentHash": "2734e3341f6d2a7d832a2fdd64d11f13f3e996aa644a24b3386b34868a7f44a9"
   },
   {
     "contentKey": "VOC-424",
@@ -9315,7 +9315,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "サッカーをします。",
     "exampleReading": "サッカー を します。",
@@ -9323,9 +9323,9 @@
     "exampleTranslationId": "Saya bermain sepak bola.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "サッカー  サッカー sakkā sakka sepak bola hobi",
+    "searchText": "サッカー  サッカー sakkā sakka sepak bola hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "6c68f267957e02f5a025a3d1b227c1d2751e28db3247a1a9ca836b9e9495587d"
+    "contentHash": "48694153858a0fe38ffa420ed0ff9241043270b340c14b0875d9e2531a6d45ed"
   },
   {
     "contentKey": "VOC-425",
@@ -9337,7 +9337,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "テニスをします。",
     "exampleReading": "テニス を します。",
@@ -9345,9 +9345,9 @@
     "exampleTranslationId": "Saya bermain tenis.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "テニス  テニス tenisu tenisu tenis hobi",
+    "searchText": "テニス  テニス tenisu tenisu tenis hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "a22cb3d7216d802fba4ef794bf0a9cdeece78df8f109c69e8cc38131f9abd738"
+    "contentHash": "4aaa521663135deaa9606dacaa18739a944ed5e1562f356405343b335d07cbb4"
   },
   {
     "contentKey": "VOC-426",
@@ -9359,7 +9359,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "水泳が好きです。",
     "exampleReading": "すいえい が すき です。",
@@ -9367,9 +9367,9 @@
     "exampleTranslationId": "Saya suka berenang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "水泳 水泳 すいえい suiei suiei renang hobi",
+    "searchText": "水泳 水泳 すいえい suiei suiei renang hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "40db7fbdc0bd4c835e651ea4fe99faa02d7178a3fb56f43f144ee090d8888b80"
+    "contentHash": "0862f538b3058db3272782393584f9f7074d9db6e86b7a2d08fea511f4b8a431"
   },
   {
     "contentKey": "VOC-427",
@@ -9381,7 +9381,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "読書が好きです。",
     "exampleReading": "どくしょ が すき です。",
@@ -9389,9 +9389,9 @@
     "exampleTranslationId": "Saya suka membaca buku.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "読書 読書 どくしょ dokusho dokusho membaca buku hobi",
+    "searchText": "読書 読書 どくしょ dokusho dokusho membaca buku hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "acb1b8fe3c476e9eb07baadd6c20fb7341786d82a24fbcd402aadcaaa8ceaa6b"
+    "contentHash": "e7c89a3245afb9fb6c24b5d1dc54402b40c1ee1f67eb406ee77cd885272a41ff"
   },
   {
     "contentKey": "VOC-428",
@@ -9403,7 +9403,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "写真を見ました。",
     "exampleReading": "しゃしん を みました。",
@@ -9411,9 +9411,9 @@
     "exampleTranslationId": "Saya melihat foto.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "写真 写真 しゃしん shashin shashin foto hobi",
+    "searchText": "写真 写真 しゃしん shashin shashin foto hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "ef74934f5d8181a8b998e3bf6eb37dca98449acf7e4b08cc6c63e74025e51412"
+    "contentHash": "6899733a2696f3d910bbe040663e6dfd17d08a6405957ea721d8952319404b55"
   },
   {
     "contentKey": "VOC-429",
@@ -9425,7 +9425,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Hobi",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "旅行に行きたいです。",
     "exampleReading": "りょこう に いきたい です。",
@@ -9433,9 +9433,9 @@
     "exampleTranslationId": "Saya ingin pergi jalan-jalan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "旅行 旅行 りょこう ryokō ryoko perjalanan wisata hobi",
+    "searchText": "旅行 旅行 りょこう ryokō ryoko perjalanan wisata hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "2284c88d1784f0224ad41d78849cbc29c265a29b4364d94a67f98ba9a33f5d2d"
+    "contentHash": "5fdd0d0f33805e6c958674218885949025710757ed950ba6df1a464d9f52b6fa"
   },
   {
     "contentKey": "VOC-430",
@@ -9447,7 +9447,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "赤が好きです。",
     "exampleReading": "あか が すき です。",
@@ -9455,9 +9455,9 @@
     "exampleTranslationId": "Saya suka warna merah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "赤 赤 あか aka aka merah warna",
+    "searchText": "赤 赤 あか aka aka merah hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "745ff27910ad86c414c9267cc0aa89e1dda4cc84246f47c712c67613e66af523"
+    "contentHash": "fc08bc47c5df96acb5f98bb6ce33ad4795850197f0a749ceb95f74b80e06896f"
   },
   {
     "contentKey": "VOC-431",
@@ -9469,7 +9469,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "このかばんは黒です。",
     "exampleReading": "この かばん は くろ です。",
@@ -9477,9 +9477,9 @@
     "exampleTranslationId": "Tas ini hitam.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "黒 黒 くろ kuro kuro hitam warna",
+    "searchText": "黒 黒 くろ kuro kuro hitam hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "8b88024b262864ab67489519c4f8113f7004d48bbdfe886970520e6005faf026"
+    "contentHash": "c0bb4a7922bb41c1fbe1514c85c7b6c601909d872e720fc949c027f4301ed4ef"
   },
   {
     "contentKey": "VOC-432",
@@ -9491,7 +9491,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "空は青です。",
     "exampleReading": "そら は あお です。",
@@ -9499,9 +9499,9 @@
     "exampleTranslationId": "Langit berwarna biru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "青 青 あお ao ao biru warna",
+    "searchText": "青 青 あお ao ao biru hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "81e8f82268adf6fbd854299639d1ff4c0e86cd162bd98342f05fae0654c28bdf"
+    "contentHash": "ea037a5042169d00913ea33a930e5443c96d43e616803d44ccc69d9b37e53a05"
   },
   {
     "contentKey": "VOC-433",
@@ -9513,7 +9513,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "バナナは黄色です。",
     "exampleReading": "バナナ は きいろ です。",
@@ -9521,9 +9521,9 @@
     "exampleTranslationId": "Pisang berwarna kuning.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "黄色 黄色 きいろ kīro kiro kuning warna",
+    "searchText": "黄色 黄色 きいろ kīro kiro kuning hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "cafb310f2f2211c335de12f05c91213d1210ed7ac18642ae35f3ec5cbaba7136"
+    "contentHash": "ba0859606bfc1349025ea60e2f7bd3b3f276a0bf923a9faf2126a827581b4297"
   },
   {
     "contentKey": "VOC-434",
@@ -9535,7 +9535,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "山は緑です。",
     "exampleReading": "やま は みどり です。",
@@ -9543,9 +9543,9 @@
     "exampleTranslationId": "Gunung berwarna hijau.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "緑 緑 みどり midori midori hijau warna",
+    "searchText": "緑 緑 みどり midori midori hijau hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "3a80428caa2795c3d633685f1927c377d6f0aee2f5028d25fb7acb19bc4ce141"
+    "contentHash": "3215f2d31e8866e5ad8c07c643430690aed4f30577c8ee3cf09b15a5b961ddbb"
   },
   {
     "contentKey": "VOC-435",
@@ -9557,7 +9557,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Warna",
+    "category": "Hobi, warna, dan minat",
     "levelCode": "L1",
     "exampleJp": "犬は茶色です。",
     "exampleReading": "いぬ は ちゃいろ です。",
@@ -9565,9 +9565,9 @@
     "exampleTranslationId": "Anjing itu berwarna cokelat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "茶色 茶色 ちゃいろ chairo chairo cokelat (warna) warna",
+    "searchText": "茶色 茶色 ちゃいろ chairo chairo cokelat (warna) hobi, warna, dan minat",
     "status": "published",
-    "contentHash": "351af8214d42be6effac1c66f1b199690bb9a52bcece8f3cfb48dbd963cd3d82"
+    "contentHash": "8333efb5bc36f2832674dd8492f3966e705bff6f7c789ea1e4491a3434ad749c"
   },
   {
     "contentKey": "VOC-436",
@@ -9579,7 +9579,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "誰が来ますか。",
     "exampleReading": "だれ が きます か。",
@@ -9587,9 +9587,9 @@
     "exampleTranslationId": "Siapa yang datang?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "誰 誰 だれ dare dare siapa kata tanya",
+    "searchText": "誰 誰 だれ dare dare siapa kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "891d2820d3588b8fe36e306afd49e6f1b17c68bac0864bbd85fcafcafaab7daa"
+    "contentHash": "a21f11105a59e5ac3d0cc878226f8cb86aee1b026140c3c6dc1bf181293c0238"
   },
   {
     "contentKey": "VOC-437",
@@ -9601,7 +9601,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "これは何ですか。",
     "exampleReading": "これ は なに です か。",
@@ -9609,9 +9609,9 @@
     "exampleTranslationId": "Ini apa?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "何 何 なに nani nani apa kata tanya",
+    "searchText": "何 何 なに nani nani apa kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "c5dba328189fbe7045657b4ea5ae173157c53b8d0844869296057d7b897c52d2"
+    "contentHash": "a60d4ae8c92acf31e7122a932dbbb9eb23a4b2f1f1625b52ceeaeb12ad128f61"
   },
   {
     "contentKey": "VOC-438",
@@ -9623,7 +9623,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "あなたはいつ来ますか。",
     "exampleReading": "あなた は いつ きます か。",
@@ -9631,9 +9631,9 @@
     "exampleTranslationId": "Kapan Anda datang?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いつ  いつ itsu itsu kapan kata tanya",
+    "searchText": "いつ  いつ itsu itsu kapan kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "9414a6f93e085e0919f1b92df590181fd8df72285d955e840fd5e2213bbbb6bb"
+    "contentHash": "f56c3229921f7c60973705e531a8f11c2be3d1b0ca72d2fcbc11bc70a13e0e41"
   },
   {
     "contentKey": "VOC-439",
@@ -9645,7 +9645,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "なぜ遅れましたか。",
     "exampleReading": "なぜ おくれました か。",
@@ -9653,9 +9653,9 @@
     "exampleTranslationId": "Mengapa terlambat?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "なぜ  なぜ naze naze mengapa kata tanya",
+    "searchText": "なぜ  なぜ naze naze mengapa kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "53e74f6eadb482385fcec20c6a8a09ea2905495f83ddcdf20c9c27f8272498f8"
+    "contentHash": "caf69f735c107f9cad4b9de9cc844b3b17983d960a04f243426f1313cdd6b143"
   },
   {
     "contentKey": "VOC-440",
@@ -9667,7 +9667,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "どれが好きですか。",
     "exampleReading": "どれ が すき です か。",
@@ -9675,9 +9675,9 @@
     "exampleTranslationId": "Mana yang Anda suka?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "どれ  どれ dore dore yang mana kata tanya",
+    "searchText": "どれ  どれ dore dore yang mana kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "1c38a9f50a40668aaafca4b80f3041d9b3a478d376aae868213c2f94739ce26a"
+    "contentHash": "125e9b2a4dfc833d499e8d80d2b4317df0ba4231e7420838e2f44447fd493297"
   },
   {
     "contentKey": "VOC-441",
@@ -9689,7 +9689,7 @@
     "posCode": "qw",
     "posLabel": "kata tanya",
     "verbGroup": null,
-    "category": "Kata tanya",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "どうですか。",
     "exampleReading": "どう です か。",
@@ -9697,9 +9697,9 @@
     "exampleTranslationId": "Bagaimana?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "どう  どう dō do bagaimana kata tanya",
+    "searchText": "どう  どう dō do bagaimana kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "1ab302ca438fad884f8973c23d4ae5178d9a45de1f6661a7ac1a0c755a70bec0"
+    "contentHash": "2b134c31b2c8fdb7a61ca16eb7bd4716e4fbfd949a5047aa098d64b664228dab"
   },
   {
     "contentKey": "VOC-442",
@@ -9711,7 +9711,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "よく日本語を勉強します。",
     "exampleReading": "よく にほんご を べんきょう します。",
@@ -9719,9 +9719,9 @@
     "exampleTranslationId": "Saya sering belajar bahasa Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "よく  よく yoku yoku sering kata keterangan",
+    "searchText": "よく  よく yoku yoku sering kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "72f1b366aa315f35c2aa1337fff6c876930e8f3503972b5ee3f5496f6fb03e99"
+    "contentHash": "46afca7554feac295b534d5da2fdebf2cf180cef6a4e396a9e1065863ae1dca3"
   },
   {
     "contentKey": "VOC-443",
@@ -9733,7 +9733,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "ときどき映画を見ます。",
     "exampleReading": "ときどき えいが を みます。",
@@ -9741,9 +9741,9 @@
     "exampleTranslationId": "Kadang-kadang saya menonton film.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ときどき  ときどき tokidoki tokidoki kadang-kadang kata keterangan",
+    "searchText": "ときどき  ときどき tokidoki tokidoki kadang-kadang kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "90c0d4dd0be64bc0eac714cc45db33d17c314bb07d1de576292ec6bb7372d890"
+    "contentHash": "6c0bfb95c77e6b949784c4b22e7cc8b7ab9f0349f1078ed34ed9669456430526"
   },
   {
     "contentKey": "VOC-444",
@@ -9755,7 +9755,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "たまにコーヒーを飲みます。",
     "exampleReading": "たまに コーヒー を のみます。",
@@ -9763,9 +9763,9 @@
     "exampleTranslationId": "Sesekali saya minum kopi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "たまに  たまに tamani tamani sesekali kata keterangan",
+    "searchText": "たまに  たまに tamani tamani sesekali kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "4f547afe514b23640ad23d11516f68b38dc6487b32c9efa58cf1b2452cacad28"
+    "contentHash": "c303f6468e53c30af93bfdab27f73ce60bbd3d4e6c553733909352db790c0739"
   },
   {
     "contentKey": "VOC-445",
@@ -9777,7 +9777,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "この本はあまり高くありません。",
     "exampleReading": "この ほん は あまり たかく ありません。",
@@ -9785,9 +9785,9 @@
     "exampleTranslationId": "Buku ini tidak terlalu mahal.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "あまり  あまり amari amari tidak terlalu kata keterangan",
+    "searchText": "あまり  あまり amari amari tidak terlalu kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "97d4843b857d908456bfaaf8f6937718c5fccd04d584d825fc7bd3431f570d21"
+    "contentHash": "97ee00c8f209bbd7511f90d0f7f5568276919cb5fb4ba7656b399c03ff796de2"
   },
   {
     "contentKey": "VOC-446",
@@ -9799,7 +9799,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "全然分かりません。",
     "exampleReading": "ぜんぜん わかりません。",
@@ -9807,9 +9807,9 @@
     "exampleTranslationId": "Saya sama sekali tidak mengerti.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "全然 全然 ぜんぜん zenzen zenzen sama sekali tidak kata keterangan",
+    "searchText": "全然 全然 ぜんぜん zenzen zenzen sama sekali tidak kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "d3bc6b9866a3cbd938a7802585cb720863a0fd9b462a811b9af937626ccfad9c"
+    "contentHash": "ce87a60a884e734f35ad2e14eaf9eb1b5a1f5b5bcd85b8f54450f99178f83a5b"
   },
   {
     "contentKey": "VOC-447",
@@ -9821,7 +9821,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "もっと食べたいです。",
     "exampleReading": "もっと たべたい です。",
@@ -9829,9 +9829,9 @@
     "exampleTranslationId": "Saya ingin makan lebih banyak.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "もっと  もっと motto motto lebih lagi kata keterangan",
+    "searchText": "もっと  もっと motto motto lebih lagi kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "600bf570cc13a7155d319870c36ca3a7c67d317354c20977c34ede45d582f7a5"
+    "contentHash": "4b6997e7179f9676e4ebef675cbdde2d61d305b12587bb9121f9fe9ed8aa7006"
   },
   {
     "contentKey": "VOC-448",
@@ -9843,7 +9843,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "少し水を飲みます。",
     "exampleReading": "すこし みず を のみます。",
@@ -9851,9 +9851,9 @@
     "exampleTranslationId": "Saya minum sedikit air.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "少し 少し すこし sukoshi sukoshi sedikit kata keterangan",
+    "searchText": "少し 少し すこし sukoshi sukoshi sedikit kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "ebdac61c265deb7db3aefb7cf8e9fff63aeda55bf6921d9d703b270965df2fb2"
+    "contentHash": "c6d7fcc0b8b3fb7f9b257ed8bc86706307210a923a06555b3c3da1fd9d70949f"
   },
   {
     "contentKey": "VOC-449",
@@ -9865,7 +9865,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "ゆっくり歩きます。",
     "exampleReading": "ゆっくり あるきます。",
@@ -9873,9 +9873,9 @@
     "exampleTranslationId": "Saya berjalan perlahan-lahan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ゆっくり  ゆっくり yukkuri yukkuri perlahan-lahan kata keterangan",
+    "searchText": "ゆっくり  ゆっくり yukkuri yukkuri perlahan-lahan kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "0b3d325492957d5d2af394dc35983fbb7e4e3911d4ad1a2bd75897823587733a"
+    "contentHash": "161f9ffadc35d12b6743f843799dca03965d4d27bf1f09f1466dff09508158cf"
   },
   {
     "contentKey": "VOC-450",
@@ -9887,7 +9887,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "さようなら、また明日。",
     "exampleReading": "さようなら、 また あした。",
@@ -9895,9 +9895,9 @@
     "exampleTranslationId": "Selamat tinggal, sampai besok.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "さようなら  さようなら sayōnara sayonara selamat tinggal ungkapan sehari-hari",
+    "searchText": "さようなら  さようなら sayōnara sayonara selamat tinggal salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "5bde7e6a21e4d230cb5603c50297fe3bd12032ce2d4e6e19b18236f602568109"
+    "contentHash": "49f3e9b3c49a0c840d038e632b8cd7eb98e3afce9a391b179a5ba305e92f1a52"
   },
   {
     "contentKey": "VOC-451",
@@ -9909,7 +9909,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "またね、明日ね。",
     "exampleReading": "またね、 あした ね。",
@@ -9917,9 +9917,9 @@
     "exampleTranslationId": "Sampai jumpa lagi, sampai besok.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "またね  またね matane matane sampai jumpa lagi (akrab) ungkapan sehari-hari",
+    "searchText": "またね  またね matane matane sampai jumpa lagi (akrab) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "5ee11af27d282281021e0a5f97c80813cd9c685790b6b341903f8ebb4fa3fc34"
+    "contentHash": "08088ec04091cc40797e9e36c6dff39d86cd56f742bd22fd96b4b2224c378ca4"
   },
   {
     "contentKey": "VOC-452",
@@ -9931,7 +9931,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "誕生日おめでとう。",
     "exampleReading": "たんじょうび おめでとう。",
@@ -9939,9 +9939,9 @@
     "exampleTranslationId": "Selamat ulang tahun.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "おめでとう  おめでとう omedetō omedeto selamat ungkapan sehari-hari",
+    "searchText": "おめでとう  おめでとう omedetō omedeto selamat salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "b8b2ddb323567125e7530f64b8bbb6e523bc222d3ff21e547462d1f8a2376c4d"
+    "contentHash": "fa6e30bd9770ae06f10e25be726d032338cb25bacd70246cbbfeff71ff7f55f7"
   },
   {
     "contentKey": "VOC-453",
@@ -9953,7 +9953,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "いらっしゃいませ。",
     "exampleReading": "いらっしゃいませ。",
@@ -9961,9 +9961,9 @@
     "exampleTranslationId": "Selamat datang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いらっしゃいませ  いらっしゃいませ irasshaimase irasshaimase selamat datang (di toko) ungkapan sehari-hari",
+    "searchText": "いらっしゃいませ  いらっしゃいませ irasshaimase irasshaimase selamat datang (di toko) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "6ce854990d2961a85d58862303faa55fbec119aba2f26fbfba9408e62ff1c20b"
+    "contentHash": "fd19fd3f1e6c661c621c93c737feb7e32083bdffd1fbddfe58b28bbbc639fda9"
   },
   {
     "contentKey": "VOC-454",
@@ -9975,7 +9975,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "私は大丈夫です。",
     "exampleReading": "わたし は だいじょうぶ です。",
@@ -9983,9 +9983,9 @@
     "exampleTranslationId": "Saya tidak apa-apa.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "大丈夫です 大丈夫です だいじょうぶです daijōbudesu daijobudesu tidak apa-apa ungkapan sehari-hari",
+    "searchText": "大丈夫です 大丈夫です だいじょうぶです daijōbudesu daijobudesu tidak apa-apa salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "dad9a5656c9fd0090f720178f11bedcf2e4e6e69bd224045d7ef2beedb8f5529"
+    "contentHash": "3402348b9c1a12b8681635b93d8e5d47e1c064d48ce676d3646aee7f7930eb76"
   },
   {
     "contentKey": "VOC-455",
@@ -9997,7 +9997,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "失礼します、トイレはどこですか。",
     "exampleReading": "しつれいします、 トイレ は どこ です か。",
@@ -10005,9 +10005,9 @@
     "exampleTranslationId": "Permisi, toilet di mana?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "失礼します 失礼します しつれいします shitsureishimasu shitsureishimasu permisi ungkapan sehari-hari",
+    "searchText": "失礼します 失礼します しつれいします shitsureishimasu shitsureishimasu permisi salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "5aed2f746b7fa59faff064f5fc37d0777791d1388256ec28f755b737ac8de8b9"
+    "contentHash": "3939e02b0d1dafcb6f3b71afb61038bef7b057397467bfb507bcf03f4f6f00e5"
   },
   {
     "contentKey": "VOC-456",
@@ -10019,7 +10019,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "行ってきます。",
     "exampleReading": "いってきます。",
@@ -10027,9 +10027,9 @@
     "exampleTranslationId": "Saya pergi dulu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "行ってきます 行ってきます いってきます ittekimasu ittekimasu saya pergi dulu ungkapan sehari-hari",
+    "searchText": "行ってきます 行ってきます いってきます ittekimasu ittekimasu saya pergi dulu salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "a512a91f48eae88bd8cb53eb2df385f3e85786fcb9a5226de5c6c14690c21b0d"
+    "contentHash": "0edcf68b3b41b0055e489d6eba4a7178b64e4a374aa2d9e43e8d78f87f2333fb"
   },
   {
     "contentKey": "VOC-457",
@@ -12021,7 +12021,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "また明日。",
     "exampleReading": "また あした。",
@@ -12029,9 +12029,9 @@
     "exampleTranslationId": "Sampai besok lagi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "また明日 また明日 またあした matāshita matashita sampai besok lagi ungkapan sehari-hari",
+    "searchText": "また明日 また明日 またあした matāshita matashita sampai besok lagi salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "62e2ecedd689461762f22e6e573a606a51cdfeaa47525557aecf6e3ae2d85e3d"
+    "contentHash": "cdd47437c7516c7f98899a726d47ae77de64ff28d50149eec586acba6fb14344"
   },
   {
     "contentKey": "VOC-548",
@@ -12043,7 +12043,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "お元気ですか。",
     "exampleReading": "おげんき です か。",
@@ -12051,9 +12051,9 @@
     "exampleTranslationId": "Apa kabar?",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お元気ですか お元気ですか おげんきですか ogenkidesuka ogenkidesuka apa kabar? ungkapan sehari-hari",
+    "searchText": "お元気ですか お元気ですか おげんきですか ogenkidesuka ogenkidesuka apa kabar? salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "ea4c7de2611492dd05b134aacbcd3d9db6437bd17daff78b4a781c8418049c45"
+    "contentHash": "64a45b76d9c25164e4d16bf0ecef9fa3435f78a1aa10be1a9f7054931f121318"
   },
   {
     "contentKey": "VOC-549",
@@ -12065,7 +12065,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "皆さん、お疲れ様です。",
     "exampleReading": "みなさん、 おつかれさま です。",
@@ -12073,9 +12073,9 @@
     "exampleTranslationId": "Terima kasih atas kerja kerasnya, semuanya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お疲れ様です お疲れ様です おつかれさまです otsukaresamadesu otsukaresamadesu terima kasih atas kerja kerasnya ungkapan sehari-hari",
+    "searchText": "お疲れ様です お疲れ様です おつかれさまです otsukaresamadesu otsukaresamadesu terima kasih atas kerja kerasnya salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "f066da3f649d6448eaf2766f8ac8d6b4edf1cabecc7271eb14bdacca97c072a1"
+    "contentHash": "db69ce0baf24a6f0b51b1ac47b6773cc2d69142bc3d03ebee07bdf0408e97581"
   },
   {
     "contentKey": "VOC-550",
@@ -12087,7 +12087,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "どうぞ。",
     "exampleReading": "どうぞ。",
@@ -12095,9 +12095,9 @@
     "exampleTranslationId": "Silakan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "どうぞ  どうぞ dōzo dozo silakan ungkapan sehari-hari",
+    "searchText": "どうぞ  どうぞ dōzo dozo silakan salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "b44fa716c15ccac8b3422c57a93d20f0f98214076024caf7c7bb3f0c37ab222f"
+    "contentHash": "8f69e0731610eaf7d45162c6701a15f7e5549283220a90381a0b80930369cf1c"
   },
   {
     "contentKey": "VOC-551",
@@ -12109,7 +12109,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "どういたしまして。",
     "exampleReading": "どう いたしまして。",
@@ -12117,9 +12117,9 @@
     "exampleTranslationId": "Sama-sama.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "どういたしまして  どういたしまして dōitashimashite doitashimashite sama-sama ungkapan sehari-hari",
+    "searchText": "どういたしまして  どういたしまして dōitashimashite doitashimashite sama-sama salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "4e385ecb0b1535231dcdbb58459f0e3114e0834d871818f8cfc5d29a3a768f3d"
+    "contentHash": "b8a7f136e94dce993600540e9c529e98c93f468b403a8782f67fd70a94fb946c"
   },
   {
     "contentKey": "VOC-552",
@@ -12131,7 +12131,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "おめでとうございます。",
     "exampleReading": "おめでとう ございます。",
@@ -12139,9 +12139,9 @@
     "exampleTranslationId": "Selamat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "おめでとうございます  おめでとうございます omedetōgozaimasu omedetogozaimasu selamat ungkapan sehari-hari",
+    "searchText": "おめでとうございます  おめでとうございます omedetōgozaimasu omedetogozaimasu selamat salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "02f90c096b3a958227415b41a5807207341a3a09574a11bae49793ecf14f14bc"
+    "contentHash": "32e341a75e93cf5ac4b9167c2cf776993ca8afab9fcbf426345cd1961c058d3e"
   },
   {
     "contentKey": "VOC-553",
@@ -12153,7 +12153,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "お大事に。",
     "exampleReading": "おだいじ に。",
@@ -12161,9 +12161,9 @@
     "exampleTranslationId": "Semoga lekas sembuh.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お大事に お大事に おだいじに odaijini odaijini semoga lekas sembuh ungkapan sehari-hari",
+    "searchText": "お大事に お大事に おだいじに odaijini odaijini semoga lekas sembuh salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "0d84ec1197d6794eb19b52c8141702f9251f3cb22a80f9898638e534beca7182"
+    "contentHash": "e2b1b518db014440a3f13ee56e580c14143e7b2cf0a8dcef0d9be446061887c8"
   },
   {
     "contentKey": "VOC-554",
@@ -12175,7 +12175,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "いってらっしゃい。",
     "exampleReading": "いってらっしゃい。",
@@ -12183,9 +12183,9 @@
     "exampleTranslationId": "Selamat jalan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いってらっしゃい  いってらっしゃい itterasshai itterasshai selamat jalan ungkapan sehari-hari",
+    "searchText": "いってらっしゃい  いってらっしゃい itterasshai itterasshai selamat jalan salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "a4ea8430d0252e3ac1814c6a466c1e98a0ff5663e2e5d8c4aebbb8ba204b9601"
+    "contentHash": "7e1dc16de1efd4b28369dcf9c7d83e931bd9deb8c5fe01c371e2050ca291de92"
   },
   {
     "contentKey": "VOC-555",
@@ -12197,7 +12197,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "ただいま。",
     "exampleReading": "ただいま。",
@@ -12205,9 +12205,9 @@
     "exampleTranslationId": "Saya sudah pulang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ただいま  ただいま tadaima tadaima saya sudah pulang ungkapan sehari-hari",
+    "searchText": "ただいま  ただいま tadaima tadaima saya sudah pulang salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "3efde1ef19a131e80f5c5d0e28ad37ba68ad8d30536c981cfac1938d9f3d834f"
+    "contentHash": "bd7f8c7996b2770e2dd95463360ff330e591a85a9d881c1056a48219256e4dcc"
   },
   {
     "contentKey": "VOC-556",
@@ -12219,7 +12219,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "おかえりなさい。",
     "exampleReading": "おかえり なさい。",
@@ -12227,9 +12227,9 @@
     "exampleTranslationId": "Selamat pulang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "おかえりなさい  おかえりなさい okaerinasai okaerinasai selamat pulang ungkapan sehari-hari",
+    "searchText": "おかえりなさい  おかえりなさい okaerinasai okaerinasai selamat pulang salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "e677775e11db08044f718e3dcdab1b2835b42c709648365398723bed3e61ae12"
+    "contentHash": "fe36bc3c1200ec13908b3e1997871630c4166d169a9dc2c95ef140aca4081206"
   },
   {
     "contentKey": "VOC-557",
@@ -12241,7 +12241,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "久しぶりです。",
     "exampleReading": "ひさしぶり です。",
@@ -12249,9 +12249,9 @@
     "exampleTranslationId": "Sudah lama tidak bertemu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "久しぶりです 久しぶりです ひさしぶりです hisashiburidesu hisashiburidesu sudah lama tidak bertemu ungkapan sehari-hari",
+    "searchText": "久しぶりです 久しぶりです ひさしぶりです hisashiburidesu hisashiburidesu sudah lama tidak bertemu salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "2a71c00bae025a393f7be515e5778172fd4e00c8d4e7ce14df608c34f6751cac"
+    "contentHash": "ecf3086b38b836e0fdfa8530a7b6b1279977b756e3ac03bad8985057ca28294e"
   },
   {
     "contentKey": "VOC-558",
@@ -14177,7 +14177,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "理由が分かりません。",
     "exampleReading": "りゆう が わかりません。",
@@ -14185,9 +14185,9 @@
     "exampleTranslationId": "Saya tidak tahu alasannya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "理由 理由 りゆう riyū riyu alasan kata abstrak dasar",
+    "searchText": "理由 理由 りゆう riyū riyu alasan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "1ed35468daec460c83dc4ac83e76f12181f6f37e177d38a8b94086853ac57f87"
+    "contentHash": "92b85554972b3860e8889b7a8205c9ee80637938b8d45cb855647a5f7f1293f4"
   },
   {
     "contentKey": "VOC-646",
@@ -14199,7 +14199,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "この方法は簡単です。",
     "exampleReading": "この ほうほう は かんたん です。",
@@ -14207,9 +14207,9 @@
     "exampleTranslationId": "Cara ini mudah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "方法 方法 ほうほう hōhō hoho cara kata abstrak dasar",
+    "searchText": "方法 方法 ほうほう hōhō hoho cara kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "20b45ded607a25238a84c8a3d842d4dc7f6858f3217b3e1b966655283d5590cb"
+    "contentHash": "349fd581f67da847d2af79d70f011d69e2195fd5088b73bbfb43fad33114a246"
   },
   {
     "contentKey": "VOC-647",
@@ -14221,7 +14221,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "問題が一つあります。",
     "exampleReading": "もんだい が ひとつ あります。",
@@ -14229,9 +14229,9 @@
     "exampleTranslationId": "Ada satu masalah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "問題 問題 もんだい mondai mondai masalah kata abstrak dasar",
+    "searchText": "問題 問題 もんだい mondai mondai masalah kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "52bf9e0d5b852078c94eca4f350903d20994b230a4f069a2729db15c8a3ac49a"
+    "contentHash": "bdeeb06ad86fa47ebfcac33ef66e226880c5467feee3c3c3142214d9e3b7a66f"
   },
   {
     "contentKey": "VOC-648",
@@ -14243,7 +14243,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "経験が大切です。",
     "exampleReading": "けいけん が たいせつ です。",
@@ -14251,9 +14251,9 @@
     "exampleTranslationId": "Pengalaman itu penting.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "経験 経験 けいけん keiken keiken pengalaman kata abstrak dasar",
+    "searchText": "経験 経験 けいけん keiken keiken pengalaman kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "dba8082e49113ab1f7adebd8098f6d641645ce325568a4eba5f1ae9af6734549"
+    "contentHash": "57d9d0fd5c5a9d4e4008594a7909c9be96cd520f578e11b5c3a02ae9d9948184"
   },
   {
     "contentKey": "VOC-649",
@@ -14265,7 +14265,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "将来は日本に住みたいです。",
     "exampleReading": "しょうらい は にっぽん に すみたい です。",
@@ -14273,9 +14273,9 @@
     "exampleTranslationId": "Di masa depan, saya ingin tinggal di Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "将来 将来 しょうらい shōrai shorai masa depan kata abstrak dasar",
+    "searchText": "将来 将来 しょうらい shōrai shorai masa depan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "5cc42cfcdccf14e0b7166eae68f7a3165d87069471d8a77bad16340d282d5b89"
+    "contentHash": "29560242d5a0282ecae3d94d7637f7ec178b9d24701d825ca20486afc5ab9e9d"
   },
   {
     "contentKey": "VOC-650",
@@ -14287,7 +14287,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "早く起きる習慣があります。",
     "exampleReading": "はやく おきる しゅうかん が あります。",
@@ -14295,9 +14295,9 @@
     "exampleTranslationId": "Saya punya kebiasaan bangun pagi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "習慣 習慣 しゅうかん shūkan shukan kebiasaan kata abstrak dasar",
+    "searchText": "習慣 習慣 しゅうかん shūkan shukan kebiasaan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "5e3f92ab821a38210f5bc1e9b1eaf307e9b4f46657974b0599eca0e8b2aee4a5"
+    "contentHash": "160dadb983e92c8346fb24329c77c6333c19c0a3f17adf20c5b42eec7d43c921"
   },
   {
     "contentKey": "VOC-651",
@@ -14309,7 +14309,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "例を一つ見せてください。",
     "exampleReading": "れい を ひとつ みせて ください。",
@@ -14317,9 +14317,9 @@
     "exampleTranslationId": "Tunjukkan satu contoh.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "例 例 れい rei rei contoh kata abstrak dasar",
+    "searchText": "例 例 れい rei rei contoh kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "f83a7de214a70109b80a1a42b5a299ac49781b90f05e6d2bd0f78b8026c091c5"
+    "contentHash": "86120a3c19ef03ae7a32301481135cfe9e38614cd0ac6af29c30a4ec4a4e967f"
   },
   {
     "contentKey": "VOC-652",
@@ -14331,7 +14331,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "夢は医者になることです。",
     "exampleReading": "ゆめ は いしゃ に なる こと です。",
@@ -14339,9 +14339,9 @@
     "exampleTranslationId": "Impian saya adalah menjadi dokter.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "夢 夢 ゆめ yume yume impian kata abstrak dasar",
+    "searchText": "夢 夢 ゆめ yume yume impian kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "a7f477a3afadd779cfd9bd08c5791034a80ec1e63c41a4100a7048a64371f136"
+    "contentHash": "9cfef3144d59b86ed65603c71fe4df9947333e6ea86cece756171db8f2801275"
   },
   {
     "contentKey": "VOC-653",
@@ -14353,7 +14353,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "あなたの気持ちが分かります。",
     "exampleReading": "あなた の きもち が わかります。",
@@ -14361,9 +14361,9 @@
     "exampleTranslationId": "Saya mengerti perasaan Anda.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "気持ち 気持ち きもち kimochi kimochi perasaan kata abstrak dasar",
+    "searchText": "気持ち 気持ち きもち kimochi kimochi perasaan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "f7517b241624251633fceecabc4201a989b5923138c78ceb77e24f8555201308"
+    "contentHash": "04cfce72b68988f68be357f8f11952775f79f55ff6b7c60e53fc2c230d6ae448"
   },
   {
     "contentKey": "VOC-654",
@@ -14375,7 +14375,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "力が強くなりました。",
     "exampleReading": "ちから が つよく なりました。",
@@ -14383,9 +14383,9 @@
     "exampleTranslationId": "Kekuatan saya bertambah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "力 力 ちから chikara chikara kekuatan kata abstrak dasar",
+    "searchText": "力 力 ちから chikara chikara kekuatan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "d50a92ca8df9822a406dad40ec4fb0488d9c166a95421e7b534d42054a46dc37"
+    "contentHash": "7fb9ebfb8b60904deffdd7f35846549bf06105c0d83db4fd6e5df2c96b2adce6"
   },
   {
     "contentKey": "VOC-655",
@@ -14397,7 +14397,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "この言葉の意味が分かりません。",
     "exampleReading": "この ことば の いみ が わかりません。",
@@ -14405,9 +14405,9 @@
     "exampleTranslationId": "Saya tidak tahu makna kata ini.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "意味 意味 いみ imi imi makna kata abstrak dasar",
+    "searchText": "意味 意味 いみ imi imi makna kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "82d7a6bcd3e1b331c49dc8c85432f7753beff969318938619dcd5d1d53917d57"
+    "contentHash": "e35b9978968799f7af8205cd614ede4bc95e723e737121dd8edf7d69e1ac4f66"
   },
   {
     "contentKey": "VOC-656",
@@ -14419,7 +14419,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "友達との関係が大切です。",
     "exampleReading": "ともだち と の かんけい が たいせつ です。",
@@ -14427,9 +14427,9 @@
     "exampleTranslationId": "Hubungan dengan teman itu penting.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "関係 関係 かんけい kankei kankei hubungan kata abstrak dasar",
+    "searchText": "関係 関係 かんけい kankei kankei hubungan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "3abdb4fe1ba9c156d803bedfdc0e7599d56794c32d896128aed01dfcc5d6b00c"
+    "contentHash": "8499780601cca8eda864fac0de7f96c7fe33aba78aae19749434da0d09402de2"
   },
   {
     "contentKey": "VOC-657",
@@ -14441,7 +14441,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "いい考えがあります。",
     "exampleReading": "いい かんがえ が あります。",
@@ -14449,9 +14449,9 @@
     "exampleTranslationId": "Ada gagasan yang bagus.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "考え 考え かんがえ kangae kangae gagasan kata abstrak dasar",
+    "searchText": "考え 考え かんがえ kangae kangae gagasan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "80a5c8c3b423571e06b34b4225dd4d85cff8d7187f9264adb400a1c4f850bb1e"
+    "contentHash": "9dd52d02523b41d32d7840c77c69f35e25c6d965a5b03c2ed4237f0122cb6a74"
   },
   {
     "contentKey": "VOC-658",
@@ -14463,7 +14463,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "新しい言葉を覚えました。",
     "exampleReading": "あたらしい ことば を おぼえました。",
@@ -14471,9 +14471,9 @@
     "exampleTranslationId": "Saya menghafal kata-kata baru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "言葉 言葉 ことば kotoba kotoba kata-kata kata abstrak dasar",
+    "searchText": "言葉 言葉 ことば kotoba kotoba kata-kata kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "a388429e73c0ba493d2b6f92cc20d085b1439edb86fe20336b7c3d529520c809"
+    "contentHash": "25be100537dda7e835f60e188793e3c7b6e1ff5d3847e00acb9926315a822632"
   },
   {
     "contentKey": "VOC-659",
@@ -14485,7 +14485,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "本の内容が面白いです。",
     "exampleReading": "ほん の ないよう が おもしろい です。",
@@ -14493,9 +14493,9 @@
     "exampleTranslationId": "Isi buku ini menarik.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "内容 内容 ないよう naiyō naiyo isi kata abstrak dasar",
+    "searchText": "内容 内容 ないよう naiyō naiyo isi kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "6b7a598617af8c5995bb5274fde037a9e28738b211bc105ac51995f6683f3f78"
+    "contentHash": "f86f57d3e6f766a83a0626ddedb709ea637f7e0fed1e261977c5d8db0826bb90"
   },
   {
     "contentKey": "VOC-660",
@@ -14507,7 +14507,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "その場合は電話してください。",
     "exampleReading": "その ばあい は でんわ して ください。",
@@ -14515,9 +14515,9 @@
     "exampleTranslationId": "Dalam hal itu, teleponlah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "場合 場合 ばあい baai baai keadaan kata abstrak dasar",
+    "searchText": "場合 場合 ばあい baai baai keadaan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "68c2afd9f9880fb164515433032dd4b26bdb45472c4314ec6e5e4a63b193f139"
+    "contentHash": "c109eea96f0a62f42c0df60b25232002b8fdb6e695c5af56485e619de7c61d90"
   },
   {
     "contentKey": "VOC-661",
@@ -14529,7 +14529,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "家と駅の間に公園があります。",
     "exampleReading": "いえ と えき の あいだ に こうえん が あります。",
@@ -14537,9 +14537,9 @@
     "exampleTranslationId": "Di antara rumah dan stasiun ada taman.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "間 間 あいだ aida aida antara kata abstrak dasar",
+    "searchText": "間 間 あいだ aida aida antara kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "ab0af12b63d2d9f784c82c8791d645045413a8ca58bf351f4a17a6f21ed786d6"
+    "contentHash": "658096007bec19643a3ac428c05918423fb3f1aedba30a373f88669815a03c97"
   },
   {
     "contentKey": "VOC-662",
@@ -14551,7 +14551,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "世界は広いです。",
     "exampleReading": "せかい は ひろい です。",
@@ -14559,9 +14559,9 @@
     "exampleTranslationId": "Dunia itu luas.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "世界 世界 せかい sekai sekai dunia kata abstrak dasar",
+    "searchText": "世界 世界 せかい sekai sekai dunia kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "9f6b99792bfc622467f743986c378419442b7182e4dfd051f2360ae243495243"
+    "contentHash": "440585cdb77b8cc61b1efc0e526641a3ba3764d5b759a181e229f5b9cbaa2010"
   },
   {
     "contentKey": "VOC-663",
@@ -14573,7 +14573,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "人間はみんな違います。",
     "exampleReading": "にんげん は みんな ちがいます。",
@@ -14581,9 +14581,9 @@
     "exampleTranslationId": "Semua manusia berbeda.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "人間 人間 にんげん ningen ningen manusia kata abstrak dasar",
+    "searchText": "人間 人間 にんげん ningen ningen manusia kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "c0b16b2a3805576b198b8b59c18d6fb16128a420d5ca940757f6e442e7cb49b4"
+    "contentHash": "97f30515aaef9f81dd9742ccd16bc6c602a18501f600a2ea247ffd006e5bd097"
   },
   {
     "contentKey": "VOC-664",
@@ -14595,7 +14595,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "日本の文化は面白いです。",
     "exampleReading": "にっぽん の ぶんか は おもしろい です。",
@@ -14603,9 +14603,9 @@
     "exampleTranslationId": "Budaya Jepang menarik.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "文化 文化 ぶんか bunka bunka budaya kata abstrak dasar",
+    "searchText": "文化 文化 ぶんか bunka bunka budaya kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "818cff518198a56b44a6d754f77649c8899276d8a09980c85376b555c1e2759e"
+    "contentHash": "e44bbc3d00c9764b59c63de16c8a2e0c161ce39948b0c1c55f8c8fa0deaefaf6"
   },
   {
     "contentKey": "VOC-665",
@@ -14617,7 +14617,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "今日は気分がいいです。",
     "exampleReading": "きょう は きぶん が いい です。",
@@ -14625,9 +14625,9 @@
     "exampleTranslationId": "Hari ini suasana hati saya baik.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "気分 気分 きぶん kibun kibun suasana hati kata abstrak dasar",
+    "searchText": "気分 気分 きぶん kibun kibun suasana hati kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "fb6cefe0249eb177ce03d87b13b04b5df52ca49a51ed283abb9c536e24049394"
+    "contentHash": "5a10cad4938a1d6fffe3a276a3f0ff09a0b192cf637c25e0a5698de67538e00a"
   },
   {
     "contentKey": "VOC-666",
@@ -14639,7 +14639,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "心が温かい人です。",
     "exampleReading": "こころ が あたたかい ひと です。",
@@ -14647,9 +14647,9 @@
     "exampleTranslationId": "Dia orang yang berhati hangat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "心 心 こころ kokoro kokoro hati kata abstrak dasar",
+    "searchText": "心 心 こころ kokoro kokoro hati kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "82bc155501362c8066a59b2b33b344d987c39468742269ffb11dd72cdac879a5"
+    "contentHash": "5285ff8471f3a8213b69089fa6269c6f242681d22dfdf7931e0c38104a36b28d"
   },
   {
     "contentKey": "VOC-667",
@@ -14661,7 +14661,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "日本での生活が楽しいです。",
     "exampleReading": "にっぽん で の せいかつ が たのしい です。",
@@ -14669,9 +14669,9 @@
     "exampleTranslationId": "Kehidupan di Jepang menyenangkan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "生活 生活 せいかつ seikatsu seikatsu kehidupan kata abstrak dasar",
+    "searchText": "生活 生活 せいかつ seikatsu seikatsu kehidupan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "61d2c681eae45d3e8c47ea148e2ed1bbab9201cfbeea250e08d9bf0ecc8e45dc"
+    "contentHash": "8a3102f8e9afbab405859e16d134ed8ea9693d858680ddded7e6a944718dd325"
   },
   {
     "contentKey": "VOC-668",
@@ -14683,7 +14683,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "努力が大切です。",
     "exampleReading": "どりょく が たいせつ です。",
@@ -14691,9 +14691,9 @@
     "exampleTranslationId": "Usaha itu penting.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "努力 努力 どりょく doryoku doryoku usaha kata abstrak dasar",
+    "searchText": "努力 努力 どりょく doryoku doryoku usaha kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "24d4cfc2ccd0dc0f82336dcb118ac5326f227822828d9e06b5c282092b267fe1"
+    "contentHash": "68668197eba93e77a8150d2cd88ffd4ce4577b85f31aca49c9524c44b1c83aac"
   },
   {
     "contentKey": "VOC-669",
@@ -14705,7 +14705,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "新しい情報があります。",
     "exampleReading": "あたらしい じょうほう が あります。",
@@ -14713,9 +14713,9 @@
     "exampleTranslationId": "Ada informasi baru.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "情報 情報 じょうほう jōhō joho informasi kata abstrak dasar",
+    "searchText": "情報 情報 じょうほう jōhō joho informasi kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "2a3f7d4eb91c1a1d5e08450624bc453c8782f3d505e4c522efb19fe645705d8c"
+    "contentHash": "a05d1ef4f394b3b82a3b5ea3f7c057ea164cc251db0fa0f5c2d7e5a9c311327d"
   },
   {
     "contentKey": "VOC-670",
@@ -14727,7 +14727,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "健康のために運動します。",
     "exampleReading": "けんこう の ため に うんどう します。",
@@ -14735,9 +14735,9 @@
     "exampleTranslationId": "Saya berolahraga demi kesehatan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "健康 健康 けんこう kenkō kenko kesehatan kata abstrak dasar",
+    "searchText": "健康 健康 けんこう kenkō kenko kesehatan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "d8450a5d812050f3aabfdc70628ee394e59942fa080e6fa4af1b24d8edf85e54"
+    "contentHash": "f19ab09e0e9eb1e459300a9d14b835f82fbbdc36f0c47d466adda14a4c55d32c"
   },
   {
     "contentKey": "VOC-671",
@@ -14749,7 +14749,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "日本へ行く希望があります。",
     "exampleReading": "にっぽん へ いく きぼう が あります。",
@@ -14757,9 +14757,9 @@
     "exampleTranslationId": "Saya berharap dapat pergi ke Jepang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "希望 希望 きぼう kibō kibo harapan kata abstrak dasar",
+    "searchText": "希望 希望 きぼう kibō kibo harapan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "5543356c3bf6740f4f259d3d932b6d7cb0c4b2dc306946a4c300f813c599e34e"
+    "contentHash": "1e6d52f0691209354caffa7d4a92ac8e3d694c7eabb83dbf670e4f73b588683d"
   },
   {
     "contentKey": "VOC-672",
@@ -14771,7 +14771,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "秘密を教えてください。",
     "exampleReading": "ひみつ を おしえて ください。",
@@ -14779,9 +14779,9 @@
     "exampleTranslationId": "Beritahu saya rahasianya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "秘密 秘密 ひみつ himitsu himitsu rahasia kata abstrak dasar",
+    "searchText": "秘密 秘密 ひみつ himitsu himitsu rahasia kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "4db7f7f62cc125bee568f4bd7d4e3fda54b2c3bb1fc772a53954ebb94bbb7146"
+    "contentHash": "eec5ffdd42a0b5ef6069937bebd855a8503d5c7ab4032c06d0accc19c563e1bd"
   },
   {
     "contentKey": "VOC-673",
@@ -14793,7 +14793,7 @@
     "posCode": "n",
     "posLabel": "kata benda",
     "verbGroup": null,
-    "category": "Kata abstrak dasar",
+    "category": "Kata abstrak dan konsep dasar",
     "levelCode": "L1",
     "exampleJp": "旅行の準備をします。",
     "exampleReading": "りょこう の じゅんび を します。",
@@ -14801,9 +14801,9 @@
     "exampleTranslationId": "Saya melakukan persiapan perjalanan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "準備 準備 じゅんび junbi junbi persiapan kata abstrak dasar",
+    "searchText": "準備 準備 じゅんび junbi junbi persiapan kata abstrak dan konsep dasar",
     "status": "published",
-    "contentHash": "5b9d24fa5f0c0dd8e4b096f4bcac682a49a884b50480ef97ad6769d2ea56bde5"
+    "contentHash": "68b7f92a873b5a445d7075767dc3cfacdb269d44e3c8d2319c0980a8e3b060af"
   },
   {
     "contentKey": "VOC-674",
@@ -15475,7 +15475,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "はい、分かりました。",
     "exampleReading": "はい、 わかりました。",
@@ -15483,9 +15483,9 @@
     "exampleTranslationId": "Ya, saya mengerti.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "はい  はい hai hai ya (sopan) ungkapan sehari-hari",
+    "searchText": "はい  はい hai hai ya (sopan) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "18de5d37eadac5431028de2cad12da496ae1451a9b1d052a81452d680c73f508"
+    "contentHash": "0fdcc781e9ddb60deed72ec59d29ba27a34513ee9d9cd09839f6c5484ae2f812"
   },
   {
     "contentKey": "VOC-705",
@@ -15497,7 +15497,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "いいえ、ありがとうございます。",
     "exampleReading": "いいえ、 ありがとう ございます。",
@@ -15505,9 +15505,9 @@
     "exampleTranslationId": "Tidak, terima kasih.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "いいえ  いいえ iie iie tidak ungkapan sehari-hari",
+    "searchText": "いいえ  いいえ iie iie tidak salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "43347fd6ba82dc071138af94c841112d55ab8f9dba2fbfa58dd723aaec16f9a5"
+    "contentHash": "72863645e790865a78d2979a95d54bd334ac134d0510bb4c4379bf55df3e6910"
   },
   {
     "contentKey": "VOC-706",
@@ -15519,7 +15519,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "ありがとうございました。楽しかったです。",
     "exampleReading": "ありがとう ございました。 たのしかった です。",
@@ -15527,9 +15527,9 @@
     "exampleTranslationId": "Terima kasih. Senang sekali.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ありがとうございました  ありがとうございました arigatōgozaimashita arigatogozaimashita terima kasih (sopan, sudah selesai) ungkapan sehari-hari",
+    "searchText": "ありがとうございました  ありがとうございました arigatōgozaimashita arigatogozaimashita terima kasih (sopan, sudah selesai) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "d15859a66b750bb27b8b163f23e5c134220ff773a7f497c6aaaca812005cbc08"
+    "contentHash": "44b6e82bf2199bca6c70de3723dfec82d6b9e3c5b675411a195c431404a6a11c"
   },
   {
     "contentKey": "VOC-707",
@@ -15541,7 +15541,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "ごめん、忘れました。",
     "exampleReading": "ごめん、 わすれました。",
@@ -15549,9 +15549,9 @@
     "exampleTranslationId": "Maaf, saya lupa.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ごめん  ごめん gomen gomen maaf (akrab) ungkapan sehari-hari",
+    "searchText": "ごめん  ごめん gomen gomen maaf (akrab) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "26ce9a80d516d989cde0569c9ef9aac8a1fe85f09156280c4d679bf1c18a38b0"
+    "contentHash": "0acebb2e4c731ab6b2eb5177c8069e0a8da2db57280a8857f3c3e9893417221b"
   },
   {
     "contentKey": "VOC-708",
@@ -15563,7 +15563,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "お先に失礼します。また明日。",
     "exampleReading": "おさき に しつれい します。 また あした。",
@@ -15571,9 +15571,9 @@
     "exampleTranslationId": "Permisi, saya pulang duluan. Sampai besok lagi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お先に失礼します お先に失礼します おさきにしつれいします osakinishitsureishimasu osakinishitsureishimasu permisi, saya pulang duluan ungkapan sehari-hari",
+    "searchText": "お先に失礼します お先に失礼します おさきにしつれいします osakinishitsureishimasu osakinishitsureishimasu permisi, saya pulang duluan salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "a5f6f9f4f7fed1a2466a27ecf69f8625cb40175061c847ee0c583f42d5d2ee37"
+    "contentHash": "bdd3d26b2ed4c9ecc374bda18dfbb62b2a70e53fe639f95e009866d323c6e7ea"
   },
   {
     "contentKey": "VOC-709",
@@ -15585,7 +15585,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "お疲れ様でした。",
     "exampleReading": "おつかれさまでした。",
@@ -15593,9 +15593,9 @@
     "exampleTranslationId": "Terima kasih atas kerja kerasnya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お疲れ様でした お疲れ様でした おつかれさまでした otsukaresamadeshita otsukaresamadeshita terima kasih atas kerja kerasnya (sesudah selesai) ungkapan sehari-hari",
+    "searchText": "お疲れ様でした お疲れ様でした おつかれさまでした otsukaresamadeshita otsukaresamadeshita terima kasih atas kerja kerasnya (sesudah selesai) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "1bfaedb43d121797f538541618e47ea8cc93a261630a438e87863f893858e9c9"
+    "contentHash": "90ca40e6215cc6a307f7e7cfc5b7292404a7078efa0358408b93a5b48fd6fa34"
   },
   {
     "contentKey": "VOC-710",
@@ -15607,7 +15607,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "試験のために頑張ります。",
     "exampleReading": "しけん の ため に がんばります。",
@@ -15615,9 +15615,9 @@
     "exampleTranslationId": "Saya akan berusaha untuk ujian.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "頑張ります 頑張ります がんばります ganbarimasu ganbarimasu saya akan berusaha / semangat ungkapan sehari-hari",
+    "searchText": "頑張ります 頑張ります がんばります ganbarimasu ganbarimasu saya akan berusaha / semangat salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "b476f5dfd41d469774efa0de0c8494370b9c54790689a33fdac6d93b50c18258"
+    "contentHash": "8079cd85fce28b47c117cb94819ae1cf3aaeea9462f25bb2a8c2d0fc75ab1636"
   },
   {
     "contentKey": "VOC-711",
@@ -15629,7 +15629,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "試験、頑張ってください。",
     "exampleReading": "しけん、 がんばって ください。",
@@ -15637,9 +15637,9 @@
     "exampleTranslationId": "Ujian, semangat ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "頑張ってください 頑張ってください がんばってください ganbattekudasai ganbattekudasai semangat ya / lakukan yang terbaik ungkapan sehari-hari",
+    "searchText": "頑張ってください 頑張ってください がんばってください ganbattekudasai ganbattekudasai semangat ya / lakukan yang terbaik salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "fb5358093d55b6ba766bc75aa3a589250753cec49130a174ff89dea923c5ffa5"
+    "contentHash": "cbf26c11ce080d077312b267279ac5e31329088560af6ecbdf8fa78fa11c2383"
   },
   {
     "contentKey": "VOC-712",
@@ -15651,7 +15651,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "乾杯。お疲れ様でした。",
     "exampleReading": "かんぱい。 おつかれさまでした。",
@@ -15659,9 +15659,9 @@
     "exampleTranslationId": "Cheers. Terima kasih atas kerja kerasnya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "乾杯 乾杯 かんぱい kanpai kanpai selamat minum / cheers ungkapan sehari-hari",
+    "searchText": "乾杯 乾杯 かんぱい kanpai kanpai selamat minum / cheers salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "4248928b97e789cdcb53ded104ddfd97e3747f6f27a9ab885cb067aa7fe7b558"
+    "contentHash": "8befbb0a7d3c44bb6ac12eab2f1bef79ac73d5fcb5bcf97ad6f45d77070f251a"
   },
   {
     "contentKey": "VOC-713",
@@ -15673,7 +15673,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "今日は寒いです。気をつけて帰ってください。",
     "exampleReading": "きょう は さむい です。 き を つけて かえって ください。",
@@ -15681,9 +15681,9 @@
     "exampleTranslationId": "Hari ini dingin. Hati-hati ya, pulanglah dengan selamat.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "気をつけて 気をつけて きをつけて kiotsukete kiotsukete hati-hati ya ungkapan sehari-hari",
+    "searchText": "気をつけて 気をつけて きをつけて kiotsukete kiotsukete hati-hati ya salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "9bed774e530d810f86efe12f154b22af486e2c0ce91d040eeb8ea3b507e12909"
+    "contentHash": "a4d7782c977783af03d996a6c057508ee0766b29f7203db2fef84a5eabe75925"
   },
   {
     "contentKey": "VOC-714",
@@ -15695,7 +15695,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "お母さん、お気をつけて。",
     "exampleReading": "おかあさん、 おき を つけて。",
@@ -15703,9 +15703,9 @@
     "exampleTranslationId": "Ibu, hati-hati ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "お気をつけて お気をつけて おきをつけて okiotsukete okiotsukete hati-hati ya (sopan) ungkapan sehari-hari",
+    "searchText": "お気をつけて お気をつけて おきをつけて okiotsukete okiotsukete hati-hati ya (sopan) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "d89d6aa9e848f9052d9eecfde4169e8e9ee88c222034f383fb83085329b8a0be"
+    "contentHash": "3ac3e611b4c0b8b94d86e85ac67bf29316ada15f16027b7a2ad704ec176d8e63"
   },
   {
     "contentKey": "VOC-715",
@@ -15717,7 +15717,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "じゃあね、また明日。",
     "exampleReading": "じゃあ ね、 また あした。",
@@ -15725,9 +15725,9 @@
     "exampleTranslationId": "Sampai jumpa ya, sampai besok.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "じゃあね  じゃあね jāne jane sampai jumpa ya (akrab) ungkapan sehari-hari",
+    "searchText": "じゃあね  じゃあね jāne jane sampai jumpa ya (akrab) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "cd73a3398bb5d385f436c5d8c00f3a7c400e406b04e5f85637d04aa763698556"
+    "contentHash": "f37db556e4e39bfa9f216f4f9d8cb854373b9e3e7092556ef458f043ba5a8b97"
   },
   {
     "contentKey": "VOC-716",
@@ -15739,7 +15739,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "また後で話しましょう。",
     "exampleReading": "また あと で はなしましょう。",
@@ -15747,9 +15747,9 @@
     "exampleTranslationId": "Nanti kita bicara lagi ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "また後で また後で またあとで mataatode mataatode sampai nanti lagi ungkapan sehari-hari",
+    "searchText": "また後で また後で またあとで mataatode mataatode sampai nanti lagi salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "f8f45cf547f60c0a47be366668aacfe0c4ea2a1258ddfef43c34e870de1d5e63"
+    "contentHash": "33a4edeed496fb901d83133edfe22b0e62b3a2107e429d64bce9d761bae46dc1"
   },
   {
     "contentKey": "VOC-717",
@@ -15761,7 +15761,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "また今度一緒に食べましょう。",
     "exampleReading": "また こんど いっしょ に たべましょう。",
@@ -15769,9 +15769,9 @@
     "exampleTranslationId": "Lain kali kita makan bersama ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "また今度 また今度 またこんど matakondo matakondo sampai lain kali ungkapan sehari-hari",
+    "searchText": "また今度 また今度 またこんど matakondo matakondo sampai lain kali salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "4095bd853deb42581fb4ba5eeac6705b3881a76fe8c5eb4924d6c61bb12fdd9e"
+    "contentHash": "e90130abbe16cf654f4c960877d1a7e47594a6c32aa6662d137b4a51a11644c8"
   },
   {
     "contentKey": "VOC-718",
@@ -15783,7 +15783,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "そうですか。良かったです。",
     "exampleReading": "そう です か。 よかった です。",
@@ -15791,9 +15791,9 @@
     "exampleTranslationId": "Begitu ya. Syukurlah.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "そうですか  そうですか sōdesuka sodesuka begitu ya? ungkapan sehari-hari",
+    "searchText": "そうですか  そうですか sōdesuka sodesuka begitu ya? salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "6f78b754d3dd05d643f0f84df422b5b1188699741257a42e5a173f61dea7d63a"
+    "contentHash": "179d0d435f5ce96fd013f5f594489e0c8e67c198894e192f794554ecdfbf4c62"
   },
   {
     "contentKey": "VOC-719",
@@ -15805,7 +15805,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "そうですね、明日行きましょう。",
     "exampleReading": "そう です ね、 あした いきましょう。",
@@ -15813,9 +15813,9 @@
     "exampleTranslationId": "Iya ya, besok kita pergi ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "そうですね  そうですね sōdesune sodesune iya ya / betul juga ya ungkapan sehari-hari",
+    "searchText": "そうですね  そうですね sōdesune sodesune iya ya / betul juga ya salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "98d42f9e9ce368894bb72973d495d5c8c68ce5937f1e278dc8b238b37b06c08c"
+    "contentHash": "961896aa5999700476d1dd2f4806d145663b1218a4775a4bb57337cdc74658cf"
   },
   {
     "contentKey": "VOC-720",
@@ -15827,7 +15827,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "分かりました。明日持ってきます。",
     "exampleReading": "わかりました。 あした もって きます。",
@@ -15835,9 +15835,9 @@
     "exampleTranslationId": "Saya mengerti. Besok saya bawakan.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "分かりました 分かりました わかりました wakarimashita wakarimashita saya mengerti ungkapan sehari-hari",
+    "searchText": "分かりました 分かりました わかりました wakarimashita wakarimashita saya mengerti salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "230c0b5c10fb63bdb6ee1784cc045167bd02ef3206edb5c85de3a04ff4a8383c"
+    "contentHash": "bab93882507c22da177924b4ffa49da27536c1c7e2101b045d6bf5f38d85dbca"
   },
   {
     "contentKey": "VOC-721",
@@ -15849,7 +15849,7 @@
     "posCode": "exp",
     "posLabel": "ungkapan",
     "verbGroup": null,
-    "category": "Ungkapan sehari-hari",
+    "category": "Salam dan ungkapan sehari-hari",
     "levelCode": "L1",
     "exampleJp": "もちろん、手伝います。",
     "exampleReading": "もちろん、 てつだいます。",
@@ -15857,9 +15857,9 @@
     "exampleTranslationId": "Tentu saja, saya bantu.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "もちろん  もちろん mochiron mochiron tentu saja ungkapan sehari-hari",
+    "searchText": "もちろん  もちろん mochiron mochiron tentu saja salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "d7f2eb93c2c543adc29b26a08a1c1245b1970bca9182cbc201d6548fa526a520"
+    "contentHash": "4a22cfe8ebe58e453ea8bd14a0b4673d6757889fcd3db7519f67259fe459823b"
   },
   {
     "contentKey": "VOC-722",
@@ -15871,7 +15871,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "山田さんはしょっちゅう来ます。",
     "exampleReading": "やまだ さん は しょっちゅう きます。",
@@ -15879,9 +15879,9 @@
     "exampleTranslationId": "Yamada sering sekali datang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "しょっちゅう  しょっちゅう shocchū shocchu sering sekali kata keterangan",
+    "searchText": "しょっちゅう  しょっちゅう shocchū shocchu sering sekali kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "32382d9d012db625beaffc9f6802110b01b7402f99622d1dd2b75e383b143c3f"
+    "contentHash": "77d1a026e9a2cc00f6f652580eb6824fba999957bd682ab570aca71db8906696"
   },
   {
     "contentKey": "VOC-723",
@@ -15893,7 +15893,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "たいてい七時に朝ごはんを食べます。",
     "exampleReading": "たいてい しちじ に あさごはん を たべます。",
@@ -15901,9 +15901,9 @@
     "exampleTranslationId": "Biasanya saya makan sarapan jam tujuh.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "たいてい  たいてい taitei taitei biasanya kata keterangan",
+    "searchText": "たいてい  たいてい taitei taitei biasanya kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "2d280635a4fb5d488cb4f95660766f12091be55ac7fc791d73d09cf4031f7530"
+    "contentHash": "916d86d35711b40562ad44c5a1fe653a6a85cea5a7808e0bcb520130c1f728d1"
   },
   {
     "contentKey": "VOC-724",
@@ -15915,7 +15915,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "ほとんど毎日勉強します。",
     "exampleReading": "ほとんど まいにち べんきょう します。",
@@ -15923,9 +15923,9 @@
     "exampleTranslationId": "Saya hampir setiap hari belajar.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ほとんど  ほとんど hotondo hotondo hampir semuanya / hampir selalu kata keterangan",
+    "searchText": "ほとんど  ほとんど hotondo hotondo hampir semuanya / hampir selalu kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "28457131dec3e2cabca31cf77a688e9b53906aa27f77a4b55bd9c43c5e9319f3"
+    "contentHash": "eee2140eca3c31a2eb1f48bc207bc453531ce57a4d6c488ece118c334892de4a"
   },
   {
     "contentKey": "VOC-725",
@@ -15937,7 +15937,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "この本はかなり面白いです。",
     "exampleReading": "この ほん は かなり おもしろい です。",
@@ -15945,9 +15945,9 @@
     "exampleTranslationId": "Buku ini cukup menarik.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "かなり  かなり kanari kanari cukup / agak (cukup banyak) kata keterangan",
+    "searchText": "かなり  かなり kanari kanari cukup / agak (cukup banyak) kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "31ce62b2437ec8027b6ac8cd59afddad473fecde4b2e05ae51e925620cd0ed4b"
+    "contentHash": "16e0259b750c2161d160fbb9028bbe2d78c0902c7b79155b0d13af5ff0b8c7f7"
   },
   {
     "contentKey": "VOC-726",
@@ -15959,7 +15959,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "今日はすごく暑いです。",
     "exampleReading": "きょう は すごく あつい です。",
@@ -15967,9 +15967,9 @@
     "exampleTranslationId": "Hari ini sangat panas.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "すごく  すごく sugoku sugoku sangat (akrab) kata keterangan",
+    "searchText": "すごく  すごく sugoku sugoku sangat (akrab) kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "2233d5bce50d538e909825e6a02519cc3edc0517360d1fb730c998ae70fa655d"
+    "contentHash": "b1e845f594bee8ac68d902cacefa5d496ef0c32175ad5bef6336ca22ea9d5933"
   },
   {
     "contentKey": "VOC-727",
@@ -15981,7 +15981,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "たくさん水を飲みます。",
     "exampleReading": "たくさん みず を のみます。",
@@ -15989,9 +15989,9 @@
     "exampleTranslationId": "Saya minum banyak air.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "たくさん  たくさん takusan takusan banyak kata keterangan",
+    "searchText": "たくさん  たくさん takusan takusan banyak kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "05c8d1c6fbeecfcfc451cf4c60c430dc036384ff4c1ff70cb8122de5138fed76"
+    "contentHash": "67f416d8b80318c1e88f173580734ae4973bc587c37959ab2f7b7eacbd4192bf"
   },
   {
     "contentKey": "VOC-728",
@@ -16003,7 +16003,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "ぜひ一緒に行きましょう。",
     "exampleReading": "ぜひ いっしょ に いきましょう。",
@@ -16011,9 +16011,9 @@
     "exampleTranslationId": "Ayo, kita pergi bersama ya.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "ぜひ  ぜひ zehi zehi pasti / sebaiknya (ajakan) kata keterangan",
+    "searchText": "ぜひ  ぜひ zehi zehi pasti / sebaiknya (ajakan) kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "64ebccfd692da1afc808a77cbe60f087c465d84fba003335986eb9771cf34b49"
+    "contentHash": "2316ff05df01fdd713a782a8ae07271846e8320f34c8b83177b7b20eac0be88c"
   },
   {
     "contentKey": "VOC-729",
@@ -16025,7 +16025,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "すぐに帰ります。",
     "exampleReading": "すぐに かえります。",
@@ -16033,9 +16033,9 @@
     "exampleTranslationId": "Saya segera pulang.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "すぐに  すぐに suguni suguni segera kata keterangan",
+    "searchText": "すぐに  すぐに suguni suguni segera kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "76204e91d39351c8d7c006daa27fa092ca30cf3180c09861eba58bae1c31cdce"
+    "contentHash": "99dfa45bb56b2b22d0754d0cc45b11adcc8a25753a6eee67f8047bbc47d13524"
   },
   {
     "contentKey": "VOC-730",
@@ -16047,7 +16047,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "早く起きます。",
     "exampleReading": "はやく おきます。",
@@ -16055,9 +16055,9 @@
     "exampleTranslationId": "Saya bangun lebih awal.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "早く 早く はやく hayaku hayaku cepat / lebih awal kata keterangan",
+    "searchText": "早く 早く はやく hayaku hayaku cepat / lebih awal kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "3b23f1c037512b0839c229e867d5b6b7f216099983a43779f2eefc7b8b551dc2"
+    "contentHash": "6fe627d9385bfbd87096dcea6d46756b537b8a07d9a788a4173a40248380f478"
   },
   {
     "contentKey": "VOC-731",
@@ -16069,7 +16069,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "一緒に勉強しましょう。",
     "exampleReading": "いっしょ に べんきょう しましょう。",
@@ -16077,9 +16077,9 @@
     "exampleTranslationId": "Mari belajar bersama.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "一緒に 一緒に いっしょに isshoni isshoni bersama kata keterangan",
+    "searchText": "一緒に 一緒に いっしょに isshoni isshoni bersama kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "04ea78afd8d2cfa4ebc66fe88f6ee74ab408800f2fd169c5005426a9d5ed9391"
+    "contentHash": "caa0dfe036ddf213adc37c3c6268a07cf43074dfc347be6b5cfdb0ac472598ba"
   },
   {
     "contentKey": "VOC-732",
@@ -16091,7 +16091,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "きちんと宿題を書きます。",
     "exampleReading": "きちんと しゅくだい を かきます。",
@@ -16099,9 +16099,9 @@
     "exampleTranslationId": "Saya mengerjakan PR dengan rapi.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "きちんと  きちんと kichinto kichinto dengan rapi / dengan benar kata keterangan",
+    "searchText": "きちんと  きちんと kichinto kichinto dengan rapi / dengan benar kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "31f62a6dd84104e0b5eaaf73e3ba3b53f92f0bc36b253247cdd05dcd88b0c3e9"
+    "contentHash": "76189b3f234969b80c532083a7e3e4995eb06393bfd6422b6de2b98cdf9336d9"
   },
   {
     "contentKey": "VOC-733",
@@ -16113,7 +16113,7 @@
     "posCode": "adv",
     "posLabel": "kata keterangan",
     "verbGroup": null,
-    "category": "Kata keterangan",
+    "category": "Kata keterangan, kata tanya, dan kata tunjuk",
     "levelCode": "L1",
     "exampleJp": "はっきり話してください。",
     "exampleReading": "はっきり はなして ください。",
@@ -16121,9 +16121,9 @@
     "exampleTranslationId": "Tolong bicara dengan jelas.",
     "usageNote": null,
     "reviewNote": null,
-    "searchText": "はっきり  はっきり hakkiri hakkiri dengan jelas kata keterangan",
+    "searchText": "はっきり  はっきり hakkiri hakkiri dengan jelas kata keterangan, kata tanya, dan kata tunjuk",
     "status": "published",
-    "contentHash": "86a5e71922e2f62314c2fdea05cad277166d9b7fafebaf5c7ae3e741b3878c47"
+    "contentHash": "090130c3e6676d9ffbeab25f4f364c50ced554cb5fc70b2f650709b820a7c940"
   },
   {
     "contentKey": "VOC-734",

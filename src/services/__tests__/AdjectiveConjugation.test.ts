@@ -144,6 +144,10 @@ test('adjectives-n5 dataset: engine-safe shapes and full vocab coverage', () => 
     }
   }
 
-  const missing = [...vocabAdjectiveWords].filter((w) => !words.has(w));
+  // Prenominal-only adjectives (小さな / 大きな) have no predicative
+  // conjugation (なかった / だった forms do not exist for them), so they are
+  // deliberately excluded from the trainer dataset.
+  const prenominalOnly = new Set(['小さな', '大きな']);
+  const missing = [...vocabAdjectiveWords].filter((w) => !words.has(w) && !prenominalOnly.has(w));
   assert.deepEqual(missing, [], `kata sifat vocab yang belum masuk dataset: ${missing.join(', ')}`);
 });

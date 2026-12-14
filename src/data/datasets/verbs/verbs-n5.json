@@ -1069,5 +1069,212 @@
     "group": "ichidan",
     "status": "published",
     "contentHash": "4af63453333aca3dec4d5158990ffcbfed398dff9b5a0d1a172bb95ddbaab7f2"
+  },
+  {
+    "contentKey": "VERB-120",
+    "word": "上げる",
+    "reading": "あげる",
+    "meaningId": "mengangkat",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "b488b1bc09421c29886d777d93f864881783e6aaa80f48c2e34c8d3788102293"
+  },
+  {
+    "contentKey": "VERB-121",
+    "word": "開く",
+    "reading": "あく",
+    "meaningId": "terbuka",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "bc713888ccdabe8f10c0e9425382077a835276a2ffcff53a8a0a7be9b78de063"
+  },
+  {
+    "contentKey": "VERB-122",
+    "word": "違う",
+    "reading": "ちがう",
+    "meaningId": "berbeda",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "afe4674c66231bf768308242ac016a636bf91d9cdbc22a6e7cb35a134df9c0a7"
+  },
+  {
+    "contentKey": "VERB-123",
+    "word": "降る",
+    "reading": "ふる",
+    "meaningId": "turun (hujan/salju)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "369a0d3900262bcd925b47513061c0eb88de951bb1236162f6c463a2857431e6"
+  },
+  {
+    "contentKey": "VERB-124",
+    "word": "晴れる",
+    "reading": "はれる",
+    "meaningId": "cerah",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "b7334accab72f0b73ad7ab3b03b41fe71a985a55bc3d75ddff01f16f959886ae"
+  },
+  {
+    "contentKey": "VERB-125",
+    "word": "引く",
+    "reading": "ひく",
+    "meaningId": "menarik",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "664664b0e6ed852777f50d7481283f765b8fd881b3eee5f334e3a39b1e18ef1f"
+  },
+  {
+    "contentKey": "VERB-126",
+    "word": "弾く",
+    "reading": "ひく",
+    "meaningId": "memainkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "d7255c4219be9fb542323edefb81a7653bbb562c23df4b0a06bb465bd95d4325"
+  },
+  {
+    "contentKey": "VERB-127",
+    "word": "掛かる",
+    "reading": "かかる",
+    "meaningId": "memerlukan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "2bc1eb1ee8b010b905849059196973ceead934a11958c2b5033f0568ff649a45"
+  },
+  {
+    "contentKey": "VERB-128",
+    "word": "消える",
+    "reading": "きえる",
+    "meaningId": "menghilang",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "9d2e05053599368e2c901d592d7fe31c5d9f738befa4597d0c9f49c26e348281"
+  },
+  {
+    "contentKey": "VERB-129",
+    "word": "困る",
+    "reading": "こまる",
+    "meaningId": "kesulitan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "eb64cd5f991d8454b42d392b3c1ff151144ba14c7d6eaa19d988673df8b278ac"
+  },
+  {
+    "contentKey": "VERB-130",
+    "word": "曇る",
+    "reading": "くもる",
+    "meaningId": "mendung",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "e801f1efa4f7393814987a1ad8c914006c15904639bb6cd2539898db309f3483"
+  },
+  {
+    "contentKey": "VERB-131",
+    "word": "磨く",
+    "reading": "みがく",
+    "meaningId": "menggosok",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "fa04c51f1a4f67fc9d702b166e5dcec307787f3303d6febac3118ae796a5f4ab"
+  },
+  {
+    "contentKey": "VERB-132",
+    "word": "無くす",
+    "reading": "なくす",
+    "meaningId": "kehilangan (sesuatu)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "8b867255030e3ce4234ca374e158387aedcde2a632a8f94062df89985ac53e23"
+  },
+  {
+    "contentKey": "VERB-133",
+    "word": "並べる",
+    "reading": "ならべる",
+    "meaningId": "menata berjajar",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "06cc7b887cc0bcc1ba6dc573eb1dc944543780fb17fc46645bf8978d9ccb3281"
+  },
+  {
+    "contentKey": "VERB-134",
+    "word": "並ぶ",
+    "reading": "ならぶ",
+    "meaningId": "berbaris",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "ed38e60da08cdf92205ffb3a8bf3211dfff63cdf90e0694818b495c955a1cc57"
+  },
+  {
+    "contentKey": "VERB-135",
+    "word": "咲く",
+    "reading": "さく",
+    "meaningId": "mekar",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "6795278779036be7a6d1f6ec5364cfd74c2788775c3eff4fcfa354c3f23137e4"
+  },
+  {
+    "contentKey": "VERB-136",
+    "word": "差す",
+    "reading": "さす",
+    "meaningId": "membuka (payung)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "7fa1dd8705aa68560452c96dc2656d47f59700b0a94b0ee63e5f2af42ac68908"
+  },
+  {
+    "contentKey": "VERB-137",
+    "word": "閉まる",
+    "reading": "しまる",
+    "meaningId": "tertutup",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "c09e989d938df6c63b465f3c1dbddd101e4fae417114b43d57d840b7cdbdb3d8"
+  },
+  {
+    "contentKey": "VERB-138",
+    "word": "吸う",
+    "reading": "すう",
+    "meaningId": "merokok",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "035a6e7dc0c831cc27c5d5598f6b15611214b2b9f3b49affba8ac248300032b6"
+  },
+  {
+    "contentKey": "VERB-139",
+    "word": "飛ぶ",
+    "reading": "とぶ",
+    "meaningId": "terbang",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "f1c377c0d7211a7c9f865982e9f7409fe3257f182ac81cd7eb97708093ec0a45"
+  },
+  {
+    "contentKey": "VERB-140",
+    "word": "止まる",
+    "reading": "とまる",
+    "meaningId": "berhenti",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "f85973617a45dcbab874e0a78cbfb7d092623d0efc8c0243bc5447f0e2157767"
+  },
+  {
+    "contentKey": "VERB-141",
+    "word": "勤める",
+    "reading": "つとめる",
+    "meaningId": "bekerja di",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "6f25e6df622a553259f86029b86e1864576d1fd0c0eb14d730f15024792bafc7"
+  },
+  {
+    "contentKey": "VERB-142",
+    "word": "やる",
+    "reading": "やる",
+    "meaningId": "mengerjakan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "57290455e3148a16d6c747eb9dba18a132b878862ee982cc85da2ace3e57b661"
   }
 ]

@@ -745,5 +745,212 @@
     "group": "adj-na",
     "status": "published",
     "contentHash": "9804258ca4ed357c3ced58cd9cb1603b1776cf1ff7967d1373431f29f49c58ba"
+  },
+  {
+    "contentKey": "ADJ-084",
+    "word": "危ない",
+    "reading": "あぶない",
+    "meaningId": "berbahaya",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "29607d53a64ecb278f5eeab9ccf1620e37d946eef22531b23a989a081d6139ef"
+  },
+  {
+    "contentKey": "ADJ-085",
+    "word": "大好き",
+    "reading": "だいすき",
+    "meaningId": "sangat suka",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "cd49444307fb833d92b64a9cda1b43983a26cf777edc3a7e797efe46779f4d71"
+  },
+  {
+    "contentKey": "ADJ-086",
+    "word": "太い",
+    "reading": "ふとい",
+    "meaningId": "tebal",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "a2b6f9e31e275e7cddcffd72db94db5771f3b7669f83665d9513b2fc9660e003"
+  },
+  {
+    "contentKey": "ADJ-087",
+    "word": "低い",
+    "reading": "ひくい",
+    "meaningId": "rendah",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "98eec4f53f1450020cb7e71e42a06152934f5af7385be6c9951cd3d9ba1cc8d9"
+  },
+  {
+    "contentKey": "ADJ-088",
+    "word": "本当",
+    "reading": "ほんとう",
+    "meaningId": "kebenaran",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "285a3d3fc6bce2a3839498e98503e0837b595d067f0521d7fa335964db10219a"
+  },
+  {
+    "contentKey": "ADJ-089",
+    "word": "欲しい",
+    "reading": "ほしい",
+    "meaningId": "ingin",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "2aa14bec1675d43d62f94ee1f8a260b5f4032e683a823a7e101c1739675cc9d7"
+  },
+  {
+    "contentKey": "ADJ-090",
+    "word": "細い",
+    "reading": "ほそい",
+    "meaningId": "tipis",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "76ada3945a32f9f353249ce9b78cb510e50f1f84dca704f8141ff6b4c0e12ff4"
+  },
+  {
+    "contentKey": "ADJ-091",
+    "word": "色々",
+    "reading": "いろいろ",
+    "meaningId": "berbagai",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "e715cd3c9c21cb922a46cc7a83fc121c3c04f8f4b806eeebfb477e7659ec2a87"
+  },
+  {
+    "contentKey": "ADJ-092",
+    "word": "痛い",
+    "reading": "いたい",
+    "meaningId": "sakit",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "e777cce197d77cb19cbf048ab5df1a0a28c5446f6bc008c56256a18f3c566f53"
+  },
+  {
+    "contentKey": "ADJ-093",
+    "word": "嫌",
+    "reading": "いや",
+    "meaningId": "tidak menyenangkan",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "85252d0c8b305bfffd1fc16dbba2dc2f4cf3a8d56912c3903bfbdad41b882ba0"
+  },
+  {
+    "contentKey": "ADJ-094",
+    "word": "可愛い",
+    "reading": "かわいい",
+    "meaningId": "lucu",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "83b079ea81af55c7ce0021e7e5763959d74eb68c1e5ce5a5e25194eee1078e82"
+  },
+  {
+    "contentKey": "ADJ-095",
+    "word": "結構",
+    "reading": "けっこう",
+    "meaningId": "cukup bagus",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "29ae3c848505a75bf68294233007be4ad9b75db61162405e53872c00ff991c73"
+  },
+  {
+    "contentKey": "ADJ-096",
+    "word": "汚い",
+    "reading": "きたない",
+    "meaningId": "kotor",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "e0b0910508a6e6a8a75eff105a51c0ffd6783e2b7fac96ab01b72f0530f72717"
+  },
+  {
+    "contentKey": "ADJ-097",
+    "word": "丸い",
+    "reading": "まるい",
+    "meaningId": "bulat",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "cb9fc80aba27761a01761780ae490045413d7e52fbec9da3d4722308bca35294"
+  },
+  {
+    "contentKey": "ADJ-098",
+    "word": "真っ直ぐ",
+    "reading": "まっすぐ",
+    "meaningId": "lurus",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "5bd3f207d4d5e9b014f3924cbf290ec10050b1859fa5a674a8f346d50d379890"
+  },
+  {
+    "contentKey": "ADJ-099",
+    "word": "不味い",
+    "reading": "まずい",
+    "meaningId": "tidak enak",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "72b19fef13ee3cfba3549cad1c895e8c48681f866d3bc1ae6b600bce7a91a8a8"
+  },
+  {
+    "contentKey": "ADJ-100",
+    "word": "温い",
+    "reading": "ぬるい",
+    "meaningId": "suam-suam kuku",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "c4cef5c769e748c2cb15de5d379e9766e9ccede3eadb67ceac16e34cca287d03"
+  },
+  {
+    "contentKey": "ADJ-101",
+    "word": "面白い",
+    "reading": "おもしろい",
+    "meaningId": "menarik; lucu",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "6fd483fe12f818f0fa3f340bc376a0da5de2265ea2a34d2edbcedbd1170e589b"
+  },
+  {
+    "contentKey": "ADJ-102",
+    "word": "同じ",
+    "reading": "おなじ",
+    "meaningId": "sama",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "efe9396928ddcb8f2d225841cd52b460b612831ee4d869d962e8f43223a0f00b"
+  },
+  {
+    "contentKey": "ADJ-103",
+    "word": "大変",
+    "reading": "たいへん",
+    "meaningId": "berat; sulit",
+    "group": "adj-na",
+    "status": "published",
+    "contentHash": "5c9dedc12903bc5f64673c5a97cbb8e5edd8eb02a93ebc5d25c4a5a7ca48d816"
+  },
+  {
+    "contentKey": "ADJ-104",
+    "word": "詰まらない",
+    "reading": "つまらない",
+    "meaningId": "membosankan",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "5d3105d279a1247091553b72305f923e129af3137cf77d6a69c1d14111267cff"
+  },
+  {
+    "contentKey": "ADJ-105",
+    "word": "悪い",
+    "reading": "わるい",
+    "meaningId": "buruk",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "4aaaa6c6c00179f369d637dc60b8b7f816c70e2985b3abbaf930edae01187f37"
+  },
+  {
+    "contentKey": "ADJ-106",
+    "word": "良い",
+    "reading": "よい",
+    "meaningId": "baik",
+    "group": "adj-i",
+    "status": "published",
+    "contentHash": "98b0cdf351afcd15d6831140a538846f6968b850f080aad1e1a2da593e6afa01"
   }
 ]

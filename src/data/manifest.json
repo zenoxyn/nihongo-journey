@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-14T16:32:27.414Z",
-  "manifestHash": "31adc266c59cbad83e350965a72eecd5ea89ea3d1ce8546b915526bc939c21e9",
+  "generatedAt": "2026-12-14T16:34:47.711Z",
+  "manifestHash": "0d9ea447a788d32ab5d1120d1c1b292594567ef314daddd01269225afe9ed27a",
   "counts": {
     "modules": 6,
     "units": 50,
@@ -45,8 +45,8 @@
     "datasets/questions/questions-module-05.json": "e1a1c717bb9e4f48563c4482eccecc7db05fdbeb9e6919588b88aa469a5dfe94",
     "datasets/questions/questions-module-06.json": "0084efc92b01cc92d518f8cfb836b62ef9e321bf9575c6dc7478d6247e104e63",
     "datasets/questions/reading-passages.json": "4cfc608b24dc27f5b63120204cedf8a9787445f3a406f8353e2c3dce3643544a",
-    "datasets/verbs/adjectives-n5.json": "9ae96d26d249c0ad3bdc0bbc619e6be54a90aa4b9a38c755b00db2305a09decb",
-    "datasets/verbs/verbs-n5.json": "c1a93e80b0a408adc9bad426dec934c5a789ae6f49009198617155597fb29209",
+    "datasets/verbs/adjectives-n5.json": "6802d1567fc9ea753fde9862906fc678dd0eb36fbad28ed893371c59ceaca952",
+    "datasets/verbs/verbs-n5.json": "ff905dabe2b21f5e6a1594256e4d5d12ea66dec299552255bbd91c649d25356c",
     "datasets/vocabulary/vocabulary.json": "551956f425b6c96f51f14c483a34fcae9890da580a7ea82ff4f0291f21462053",
     "datasets/writing-system/hiragana.json": "eb929e8787d2dc569e5804eace627735b6cb5252d36c240e65708902ed64768b",
     "datasets/writing-system/katakana.json": "7562e676139b6cc7da2a7fc51b0115b54a9c4692e905f5a41bb5d0a8aae3ea0b",

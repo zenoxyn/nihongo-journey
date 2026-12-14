@@ -270,9 +270,9 @@ function loadVerbsDataset(): DatasetVerb[] {
   return JSON.parse(fs.readFileSync(url, 'utf8')) as DatasetVerb[];
 }
 
-test('verbs-n5 dataset: ~80 published verbs, required test words, engine-safe shapes', () => {
+test('verbs-n5 dataset: 119+ published verbs, required test words, engine-safe shapes', () => {
   const verbs = loadVerbsDataset();
-  assert.ok(verbs.length >= 75 && verbs.length <= 90, `expected ~80 verbs, got ${verbs.length}`);
+  assert.ok(verbs.length >= 119, `expected at least 119 verbs (full vocab verb coverage), got ${verbs.length}`);
 
   const keys = new Set<string>();
   const words = new Set<string>();
@@ -293,7 +293,10 @@ test('verbs-n5 dataset: ~80 published verbs, required test words, engine-safe sh
         `godan ${verb.word} must end in a godan row kana`
       );
     } else {
-      assert.ok(['する', '来る', 'ある'].includes(verb.word), `irregular ${verb.word}`);
+      assert.ok(
+        ['する', '来る', 'ある'].includes(verb.word) || verb.word.endsWith('する'),
+        `irregular ${verb.word} (only する / 来る / ある and suru-compounds are supported)`
+      );
     }
 
     // Every dataset verb must conjugate in at least the core drill forms.

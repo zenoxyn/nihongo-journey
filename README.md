@@ -36,7 +36,7 @@ I built this because I wanted to learn Japanese myself, and most good learning m
 - **Scheduled review and spaced repetition** to reinforce memorization
 - **Mistake notebook** that collects wrong answers and drills them back to correct
 - **Progressive writing practice** (guided tracing that fades to writing from memory) for kana and kanji
-- **Grammar SRS and verb-conjugation trainer**, plus **dictation and shadowing** listening practice
+- **Grammar SRS and verb/adjective conjugation trainer**, plus **dictation and shadowing** listening practice
 - **Installable PWA** with offline shell, plus a printable grammar cheat sheet
 - **Gamification**: XP, streaks, and achievements to stay motivated
 - **Visual themes**: `default`, `rpg`, and `travel`, each with light and dark modes
@@ -65,13 +65,14 @@ All content is stored as structured JSON in `src/data/`.
 | Units | 50 |
 | Lessons | 128 |
 | Kana characters | 220 |
-| Vocabulary entries | 733 |
+| Vocabulary entries | 1001 |
 | Kanji entries | 135 |
-| Grammar patterns | 61 |
-| Questions | 1809 |
-| Assessment questions | 278 |
-| Reading texts | 45 |
-| Listening scripts | 27 |
+| Grammar patterns | 74 |
+| Grammar examples | 296 |
+| Questions | 3273 |
+| Assessment questions | 280 |
+| Reading texts | 75 |
+| Listening scripts | 52 |
 
 Content is validated automatically on `prebuild` and in the CI workflow (`.github/workflows/ci.yml`). Expected counts are stored in `audit/build-expectations.json`.
 

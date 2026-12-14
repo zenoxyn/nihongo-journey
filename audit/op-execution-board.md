@@ -116,14 +116,23 @@ dari entri vocab (pola existing dibaca dulu) — bukan tugas subagent.
 ## Status wave
 
 - [x] Wave 0 — board + keputusan (file ini)
-- [x] Wave 0 — B0.1/B0.2/S-1/B0.3/B0.4 merge + validate (commit `4a1e62a`; gate penuh hijau: validate, typecheck, lint 0err/21warn baseline, test, component, build, bundle 173,7/200KB, e2e simulator+audio 4/4). Artefak inspeksi: `audit/op-question-formats.md`.
-- [ ] Wave 1 — fragment SA..SF diterima (6 subagent jalan: SA-SOURCE, SB-GEX-A, SC-GEX-B, SD-READ-A, SE-LIST-A, SF-VOC-A)
-- [x] Wave 1 — SB/SC/SF/SE merge + validate: grammar contoh 86→194 (36 pola kini 4 contoh... 17+19 pola SB/SC; 25 pola lain menyusul SG Wave 2), vocab 733→767 (SF 34 item; slot 本/週間 skip = duplikat nyata, levelCode counter L2 diterima), listening 27→40 script (13 MP3 tergenerate via pipeline existing, status flipped `available`, DATA-012 PASS). Keputusan openQuestion SB/SC/SE dicatat supervisor di laporan sesi (どれが/〜ませんか/rotasi sub-pola diterima; normalisasi spasi `、` di fragment grammar; ttsScript multi-segmen & dialog per-turn diterima; risiko baca 〇 nomor telepon dicatat).
-- [x] Wave 1 — SD-READ-A merge: reading 45→60 (email ×6 RDG-046..051, announcement ×5 RDG-052..056, diary ×4 RDG-057..060). Keputusan supervisor: vocabulary depth 3 diterima (legacy 1–2), gloss 開く intransitif "terbuka/buka" benar, diary L3 mengikuti preseden entri existing, normalisasi koma tidak diterapkan ke reading (konvensi dataset dominan `、`+spasi 57/107 baris).
-- [x] Wave 1 — SA-SOURCE diterima: vocab diff 644 list vs 767 existing → 235 missing (artefak `audit/op-source-*.json`); grammar candidateMissing 7; format JEES terverifikasi (20/40/30 menit, total 90; jumlah soal resmi TIDAK terverifikasi — lihat `audit/op-jlpt-n5-format.md`). Status SRC tetap `unverified` (keputusan supervisor: daftar JLPT Sensei adalah kompilasi situs belajar, bukan otoritas).
-- [x] Wave 2 persiapan — klasifikasi SH (12 pola inti baru GRA-062..073 + Bridge GRA-074 てある), split vocab diff SK1 VOC-770..887 / SK2 VOC-888..1004, migrasi kategori B1.3 selesai (209 entri + 367 label soal; 14 kategori tepat, commit `8e48ef8`)
-- [ ] Wave 2 — fragment SG..SM diterima
-- [ ] Wave 2 — merge + validate
-- [ ] Wave 3 — fragment SN..SS diterima
-- [ ] Wave 3 — merge + validate
-- [ ] Wave 4 — linking, audio, simulasi, gate akhir, coverage `--targets`
+- [x] Wave 0 — B0.1/B0.2/S-1/B0.3/B0.4 merge + validate (commit `4a1e62a`; gate penuh hijau). Artefak inspeksi: `audit/op-question-formats.md`.
+- [x] Wave 1 — semua fragment SA..SF diterima & merge (SB/SC grammar examples, SF vocab 34, SE listening 13 + audio, SD reading 15, SA source artifacts)
+- [x] Wave 2 — SG (contoh grammar 25 pola terakhir → semua pola lama 4 contoh), SH (13 pola GRA-062..074 + 52 contoh), SK1/SK2 (vocab diff 234 entri), SI (reading 15), SJ (listening 12 + audio), SL (113 usageNote kanji → 135/135), SM (verbs 119 + adjectives 83, trainer engine/UI + tests)
+- [x] Wave 3 — SN (208 soal grammar), SO (240 vocab), SP (117 kanji), SQ (186 passage), SR (95 generate matching/SA), SS (350 pool simulasi) — semua merge, ter-attach ke PRAC/practice-sets (749 + 208 attachment), 0 unreferenced kecuali 48 orphan baseline module-05 (pre-existing, akses via halaman reading)
+- [x] Wave 4 — linking lesson (58 lesson; vocab grammar reading listening), 268 flashcard PRAC, trainer extension deterministik (verbs 142, adjectives 106), linking 40 kanji yatim + backfill lessonId SP, assembly 5 simulasi 70 soal/90 menit (350 unik), bridge rename GRA-028/032/038/039, migrasi kategori B1.3
+
+## Hasil akhir (coverage `--targets` exit 0, `audit/op-final.json`)
+
+| Aspek | Baseline | Akhir |
+|---|---:|---:|
+| Kosakata | 733 | **1.001** |
+| Grammar pola / contoh | 61 / 86 | **74 / 296** (min 4 contoh/pola) |
+| Soal | 1.809 | **3.273** (MC 542, hard scorable 10,0%) |
+| Reading / Listening | 45 / 27 | **75 / 52** (semua audio `available`) |
+| Simulasi | 3 × 40 reuse | **5 × 70, 350 unik, 90 menit** |
+| Kanji usageNote | 22/135 | **135/135** |
+| Trainer verb / kata sifat | 83 / 0 | **142 / 106** |
+| Gate akhir | — | validate ✓ typecheck ✓ lint 0err ✓ unit 182 ✓ component ✓ build ✓ bundle 175/200KB ✓ e2e penuh **74/74** ✓ |
+
+Waiver tercatat: pitch accent (D-01), radikal kanji (D-02, data sumber tidak ada di repo), placement test (D-05), native review (D-06, review internal saja), jumlah soal resmi per bagian JLPT tidak terverifikasi dari sumber terjangkau (format durasi JEES terverifikasi; jumlah soal simulasi adalah desain latihan app — lihat `audit/op-jlpt-n5-format.md`).

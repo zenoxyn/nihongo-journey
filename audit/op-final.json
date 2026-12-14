@@ -1,0 +1,128 @@
+{
+  "generatedFrom": "src/data (recomputed)",
+  "counts": {
+    "vocabulary_entries": 1001,
+    "kanji_entries": 135,
+    "grammar_patterns": 74,
+    "grammar_examples": 296,
+    "questions": 3273,
+    "reading_passages": 75,
+    "listening_scripts": 52,
+    "lessons": 128,
+    "simulations": 5
+  },
+  "expectationsMatch": {
+    "vocabulary_entries": true,
+    "kanji_entries": true,
+    "grammar_patterns": true,
+    "grammar_examples": true,
+    "questions": true,
+    "reading_passages": true,
+    "listening_scripts": true,
+    "lessons": true
+  },
+  "vocab": {
+    "byPos": {
+      "exp": 56,
+      "pn": 22,
+      "n": 578,
+      "num": 20,
+      "adj-i": 73,
+      "v": 142,
+      "adj-na": 35,
+      "adv": 33,
+      "qw": 17,
+      "ctr": 22,
+      "conj": 3
+    },
+    "categories": 14,
+    "unlinkedToLesson": [],
+    "neverInQuestions": []
+  },
+  "grammar": {
+    "patternsBelow4Examples": [],
+    "minExamples": 4
+  },
+  "kanji": {
+    "usageNoteFilled": 135,
+    "orphanFromLessonLinks": []
+  },
+  "questions": {
+    "byType": {
+      "flashcard": 1101,
+      "character_recognition": 150,
+      "multiple_choice": 542,
+      "true_false": 132,
+      "typing_answer": 130,
+      "matching": 100,
+      "vocabulary_recall": 122,
+      "fill_in_blank": 250,
+      "reading_comprehension": 328,
+      "sentence_arrangement": 110,
+      "reading": 46,
+      "listening_comprehension": 262
+    },
+    "byDifficultyRaw": {
+      "easy": 2075,
+      "medium": 980,
+      "hard": 218
+    },
+    "scorable": 2172,
+    "scorableByDifficulty": {
+      "easy": 974,
+      "medium": 980,
+      "hard": 218
+    }
+  },
+  "passages": {
+    "readingByType": {
+      "words": 5,
+      "sentences": 8,
+      "dialogue": 11,
+      "paragraph": 10,
+      "diary": 9,
+      "notice": 18,
+      "email": 8,
+      "announcement": 6
+    },
+    "readingBelow2Questions": [],
+    "listeningBelow3Questions": [],
+    "listeningAudioStatus": {
+      "available": 52
+    }
+  },
+  "simulations": {
+    "slots": 350,
+    "unique": 350,
+    "reusedIds": [],
+    "perSim": [
+      {
+        "id": "SIM-001",
+        "questions": 70
+      },
+      {
+        "id": "SIM-002",
+        "questions": 70
+      },
+      {
+        "id": "SIM-003",
+        "questions": 70
+      },
+      {
+        "id": "SIM-004",
+        "questions": 70
+      },
+      {
+        "id": "SIM-005",
+        "questions": 70
+      }
+    ]
+  },
+  "verbs": {
+    "vocabVerbs": 142,
+    "trainerVerbs": 142,
+    "vocabVerbsMissingFromTrainer": [],
+    "trainerNotInVocab": []
+  },
+  "targetFailures": []
+}

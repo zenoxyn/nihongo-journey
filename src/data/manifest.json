@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-14T16:17:56.096Z",
-  "manifestHash": "f4a51c6765b2d8174e639b7a502d15a152765fb9db1371ee9a887ce561f388bc",
+  "generatedAt": "2026-12-14T16:19:16.784Z",
+  "manifestHash": "2ea65b68a67424d191c82f739b1a1e240fb4e39d4e35cb795485500e41bf45ee",
   "counts": {
     "modules": 6,
     "units": 50,
@@ -44,7 +44,7 @@
     "datasets/questions/questions-module-04.json": "e93a5bfa61c05a62dcb00f692ccfeddfcb3a4ca89ccd3dc92b89bc1092ff3cdc",
     "datasets/questions/questions-module-05.json": "e1a1c717bb9e4f48563c4482eccecc7db05fdbeb9e6919588b88aa469a5dfe94",
     "datasets/questions/questions-module-06.json": "0084efc92b01cc92d518f8cfb836b62ef9e321bf9575c6dc7478d6247e104e63",
-    "datasets/questions/reading-passages.json": "87924cd7c740ee22d86630f41e4396bdd50b441c8316d0037e6319bfa43ffc22",
+    "datasets/questions/reading-passages.json": "d58a70d385eba9ab7375c906b35db27beba86faad9a86f8e82cef3d61ebabbe7",
     "datasets/verbs/verbs-n5.json": "e87247d5141dd6b9e41cb4c062cd28e6eb39ce46a7d62223f9fa9fa361cf6414",
     "datasets/vocabulary/vocabulary.json": "ddbe92ee082d09ce24670d7b2d56a5008259f1579cf3254e0f0fd0a6b7b56017",
     "datasets/writing-system/hiragana.json": "eb929e8787d2dc569e5804eace627735b6cb5252d36c240e65708902ed64768b",

@@ -63,8 +63,25 @@ export default function PracticePage() {
         </p>
       </header>
 
-      {/* Verb conjugation drill (runtime-generated, not a stored practice set) */}
-      <section>
+      {/* Runtime-generated drills (not stored practice sets) */}
+      <section className="space-y-3">
+        <Link
+          to="/weakness-drill"
+          className="theme-card-interactive p-3 sm:p-4 flex items-center justify-between gap-3"
+        >
+          <div className="space-y-0.5 sm:space-y-1 min-w-0">
+            <div className="text-[11px] sm:text-xs font-semibold text-[var(--color-primary)]">
+              Fokus Kelemahan
+            </div>
+            <div className="font-medium text-xs sm:text-sm text-[var(--color-text)] leading-snug">
+              Soal adaptif dari kategori dengan akurasi terendahmu — 10 soal per sesi
+            </div>
+          </div>
+          <span className="inline-flex items-center gap-1 text-[var(--color-primary)] font-medium text-xs sm:text-sm shrink-0">
+            Mulai <ArrowRight className="w-3.5 h-3.5" />
+          </span>
+        </Link>
+
         <Link
           to="/conjugation"
           className="theme-card-interactive p-3 sm:p-4 flex items-center justify-between gap-3"

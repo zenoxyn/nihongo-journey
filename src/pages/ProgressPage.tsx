@@ -4,15 +4,19 @@ import { Link } from 'react-router';
 import StudyStatsCard from '@/src/components/StudyStatsCard';
 import { ACHIEVEMENT_DEFINITIONS } from '@/src/config/gamification';
 import {
+  ALL_QUESTION_MODULE_IDS,
   getAssessmentById,
   getLessonsByModule,
   kanaList,
   kanjiList,
   loadAllAssessments,
   loadAllDatasets,
+  loadQuestionsForModules,
+  questions as registryQuestions,
   vocabularyList,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
+import { buildMasteryMap, pickWeakSkills } from '@/src/services/MasteryMap';
 import { calculateStreak, getLocalDateString } from '@/src/services';
 import { getTargetExamDate } from '@/src/services/GoalStorage';
 import { useTheme } from '@/src/theme';
@@ -24,7 +28,11 @@ export default function ProgressPage() {
   const [, setAssessmentsTick] = useState(0);
   useEffect(() => {
     let cancelled = false;
-    void Promise.all([loadAllAssessments(), loadAllDatasets()]).then(() => {
+    void Promise.all([
+      loadAllAssessments(),
+      loadAllDatasets(),
+      loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]),
+    ]).then(() => {
       if (!cancelled) setAssessmentsTick((t) => t + 1);
     });
     return () => {
@@ -57,6 +65,17 @@ export default function ProgressPage() {
 
   const progressMap = new Map(progressList.map((p) => [p.lessonId, p]));
   const dueCounts = services.review.getDueCounts(nowUtc, settings.timezone);
+
+  const categoryByQuestionId = new Map(registryQuestions.map((q) => [q.contentKey, q.category]));
+  const masteryMap = buildMasteryMap(
+    storage.getResponses().map((r) => ({
+      questionId: r.questionId,
+      isCorrect: r.isCorrect,
+      questionType: r.questionSnapshot.questionType,
+    })),
+    categoryByQuestionId
+  );
+  const weakSkills = pickWeakSkills(masteryMap);
 
   const targetExamDate = getTargetExamDate();
   const targetCountdownText = ((): string | null => {
@@ -262,6 +281,63 @@ export default function ProgressPage() {
               : 'Semua kosakata dan kanji di kamus sudah terdaftar di review.'}
           </p>
         </div>
+      </section>
+
+      {/* Mastery Map per kategori soal (dari riwayat jawaban) */}
+      <section className="theme-card p-4 sm:p-6 space-y-3 sm:space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+            Peta Penguasaan per Materi
+          </h2>
+          {weakSkills.length > 0 && (
+            <Link
+              to="/weakness-drill"
+              className="theme-btn-primary inline-flex items-center px-3 py-1.5 text-xs font-medium"
+            >
+              Latih Kelemahan Terbesar
+            </Link>
+          )}
+        </div>
+        {masteryMap.length === 0 ? (
+          <p className="text-sm text-[var(--color-text-secondary)]">
+            Belum ada data jawaban. Kerjakan latihan atau ujian dulu, lalu peta ini menunjukkan
+            materi terlemahmu per pola/kategori.
+          </p>
+        ) : (
+          masteryMap.map((group) => (
+            <div key={group.group} className="space-y-1.5">
+              <div className="flex items-baseline justify-between gap-2 text-sm">
+                <span className="font-medium text-[var(--color-text)]">{group.group}</span>
+                <span className="text-xs text-[var(--color-text-secondary)] tabular-nums">
+                  {Math.round(group.accuracy * 100)}% · {group.correct}/{group.total} benar
+                </span>
+              </div>
+              <div className="space-y-1">
+                {group.skills.slice(0, 5).map((s) => (
+                  <div key={`${group.group}-${s.skill}`} className="space-y-0.5">
+                    <div className="flex items-center justify-between gap-2 text-[11px] sm:text-xs text-[var(--color-text-secondary)]">
+                      <span className="min-w-0 truncate">{s.skill}</span>
+                      <span className="tabular-nums shrink-0">
+                        {Math.round(s.accuracy * 100)}% ({s.correct}/{s.total})
+                      </span>
+                    </div>
+                    <div className="h-1.5 w-full rounded-full theme-progress-track overflow-hidden">
+                      <div
+                        className="h-full theme-progress-fill transition-all"
+                        style={{ width: `${Math.round(s.accuracy * 100)}%` }}
+                      />
+                    </div>
+                  </div>
+                ))}
+                {group.skills.length > 5 && (
+                  <p className="text-[11px] text-[var(--color-muted)]">
+                    …dan {group.skills.length - 5} keterampilan lain di kelompok ini.
+                  </p>
+                )}
+              </div>
+            </div>
+          ))
+        )}
       </section>
 
       {/* Module Breakdown */}

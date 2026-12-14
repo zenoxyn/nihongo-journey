@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-nihongo--journey--pied.vercel.app-000000?logo=vercel&logoColor=white)](https://nihongo-journey-pied.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-nihongo--journey--n5.vercel.app-000000?logo=vercel&logoColor=white)](https://nihongo-journey-n5.vercel.app/)
 ![React](https://img.shields.io/badge/React%2019-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
@@ -13,7 +13,7 @@
 
 </div>
 
-**🔗 Live demo: [nihongo-journey-pied.vercel.app](https://nihongo-journey-pied.vercel.app/)**
+**🔗 Live demo: [nihongo-journey-n5.vercel.app](https://nihongo-journey-n5.vercel.app/)**
 
 ## Why This Project
 

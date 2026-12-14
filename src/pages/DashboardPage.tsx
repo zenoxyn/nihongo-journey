@@ -184,6 +184,26 @@ export default function DashboardPage() {
         </div>
       </section>
 
+      {/* Tes penempatan untuk pembelajar baru (F3) */}
+      {modeBaru && (
+        <section
+          data-testid="placement-promo"
+          className="theme-card p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4"
+        >
+          <p className="flex-1 text-xs sm:text-sm text-[var(--color-text-secondary)]">
+            <span className="font-medium text-[var(--color-text)]">Baru mulai belajar? </span>
+            Ikuti Tes Penempatan 40 soal agar langsung mulai dari titik yang tepat — modul yang
+            sudah kamu kuasai bisa dilewati.
+          </p>
+          <Link
+            to="/placement"
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 theme-btn-primary text-xs font-medium whitespace-nowrap shrink-0"
+          >
+            Mulai Tes →
+          </Link>
+        </section>
+      )}
+
       {/* Ritme harian menuju tanggal ujian (F6 pacing planner) */}
       {!modeBaru && pacing && (
         <section

@@ -9,6 +9,7 @@ export * from './MasteryEvaluator';
 export * from './MasteryMap';
 export * from './MistakeNotebookService';
 export * from './PathRecommender';
+export * from './PlacementTest';
 export * from './PersonalVocabService';
 export * from './ProgressService';
 export * from './ReviewScheduler';

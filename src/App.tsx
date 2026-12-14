@@ -23,6 +23,7 @@ const ReviewPage = lazy(() => import('@/src/pages/ReviewPage'));
 const MistakesPage = lazy(() => import('@/src/pages/MistakesPage'));
 const ConjugationPage = lazy(() => import('@/src/pages/ConjugationPage'));
 const WeaknessDrillPage = lazy(() => import('@/src/pages/WeaknessDrillPage'));
+const PlacementPage = lazy(() => import('@/src/pages/PlacementPage'));
 const WritingSessionPage = lazy(() => import('@/src/pages/WritingSessionPage'));
 const CheatSheetPage = lazy(() => import('@/src/pages/CheatSheetPage'));
 const DictationPage = lazy(() => import('@/src/pages/DictationPage'));
@@ -98,6 +99,7 @@ const router = createBrowserRouter([
       { path: 'mistakes', element: <PageLoader><MistakesPage /></PageLoader> },
       { path: 'conjugation', element: <PageLoader><ConjugationPage /></PageLoader> },
       { path: 'weakness-drill', element: <PageLoader><WeaknessDrillPage /></PageLoader> },
+      { path: 'placement', element: <PageLoader><PlacementPage /></PageLoader> },
       { path: 'dictation', element: <PageLoader><DictationPage /></PageLoader> },
       { path: 'practice', element: <PageLoader><PracticePage /></PageLoader> },
       { path: 'simulator', element: <PageLoader><SimulatorPage /></PageLoader> },

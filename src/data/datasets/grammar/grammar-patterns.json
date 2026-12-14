@@ -842,5 +842,175 @@
     "focusParticle": "ほど",
     "status": "published",
     "contentHash": "a69c9c3ed1b1a4a9201a17de5927fd6010b73b5df21f45e4d0ff70be4ffba9a9"
+  },
+  {
+    "contentKey": "GRA-052",
+    "name": "〜しか〜ない: hanya ...",
+    "structure": "N しか + V-ない形 (〜ません) = hanya N / tidak ada selain N",
+    "functionText": "Menyatakan hanya ... dan tidak ada yang lain",
+    "levelCode": "L1",
+    "explanation": "Pola 〜しか〜ない berarti hanya hal yang disebutkan dan tidak ada yang lain. Kata しか diletakkan setelah orang, benda, atau hal yang dibatasi, lalu diikuti kata kerja bentuk negatif seperti 〜ません. Karena itu, makna kalimatnya adalah tidak melakukan apa pun selain hal tersebut.",
+    "usageText": "Dipakai untuk menekankan bahwa hanya satu hal yang dilakukan, dimiliki, atau bisa dilakukan, misalnya hanya minum air atau hanya belajar satu bahasa.",
+    "notes": "〜しか〜ない selalu berpasangan dengan bentuk negatif; jangan memakai bentuk positif setelah しか.",
+    "commonMistakes": [
+      "Memakai bentuk positif setelah しか, misalnya 水しか飲みます",
+      "Menghilangkan 〜ない atau 〜ません setelah しか"
+    ],
+    "focusParticle": "しか",
+    "status": "published",
+    "contentHash": "a1667355d682f1abda03a9ac075bece4c2063ed91f1ede202c171d97976fc5e1"
+  },
+  {
+    "contentKey": "GRA-053",
+    "name": "〜だけ: hanya / saja",
+    "structure": "N だけ + V-ます = hanya N yang ...",
+    "functionText": "Menyatakan hanya ... / saja tanpa mengubah bentuk kalimat",
+    "levelCode": "L1",
+    "explanation": "Pola 〜だけ berarti hanya atau saja dan membatasi sesuatu pada satu hal saja. Kata だけ diletakkan setelah kata benda atau keterangan yang dibatasi, lalu diikuti kata kerja bentuk positif. Berbeda dengan 〜しか〜ない, pola ini tidak memerlukan bentuk negatif.",
+    "usageText": "Dipakai untuk menyatakan batasan secara sederhana, misalnya hanya belajar bahasa Jepang atau hanya minum air.",
+    "notes": "Setelah 〜だけ, kalimat tetap memakai bentuk positif biasa.",
+    "commonMistakes": [
+      "Memakai bentuk negatif setelah だけ seperti pada pola しか〜ない",
+      "Meletakkan だけ di akhir kalimat tanpa unsur yang dibatasi di depannya"
+    ],
+    "focusParticle": "だけ",
+    "status": "published",
+    "contentHash": "4cbc78462b580453d07bfadf48d97532f0c893bcc1cc99e7a427c233f8742d88"
+  },
+  {
+    "contentKey": "GRA-054",
+    "name": "〜くらい・ぐらい: kira-kira ...",
+    "structure": "Jumlah・waktu・jarak + くらい／ぐらい + Predikat = kira-kira ...",
+    "functionText": "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ...",
+    "levelCode": "L1",
+    "explanation": "Pola 〜くらい dan 〜ぐらい berarti kira-kira atau sekitar dan dipakai setelah jumlah, waktu, jarak, atau harga untuk menunjukkan perkiraan. Kata くらい adalah bentuk yang umum, sedangkan ぐらい adalah varian dengan makna yang hampir sama. Pola ini menunjukkan angka perkiraan, bukan angka yang pasti.",
+    "usageText": "Dipakai untuk memperkirakan waktu perjalanan, durasi, harga, atau jumlah, misalnya kira-kira lima menit.",
+    "notes": "Dalam contoh ini dipakai くらい secara konsisten; ぐらい memiliki makna yang hampir sama.",
+    "commonMistakes": [
+      "Memakai くらい untuk angka yang pasti dan tepat tanpa maksud perkiraan",
+      "Meletakkan くらい sebelum angka yang diperkirakan"
+    ],
+    "focusParticle": "くらい",
+    "status": "published",
+    "contentHash": "b86631971c2f8f277ad2860f59d24d261722b6a6f47c6681b2ab34ef8a4dfe21"
+  },
+  {
+    "contentKey": "GRA-055",
+    "name": "〜も〜も: ... dan juga ...",
+    "structure": "N1 も N2 も + Predikat = baik N1 maupun N2 / N1 dan N2 sama-sama ...",
+    "functionText": "Menyatakan kedua hal sama-sama berlaku: ... dan juga ...",
+    "levelCode": "L1",
+    "explanation": "Pola 〜も〜も berarti baik satu hal maupun hal lain, untuk menyatakan dua hal sama-sama benar. Partikel も diletakkan setelah masing-masing nama yang disebutkan, menggantikan partikel topik atau objek yang biasa. Pola ini dipakai untuk dua hal yang setara, bukan daftar panjang.",
+    "usageText": "Dipakai untuk menyebutkan dua hal yang sama-sama disukai, dimiliki, atau dilakukan, misalnya kucing dan anjing.",
+    "notes": "Gunakan pola ini untuk tepat dua hal yang setara; untuk daftar lebih panjang, gunakan pola lain.",
+    "commonMistakes": [
+      "Memakai は atau を setelah nama pertama untuk makna dua hal ini",
+      "Mengisi pola ini dengan lebih dari dua hal yang setara"
+    ],
+    "focusParticle": "も好きです",
+    "status": "published",
+    "contentHash": "2571f0a881157ecf83bd7bd379ff5fddd1a848dc0aa3d7e23ce1f9e78226a00b"
+  },
+  {
+    "contentKey": "GRA-056",
+    "name": "〜ながら: sambil ...",
+    "structure": "V-ます形 tanpa ます + ながら、V2-ます = sambil melakukan V1, melakukan V2",
+    "functionText": "Menyatakan dua aksi yang dilakukan bersamaan: sambil ...",
+    "levelCode": "L1",
+    "explanation": "Pola 〜ながら berarti sambil dan menghubungkan dua aksi yang dilakukan pada waktu yang sama. Sebelum ながら dipakai batang kata kerja bentuk ます, yaitu bentuk ます tanpa akhiran ます, misalnya 聞きながら dari 聞きます. Aksi utama pada klausa kedua biasanya memakai bentuk sopan seperti ます.",
+    "usageText": "Dipakai untuk kegiatan sehari-hari yang bersamaan, misalnya belajar sambil mendengarkan musik atau menonton televisi sambil makan.",
+    "notes": "Bagian sebelum ながら selalu memakai batang ます, bukan bentuk kamus penuh.",
+    "commonMistakes": [
+      "Memakai bentuk kamus penuh sebelum ながら, misalnya 聞くながら",
+      "Memakai bentuk ます utuh sebelum ながら, misalnya 聞きますながら"
+    ],
+    "focusParticle": "ながら",
+    "status": "published",
+    "contentHash": "6c7d78dece627cf6f5634ba537d7d001271e7cecba34b52a0b7094791f89133f"
+  },
+  {
+    "contentKey": "GRA-057",
+    "name": "〜んです: menjelaskan alasan atau keadaan sebenarnya",
+    "structure": "Kata kerja bentuk kamus・bentuk た・kata sifat + んです / Nomina + なんです",
+    "functionText": "Menjelaskan alasan atau memberikan informasi dengan nada 'sebenarnya...'",
+    "levelCode": "L2",
+    "explanation": "Pola 〜んです dipakai untuk menjelaskan alasan, keadaan sebenarnya, atau memberikan informasi baru yang ingin ditekankan kepada lawan bicara. Sebelum んです dipakai bentuk kamus untuk kata kerja dan kata sifat, bentuk lampau untuk kejadian yang sudah terjadi, sedangkan nomina memakai なんです. Pola ini sering dipakai sebagai jawaban atas pertanyaan atau untuk menjelaskan situasi yang tidak terduga.",
+    "usageText": "Dipakai untuk menjelaskan alasan terlambat, tidak hadir, atau keadaan saat ini, misalnya alasan mengapa seseorang tidak bisa datang.",
+    "notes": "Bentuk negatifnya adalah 〜ないんです, dan bentuk pertanyaannya adalah 〜んですか.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum んです, misalnya ありますんです",
+      "Memakai んです setelah nomina tanpa なん, misalnya 学生んです"
+    ],
+    "focusParticle": "んです",
+    "status": "published",
+    "contentHash": "c5dabfbb95b8f0f20cc00367cd027da368898a498d24c913fb365a86ec826b49"
+  },
+  {
+    "contentKey": "GRA-058",
+    "name": "〜かもしれません: mungkin (kemungkinan)",
+    "structure": "Kata kerja bentuk kamus・kata sifat + かもしれません / Nomina + かもしれません",
+    "functionText": "Menyatakan kemungkinan atau dugaan 'mungkin...'",
+    "levelCode": "L2",
+    "explanation": "Pola 〜かもしれません menyatakan dugaan atau kemungkinan, bukan kepastian. Sebelum pola ini dipakai bentuk kamus untuk kata kerja dan kata sifat, sedangkan nomina dipakai apa adanya. Pola ini terdengar lebih sopan dan hati-hati daripada bentuk santainya 〜かもしれない.",
+    "usageText": "Dipakai untuk menyatakan perkiraan tentang cuaca, keadaan seseorang, atau kejadian yang belum pasti.",
+    "notes": "Dalam percakapan santai dipakai bentuk singkat 〜かもしれない, sedangkan 〜かもしれません dipakai dalam situasi sopan.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum かもしれません, misalnya 行きますかもしれません",
+      "Menganggap かもしれません berarti pasti, padahal hanya dugaan"
+    ],
+    "focusParticle": "かもしれません",
+    "status": "published",
+    "contentHash": "572254c31efa09590cbeeabd99cd56d3d91ac55e28c5206d5bb2e5d85225bacc"
+  },
+  {
+    "contentKey": "GRA-059",
+    "name": "〜のに: padahal / meskipun",
+    "structure": "Kata kerja bentuk kamus・kata sifat-i + のに / Nomina + なのに",
+    "functionText": "Menyatakan pertentangan 'padahal...' atau 'walaupun...'",
+    "levelCode": "L2",
+    "explanation": "Pola 〜のに menghubungkan dua klausa yang saling bertentangan dan berarti 'padahal' atau 'walaupun'. Klausa sebelum のに menyatakan fakta, sedangkan klausa sesudahnya menyatakan hasil yang tidak diduga dari fakta tersebut. Pola ini sering dipakai untuk menyampaikan kekecewaan, keluhan, atau keheranan pembicara.",
+    "usageText": "Dipakai untuk mengeluhkan hasil yang tidak sesuai harapan, misalnya sudah belajar banyak tetapi ujiannya sulit.",
+    "notes": "Nomina dan kata sifat-na memakai なのに, sedangkan kata kerja dan kata sifat-i memakai bentuk biasa langsung sebelum のに.",
+    "commonMistakes": [
+      "Memakai bentuk ます sebelum のに, misalnya 行きますのに",
+      "Memakai なのに setelah kata kerja, padahal harus langsung のに"
+    ],
+    "focusParticle": "のに",
+    "status": "published",
+    "contentHash": "50174b2e2946065b4bf824ecd850e897f3422788bb93f09387f47c3726e34c0b"
+  },
+  {
+    "contentKey": "GRA-060",
+    "name": "〜てしまいます: menyelesaikan sesuatu / sampai melakukan tanpa disengaja",
+    "structure": "Kata kerja bentuk て + しまいます",
+    "functionText": "Menyatakan menyelesaikan suatu aksi atau melakukan sesuatu tanpa disengaja hingga selesai",
+    "levelCode": "L2",
+    "explanation": "Pola 〜てしまいます dibentuk dari kata kerja bentuk て ditambah しまいます dan berarti menyelesaikan suatu aksi sampai tuntas. Pola ini juga dipakai untuk aksi yang terjadi tanpa disengaja dan membuat pembicara merasa menyesal. Makna penyesalan muncul terutama bila aksi itu tidak diinginkan, misalnya lupa membawa barang atau kehilangan sesuatu.",
+    "usageText": "Dipakai untuk menyatakan aksi yang selesai sepenuhnya atau kejadian yang tidak diinginkan seperti lupa membawa dompet.",
+    "notes": "Bentuk lampau singkatnya adalah 〜てしまいました dan bentuk santainya adalah 〜てしまう.",
+    "commonMistakes": [
+      "Tidak mengubah kata kerja ke bentuk て sebelum しまいます",
+      "Menganggap pola ini selalu berarti selesai, padahal bisa berarti menyesal"
+    ],
+    "focusParticle": "てしまいます",
+    "status": "published",
+    "contentHash": "4421062e029a9102d076672c9d71cad888be7f8cf865f540af401f96d4fc0769"
+  },
+  {
+    "contentKey": "GRA-061",
+    "name": "〜はどうですか: bagaimana dengan...?",
+    "structure": "Nomina + はどうですか",
+    "functionText": "Menanyakan pendapat atau menawarkan pilihan 'bagaimana dengan...?'",
+    "levelCode": "L1",
+    "explanation": "Pola 〜はどうですか dipakai untuk menanyakan pendapat tentang sesuatu atau menawarkan pilihan kepada lawan bicara. Pola ini dibentuk dengan menempatkan nomina di awal kalimat lalu menambahkan はどうですか. Nada kalimatnya sopan sehingga cocok dipakai saat menawarkan usulan atau pilihan.",
+    "usageText": "Dipakai saat menawarkan pilihan waktu, tempat, atau barang kepada lawan bicara, misalnya menanyakan kesediaan besok.",
+    "notes": "Pola ini biasanya dipakai untuk menanyakan pendapat, bukan menanyakan fakta yang sudah pasti.",
+    "commonMistakes": [
+      "Menambahkan は dua kali, misalnya 明日ははどうですか",
+      "Memakai pola ini tanpa nomina di depannya"
+    ],
+    "focusParticle": "はどうですか",
+    "status": "published",
+    "contentHash": "8c3d340ae990c86e7dd3836faeb1d7a8d4831005c13937bdae0231c81a3d3ddc"
   }
 ]

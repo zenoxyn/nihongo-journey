@@ -658,5 +658,205 @@
     "reading": "べんきょう すれば する ほど、にっぽんご が じょうず に なります。",
     "romaji": "Benkyō sureba suru hodo, Nihongo ga jōzu ni narimasu.",
     "translationId": "Semakin belajar, semakin mahir bahasa Jepang saya."
+  },
+  {
+    "contentKey": "GRA-052-EX-001",
+    "grammarPatternId": "GRA-052",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "水しか飲みません。",
+    "reading": "みず しか のみません。",
+    "romaji": "Mizu shika nomimasen.",
+    "translationId": "Saya hanya minum air."
+  },
+  {
+    "contentKey": "GRA-052-EX-002",
+    "grammarPatternId": "GRA-052",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "彼は英語しか勉強しません。",
+    "reading": "かれ は えいご しか べんきょう しません。",
+    "romaji": "Kare wa eigo shika benkyō shimasen.",
+    "translationId": "Dia hanya belajar bahasa Inggris."
+  },
+  {
+    "contentKey": "GRA-053-EX-001",
+    "grammarPatternId": "GRA-053",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は日本語だけ勉強します。",
+    "reading": "わたし は にほんご だけ べんきょう します。",
+    "romaji": "Watashi wa nihongo dake benkyō shimasu.",
+    "translationId": "Saya hanya belajar bahasa Jepang."
+  },
+  {
+    "contentKey": "GRA-053-EX-002",
+    "grammarPatternId": "GRA-053",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "妹は水だけ飲みます。",
+    "reading": "いもうと は みず だけ のみます。",
+    "romaji": "Imōto wa mizu dake nomimasu.",
+    "translationId": "Adik perempuan saya hanya minum air."
+  },
+  {
+    "contentKey": "GRA-054-EX-001",
+    "grammarPatternId": "GRA-054",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "学校まで五分くらいかかります。",
+    "reading": "がっこう まで ごふん くらい かかります。",
+    "romaji": "Gakkō made gofun kurai kakarimasu.",
+    "translationId": "Sampai sekolah kira-kira butuh lima menit."
+  },
+  {
+    "contentKey": "GRA-054-EX-002",
+    "grammarPatternId": "GRA-054",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "駅から家まで十分くらい歩きます。",
+    "reading": "えき から いえ まで じゅっぷん くらい あるきます。",
+    "romaji": "Eki kara ie made juppun kurai arukimasu.",
+    "translationId": "Saya berjalan kira-kira sepuluh menit dari stasiun ke rumah."
+  },
+  {
+    "contentKey": "GRA-055-EX-001",
+    "grammarPatternId": "GRA-055",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は猫も犬も好きです。",
+    "reading": "わたし は ねこ も いぬ も すき です。",
+    "romaji": "Watashi wa neko mo inu mo suki desu.",
+    "translationId": "Saya menyukai kucing dan juga anjing."
+  },
+  {
+    "contentKey": "GRA-055-EX-002",
+    "grammarPatternId": "GRA-055",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "彼は映画も音楽も好きです。",
+    "reading": "かれ は えいが も おんがく も すき です。",
+    "romaji": "Kare wa eiga mo ongaku mo suki desu.",
+    "translationId": "Dia menyukai film dan juga musik."
+  },
+  {
+    "contentKey": "GRA-056-EX-001",
+    "grammarPatternId": "GRA-056",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "音楽を聞きながら勉強します。",
+    "reading": "おんがく を ききながら べんきょう します。",
+    "romaji": "Ongaku o kikinagara benkyō shimasu.",
+    "translationId": "Saya belajar sambil mendengarkan musik."
+  },
+  {
+    "contentKey": "GRA-056-EX-002",
+    "grammarPatternId": "GRA-056",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "ごはんを食べながらテレビを見ます。",
+    "reading": "ごはん を たべながら テレビ を みます。",
+    "romaji": "Gohan o tabenagara terebi o mimasu.",
+    "translationId": "Saya menonton televisi sambil makan."
+  },
+  {
+    "contentKey": "GRA-057-EX-001",
+    "grammarPatternId": "GRA-057",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "今日は電車が遅れたんです。",
+    "reading": "きょう は でんしゃ が おくれた んです。",
+    "romaji": "Kyō wa densha ga okureta ndesu.",
+    "translationId": "Sebenarnya hari ini keretanya terlambat."
+  },
+  {
+    "contentKey": "GRA-057-EX-002",
+    "grammarPatternId": "GRA-057",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "私は明日試験があるんです。",
+    "reading": "わたし は あした しけん が ある んです。",
+    "romaji": "Watashi wa ashita shiken ga aru ndesu.",
+    "translationId": "Sebenarnya saya ada ujian besok."
+  },
+  {
+    "contentKey": "GRA-058-EX-001",
+    "grammarPatternId": "GRA-058",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "明日は雨かもしれません。",
+    "reading": "あした は あめ かもしれません。",
+    "romaji": "Ashita wa ame kamoshiremasen.",
+    "translationId": "Besok mungkin akan hujan."
+  },
+  {
+    "contentKey": "GRA-058-EX-002",
+    "grammarPatternId": "GRA-058",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "田中さんはもう帰ったかもしれません。",
+    "reading": "たなか さん は もう かえった かもしれません。",
+    "romaji": "Tanaka san wa mō kaetta kamoshiremasen.",
+    "translationId": "Tanaka mungkin sudah pulang."
+  },
+  {
+    "contentKey": "GRA-059-EX-001",
+    "grammarPatternId": "GRA-059",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "今日は暑いのに、彼はコートを着ています。",
+    "reading": "きょう は あつい のに、かれ は コート を きて います。",
+    "romaji": "Kyō wa atsui noni, kare wa kōto o kite imasu.",
+    "translationId": "Padahal hari ini panas, dia memakai mantel."
+  },
+  {
+    "contentKey": "GRA-059-EX-002",
+    "grammarPatternId": "GRA-059",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "たくさん勉強したのに、試験が難しかったです。",
+    "reading": "たくさん べんきょう した のに、しけん が むずかしかった です。",
+    "romaji": "Takusan benkyō shita noni, shiken ga muzukashikatta desu.",
+    "translationId": "Padahal saya sudah belajar banyak, ujiannya sulit."
+  },
+  {
+    "contentKey": "GRA-060-EX-001",
+    "grammarPatternId": "GRA-060",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "私は財布を忘れてしまいます。",
+    "reading": "わたし は さいふ を わすれてしまいます。",
+    "romaji": "Watashi wa saifu o wasurete shimaimasu.",
+    "translationId": "Saya lupa membawa dompet saya."
+  },
+  {
+    "contentKey": "GRA-060-EX-002",
+    "grammarPatternId": "GRA-060",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "田中さんはケーキを全部食べてしまいます。",
+    "reading": "たなか さん は ケーキ を ぜんぶ たべてしまいます。",
+    "romaji": "Tanaka san wa kēki o zenbu tabete shimaimasu.",
+    "translationId": "Tanaka menghabiskan semua kue itu."
+  },
+  {
+    "contentKey": "GRA-061-EX-001",
+    "grammarPatternId": "GRA-061",
+    "position": 1,
+    "exampleType": "positive",
+    "japanese": "明日はどうですか。",
+    "reading": "あした はどうですか。",
+    "romaji": "Ashita wa dō desu ka.",
+    "translationId": "Bagaimana dengan besok?"
+  },
+  {
+    "contentKey": "GRA-061-EX-002",
+    "grammarPatternId": "GRA-061",
+    "position": 2,
+    "exampleType": "positive",
+    "japanese": "このりんごはどうですか。",
+    "reading": "この りんご はどうですか。",
+    "romaji": "Kono ringo wa dō desu ka.",
+    "translationId": "Bagaimana dengan apel ini?"
   }
 ]

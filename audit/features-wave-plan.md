@@ -41,7 +41,23 @@ Acuan fitur existing: README + audit/op-execution-board.md (baseline OP selesai)
 | F8 | Romaji fade per level | settings + passage render | unit + e2e reading-gloss |
 | F9 | Audio per kata + badge pitch accent (opsional) | Dictionary/Vocab/Kanji detail, schema opsional | unit schema |
 | F10 | Kalimatku (own sentence personal vocab) | PersonalVocab form/list | unit + e2e bila ada spec |
-| F11 | Radical explorer (bila sumber ditemukan) | dataset `radical` + halaman explorer | validate + unit |
+| F11 | Radical explorer (bila sumber ditemukan) | dataset `radical` + halaman explorer | validate + unit | **WAIVER (2026-12-15)**: daftar kanji JLPT Sensei yang di-fetch tidak memuat kolom radikal; `stroke-order.json` repo tidak punya data komponen (sudah diverifikasi). Tidak ada sumber tunggal terverifikasi dalam sesi ini → explorer tidak dibangun, data tidak dikarang. Rombak dicatat sebagai pekerjaan data terpisah bila sumber lisensi-jelas tersedia. |
 
 Gate per fitur: typecheck + lint + unit terkait; gate akhir sesi: full CI
 order + e2e suite penuh. Commit per fitur.
+
+## Status akhir (2026-12-15)
+
+- [x] F1 MasteryMap + Peta Penguasaan (Progress) — commit `34d62ad` (+e2e weakness-drill)
+- [x] F2 Sesi Fokus Kelemahan — commit `34d62ad`
+- [x] F3 Tes Penempatan — commit `3cefbcc` (+e2e placement)
+- [x] F4 Timer ketat simulasi — commit `7172dca` (+e2e simulator strict)
+- [x] F5 Speed MP3 + hide-transcript — commit `e2e4b4e`
+- [x] F6 Pacing planner — commit `ed41e66`
+- [x] F7 Cloze Anki export — commit `2751464`
+- [x] F8 Romaji fade — commit `4a0cee4`
+- [x] F9 Pitch accent: field opsional + badge UI siap; audio per kata sudah ada
+      sebelumnya (SpeechButton). Data aksen tetap waiver D-01 — commit `b41b249`
+- [x] F10 Kalimatku — commit `54a8946`
+- [x] F11 Radical explorer — **WAIVER** (lihat alasan di tabel F11; tidak dibangun
+      tanpa sumber terverifikasi)

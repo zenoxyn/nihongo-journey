@@ -6744,7 +6744,7 @@
     ],
     "context": null,
     "difficulty": "medium",
-    "category": "Grammar - Kewajiban pengantar: 〜なければなりません",
+    "category": "Grammar - Kewajiban pengantar: 〜なければなりません (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -6764,7 +6764,7 @@
       ]
     ],
     "explanation": "明日早く起きなければなりません。 (Ashita hayaku okinakereba narimasen.) = Saya harus bangun pagi besok. Susunan yang benar: 明日 | 早く | 起きなければ | なりません。. Pola GRA-028 (Kewajiban pengantar: 〜なければなりません): harus melakukan … sebagai kewajiban. Urutan lain salah karena partikel harus melekat pada kata yang ditandainya dan predikat berada di akhir kalimat; memindahkan potongan partikel atau predikat ke tengah mengubah peran kata.",
-    "contentHash": "368c494e41f642f185912b00570801825de4ea10f7468cb401f48c92845832eb"
+    "contentHash": "cf43aa9faf989f518b032da3ccffcd1453db5cd420e5f13798460e02cddb07aa"
   },
   {
     "contentKey": "QST-GRA-452",
@@ -6814,7 +6814,7 @@
     ],
     "context": null,
     "difficulty": "medium",
-    "category": "Grammar - Saran pengantar: 〜ほうがいい",
+    "category": "Grammar - Saran pengantar: 〜ほうがいい (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -6832,7 +6832,7 @@
       ]
     ],
     "explanation": "早く寝たほうがいいです。 (Hayaku neta hō ga ii desu.) = Lebih baik tidur lebih awal. Susunan yang benar: 早く | 寝たほうが | いいです。. Pola GRA-039 (Saran pengantar: 〜ほうがいい): lebih baik … atau sebaiknya … sebagai saran. Urutan lain salah karena partikel harus melekat pada kata yang ditandainya dan predikat berada di akhir kalimat; memindahkan potongan partikel atau predikat ke tengah mengubah peran kata.",
-    "contentHash": "36f00c8c8ef7271ef8a85f1079ff64f23375470557631858cddbd1302efc6b99"
+    "contentHash": "a10bcaf85bf670c78b48a31a9188ccfbd05b58f4c71e6c857d390d0d1469a4ae"
   },
   {
     "contentKey": "QST-GRA-454",
@@ -9972,7 +9972,7 @@
     ],
     "context": null,
     "difficulty": "medium",
-    "category": "Grammar - Kewajiban pengantar: 〜なければなりません",
+    "category": "Grammar - Kewajiban pengantar: 〜なければなりません (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -9980,7 +9980,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci なければなりません karena kewajiban memakai pola bentuk negatif + なければなりません. なくてもいいです berarti tidak harus sehingga kebalikan kewajiban, なればなりません adalah gabungan bentuk syarat positif yang salah, dan なければなりませんでした salah waktu karena lampau padahal kewajibannya untuk besok.",
-    "contentHash": "fbab3dc46810c9d01960a7c532cf10a05a6f0c059c003e85650451cf6ba36c40"
+    "contentHash": "58870f33ebc22a4187b7f59c200b66c90700b996b6e31184d1d79b3a39c6042c"
   },
   {
     "contentKey": "QST-GRA-293",
@@ -10122,7 +10122,7 @@
     ],
     "context": null,
     "difficulty": "medium",
-    "category": "Grammar - Kondisional pengantar: 〜ば",
+    "category": "Grammar - Kondisional pengantar: 〜ば (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -10130,7 +10130,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci ば karena kata sifat-i 安い membentuk syarat dengan ければ. くば salah karena bentuk く adalah untuk menghubungkan sifat bukan membentuk 〜ば, いば salah karena akhiran い tidak langsung ditambah ば, dan かったら adalah bentuk kondisional lampau 〜たら bukan 〜ば.",
-    "contentHash": "e93a98ea8a8fcc6eea445cc73d64b22655deb63ab52d33ca218e2aff7aea14b7"
+    "contentHash": "caf5514dbc217d4f5894a5697e7a52b82aa1554a898c76ddac2fb89645943ea3"
   },
   {
     "contentKey": "QST-GRA-299",
@@ -10322,7 +10322,7 @@
     ],
     "context": null,
     "difficulty": "easy",
-    "category": "Grammar - Perubahan hasil pengantar: 〜ようになります",
+    "category": "Grammar - Perubahan hasil pengantar: 〜ようになります (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -10330,7 +10330,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci ように karena pola perubahan hasil memakai bentuk biasa + ように なります. よう saja menghilangkan に yang wajib sebelum なります, ようへ salah partikel arah, dan ようを salah partikel karena よう menjadi keterangan cara bukan objek.",
-    "contentHash": "18192c3f207d2eceb7e80b0fbae754865bb9c727702cccd371cd4eefc4ed1e17"
+    "contentHash": "be1c7d9f5ba6682b824986a8d07658bb4bd5fd5816a4d653f3be83ae684baf09"
   },
   {
     "contentKey": "QST-GRA-307",
@@ -10347,7 +10347,7 @@
     ],
     "context": null,
     "difficulty": "easy",
-    "category": "Grammar - Saran pengantar: 〜ほうがいい",
+    "category": "Grammar - Saran pengantar: 〜ほうがいい (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -10355,7 +10355,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci ほうが karena saran memakai pola verba lampau + ほうがいい. ことがいいです tidak gramatikal dalam pola saran ini, ようが adalah gabungan yang salah untuk pola ほうがいい, dan ほうは salah partikel karena pola saran memakai が bukan は.",
-    "contentHash": "152351fa34af29776f013193c02ffd830296bb7fc421ae37411f13013c53811c"
+    "contentHash": "2e3a53470f29581e018cfe54481db4a2eb889bde47a90c66473d99604d5e1f5b"
   },
   {
     "contentKey": "QST-GRA-308",
@@ -11347,7 +11347,7 @@
     ],
     "context": null,
     "difficulty": "hard",
-    "category": "Grammar - Kewajiban pengantar: 〜なければなりません",
+    "category": "Grammar - Kewajiban pengantar: 〜なければなりません (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -11355,7 +11355,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci なければ karena kewajiban memakai pola bentuk negatif + なければなりません. なくても berarti tidak harus sehingga kebalikan kewajiban, なれば adalah syarat positif yang salah bentuk untuk kewajiban, dan なくてもいいです berarti tidak apa-apa tidak bangun pagi, kebalikan harus bangun.",
-    "contentHash": "00aeb0441c7a789d23561a02b4826a78839a144a5c2af8ce3c87822d43cc4428"
+    "contentHash": "decd230be6c98f0820e127da81d0fb4ae8bf8cf465f743ac37507c328c724ca3"
   },
   {
     "contentKey": "QST-GRA-348",
@@ -11447,7 +11447,7 @@
     ],
     "context": null,
     "difficulty": "hard",
-    "category": "Grammar - Kondisional pengantar: 〜ば",
+    "category": "Grammar - Kondisional pengantar: 〜ば (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -11455,7 +11455,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci ば karena 〜ば menyatakan syarat hipotetis yang bila dipenuhi menghasilkan penemuan atau hasil sesudahnya. と menyatakan fakta umum bukan penemuan sesudah syarat, た saja adalah akhiran lampau yang tidak membentuk syarat, dan ても berarti meskipun yang membalik hubungan syarat.",
-    "contentHash": "22fa20b4cde0fb7986357ebf54e8d1fb7e1b0b6d87ba8932c74787f6050a4723"
+    "contentHash": "8b6b8b09382318d3151e39a3d0679de3cd841ba7487025f4905ee36792e5508a"
   },
   {
     "contentKey": "QST-GRA-352",
@@ -11597,7 +11597,7 @@
     ],
     "context": null,
     "difficulty": "medium",
-    "category": "Grammar - Perubahan hasil pengantar: 〜ようになります",
+    "category": "Grammar - Perubahan hasil pengantar: 〜ようになります (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -11605,7 +11605,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci ように karena perubahan hasil memakai bentuk biasa + ように なります. よう saja menghilangkan に yang wajib, ようへ salah partikel arah, dan ようを salah partikel karena よう menjadi keterangan bukan objek.",
-    "contentHash": "3547ecc2b90fe04b244ab55dfe8dc0e8194726385c5a933f08c31a743739f4d5"
+    "contentHash": "05f0bed7a5d9b771a299f1d1be50f21ff92a915829aa622ab409a43224a4a593"
   },
   {
     "contentKey": "QST-GRA-358",
@@ -11622,7 +11622,7 @@
     ],
     "context": null,
     "difficulty": "easy",
-    "category": "Grammar - Saran pengantar: 〜ほうがいい",
+    "category": "Grammar - Saran pengantar: 〜ほうがいい (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -11630,7 +11630,7 @@
     "acceptedAnswers": null,
     "acceptedOrders": null,
     "explanation": "Kunci ほうが karena saran memakai pola verba kamus + ほうがいい. ことがいいです tidak gramatikal dalam pola saran ini, ようが adalah gabungan salah untuk ほうがいい, dan ほうは salah partikel karena pola saran memakai が.",
-    "contentHash": "10cd2edd23e0599279eab9a0da1797262745203ed75a088c4eb409a41900b3a2"
+    "contentHash": "c731f5ecf7024c5cf3dce1f92e6a59f9e4b00941d93394c2e47f17f971a22b6a"
   },
   {
     "contentKey": "QST-GRA-359",
@@ -12341,7 +12341,7 @@
     ],
     "context": null,
     "difficulty": "hard",
-    "category": "Grammar - Kewajiban pengantar: 〜なければなりません",
+    "category": "Grammar - Kewajiban pengantar: 〜なければなりません (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -12363,7 +12363,7 @@
       ]
     ],
     "explanation": "田中さんは明日までに宿題をしなければなりません。 (Tanaka san wa ashita made ni shukudai o shinakereba narimasen.) = Tanaka harus menyelesaikan PR paling lambat besok. Urutan yang benar: topik 田中さんは dan batas waktu 明日までに mendahului objek 宿題を lalu kewajiban しなければなりません di akhir.",
-    "contentHash": "1c7c41f3bfee1ebb8866b1ae55c7751847ac041a46f1cc547291cf18ef91b587"
+    "contentHash": "20bc9f6f65d573e7f611e183975f054f428d73d072d21e57e34f5d08bda2cebd"
   },
   {
     "contentKey": "QST-GRA-387",
@@ -12416,7 +12416,7 @@
     ],
     "context": null,
     "difficulty": "medium",
-    "category": "Grammar - Saran pengantar: 〜ほうがいい",
+    "category": "Grammar - Saran pengantar: 〜ほうがいい (Bridge N5→N4)",
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
@@ -12434,7 +12434,7 @@
       ]
     ],
     "explanation": "たくさん食べないほうがいいです。 (Takusan tabenai hō ga ii desu.) = Lebih baik tidak makan terlalu banyak. Urutan yang benar: keterangan jumlah たくさん mendahului saran negatif 食べないほうがいいです sebagai satu kesatuan penilaian.",
-    "contentHash": "b1b007b33414588f25efdff5efdf108ef2da1d31d1b0f37f208cadb6bfcb8b3f"
+    "contentHash": "3138f86301664e82ceeada2cfd1e607049d9e950e4e2695230907ee83e148b41"
   },
   {
     "contentKey": "QST-GRA-389",

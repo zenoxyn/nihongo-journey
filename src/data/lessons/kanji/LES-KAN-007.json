@@ -33,6 +33,42 @@
             "おお.きい"
           ],
           "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-086",
+          "char": "広",
+          "meaning_id": "luas",
+          "onyomi": [
+            "コウ"
+          ],
+          "kunyomi": [
+            "ひろ.い"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-087",
+          "char": "近",
+          "meaning_id": "dekat",
+          "onyomi": [
+            "キン"
+          ],
+          "kunyomi": [
+            "ちか.い"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-088",
+          "char": "遠",
+          "meaning_id": "jauh",
+          "onyomi": [
+            "エン"
+          ],
+          "kunyomi": [
+            "とお.い"
+          ],
+          "stroke_count": 13
         }
       ]
     },
@@ -77,6 +113,18 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-009"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-086"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-087"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-088"
     }
   ],
   "prerequisites": [
@@ -86,5 +134,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "c945453cd5be4864023b12057c5510fec45db2752728b770d3ff04712a95db88"
+  "contentHash": "ed18b1a6e1cac47b6eb7babe6b90739734f6c6e941e542ee061472728106e680"
 }

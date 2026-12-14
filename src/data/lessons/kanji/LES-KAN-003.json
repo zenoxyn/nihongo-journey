@@ -154,6 +154,67 @@
             "ぶた"
           ],
           "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-037",
+          "char": "火",
+          "meaning_id": "api / hari Selasa",
+          "onyomi": [
+            "カ"
+          ],
+          "kunyomi": [
+            "ひ"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-039",
+          "char": "金",
+          "meaning_id": "emas / hari Jumat",
+          "onyomi": [
+            "キン"
+          ],
+          "kunyomi": [
+            "かね"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-041",
+          "char": "山",
+          "meaning_id": "gunung",
+          "onyomi": [
+            "サン"
+          ],
+          "kunyomi": [
+            "やま"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-043",
+          "char": "海",
+          "meaning_id": "laut",
+          "onyomi": [
+            "カイ"
+          ],
+          "kunyomi": [
+            "うみ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-045",
+          "char": "雨",
+          "meaning_id": "hujan",
+          "onyomi": [
+            "ウ"
+          ],
+          "kunyomi": [
+            "あめ",
+            "あま.る"
+          ],
+          "stroke_count": 8
         }
       ]
     },
@@ -238,6 +299,26 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-122"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-037"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-039"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-041"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-043"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-045"
     }
   ],
   "prerequisites": [
@@ -247,5 +328,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "3357cd97d486098749401a4dfea89e2a955c939c11cb10064171f8ad57d8a8c7"
+  "contentHash": "af806973a6b5eb7907dd144f79e1fec142b022ec1ba3fa407690e12f1b11e62b"
 }

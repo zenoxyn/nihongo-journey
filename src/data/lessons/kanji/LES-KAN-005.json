@@ -33,6 +33,18 @@
             "ひと"
           ],
           "stroke_count": 2
+        },
+        {
+          "kanji_id": "KAN-060",
+          "char": "心",
+          "meaning_id": "hati",
+          "onyomi": [
+            "シン"
+          ],
+          "kunyomi": [
+            "こころ"
+          ],
+          "stroke_count": 4
         }
       ]
     },
@@ -77,6 +89,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-007"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-060"
     }
   ],
   "prerequisites": [
@@ -86,5 +102,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "9a2d73f2086e9d53f97fe1ccfbaad0eb1dc0e2d3f91c93785707282fd3478801"
+  "contentHash": "cf2d186d40204bd68d4edb53e01d59665db201e9ca9bb35401c72c66430f0520"
 }

@@ -47,7 +47,7 @@
         },
         {
           "grammar_id": "GRA-028",
-          "name": "Kewajiban pengantar: 〜なければなりません",
+          "name": "Kewajiban pengantar: 〜なければなりません (Bridge N5→N4)",
           "structure": "V-ない なければ なりません",
           "function": "Menyatakan kewajiban pengantar: harus melakukan sesuatu"
         },
@@ -65,7 +65,7 @@
         },
         {
           "grammar_id": "GRA-039",
-          "name": "Saran pengantar: 〜ほうがいい",
+          "name": "Saran pengantar: 〜ほうがいい (Bridge N5→N4)",
           "structure": "V-辞書形 / V-ない形 ほうがいい",
           "function": "Pengantar saran: lebih baik ... / sebaiknya ..."
         },
@@ -195,5 +195,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "b7d81e2c97edec8064406888f788ff789927f271eb4891831034044d7234ab7c"
+  "contentHash": "9fed69a95650b3145dea49a1b35f26a40df362ec32913d44de157c2861f2face"
 }

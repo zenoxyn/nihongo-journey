@@ -32,6 +32,54 @@
             "みず"
           ],
           "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-038",
+          "char": "木",
+          "meaning_id": "pohon / hari Kamis",
+          "onyomi": [
+            "モク"
+          ],
+          "kunyomi": [
+            "き"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-040",
+          "char": "土",
+          "meaning_id": "tanah / hari Sabtu",
+          "onyomi": [
+            "ド"
+          ],
+          "kunyomi": [
+            "つち"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-042",
+          "char": "川",
+          "meaning_id": "sungai",
+          "onyomi": [
+            "セン"
+          ],
+          "kunyomi": [
+            "かわ"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-044",
+          "char": "空",
+          "meaning_id": "langit",
+          "onyomi": [
+            "クウ"
+          ],
+          "kunyomi": [
+            "そら"
+          ],
+          "stroke_count": 8
         }
       ]
     },
@@ -76,6 +124,22 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-006"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-038"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-040"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-042"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-044"
     }
   ],
   "prerequisites": [
@@ -85,5 +149,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "e8833d3e7e2b375cbc425380107fc91d62a543990168e622b9a93ba392c68815"
+  "contentHash": "362c1352404ea7a13ae450a2b29457c029fb0094c4976b1ad7ebe5612c51a23e"
 }

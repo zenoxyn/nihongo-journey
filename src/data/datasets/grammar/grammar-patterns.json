@@ -437,7 +437,7 @@
   },
   {
     "contentKey": "GRA-028",
-    "name": "Kewajiban pengantar: 〜なければなりません",
+    "name": "Kewajiban pengantar: 〜なければなりません (Bridge N5→N4)",
     "structure": "V-ない なければ なりません",
     "functionText": "Menyatakan kewajiban pengantar: harus melakukan sesuatu",
     "levelCode": "L3",
@@ -450,7 +450,7 @@
     ],
     "focusParticle": null,
     "status": "published",
-    "contentHash": "2a84506a625ea3a4b2be991fdd09bba6590a04f9fcadf111ac742afb0e4c8aa4"
+    "contentHash": "24e43a91e6cad4f69bf784203461a81fd1ae658321db949ec59178766f1f9f20"
   },
   {
     "contentKey": "GRA-029",
@@ -505,7 +505,7 @@
   },
   {
     "contentKey": "GRA-032",
-    "name": "Kondisional pengantar: 〜ば",
+    "name": "Kondisional pengantar: 〜ば (Bridge N5→N4)",
     "structure": "V-ば形、Hasil",
     "functionText": "Pengantar kondisional: bila syarat terpenuhi, maka hasil terjadi",
     "levelCode": "L3",
@@ -518,7 +518,7 @@
     ],
     "focusParticle": null,
     "status": "published",
-    "contentHash": "79c234f481157b524d711c728577b44e9965bc5846222ba9df7efbb8e9a53533"
+    "contentHash": "cb86619fc642a7b964b669c4da6c2eab2a61327361b83b8d4a738b0a4ecde00a"
   },
   {
     "contentKey": "GRA-033",
@@ -607,7 +607,7 @@
   },
   {
     "contentKey": "GRA-038",
-    "name": "Perubahan hasil pengantar: 〜ようになります",
+    "name": "Perubahan hasil pengantar: 〜ようになります (Bridge N5→N4)",
     "structure": "V-辞書形 / V-ない形 ように なります",
     "functionText": "Pengantar: menjadi bisa ... / berubah menjadi keadaan baru",
     "levelCode": "L3",
@@ -620,11 +620,11 @@
     ],
     "focusParticle": null,
     "status": "published",
-    "contentHash": "e68f108dc9e03ce510f9e97e9a6c88940eea77f3ca4eea4d4196f9d3a9e4b3f8"
+    "contentHash": "545fe6dfdf5f8cdde6669585d65e4b5e8b9ab651f6be2d83c24626a5f40eab11"
   },
   {
     "contentKey": "GRA-039",
-    "name": "Saran pengantar: 〜ほうがいい",
+    "name": "Saran pengantar: 〜ほうがいい (Bridge N5→N4)",
     "structure": "V-辞書形 / V-ない形 ほうがいい",
     "functionText": "Pengantar saran: lebih baik ... / sebaiknya ...",
     "levelCode": "L3",
@@ -637,7 +637,7 @@
     ],
     "focusParticle": null,
     "status": "published",
-    "contentHash": "c14a1dadc658da5c007af920d4bf14251ce8923a14c7f6b25296d0eea83b8874"
+    "contentHash": "de27df3c028ab7f9aebadc2ec54e7c38889d9dc187d069226234d9c946e0b875"
   },
   {
     "contentKey": "GRA-040",

@@ -32,6 +32,30 @@
             "た.べる"
           ],
           "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-071",
+          "char": "走",
+          "meaning_id": "berlari",
+          "onyomi": [
+            "ソウ"
+          ],
+          "kunyomi": [
+            "はし.る"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-075",
+          "char": "働",
+          "meaning_id": "bekerja",
+          "onyomi": [
+            "ドウ"
+          ],
+          "kunyomi": [
+            "はたら.く"
+          ],
+          "stroke_count": 13
         }
       ]
     },
@@ -76,6 +100,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-016"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-071"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-075"
     }
   ],
   "prerequisites": [
@@ -85,5 +117,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "5544912024b0b979a891f95f157eb423ffc8995a90f465cb7f24104310a06e12"
+  "contentHash": "e2591e6ade050f0a0af2cf4f27d8c99b7cc2dd3feaa6032f5d6a016569391aa9"
 }

@@ -102,6 +102,78 @@
           ],
           "kunyomi": [],
           "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-089",
+          "char": "古",
+          "meaning_id": "tua / lama",
+          "onyomi": [
+            "コ"
+          ],
+          "kunyomi": [
+            "ふる.い"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-091",
+          "char": "暗",
+          "meaning_id": "gelap",
+          "onyomi": [
+            "アン"
+          ],
+          "kunyomi": [
+            "くら.い"
+          ],
+          "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-093",
+          "char": "軽",
+          "meaning_id": "ringan",
+          "onyomi": [
+            "ケイ"
+          ],
+          "kunyomi": [
+            "かる.い"
+          ],
+          "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-095",
+          "char": "速",
+          "meaning_id": "cepat",
+          "onyomi": [
+            "ソク"
+          ],
+          "kunyomi": [
+            "はや.い"
+          ],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-097",
+          "char": "多",
+          "meaning_id": "banyak",
+          "onyomi": [
+            "タ"
+          ],
+          "kunyomi": [
+            "おお.い"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-099",
+          "char": "車",
+          "meaning_id": "kendaraan / mobil",
+          "onyomi": [
+            "シャ"
+          ],
+          "kunyomi": [
+            "くるま"
+          ],
+          "stroke_count": 7
         }
       ]
     },
@@ -170,6 +242,30 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-133"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-089"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-091"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-093"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-095"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-097"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-099"
     }
   ],
   "prerequisites": [
@@ -179,5 +275,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "8d43412c9549705463d4da8ce6e43ecd227ce2ec9f772ce6035a3c2063d5bfb2"
+  "contentHash": "2c7ef514e0a05c943a9d8c5f50daaa7b720384b68603b42ea8e789560ecf0a04"
 }

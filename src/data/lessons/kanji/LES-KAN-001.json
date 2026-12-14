@@ -57,6 +57,31 @@
             "みっ.つ"
           ],
           "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-019",
+          "char": "四",
+          "meaning_id": "empat",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "よん",
+            "よっ.つ"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-022",
+          "char": "七",
+          "meaning_id": "tujuh",
+          "onyomi": [
+            "シチ"
+          ],
+          "kunyomi": [
+            "なな.つ"
+          ],
+          "stroke_count": 2
         }
       ]
     },
@@ -121,6 +146,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-003"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-019"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-022"
     }
   ],
   "prerequisites": [
@@ -131,5 +164,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "a0c546aea93a19fd2c0d1f76fd28f3b4c3af029285b6d887887e48306a4fac94"
+  "contentHash": "0d32708366d5be943c2024a62dd8f74de34677f926d5d84d9271608a095621ce"
 }

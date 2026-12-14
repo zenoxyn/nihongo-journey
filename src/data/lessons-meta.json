@@ -3329,6 +3329,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-003"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-019"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-022"
       }
     ],
     "prerequisites": [
@@ -3456,6 +3464,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-004"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-020"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-023"
       }
     ],
     "prerequisites": [
@@ -3638,6 +3654,26 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-122"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-037"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-039"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-041"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-043"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-045"
       }
     ],
     "prerequisites": [
@@ -3960,6 +3996,22 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-006"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-038"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-040"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-042"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-044"
       }
     ],
     "prerequisites": [
@@ -4298,6 +4350,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-007"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-060"
       }
     ],
     "prerequisites": [
@@ -4942,6 +4998,18 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-009"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-086"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-087"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-088"
       }
     ],
     "prerequisites": [
@@ -5534,6 +5602,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-011"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-032"
       }
     ],
     "prerequisites": [
@@ -5724,6 +5796,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-012"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-033"
       }
     ],
     "prerequisites": [
@@ -6174,6 +6250,18 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-015"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-067"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-074"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-079"
       }
     ],
     "prerequisites": [
@@ -6219,6 +6307,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-016"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-071"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-075"
       }
     ],
     "prerequisites": [
@@ -6268,6 +6364,30 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-133"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-089"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-091"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-093"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-095"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-097"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-099"
       }
     ],
     "prerequisites": [
@@ -6313,6 +6433,30 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-018"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-090"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-092"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-094"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-096"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-098"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-100"
       }
     ],
     "prerequisites": [
@@ -7947,6 +8091,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-127"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-021"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-024"
       }
     ],
     "prerequisites": [],
@@ -8172,6 +8324,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-135"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-073"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-078"
       }
     ],
     "prerequisites": [],

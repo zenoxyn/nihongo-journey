@@ -32,6 +32,18 @@
             "とき"
           ],
           "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-032",
+          "char": "毎",
+          "meaning_id": "setiap",
+          "onyomi": [
+            "マイ"
+          ],
+          "kunyomi": [
+            "ごと"
+          ],
+          "stroke_count": 6
         }
       ]
     },
@@ -76,6 +88,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-011"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-032"
     }
   ],
   "prerequisites": [
@@ -85,5 +101,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "218d6f9825c845f74c458bc8a730cf41e32444f7344e45d60f0a273c7cd10cc4"
+  "contentHash": "b59b63066737c2d607b9c186da28568d84ea0fe196f8be9130bfd55a7efb2b66"
 }

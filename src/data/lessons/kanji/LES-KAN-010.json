@@ -30,6 +30,19 @@
           ],
           "kunyomi": [],
           "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-033",
+          "char": "何",
+          "meaning_id": "apa",
+          "onyomi": [
+            "カ"
+          ],
+          "kunyomi": [
+            "なに",
+            "なん"
+          ],
+          "stroke_count": 7
         }
       ]
     },
@@ -74,6 +87,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-012"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-033"
     }
   ],
   "prerequisites": [
@@ -83,5 +100,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "aa37a1904425ce39e071cb853da1699eef4ebe9d4f8e9044bb1d00a9334aff5e"
+  "contentHash": "e06d32472f6e011d253982855f1d7d3dc66871a89c56b7b951cf886c2e574222"
 }

@@ -164,6 +164,33 @@
             "く.る"
           ],
           "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-073",
+          "char": "起",
+          "meaning_id": "bangun",
+          "onyomi": [
+            "キ"
+          ],
+          "kunyomi": [
+            "お.きる",
+            "お.こる"
+          ],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-078",
+          "char": "遊",
+          "meaning_id": "bermain",
+          "onyomi": [
+            "ユウ",
+            "ユ"
+          ],
+          "kunyomi": [
+            "あそ.ぶ",
+            "あそ.ばす"
+          ],
+          "stroke_count": 12
         }
       ]
     },
@@ -266,6 +293,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-135"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-073"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-078"
     }
   ],
   "prerequisites": [],
@@ -273,5 +308,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "99badaaaac09c89392a94751a808f14d2f16d79d6de8f385b139ce406f4adaf0"
+  "contentHash": "3fa2f502fc2aa0b3d58f6b050c245f3bb9992e014e5bf77c1f73e2f8ff6e9ccd"
 }

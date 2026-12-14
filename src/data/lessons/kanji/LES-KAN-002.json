@@ -32,6 +32,30 @@
             "とお"
           ],
           "stroke_count": 2
+        },
+        {
+          "kanji_id": "KAN-020",
+          "char": "五",
+          "meaning_id": "lima",
+          "onyomi": [
+            "ゴ"
+          ],
+          "kunyomi": [
+            "いつ.つ"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-023",
+          "char": "八",
+          "meaning_id": "delapan",
+          "onyomi": [
+            "ハチ"
+          ],
+          "kunyomi": [
+            "やっ.つ"
+          ],
+          "stroke_count": 2
         }
       ]
     },
@@ -76,6 +100,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-004"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-020"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-023"
     }
   ],
   "prerequisites": [
@@ -85,5 +117,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "0c68cdc0adb814d70116606acd8da683977d32c5ecfea711dd6a3d74fb64ecd8"
+  "contentHash": "3ba610670a9dec66de05a272241c27062c616cae42b45c5b67d02c3f74baa293"
 }

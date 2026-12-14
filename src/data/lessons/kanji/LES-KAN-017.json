@@ -206,6 +206,31 @@
             "ひま"
           ],
           "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-021",
+          "char": "六",
+          "meaning_id": "enam",
+          "onyomi": [
+            "ロク"
+          ],
+          "kunyomi": [
+            "むっ.つ"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-024",
+          "char": "九",
+          "meaning_id": "sembilan",
+          "onyomi": [
+            "キュウ",
+            "ク"
+          ],
+          "kunyomi": [
+            "ここの.つ"
+          ],
+          "stroke_count": 2
         }
       ]
     },
@@ -323,6 +348,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-127"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-021"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-024"
     }
   ],
   "prerequisites": [],
@@ -330,5 +363,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "c2e7511fb8db8844801c359c98e0d4be2b946f95ae1be854120810869eb8c4f9"
+  "contentHash": "1740942da08044e40c7e83cd3f8bf8f71b89de885721aff3930d379dc012f4e8"
 }

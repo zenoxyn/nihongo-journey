@@ -42,7 +42,7 @@
         },
         {
           "grammar_id": "GRA-032",
-          "name": "Kondisional pengantar: 〜ば",
+          "name": "Kondisional pengantar: 〜ば (Bridge N5→N4)",
           "structure": "V-ば形、Hasil",
           "function": "Pengantar kondisional: bila syarat terpenuhi, maka hasil terjadi"
         },
@@ -72,7 +72,7 @@
         },
         {
           "grammar_id": "GRA-038",
-          "name": "Perubahan hasil pengantar: 〜ようになります",
+          "name": "Perubahan hasil pengantar: 〜ようになります (Bridge N5→N4)",
           "structure": "V-辞書形 / V-ない形 ように なります",
           "function": "Pengantar: menjadi bisa ... / berubah menjadi keadaan baru"
         },
@@ -178,5 +178,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "71744fe04471e7ae7e3ffcaca0afc0013f5c529c50e7a5ba683ce2d0d7be0a22"
+  "contentHash": "4d9d8a0307312908cdaaa01bc00e56d6ecad93ad0ce5ca88e0e331eb6db2d3d4"
 }

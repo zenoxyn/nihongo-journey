@@ -33,6 +33,43 @@
             "い.く"
           ],
           "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-067",
+          "char": "聞",
+          "meaning_id": "mendengar",
+          "onyomi": [
+            "ブン"
+          ],
+          "kunyomi": [
+            "き.く",
+            "き.こえる"
+          ],
+          "stroke_count": 14
+        },
+        {
+          "kanji_id": "KAN-074",
+          "char": "寝",
+          "meaning_id": "tidur",
+          "onyomi": [
+            "シン"
+          ],
+          "kunyomi": [
+            "ね.る"
+          ],
+          "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-079",
+          "char": "会",
+          "meaning_id": "bertemu",
+          "onyomi": [
+            "カイ"
+          ],
+          "kunyomi": [
+            "あ.う"
+          ],
+          "stroke_count": 6
         }
       ]
     },
@@ -77,6 +114,18 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-015"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-067"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-074"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-079"
     }
   ],
   "prerequisites": [
@@ -86,5 +135,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "d641a806965ab458821214e3f1911cf4092caa2930cafbb6a6d9fe512aa2a5a0"
+  "contentHash": "f5f24e3178cf39385bd1dd3b888b458d961360e15dd41d0de934026f9006f955"
 }

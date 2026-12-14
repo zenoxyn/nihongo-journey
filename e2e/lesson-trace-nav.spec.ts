@@ -13,6 +13,11 @@ test('dari lesson WS-002: Latihan menulis あ membuka /kana terpilih dengan trac
   const related = page
     .locator('section')
     .filter({ has: page.getByRole('heading', { name: /Materi Terkait/ }) });
+  // Seksi collapsible: buka toggle sebelum mencari tautan kartu.
+  // Nama berubah menjadi "Sembunyikan" setelah dibuka; cocokkan kedua label.
+  const toggle = related.getByRole('button', { name: /Lihat materi terkait|Sembunyikan/ });
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
   await related.getByRole('link', { name: 'Latihan menulis' }).first().click();
 
   await expect(page).toHaveURL(
@@ -45,6 +50,11 @@ test('dari lesson KAN-001: Latihan menulis kanji pertama membuka tracer dan link
   const related = page
     .locator('section')
     .filter({ has: page.getByRole('heading', { name: /Materi Terkait/ }) });
+  // Seksi collapsible: buka toggle sebelum mencari tautan kartu.
+  // Nama berubah menjadi "Sembunyikan" setelah dibuka; cocokkan kedua label.
+  const toggle = related.getByRole('button', { name: /Lihat materi terkait|Sembunyikan/ });
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
   await related.getByRole('link', { name: 'Latihan menulis' }).first().click();
 
   await expect(page).toHaveURL(

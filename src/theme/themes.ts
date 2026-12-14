@@ -58,7 +58,7 @@ const BASE_MENU_LABELS = {
   navProgress: 'Progres',
   navPersonalVocab: 'Kosakata Pribadi',
   navSettings: 'Pengaturan & Data',
-  curriculumTitle: 'Jalur Belajar N5 (118 Lesson)',
+  curriculumTitle: 'Jalur Belajar N5',
   curriculumSingular: 'Jalur Belajar',
   moduleSingular: 'Modul',
   unitSingular: 'Unit',

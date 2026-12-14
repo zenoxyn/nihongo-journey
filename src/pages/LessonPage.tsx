@@ -9,7 +9,7 @@ import {
   PlusCircle,
   Sparkles,
 } from 'lucide-react';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router';
 import { LessonBlocksRenderer } from '@/src/components/LessonBlocksRenderer';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
@@ -39,6 +39,8 @@ export default function LessonPage() {
   const { settings, services, bumpRevision, revision, showToast } = useApp();
   void revision;
   const { labels } = useTheme();
+  const [relatedMaterialOpen, setRelatedMaterialOpen] = useState(false);
+  const [sourcesOpen, setSourcesOpen] = useState(false);
 
   const lesson = getLessonById(lessonId);
 
@@ -94,6 +96,60 @@ export default function LessonPage() {
   const nextLesson = getNextLessonById(lesson.contentKey);
   const isCompleted = Boolean(progress?.completedAt);
 
+  // Sticky primary CTA state (locked status table, plan §4.4.2).
+  let ctaKind: 'complete' | 'primary' | 'next' | 'status' | null = null;
+  let ctaLabel = '';
+  let ctaSublabel = '';
+  let ctaHref = '';
+  const bestEvaluationPercent = progress?.bestEvaluationPercent;
+  if (!progress?.contentCompletedAt) {
+    ctaKind = 'complete';
+    ctaLabel = 'Selesai dibaca';
+    ctaSublabel = 'Tandai materi selesai';
+  } else if (isCompleted && nextLesson) {
+    ctaKind = 'next';
+    ctaLabel = `Lanjut: ${nextLesson.title}`;
+    ctaHref = `/lessons/${nextLesson.contentKey}`;
+  } else if (isCompleted && !nextLesson) {
+    ctaKind = 'next';
+    ctaLabel = 'Buka Simulasi N5';
+    ctaHref = '/simulator';
+  } else if (
+    progress?.contentCompletedAt &&
+    lesson.hasEvaluation &&
+    evaluation &&
+    !progress?.evaluationSubmittedAt &&
+    !isCompleted
+  ) {
+    ctaKind = 'primary';
+    ctaLabel = 'Kerjakan evaluasi';
+    ctaSublabel = `${evaluation.questionIds.length} soal · lulus ≥ ${settings.masteryThresholdPercent}%`;
+    ctaHref = `/lessons/${lesson.contentKey}/evaluation`;
+  } else if (
+    progress?.contentCompletedAt &&
+    lesson.hasEvaluation &&
+    evaluation &&
+    progress?.evaluationSubmittedAt &&
+    !isCompleted
+  ) {
+    ctaKind = 'primary';
+    ctaLabel = 'Coba lagi evaluasi';
+    ctaSublabel =
+      bestEvaluationPercent !== null && bestEvaluationPercent !== undefined
+        ? `Skor terbaik ${Math.round(bestEvaluationPercent)}%`
+        : '';
+    ctaHref = `/lessons/${lesson.contentKey}/evaluation`;
+  } else if (progress?.contentCompletedAt && !lesson.hasEvaluation && !isCompleted) {
+    if (nextLesson) {
+      ctaKind = 'next';
+      ctaLabel = `Lanjut: ${nextLesson.title}`;
+      ctaHref = `/lessons/${nextLesson.contentKey}`;
+    } else {
+      ctaKind = 'status';
+      ctaLabel = 'Pelajaran selesai';
+    }
+  }
+
   // Grammar links are reviewable too (WS2): they enroll as 'grammar' cards.
   const reviewableLinks = lesson.contentLinks;
 
@@ -130,14 +186,14 @@ export default function LessonPage() {
     }
     bumpRevision();
     if (added > 0) {
-      showToast(`${added} item baru ditambahkan ke antrean Review SRS.`, 'success');
+      showToast(`${added} item baru ditambahkan ke antrean pengulangan.`, 'success');
     } else {
-      showToast('Semua item pada lesson ini sudah terdaftar di Review SRS.', 'info');
+      showToast('Semua item pada lesson ini sudah terdaftar di pengulangan.', 'info');
     }
   };
 
   return (
-    <div className="space-y-4 sm:space-y-6">
+    <div className={`space-y-4 sm:space-y-6${ctaKind ? ' pb-36 lg:pb-24' : ''}`}>
       {/* Breadcrumb */}
       <nav
         className="flex items-center gap-1.5 text-xs text-[var(--color-muted)] min-w-0 overflow-hidden"
@@ -152,10 +208,10 @@ export default function LessonPage() {
         </Link>
         {mod && (
           <>
-            <span className="shrink-0">/</span>
+            <span className="hidden sm:inline shrink-0">/</span>
             <Link
               to={`/modules/${mod.contentKey}`}
-              className="hover:text-[var(--color-primary)] truncate"
+              className="hidden sm:inline hover:text-[var(--color-primary)] truncate"
             >
               {mod.title}
             </Link>
@@ -173,13 +229,13 @@ export default function LessonPage() {
       <header className="theme-card p-3.5 sm:p-6 space-y-2.5 sm:space-y-4">
         <div className="flex flex-wrap items-start justify-between gap-2 sm:gap-3">
           <div className="space-y-1 min-w-0">
-            <div className="text-[11px] sm:text-xs font-medium text-[var(--color-muted)] tabular-nums">
+            <div className="hidden sm:block text-[11px] sm:text-xs font-medium text-[var(--color-muted)] tabular-nums">
               {lesson.contentKey} · #{lesson.pathPosition} · {lesson.levelCode}
             </div>
             <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display leading-snug">
               {lesson.title}
             </h1>
-            <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed">
+            <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] leading-relaxed line-clamp-2 sm:line-clamp-none">
               {lesson.description}
             </p>
           </div>
@@ -191,12 +247,12 @@ export default function LessonPage() {
           <div className="p-2.5 sm:p-3.5 theme-banner-warning text-[11px] sm:text-xs flex flex-wrap items-center gap-1.5 sm:gap-2">
             <AlertCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
             <span>
-              Prasyarat disarankan:{' '}
+              Sebaiknya selesaikan dulu:{' '}
               {prereq.missingIds.map((id, i) => (
                 <span key={id}>
                   {i > 0 && ', '}
                   <Link to={`/lessons/${id}`} className="font-semibold underline">
-                    {id}
+                    {getLessonById(id)?.title ?? id}
                   </Link>
                 </span>
               ))}
@@ -240,47 +296,57 @@ export default function LessonPage() {
               </span>
             )}
           </div>
+        </div>
+      </header>
 
-          <div className="w-full sm:w-auto flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2">
+      {/* Sticky Primary CTA */}
+      {ctaKind && (
+        <div className="theme-card p-3 sm:p-4 flex items-center justify-between gap-3 sticky bottom-16 lg:bottom-4 z-30 shadow-sm">
+          <div className="min-w-0">
+            <div className="text-sm font-semibold text-[var(--color-text)] truncate">
+              {ctaLabel}
+            </div>
+            {ctaSublabel && (
+              <div className="text-xs text-[var(--color-muted)] truncate">{ctaSublabel}</div>
+            )}
+          </div>
+          {ctaKind === 'complete' && (
             <button
               type="button"
               onClick={handleCompleteContent}
               data-testid="complete-content-btn"
-              className={`px-3.5 sm:px-4 py-2 text-xs font-medium whitespace-nowrap text-center ${
-                progress?.contentCompletedAt
-                  ? 'theme-banner-success rounded-lg'
-                  : 'theme-btn-primary'
-              }`}
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-2 theme-btn-primary text-xs sm:text-sm font-medium whitespace-nowrap shrink-0"
             >
-              {progress?.contentCompletedAt ? 'Materi Sudah Selesai ✓' : 'Selesai Membaca Materi'}
+              <span className="block truncate max-w-[42vw] sm:max-w-[20rem]">{ctaLabel}</span>
             </button>
-
-            {progress?.contentCompletedAt &&
-              lesson.hasEvaluation &&
-              !progress?.evaluationSubmittedAt &&
-              evaluation && (
-                <Link
-                  to={`/lessons/${lesson.contentKey}/evaluation`}
-                  className="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-2 theme-btn-primary text-xs font-medium whitespace-nowrap"
-                >
-                  <span>Kerjakan Evaluasi</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-              )}
-
-            {isCompleted && nextLesson && (
-              <Link
-                to={`/lessons/${nextLesson.contentKey}`}
-                data-testid="header-next-lesson-btn"
-                className="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-2 theme-btn-primary text-xs font-medium whitespace-nowrap"
-              >
-                <span>Lesson Berikutnya</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
-            )}
-          </div>
+          )}
+          {ctaKind === 'primary' && (
+            <Link
+              to={ctaHref}
+              data-testid="lesson-primary-cta"
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-2 theme-btn-primary text-xs sm:text-sm font-medium whitespace-nowrap shrink-0"
+            >
+              <span className="block truncate max-w-[42vw] sm:max-w-[20rem]">{ctaLabel}</span>
+              <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+            </Link>
+          )}
+          {ctaKind === 'next' && (
+            <Link
+              to={ctaHref}
+              data-testid="lesson-next-btn"
+              className="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-4 py-2 theme-btn-primary text-xs sm:text-sm font-medium whitespace-nowrap shrink-0"
+            >
+              <span className="block truncate max-w-[42vw] sm:max-w-[20rem]">{ctaLabel}</span>
+              <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+            </Link>
+          )}
+          {ctaKind === 'status' && (
+            <div className="text-xs sm:text-sm font-medium text-[var(--color-success)] whitespace-nowrap shrink-0">
+              Pelajaran selesai
+            </div>
+          )}
         </div>
-      </header>
+      )}
 
       {/* Main Content Blocks */}
       <LessonBlocksRenderer blocks={lesson.blocks} />
@@ -293,87 +359,105 @@ export default function LessonPage() {
               <BookMarked className="w-4 h-4 text-[var(--color-primary)]" />
               Materi Terkait &amp; Kartu {labels.navReview}
             </h2>
-            {reviewableLinks.length > 0 && (
-              <button
-                type="button"
-                onClick={handleEnrollAllReview}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2 theme-btn-secondary text-xs font-medium text-[var(--color-primary)]"
-              >
-                <PlusCircle className="w-3.5 h-3.5" />
-                Tambahkan Semua ke Review SRS
-              </button>
-            )}
+            <button
+              type="button"
+              onClick={() => setRelatedMaterialOpen((open) => !open)}
+              aria-expanded={relatedMaterialOpen}
+              aria-controls="lesson-related-content"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 theme-btn-secondary text-xs font-medium text-[var(--color-primary)] whitespace-nowrap"
+            >
+              {relatedMaterialOpen
+                ? 'Sembunyikan'
+                : `Lihat materi terkait (${lesson.contentLinks.length} item)`}
+            </button>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-            {lesson.contentLinks.map((lnk) => {
-              let label = lnk.targetId;
-              let sub = '';
-              let href = '/dictionary';
-              let traceHref: string | null = null;
-              if (lnk.targetType === 'kana') {
-                const k = getKanaById(lnk.targetId);
-                if (k) {
-                  label = k.kanaChar;
-                  sub = `${k.script} · ${k.romaji}`;
-                }
-                href = `/kana?script=${k?.script ?? 'hiragana'}&char=${encodeURIComponent(lnk.targetId)}&from=${encodedFrom}`;
-                traceHref = `${href}&trace=1`;
-              } else if (lnk.targetType === 'vocabulary') {
-                const v = getVocabularyById(lnk.targetId);
-                if (v) {
-                  label = v.word;
-                  sub = v.meaningId;
-                }
-                href = `/vocabulary/${lnk.targetId}`;
-              } else if (lnk.targetType === 'kanji') {
-                const kj = getKanjiById(lnk.targetId);
-                if (kj) {
-                  label = kj.kanjiChar;
-                  sub = kj.meaningId;
-                }
-                href = `/kanji/${lnk.targetId}?from=${encodedFrom}`;
-                traceHref = `/kanji/${lnk.targetId}?trace=1&from=${encodedFrom}`;
-              } else if (lnk.targetType === 'grammar') {
-                const g = getGrammarById(lnk.targetId);
-                if (g) {
-                  label = g.name;
-                  sub = g.structure;
-                }
-                href = `/grammar/${lnk.targetId}`;
-              }
-
-              return (
-                <div
-                  key={`${lnk.targetType}:${lnk.targetId}`}
-                  className="p-3 theme-card-interactive flex items-center justify-between gap-2"
-                >
-                  <div className="min-w-0">
-                    <div lang="ja" className="text-base font-medium text-[var(--color-text)] truncate">
-                      {label}
-                    </div>
-                    <div className="text-xs text-[var(--color-muted)] truncate">{sub}</div>
-                  </div>
-                  <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-                    {traceHref && (
-                      <Link
-                        to={traceHref}
-                        className="text-xs font-medium text-[var(--color-primary)] hover:underline whitespace-nowrap"
-                      >
-                        Latihan menulis
-                      </Link>
-                    )}
-                    <Link
-                      to={href}
-                      className="text-xs text-[var(--color-primary)] shrink-0 whitespace-nowrap"
-                    >
-                      Detail →
-                    </Link>
-                  </div>
+          {relatedMaterialOpen && (
+            <div id="lesson-related-content" className="space-y-3 sm:space-y-4">
+              {reviewableLinks.length > 0 && (
+                <div className="flex justify-end">
+                  <button
+                    type="button"
+                    onClick={handleEnrollAllReview}
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 theme-btn-secondary text-xs font-medium text-[var(--color-primary)]"
+                  >
+                    <PlusCircle className="w-3.5 h-3.5" />
+                    Tambahkan semua ke Pengulangan
+                  </button>
                 </div>
-              );
-            })}
-          </div>
+              )}
+
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+                {lesson.contentLinks.map((lnk) => {
+                  let label = lnk.targetId;
+                  let sub = '';
+                  let href = '/dictionary';
+                  let traceHref: string | null = null;
+                  if (lnk.targetType === 'kana') {
+                    const k = getKanaById(lnk.targetId);
+                    if (k) {
+                      label = k.kanaChar;
+                      sub = `${k.script} · ${k.romaji}`;
+                    }
+                    href = `/kana?script=${k?.script ?? 'hiragana'}&char=${encodeURIComponent(lnk.targetId)}&from=${encodedFrom}`;
+                    traceHref = `${href}&trace=1`;
+                  } else if (lnk.targetType === 'vocabulary') {
+                    const v = getVocabularyById(lnk.targetId);
+                    if (v) {
+                      label = v.word;
+                      sub = v.meaningId;
+                    }
+                    href = `/vocabulary/${lnk.targetId}`;
+                  } else if (lnk.targetType === 'kanji') {
+                    const kj = getKanjiById(lnk.targetId);
+                    if (kj) {
+                      label = kj.kanjiChar;
+                      sub = kj.meaningId;
+                    }
+                    href = `/kanji/${lnk.targetId}?from=${encodedFrom}`;
+                    traceHref = `/kanji/${lnk.targetId}?trace=1&from=${encodedFrom}`;
+                  } else if (lnk.targetType === 'grammar') {
+                    const g = getGrammarById(lnk.targetId);
+                    if (g) {
+                      label = g.name;
+                      sub = g.structure;
+                    }
+                    href = `/grammar/${lnk.targetId}`;
+                  }
+
+                  return (
+                    <div
+                      key={`${lnk.targetType}:${lnk.targetId}`}
+                      className="p-3 theme-card-interactive flex items-center justify-between gap-2"
+                    >
+                      <div className="min-w-0">
+                        <div lang="ja" className="text-base font-medium text-[var(--color-text)] truncate">
+                          {label}
+                        </div>
+                        <div className="text-xs text-[var(--color-muted)] truncate">{sub}</div>
+                      </div>
+                      <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+                        {traceHref && (
+                          <Link
+                            to={traceHref}
+                            className="text-xs font-medium text-[var(--color-primary)] hover:underline whitespace-nowrap"
+                          >
+                            Latihan menulis
+                          </Link>
+                        )}
+                        <Link
+                          to={href}
+                          className="text-xs text-[var(--color-primary)] shrink-0 whitespace-nowrap"
+                        >
+                          Detail →
+                        </Link>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </section>
       )}
 
@@ -431,63 +515,36 @@ export default function LessonPage() {
         </div>
       </section>
 
-      {/* Next Lesson Call-to-Action Banner after completion */}
-      {isCompleted && (
-        <section
-          data-testid="lesson-completed-next-banner"
-          className="theme-card p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-[var(--color-success-border)]"
-        >
-          <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--color-success)]">
-              <CheckCircle2 className="w-4 h-4" />
-              <span>{labels.lessonSingular} #{lesson.pathPosition} Selesai!</span>
-            </div>
-            {nextLesson ? (
-              <p className="text-sm font-medium text-[var(--color-text)]">
-                Lanjutkan ke #{nextLesson.pathPosition}: {nextLesson.title}
-              </p>
-            ) : (
-              <p className="text-sm font-medium text-[var(--color-text)]">
-                Selamat! Seluruh 118 {labels.lessonSingular.toLowerCase()} telah Anda selesaikan.
-              </p>
-            )}
-          </div>
-          {nextLesson ? (
-            <Link
-              to={`/lessons/${nextLesson.contentKey}`}
-              data-testid="lesson-next-btn"
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 theme-btn-primary text-sm font-medium whitespace-nowrap shrink-0"
-            >
-              <span>Lanjut ke Lesson Berikutnya</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          ) : (
-            <Link
-              to="/simulator"
-              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 theme-btn-primary text-sm font-medium whitespace-nowrap shrink-0"
-            >
-              <span>Buka {labels.navSimulator}</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          )}
-        </section>
-      )}
-
       {/* Sources Attribution */}
       {lesson.sources.length > 0 && (
         <footer className="text-xs text-[var(--color-muted)] px-1 space-y-1">
-          <div className="font-medium text-[var(--color-text-secondary)]">Sumber Acuan Materi:</div>
-          <ul className="space-y-0.5">
-            {lesson.sources.map((srcId) => {
-              const s = getSourceById(srcId);
-              if (!s) return null;
-              return (
-                <li key={srcId}>
-                  {s.title} — {s.usage} ({s.verificationStatus})
-                </li>
-              );
-            })}
-          </ul>
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="font-medium text-[var(--color-text-secondary)]">
+              Sumber Acuan Materi:
+            </div>
+            <button
+              type="button"
+              onClick={() => setSourcesOpen((open) => !open)}
+              aria-expanded={sourcesOpen}
+              aria-controls="lesson-sources-content"
+              className="font-medium text-[var(--color-primary)] hover:underline whitespace-nowrap"
+            >
+              {sourcesOpen ? 'Sembunyikan' : 'Lihat sumber'}
+            </button>
+          </div>
+          {sourcesOpen && (
+            <ul id="lesson-sources-content" className="space-y-0.5">
+              {lesson.sources.map((srcId) => {
+                const s = getSourceById(srcId);
+                if (!s) return null;
+                return (
+                  <li key={srcId}>
+                    {s.title} — {s.usage} ({s.verificationStatus})
+                  </li>
+                );
+              })}
+            </ul>
+          )}
         </footer>
       )}
     </div>

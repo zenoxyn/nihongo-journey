@@ -49,7 +49,8 @@ export default function ModulePage() {
 
       <header className="theme-card p-3.5 sm:p-6 space-y-1.5 sm:space-y-2">
         <div className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
-          {labels.moduleSingular} · {module.contentKey}
+          <span>{labels.moduleSingular}</span>
+          <span className="hidden sm:inline"> · {module.contentKey}</span>
         </div>
         <h1 className="text-lg sm:text-2xl font-bold text-[var(--color-text)] theme-display leading-snug">
           {module.title}
@@ -100,7 +101,7 @@ export default function ModulePage() {
             <div key={u.contentKey} className="theme-card overflow-hidden">
               <div className="px-4 sm:px-5 py-3.5 bg-[var(--color-surface-subtle)] border-b theme-divider flex flex-wrap items-center justify-between gap-2">
                 <div className="min-w-0">
-                  <span className="text-xs font-semibold text-[var(--color-primary)] mr-2">
+                  <span className="hidden sm:inline text-xs font-semibold text-[var(--color-primary)] mr-2">
                     {u.contentKey}
                   </span>
                   <span className="font-semibold text-sm text-[var(--color-text)]">{u.title}</span>
@@ -121,7 +122,11 @@ export default function ModulePage() {
                     >
                       <div className="min-w-0">
                         <div className="text-xs text-[var(--color-muted)] tabular-nums">
-                          #{les.pathPosition} · {les.contentKey} · Level {les.levelCode}
+                          <span>#{les.pathPosition}</span>
+                          <span className="hidden sm:inline">
+                            {' '}
+                            · {les.contentKey} · Level {les.levelCode}
+                          </span>
                         </div>
                         <div className="text-sm font-medium text-[var(--color-text)]">
                           {les.title}

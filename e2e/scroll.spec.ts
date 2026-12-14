@@ -21,6 +21,13 @@ test('lesson discroll ke Materi Terkait → Latihan menulis あ: /kana di atas; 
     .poll(() => scrollY(page), { timeout: 5_000 })
     .toBeGreaterThan(0);
 
+  // Seksi Materi Terkait kini collapsible (default tertutup): buka toggle
+  // di dalam seksi yang sama sebelum mengklik tautan.
+  // Nama berubah menjadi "Sembunyikan" setelah dibuka; cocokkan kedua label.
+  const toggle = related.getByRole('button', { name: /Lihat materi terkait|Sembunyikan/ });
+  await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+
   // Kartu pertama di seksi Materi Terkait adalah あ (CHR-HIR-001).
   await related.getByRole('link', { name: 'Latihan menulis' }).first().click();
 

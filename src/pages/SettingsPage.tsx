@@ -419,8 +419,8 @@ export default function SettingsPage() {
             Tanggal target ujian JLPT
           </label>
           <p className="text-xs text-[var(--color-text-secondary)]">
-            Dipakai untuk hitung mundur pada kartu Target N5 di beranda. Kosongkan lalu Simpan untuk
-            menghapus tanggal target.
+            Dipakai untuk ringkasan target di beranda &amp; detail cakupan di Progres. Kosongkan
+            lalu Simpan untuk menghapus tanggal target.
           </p>
           <div className="flex items-center gap-2">
             <input

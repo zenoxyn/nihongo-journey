@@ -7,6 +7,7 @@ import {
   FileCheck2,
   Headphones,
   Home,
+  Languages,
   Layers,
   Map,
   Menu,
@@ -47,6 +48,11 @@ interface NavItem {
   icon: LucideIcon;
   end?: boolean;
   badge?: boolean;
+}
+
+interface NavGroup {
+  title: string;
+  items: NavItem[];
 }
 
 export function AppLayout() {
@@ -129,80 +135,113 @@ export function AppLayout() {
   const totalXp = services.xp.getTotalXp();
   const rpgLevel = Math.floor(totalXp / 100) + 1;
 
-  const primaryNav: NavItem[] = [
+  // Satu definisi item per route: grup sidebar/drawer dan bottom nav
+  // mobile dibentuk dari definisi ini, bukan daftar terpisah per permukaan.
+  const navGroups: NavGroup[] = [
     {
-      to: '/',
-      label: labels.navDashboard,
-      shortLabel: 'Beranda',
-      icon: themeId === 'travel' ? TrainFront : themeId === 'rpg' ? Shield : Home,
-      end: true,
+      title: 'Belajar',
+      items: [
+        {
+          to: '/',
+          label: labels.navDashboard,
+          shortLabel: 'Beranda',
+          icon: themeId === 'travel' ? TrainFront : themeId === 'rpg' ? Shield : Home,
+          end: true,
+        },
+        {
+          to: '/path',
+          label: labels.navCurriculum,
+          shortLabel: 'Jalur',
+          icon: themeId === 'rpg' ? Map : Compass,
+        },
+        {
+          to: '/dictionary',
+          label: labels.navDictionary,
+          shortLabel: 'Kamus',
+          icon: BookOpen,
+        },
+        {
+          to: '/kana',
+          label: 'Hiragana & Katakana',
+          shortLabel: 'Kana',
+          icon: Languages,
+        },
+        {
+          to: '/personal-vocabulary',
+          label: labels.navPersonalVocab,
+          icon: themeId === 'rpg' ? ScrollText : NotebookPen,
+        },
+      ],
     },
     {
-      to: '/path',
-      label: labels.navCurriculum,
-      shortLabel: 'Jalur',
-      icon: themeId === 'rpg' ? Map : Compass,
+      title: 'Latihan',
+      items: [
+        {
+          to: '/review',
+          label: labels.navReview,
+          shortLabel: 'Review',
+          icon: themeId === 'default' ? RefreshCw : Sparkles,
+          badge: true,
+        },
+        {
+          to: '/practice',
+          label: labels.navPractice,
+          icon: themeId === 'rpg' ? Swords : Layers,
+        },
+        {
+          to: '/mistakes',
+          label: 'Buku Salah',
+          shortLabel: 'Buku Salah',
+          icon: BookX,
+        },
+        {
+          to: '/conjugation',
+          label: 'Konjugasi',
+          shortLabel: 'Konjugasi',
+          icon: Repeat,
+        },
+        {
+          to: '/dictation',
+          label: 'Latihan Dengar',
+          shortLabel: 'Latihan Dengar',
+          icon: Headphones,
+        },
+      ],
     },
     {
-      to: '/review',
-      label: labels.navReview,
-      shortLabel: 'Review',
-      icon: themeId === 'default' ? RefreshCw : Sparkles,
-      badge: true,
-    },
-    {
-      to: '/mistakes',
-      label: 'Buku Salah',
-      shortLabel: 'Buku Salah',
-      icon: BookX,
-    },
-    {
-      to: '/dictionary',
-      label: labels.navDictionary,
-      shortLabel: 'Kamus',
-      icon: BookOpen,
-    },
-    {
-      to: '/practice',
-      label: labels.navPractice,
-      icon: themeId === 'rpg' ? Swords : Layers,
-    },
-    {
-      to: '/simulator',
-      label: labels.navSimulator,
-      icon: FileCheck2,
-    },
-    {
-      to: '/progress',
-      label: labels.navProgress,
-      icon: themeId === 'travel' ? Stamp : Award,
-    },
-    {
-      to: '/conjugation',
-      label: 'Konjugasi',
-      shortLabel: 'Konjugasi',
-      icon: Repeat,
-    },
-    {
-      to: '/dictation',
-      label: 'Latihan Dengar',
-      shortLabel: 'Latihan Dengar',
-      icon: Headphones,
+      title: 'Ujian & Progres',
+      items: [
+        {
+          to: '/simulator',
+          label: labels.navSimulator,
+          icon: FileCheck2,
+        },
+        {
+          to: '/progress',
+          label: labels.navProgress,
+          icon: themeId === 'travel' ? Stamp : Award,
+        },
+      ],
     },
   ];
 
-  const secondaryNav: NavItem[] = [
-    {
-      to: '/personal-vocabulary',
-      label: labels.navPersonalVocab,
-      icon: themeId === 'rpg' ? ScrollText : NotebookPen,
-    },
-    {
-      to: '/settings',
-      label: labels.navSettings,
-      icon: Settings,
-    },
+  const settingsNavItem: NavItem = {
+    to: '/settings',
+    label: labels.navSettings,
+    icon: Settings,
+  };
+  const SettingsIcon = settingsNavItem.icon;
+
+  const allNavItems: NavItem[] = [
+    ...navGroups.flatMap((group) => group.items),
+    settingsNavItem,
   ];
+
+  // Bottom nav mobile ditetapkan eksplisit (tujuan & urutan tab),
+  // bukan irisan dari daftar utama.
+  const mobilePrimaryNav: NavItem[] = (['/', '/path', '/review', '/dictionary'] as const)
+    .map((to) => allNavItems.find((item) => item.to === to))
+    .filter((item): item is NavItem => item !== undefined);
 
   const handleQuickSwitch = (next: AppThemeId) => {
     const applied = setTheme(next);
@@ -250,66 +289,67 @@ export function AppLayout() {
           )}
         </div>
 
-        <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto" aria-label="Navigasi utama">
-          {primaryNav.map((item) => {
-            const Icon = item.icon;
-            return (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={item.end}
-                className={({ isActive }) =>
-                  `flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
-                    isActive
-                      ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
-                      : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text)]'
-                  }`
-                }
-              >
-                {({ isActive }) => (
-                  <>
-                    <span className="flex items-center gap-2.5 whitespace-nowrap shrink-0 min-w-0">
-                      <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
-                      <span className="truncate">{item.label}</span>
-                    </span>
-                    {item.badge && dueNowCount > 0 && (
-                      <span
-                        className={`px-2 py-0.5 rounded-full text-xs font-semibold tabular-nums shrink-0 ${
-                          isActive
-                            ? 'bg-[var(--color-surface)] text-[var(--color-primary)]'
-                            : 'bg-[var(--color-accent)] text-white'
-                        }`}
-                      >
-                        {dueNowCount}
-                      </span>
+        <nav className="flex-1 px-3 py-4 space-y-5 overflow-y-auto" aria-label="Navigasi utama">
+          {navGroups.map((group) => (
+            <div key={group.title} className="space-y-1">
+              <h2 className="px-3 pb-1 text-[11px] font-semibold tracking-wide text-[var(--color-muted)]">
+                {group.title}
+              </h2>
+              {group.items.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    end={item.end}
+                    className={({ isActive }) =>
+                      `flex items-center justify-between gap-2 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
+                        isActive
+                          ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
+                          : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text)]'
+                      }`
+                    }
+                  >
+                    {({ isActive }) => (
+                      <>
+                        <span className="flex items-center gap-2.5 whitespace-nowrap shrink-0 min-w-0">
+                          <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
+                          <span className="truncate">{item.label}</span>
+                        </span>
+                        {item.badge && dueNowCount > 0 && (
+                          <span
+                            className={`px-2 py-0.5 rounded-full text-xs font-semibold tabular-nums shrink-0 ${
+                              isActive
+                                ? 'bg-[var(--color-surface)] text-[var(--color-primary)]'
+                                : 'bg-[var(--color-accent)] text-white'
+                            }`}
+                          >
+                            {dueNowCount}
+                          </span>
+                        )}
+                      </>
                     )}
-                  </>
-                )}
-              </NavLink>
-            );
-          })}
+                  </NavLink>
+                );
+              })}
+            </div>
+          ))}
         </nav>
 
         <div className="px-3 py-3 border-t theme-divider space-y-1 relative">
-          {secondaryNav.map((item) => {
-            const Icon = item.icon;
-            return (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  `flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
-                    isActive
-                      ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
-                      : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text)]'
-                  }`
-                }
-              >
-                <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
-                <span className="truncate">{item.label}</span>
-              </NavLink>
-            );
-          })}
+          <NavLink
+            to={settingsNavItem.to}
+            className={({ isActive }) =>
+              `flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
+                isActive
+                  ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
+                  : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-text)]'
+              }`
+            }
+          >
+            <SettingsIcon className="w-4 h-4 shrink-0" aria-hidden="true" />
+            <span className="truncate">{settingsNavItem.label}</span>
+          </NavLink>
 
           {/* Quick Theme & Light/Dark Switcher */}
           <div className="pt-1 space-y-1">
@@ -390,20 +430,20 @@ export function AppLayout() {
       <header className="no-print lg:hidden sticky top-0 z-30 theme-mobile-bar border-b px-3.5 h-12 flex items-center justify-between gap-2">
         <Link
           to="/"
-          className="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1 leading-none"
+          className="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1 leading-snug"
         >
           <span
-            className={`font-bold text-[var(--color-primary)] theme-display whitespace-nowrap [text-wrap:nowrap] truncate leading-none ${
+            className={`font-bold text-[var(--color-primary)] theme-display whitespace-nowrap shrink-0 leading-snug ${
               themeId === 'rpg'
-                ? 'text-[14px] sm:text-base tracking-normal'
-                : 'text-[15px] sm:text-base tracking-tight'
+                ? 'text-[13px] min-[360px]:text-[14px] sm:text-base tracking-normal'
+                : 'text-[14px] min-[360px]:text-[15px] sm:text-base tracking-tight'
             }`}
           >
             Nihongo Journey
           </span>
           <span
             lang="ja"
-            className="text-[11px] sm:text-xs text-[var(--color-muted)] whitespace-nowrap shrink-0 leading-none"
+            className="hidden min-[360px]:inline text-[11px] sm:text-xs text-[var(--color-muted)] whitespace-nowrap shrink-0 leading-snug"
           >
             日本語 N5
           </span>
@@ -421,13 +461,6 @@ export function AppLayout() {
               <Moon className="w-5 h-5" aria-hidden="true" />
             )}
           </button>
-          <Link
-            to="/settings"
-            aria-label="Pengaturan dan Tema"
-            className="p-2 rounded-lg text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]"
-          >
-            <Palette className="w-5 h-5" aria-hidden="true" />
-          </Link>
           <button
             type="button"
             aria-label="Buka menu navigasi"
@@ -475,35 +508,60 @@ export function AppLayout() {
                 <X className="w-5 h-5" aria-hidden="true" />
               </button>
             </div>
-            <div className="mt-3 space-y-1 flex-1 overflow-y-auto">
-              {[...primaryNav, ...secondaryNav].map((item) => {
-                const Icon = item.icon;
-                return (
-                  <NavLink
-                    key={item.to}
-                    to={item.to}
-                    end={Boolean(item.end)}
-                    onClick={() => closeDrawer()}
-                    className={({ isActive }) =>
-                      `flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium ${
-                        isActive
-                          ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
-                          : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]'
-                      }`
-                    }
-                  >
-                    <span className="flex items-center gap-2.5">
-                      <Icon className="w-4 h-4" />
-                      <span>{item.label}</span>
-                    </span>
-                    {item.badge && dueNowCount > 0 && (
-                      <span className="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--color-accent)] text-white tabular-nums">
-                        {dueNowCount}
-                      </span>
-                    )}
-                  </NavLink>
-                );
-              })}
+            <div className="mt-3 space-y-5 flex-1 overflow-y-auto">
+              {navGroups.map((group) => (
+                <div key={group.title} className="space-y-1">
+                  <h2 className="px-3 pb-1 text-[11px] font-semibold tracking-wide text-[var(--color-muted)]">
+                    {group.title}
+                  </h2>
+                  {group.items.map((item) => {
+                    const Icon = item.icon;
+                    return (
+                      <NavLink
+                        key={item.to}
+                        to={item.to}
+                        end={Boolean(item.end)}
+                        onClick={() => closeDrawer()}
+                        className={({ isActive }) =>
+                          `flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium ${
+                            isActive
+                              ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
+                              : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]'
+                          }`
+                        }
+                      >
+                        <span className="flex items-center gap-2.5">
+                          <Icon className="w-4 h-4" />
+                          <span>{item.label}</span>
+                        </span>
+                        {item.badge && dueNowCount > 0 && (
+                          <span className="px-2 py-0.5 rounded-full text-xs font-semibold bg-[var(--color-accent)] text-white tabular-nums">
+                            {dueNowCount}
+                          </span>
+                        )}
+                      </NavLink>
+                    );
+                  })}
+                </div>
+              ))}
+              <div className="space-y-1 border-t theme-divider pt-3">
+                <NavLink
+                  to={settingsNavItem.to}
+                  onClick={() => closeDrawer()}
+                  className={({ isActive }) =>
+                    `flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium ${
+                      isActive
+                        ? 'bg-[var(--color-sidebar-active-bg)] text-[var(--color-sidebar-active-text)]'
+                        : 'text-[var(--color-text-secondary)] hover:bg-[var(--color-surface-subtle)]'
+                    }`
+                  }
+                >
+                  <span className="flex items-center gap-2.5">
+                    <SettingsIcon className="w-4 h-4" />
+                    <span>{settingsNavItem.label}</span>
+                  </span>
+                </NavLink>
+              </div>
             </div>
 
             <div className="pt-3 border-t theme-divider space-y-2.5">
@@ -566,7 +624,7 @@ export function AppLayout() {
         aria-label="Navigasi bawah"
         className="no-print lg:hidden fixed bottom-0 inset-x-0 z-30 theme-sidebar border-t grid grid-cols-5 h-14"
       >
-        {primaryNav.slice(0, 4).map((item) => {
+        {mobilePrimaryNav.map((item) => {
           const Icon = item.icon;
           return (
             <NavLink

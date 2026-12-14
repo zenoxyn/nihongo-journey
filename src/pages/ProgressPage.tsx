@@ -1,9 +1,17 @@
-import { Award, CheckCircle2, Flame, Lock, Sparkles, Stamp } from 'lucide-react';
+import { Award, CheckCircle2, Flame, Lock, Sparkles, Stamp, Target } from 'lucide-react';
 import { Link } from 'react-router';
+import StudyStatsCard from '@/src/components/StudyStatsCard';
 import { ACHIEVEMENT_DEFINITIONS } from '@/src/config/gamification';
-import { getAssessmentById } from '@/src/content/contentRegistry';
+import {
+  getAssessmentById,
+  getLessonsByModule,
+  kanaList,
+  kanjiList,
+  vocabularyList,
+} from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
-import { calculateStreak } from '@/src/services';
+import { calculateStreak, getLocalDateString } from '@/src/services';
+import { getTargetExamDate } from '@/src/services/GoalStorage';
 import { useTheme } from '@/src/theme';
 
 export default function ProgressPage() {
@@ -34,6 +42,72 @@ export default function ProgressPage() {
     .sort((a, b) => (b.submittedAt ?? b.startedAt).localeCompare(a.submittedAt ?? a.startedAt))
     .slice(0, 15);
 
+  const progressMap = new Map(progressList.map((p) => [p.lessonId, p]));
+  const dueCounts = services.review.getDueCounts(nowUtc, settings.timezone);
+
+  const targetExamDate = getTargetExamDate();
+  const targetCountdownText = ((): string | null => {
+    if (!targetExamDate) return null;
+    const parseDate = (value: string): number => {
+      const [y, m, d] = value.split('-').map(Number);
+      return Date.UTC(y, m - 1, d);
+    };
+    const todayLocal = getLocalDateString(nowUtc, settings.timezone);
+    const daysRemaining = Math.round(
+      (parseDate(targetExamDate) - parseDate(todayLocal)) / 86_400_000
+    );
+    if (daysRemaining > 0)
+      return `${daysRemaining} hari lagi menuju ujian JLPT (${targetExamDate}).`;
+    if (daysRemaining === 0) return `Hari ini! Ujian JLPT adalah hari ini (${targetExamDate}).`;
+    return `Sudah lewat ${-daysRemaining} hari sejak tanggal target ujian (${targetExamDate}).`;
+  })();
+
+  const allReviewCards = services.review.getAllCards();
+  const enrolledVocabularyIds = new Set(
+    allReviewCards.filter((c) => c.targetType === 'vocabulary').map((c) => c.targetId)
+  );
+  const enrolledVocabularyCount = vocabularyList.filter((v) =>
+    enrolledVocabularyIds.has(v.contentKey)
+  ).length;
+  const enrolledKanjiIds = new Set(
+    allReviewCards.filter((c) => c.targetType === 'kanji').map((c) => c.targetId)
+  );
+  const enrolledKanjiCount = kanjiList.filter((k) => enrolledKanjiIds.has(k.contentKey)).length;
+  const grammarModuleLessons = getLessonsByModule('MOD-003');
+  const grammarCompletedCount = grammarModuleLessons.filter(
+    (l) => progressMap.get(l.contentKey)?.completedAt
+  ).length;
+  const coveragePercent = (done: number, total: number): number =>
+    total > 0 ? Math.round((done / total) * 100) : 0;
+  const unenrolledCount =
+    vocabularyList.length - enrolledVocabularyCount + (kanjiList.length - enrolledKanjiCount);
+  const newCardRecommendation = Math.min(unenrolledCount, 10);
+
+  // Coverage menulis dari ingatan. `services.writing` ditambahkan agent
+  // paralel — akses defensif: bila belum ada / gagal, mastered jatuh ke 0.
+  const singleKanaChars = kanaList
+    .map((k) => k.kanaChar)
+    .filter((char) => [...char].length === 1);
+  const kanjiChars = kanjiList.map((k) => k.kanjiChar);
+  const writingSummary = (chars: string[]): { total: number; mastered: number } => {
+    try {
+      const writing = (
+        services as unknown as {
+          writing?: { getSummaryForChars?: (chars: string[]) => { total: number; mastered: number } };
+        }
+      ).writing;
+      const summary = writing?.getSummaryForChars?.(chars);
+      if (summary && Number.isFinite(summary.total) && Number.isFinite(summary.mastered)) {
+        return summary;
+      }
+    } catch {
+      // fallback 0 di bawah
+    }
+    return { total: chars.length, mastered: 0 };
+  };
+  const writingKana = writingSummary(singleKanaChars);
+  const writingKanji = writingSummary(kanjiChars);
+
   return (
     <div className="space-y-4 sm:space-y-7">
       <header className="space-y-0.5 sm:space-y-1">
@@ -47,6 +121,10 @@ export default function ProgressPage() {
         <p className="hidden sm:block text-sm text-[var(--color-text-secondary)]">
           Ringkasan penyelesaian kurikulum, penguasaan materi (ambang{' '}
           {settings.masteryThresholdPercent}%), XP, streak, dan riwayat asesmen.
+        </p>
+        <p className="text-xs text-[var(--color-muted)]">
+          XP adalah poin belajar, streak adalah hari berturut-turut belajar, dan ambang adalah
+          skor minimum ({settings.masteryThresholdPercent}%) agar lesson dianggap dikuasai.
         </p>
       </header>
 
@@ -93,6 +171,83 @@ export default function ProgressPage() {
           <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
             Rekor: {streak.longestStreak} hari
           </div>
+        </div>
+      </section>
+
+      <StudyStatsCard />
+
+      {/* Target N5 */}
+      <section className="theme-card p-4 sm:p-6 space-y-3 sm:space-y-4">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display flex items-center gap-2">
+          <Target className="w-4 h-4 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
+          Target N5
+        </h2>
+
+        {targetCountdownText ? (
+          <p className="text-sm text-[var(--color-text-secondary)]">{targetCountdownText}</p>
+        ) : (
+          <p className="text-sm text-[var(--color-text-secondary)]">
+            Belum ada tanggal target ujian.{' '}
+            <Link
+              to="/settings"
+              className="font-medium text-[var(--color-primary)] hover:underline"
+            >
+              Tetapkan di Pengaturan →
+            </Link>
+          </p>
+        )}
+
+        <div className="space-y-2.5">
+          {[
+            {
+              label: 'Kosakata yang sedang diulang',
+              done: enrolledVocabularyCount,
+              total: vocabularyList.length,
+            },
+            { label: 'Kanji yang sedang diulang', done: enrolledKanjiCount, total: kanjiList.length },
+            {
+              label: 'Grammar (MOD-003)',
+              done: grammarCompletedCount,
+              total: grammarModuleLessons.length,
+            },
+          ].map((item) => (
+            <div key={item.label} className="space-y-1">
+              <div className="flex flex-wrap items-center justify-between gap-1 text-[11px] sm:text-xs text-[var(--color-text-secondary)]">
+                <span>{item.label}</span>
+                <span className="font-medium text-[var(--color-text)] tabular-nums">
+                  {item.done}/{item.total} ({coveragePercent(item.done, item.total)}%)
+                </span>
+              </div>
+              <div className="h-1.5 w-full rounded-full theme-progress-track overflow-hidden">
+                <div
+                  className="h-full theme-progress-fill transition-all"
+                  style={{ width: `${coveragePercent(item.done, item.total)}%` }}
+                />
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] tabular-nums">
+          Menulis tanpa melihat contoh: kana {writingKana.mastered}/{writingKana.total} · kanji{' '}
+          {writingKanji.mastered}/{writingKanji.total}
+        </p>
+
+        <div className="pt-3 border-t theme-divider space-y-1 text-sm">
+          <p className="text-[var(--color-text-secondary)]">
+            <Link
+              to="/review"
+              className="font-medium text-[var(--color-primary)] hover:underline"
+            >
+              {dueCounts.dueNow} kartu jatuh tempo
+            </Link>{' '}
+            untuk direview hari ini.
+          </p>
+          <p className="text-[var(--color-text-secondary)]">
+            {unenrolledCount > 0
+              ? `Pelajari hingga ${newCardRecommendation} kartu baru (kosakata/kanji belum terdaftar) sebagai tambahan hari ini.`
+              : 'Semua kosakata dan kanji di kamus sudah terdaftar di review.'}
+          </p>
         </div>
       </section>
 

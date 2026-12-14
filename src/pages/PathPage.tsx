@@ -57,7 +57,8 @@ export default function PathPage() {
           {labels.curriculumTitle}
         </h1>
         <p className="text-xs sm:text-sm text-[var(--color-text-secondary)]">
-          Rekomendasi urutan dari Nol hingga JLPT N5 — semua {labels.lessonSingular.toLowerCase()} bebas dibuka kapan saja.
+          Rekomendasi urutan dari Nol hingga JLPT N5 — semua {lessons.length}{' '}
+          {labels.lessonSingular.toLowerCase()} bebas dibuka kapan saja.
         </p>
       </header>
 
@@ -127,16 +128,16 @@ export default function PathPage() {
                     <span className="font-semibold text-[var(--color-primary)] tabular-nums">
                       #{les.pathPosition}
                     </span>
-                    <span>·</span>
-                    <span>{les.contentKey}</span>
+                    <span className="hidden sm:inline">·</span>
+                    <span className="hidden sm:inline">{les.contentKey}</span>
                     {mod && (
                       <>
                         <span className="hidden sm:inline">·</span>
                         <span className="hidden sm:inline">{mod.title}</span>
                       </>
                     )}
-                    <span>·</span>
-                    <span>{les.levelCode}</span>
+                    <span className="hidden sm:inline">·</span>
+                    <span className="hidden sm:inline">{les.levelCode}</span>
                   </div>
                   <div className="text-sm font-medium text-[var(--color-text)] leading-snug">
                     {les.title}

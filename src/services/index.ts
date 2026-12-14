@@ -4,6 +4,7 @@ export * from './DictionarySearch';
 export * from './ExportImportService';
 export * from './GradingService';
 export * from './ids';
+export * from './LearnerModeService';
 export * from './MasteryEvaluator';
 export * from './MistakeNotebookService';
 export * from './PathRecommender';

@@ -59,6 +59,12 @@ test.describe('dashboard weekly stats & backup reminder (WS13/WS14)', () => {
     await seedStats(page, null);
     await page.goto('/');
 
+    // Banner backup tetap di dashboard (mode aktif karena XP ter-seed).
+    await expect(page.getByTestId('backup-reminder')).toBeVisible();
+    await expect(page.getByTestId('backup-reminder')).toContainText(/belum tercatat/);
+
+    // Grafik statistik pindah ke /progress.
+    await page.goto('/progress');
     const statsCard = page.getByTestId('study-stats-card');
     await expect(statsCard).toBeVisible();
     await expect(statsCard.getByText(/XP minggu ini: 42/)).toBeVisible();
@@ -68,9 +74,6 @@ test.describe('dashboard weekly stats & backup reminder (WS13/WS14)', () => {
     await page.getByTestId('study-stats-range-28').click();
     await expect(page.getByTestId('study-stats-bar')).toHaveCount(28);
     await expect(statsCard.getByText(/XP 28 hari terakhir: 42/)).toBeVisible();
-
-    await expect(page.getByTestId('backup-reminder')).toBeVisible();
-    await expect(page.getByTestId('backup-reminder')).toContainText(/belum tercatat/);
   });
 
   test('banner backup tampil bila lastExportAt 40 hari lalu', async ({ page }) => {
@@ -85,8 +88,10 @@ test.describe('dashboard weekly stats & backup reminder (WS13/WS14)', () => {
     await seedStats(page, new Date(Date.now() - 2 * 86_400_000).toISOString());
     await page.goto('/');
 
-    await expect(page.getByTestId('study-stats-card')).toBeVisible();
     await expect(page.getByTestId('backup-reminder')).toHaveCount(0);
+
+    await page.goto('/progress');
+    await expect(page.getByTestId('study-stats-card')).toBeVisible();
   });
 
   test('export JSON dari Pengaturan mencatat lastExportAt dan memperbarui teks backup', async ({

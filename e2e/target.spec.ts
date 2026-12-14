@@ -10,7 +10,7 @@ function plusDaysIso(days: number): string {
 }
 
 test.describe('target N5 dashboard & Anki export', () => {
-  test('tanggal target yang disimpan tampil sebagai hitung mundur di kartu Target N5', async ({
+  test('tanggal target yang disimpan tampil sebagai hitung mundur kompak di dashboard dan detail di Progres', async ({
     page,
   }) => {
     await page.goto('/settings');
@@ -25,14 +25,18 @@ test.describe('target N5 dashboard & Anki export', () => {
     ).toBeVisible();
 
     await page.goto('/');
-    const targetCard = page
-      .locator('section')
-      .filter({ has: page.getByRole('heading', { name: 'Target N5' }) });
-    await expect(targetCard).toBeVisible();
+    // Profil baru: hanya chip countdown kompak di dashboard, bukan kartu Target lengkap.
     // Exact day count depends on the runner timezone vs. the app timezone
     // (Asia/Jakarta default), so assert the countdown wording, not "30".
-    await expect(targetCard.getByText(/\d+ hari lagi/)).toBeVisible();
-    await expect(targetCard.getByText(/Kosakata terdaftar/)).toBeVisible();
+    await expect(page.getByText(/\d+ hari lagi/)).toBeVisible();
+
+    await page.goto('/progress');
+    const targetSection = page
+      .locator('section')
+      .filter({ has: page.getByRole('heading', { name: 'Target N5' }) });
+    await expect(targetSection).toBeVisible();
+    await expect(targetSection.getByText(/\d+ hari lagi/)).toBeVisible();
+    await expect(targetSection.getByText(/Kosakata yang sedang diulang/)).toBeVisible();
   });
 
   test('Unduh Anki (CSV) pada profil kosong mengunduh CSV berisi header saja', async ({

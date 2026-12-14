@@ -1,8 +1,12 @@
 import { ArrowLeft, BookmarkPlus, Check, PlusCircle } from 'lucide-react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
-import { getExamplesByGrammar, getGrammarById } from '@/src/content/contentRegistry';
+import {
+  getExamplesByGrammar,
+  getGrammarById,
+  loadGrammar,
+} from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 
@@ -11,8 +15,26 @@ export default function GrammarDetailPage() {
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
   const [savedExamples, setSavedExamples] = useState<ReadonlySet<string>>(() => new Set());
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void loadGrammar().then(() => {
+      if (!cancelled) setReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [grammarId]);
+
   const pattern = getGrammarById(grammarId);
 
+  if (!pattern && !ready) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        Memuat tata bahasa...
+      </div>
+    );
+  }
   if (!pattern) {
     return (
       <div className="theme-card p-6 space-y-3">

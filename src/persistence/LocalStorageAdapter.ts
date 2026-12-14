@@ -29,6 +29,7 @@ import {
 } from '@/src/types/user';
 import { clearIndexedDB } from './IndexedDBAdapter';
 import { runStorageMigrations } from './migration';
+import { createIndexedDBKvStore, HybridStorageBackend } from './HybridStorageBackend';
 import {
   createMemoryStorage,
   getDefaultStorageBackend,
@@ -57,15 +58,47 @@ export class LocalStorageAdapter {
   private readonly backend: StorageBackend;
   private readonly quarantinedKeys = new Set<string>();
   readonly isPersistent: boolean;
+  /** Resolves once any async hydration (IndexedDB overflow preload) and
+   * boot migrations/journal recovery have completed. Already resolved
+   * for synchronous backends. */
+  readonly ready: Promise<void>;
 
-  constructor(backend: StorageBackend = getDefaultStorageBackend()) {
-    if (probeStorageWritable(backend)) {
-      this.backend = backend;
-      this.isPersistent = backend.isPersistent ?? true;
+  constructor(backend?: StorageBackend) {
+    if (backend) {
+      // Explicit backend (tests, controlled embeddings): unchanged sync path.
+      if (probeStorageWritable(backend)) {
+        this.backend = backend;
+        this.isPersistent = backend.isPersistent ?? true;
+      } else {
+        this.backend = createMemoryStorage();
+        this.isPersistent = false;
+      }
+      this.initSync();
+      this.ready = Promise.resolve();
+      return;
+    }
+    const store = createIndexedDBKvStore();
+    if (store) {
+      // Browser app path: LocalStorage sync + IndexedDB overflow mirror.
+      const hybrid = new HybridStorageBackend(getDefaultStorageBackend(), store);
+      this.backend = hybrid;
+      this.isPersistent = true;
+      this.ready = hybrid.ready.then(() => this.initSync());
+      return;
+    }
+    const fallback = getDefaultStorageBackend();
+    if (probeStorageWritable(fallback)) {
+      this.backend = fallback;
+      this.isPersistent = fallback.isPersistent ?? true;
     } else {
       this.backend = createMemoryStorage();
       this.isPersistent = false;
     }
+    this.initSync();
+    this.ready = Promise.resolve();
+  }
+
+  private initSync(): void {
     runStorageMigrations(this.backend);
     // Import journal boot recovery: a leftover backup means a previous
     // import was hard-killed (or its rollback failed part-way).
@@ -78,6 +111,13 @@ export class LocalStorageAdapter {
         // Keep the journal so the next boot can retry; never crash boot here.
       }
     }
+  }
+
+  /** Keys currently overflowed to IndexedDB (empty on sync-only backends). */
+  getOverflowKeys(): string[] {
+    return this.backend instanceof HybridStorageBackend
+      ? this.backend.getOverflowKeys()
+      : [];
   }
 
   private quarantineCorrupt(key: string, raw: string): void {

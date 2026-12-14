@@ -26,7 +26,7 @@
           "title": "Percakapan menanyakan waktu",
           "type": "dialogue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -42,14 +42,15 @@
               "speaker": "A",
               "text": "A：今、何時ですか。B：午後三時です。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-011.mp3"
         },
         {
           "id": "LST-012",
           "title": "Percakapan menanyakan waktu (2)",
           "type": "dialogue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -65,14 +66,15 @@
               "speaker": "A",
               "text": "A：今、何時ですか。B：午後三時です。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-012.mp3"
         },
         {
           "id": "LST-013",
           "title": "Percakapan menanyakan waktu (3)",
           "type": "dialogue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -88,14 +90,15 @@
               "speaker": "A",
               "text": "A：今、何時ですか。B：午後三時です。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-013.mp3"
         },
         {
           "id": "LST-014",
           "title": "Percakapan menanyakan waktu (4)",
           "type": "dialogue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -111,14 +114,15 @@
               "speaker": "A",
               "text": "A：今、何時ですか。B：午後三時です。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-014.mp3"
         },
         {
           "id": "LST-015",
           "title": "Percakapan menanyakan waktu (5)",
           "type": "dialogue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -134,7 +138,8 @@
               "speaker": "A",
               "text": "A：今、何時ですか。B：午後三時です。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-015.mp3"
         }
       ]
     },
@@ -171,5 +176,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "d10edd488018d7e0535236d4843eff78bd0b44a116bc8c8cbb6b8ad5aadfbc5e"
+  "contentHash": "cf3acb66d573632ce28445881a7c01d82f19bed7b44743e11c5dbe75824cd6d9"
 }

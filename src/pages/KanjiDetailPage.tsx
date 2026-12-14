@@ -9,7 +9,7 @@ import { StrokeTracer } from '@/src/components/StrokeTracer';
 import { Link, useParams, useSearchParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
-import { getKanjiById } from '@/src/content/contentRegistry';
+import { getKanjiById, loadKanji } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 
@@ -26,6 +26,17 @@ export default function KanjiDetailPage() {
   const validFrom = fromParam && fromParam.startsWith('/lessons/') ? fromParam : null;
   const [showTrace, setShowTrace] = useState(() => traceParam === '1');
 
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void loadKanji().then(() => {
+      if (!cancelled) setReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [kanjiId]);
+
   useEffect(() => {
     setShowTrace(traceParam === '1');
     // Hanya bergantung pada kanjiId: param dibaca dari render saat kanji berubah.
@@ -33,6 +44,13 @@ export default function KanjiDetailPage() {
   }, [kanjiId]);
 
   const entry = getKanjiById(kanjiId);
+  if (!entry && !ready) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        Memuat kanji...
+      </div>
+    );
+  }
   if (!entry) {
     return (
       <div className="theme-card p-6 space-y-3">

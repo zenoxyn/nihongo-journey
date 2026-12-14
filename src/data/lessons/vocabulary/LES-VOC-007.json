@@ -36,6 +36,46 @@
           "romaji": "senshū",
           "meaning_id": "minggu lalu",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-083",
+          "word": "木曜日",
+          "reading": "もくようび",
+          "romaji": "mokuyōbi",
+          "meaning_id": "hari Kamis",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-089",
+          "word": "三月",
+          "reading": "さんがつ",
+          "romaji": "sangatsu",
+          "meaning_id": "Maret",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-093",
+          "word": "七月",
+          "reading": "しちがつ",
+          "romaji": "shichigatsu",
+          "meaning_id": "Juli",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-097",
+          "word": "十一月",
+          "reading": "じゅういちがつ",
+          "romaji": "jūichigatsu",
+          "meaning_id": "November",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-102",
+          "word": "冬",
+          "reading": "ふゆ",
+          "romaji": "fuyu",
+          "meaning_id": "musim dingin",
+          "pos": "kata benda"
         }
       ]
     },
@@ -90,6 +130,26 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-051"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-083"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-089"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-093"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-097"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-102"
     }
   ],
   "prerequisites": [
@@ -100,5 +160,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "730c40f8f489d617db875e0b069afeb46b801e1f143d4a7293d3448c6ab6ee68"
+  "contentHash": "1c85a541616ca476912a712f07a58d194e95dd0bd24d8d698f4b0eb9f72025e4"
 }

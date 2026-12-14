@@ -136,6 +136,12 @@ test.describe('persistence', () => {
   });
 
   test('d. quota exceeded while answering shows "Gagal menyimpan"', async ({ page }) => {
+    // Remove IndexedDB before app boot so the hybrid backend degrades to
+    // LocalStorage-only mode: that is the mode where a quota throw must
+    // surface as an error instead of silently overflowing to IndexedDB.
+    await page.addInitScript(() => {
+      Object.defineProperty(window, 'indexedDB', { value: undefined, configurable: true });
+    });
     await gotoPractice(page);
     const firstOption = await gotoFirstChoiceQuestion(page);
 

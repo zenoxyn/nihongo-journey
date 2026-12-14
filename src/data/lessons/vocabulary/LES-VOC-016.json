@@ -28,6 +28,118 @@
           "romaji": "kasa",
           "meaning_id": "payung",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-150",
+          "word": "ドア",
+          "reading": "ドア",
+          "romaji": "doa",
+          "meaning_id": "pintu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-154",
+          "word": "冷蔵庫",
+          "reading": "れいぞうこ",
+          "romaji": "reizōko",
+          "meaning_id": "kulkas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-158",
+          "word": "かばん",
+          "reading": "かばん",
+          "romaji": "kaban",
+          "meaning_id": "tas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-304",
+          "word": "パソコン",
+          "reading": "パソコン",
+          "romaji": "pasokon",
+          "meaning_id": "komputer",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-308",
+          "word": "カーテン",
+          "reading": "カーテン",
+          "romaji": "kāten",
+          "meaning_id": "gorden / tirai jendela",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-312",
+          "word": "タオル",
+          "reading": "タオル",
+          "romaji": "taoru",
+          "meaning_id": "handuk",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-316",
+          "word": "歯ブラシ",
+          "reading": "はぶらし",
+          "romaji": "haburashi",
+          "meaning_id": "sikat gigi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-590",
+          "word": "手袋",
+          "reading": "てぶくろ",
+          "romaji": "tebukuro",
+          "meaning_id": "sarung tangan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-594",
+          "word": "靴",
+          "reading": "くつ",
+          "romaji": "kutsu",
+          "meaning_id": "sepatu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-598",
+          "word": "セーター",
+          "reading": "セーター",
+          "romaji": "sētā",
+          "meaning_id": "sweater",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-602",
+          "word": "ベルト",
+          "reading": "ベルト",
+          "romaji": "beruto",
+          "meaning_id": "ikat pinggang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-606",
+          "word": "マフラー",
+          "reading": "マフラー",
+          "romaji": "mafurā",
+          "meaning_id": "syal",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-610",
+          "word": "歯磨き",
+          "reading": "はみがき",
+          "romaji": "hamigaki",
+          "meaning_id": "pasta gigi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-614",
+          "word": "お皿",
+          "reading": "おさら",
+          "romaji": "osara",
+          "meaning_id": "piring",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +184,62 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-023"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-150"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-154"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-158"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-304"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-308"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-312"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-316"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-590"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-594"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-598"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-602"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-606"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-610"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-614"
     }
   ],
   "prerequisites": [
@@ -82,5 +250,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "a8cfe99da5b87436934afbef12711b0bd43fa71b5befde0c71dbb6f01387c51e"
+  "contentHash": "25aba3d413e0ff1c0a7676d61e9d1c07a96aa5b363115a2d8bf05cfc0ad2deaa"
 }

@@ -31,7 +31,7 @@ test.describe('reading gloss (WS8)', () => {
     expect(((await reading.innerText()) ?? '').trim().length).toBeGreaterThan(0);
 
     await page.goto('/settings');
-    await page.getByLabel(/Tampilkan Furigana/).uncheck();
+    await page.getByRole('checkbox', { name: /Tampilkan Furigana/ }).uncheck();
 
     await page.goto('/lessons/LES-RDG-001');
     await expect(page.locator('button[data-gloss-surface]').first()).toBeVisible();

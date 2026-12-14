@@ -36,6 +36,30 @@
           "romaji": "mizu",
           "meaning_id": "air",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-125",
+          "word": "昼ごはん",
+          "reading": "ひるごはん",
+          "romaji": "hirugohan",
+          "meaning_id": "makan siang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-130",
+          "word": "みかん",
+          "reading": "みかん",
+          "romaji": "mikan",
+          "meaning_id": "jeruk mandarin / jeruk",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-133",
+          "word": "魚",
+          "reading": "さかな",
+          "romaji": "sakana",
+          "meaning_id": "ikan (makanan)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -90,6 +114,18 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-052"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-125"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-130"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-133"
     }
   ],
   "prerequisites": [
@@ -100,5 +136,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "5fca4137da9236fc2a48007812b5dd3b59b2be18ce5fa11c2969e007452f710c"
+  "contentHash": "24ad09e23bc13cad28d6073f2208b724dc70224398bb7850bf085a9bd80940b7"
 }

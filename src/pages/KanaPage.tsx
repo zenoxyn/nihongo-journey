@@ -1,7 +1,7 @@
 import { Check, PlusCircle, Search, X } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { getKanaById, kanaList } from '@/src/content/contentRegistry';
+import { getKanaById, kanaList, loadKana } from '@/src/content/contentRegistry';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import {
   StrokeOrderAttribution,
@@ -51,10 +51,38 @@ export default function KanaPage() {
   const validFrom = fromParam && fromParam.startsWith('/lessons/') ? fromParam : null;
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
+  const [datasetsTick, setDatasetsTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void loadKana().then(() => {
+      if (!cancelled) setDatasetsTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  // Deep-link selection arrives after the lazy kana dataset loads:
+  // the initial useState above ran against an empty list on cold load.
+  useEffect(() => {
+    if (datasetsTick === 0 || !initialCharParam || selected) return;
+    const found =
+      getKanaById(initialCharParam) ??
+      kanaList.find((k) => k.kanaChar === initialCharParam) ??
+      null;
+    if (found) {
+      setSelected(found);
+      setScript(found.script);
+      if (searchParams.get('trace') === '1') setShowTrace(true);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- one-shot deep-link apply after load
+  }, [datasetsTick]);
 
   const list = useMemo(
     () => filterKana(script, group === 'ALL' ? undefined : group, query),
-    [script, group, query]
+    // datasetsTick invalidates the memo after the lazy dataset arrives
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [script, group, query, datasetsTick]
   );
 
   const handleSelectScript = (next: 'hiragana' | 'katakana') => {

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { hasStrokeOrder } from '@/src/components/StrokeOrderDiagram';
 import { StrokeTracer } from '@/src/components/StrokeTracer';
-import { kanjiList, kanaList } from '@/src/content/contentRegistry';
+import { kanjiList, kanaList, loadKana, loadKanji } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import type { WritingProgressService } from '@/src/services/WritingProgressService';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
@@ -17,12 +17,14 @@ const SESSION_SIZE = 10;
 const ADVANCE_DELAY_MS = 2200;
 
 // Every character the tracer can practice: kana with stroke data, plus kanji
-// with stroke data. Glyphs are static (stroke-order.json), so no question
-// loading is needed here.
-const CANDIDATE_CHARS: string[] = [
-  ...kanaList.filter((k) => hasStrokeOrder(k.kanaChar)).map((k) => k.kanaChar),
-  ...kanjiList.filter((k) => hasStrokeOrder(k.kanjiChar)).map((k) => k.kanjiChar),
-];
+// with stroke data. Datasets are lazy-loaded, so the candidate pool is built
+// at session-build time (after loadKana/loadKanji resolve), not module load.
+function candidateChars(): string[] {
+  return [
+    ...kanaList.filter((k) => hasStrokeOrder(k.kanaChar)).map((k) => k.kanaChar),
+    ...kanjiList.filter((k) => hasStrokeOrder(k.kanjiChar)).map((k) => k.kanjiChar),
+  ];
+}
 
 interface SessionPlan {
   chars: string[];
@@ -30,7 +32,7 @@ interface SessionPlan {
 }
 
 function buildSession(writing: WritingProgressService): SessionPlan {
-  const chars = writing.weakestChars(CANDIDATE_CHARS, SESSION_SIZE);
+  const chars = writing.weakestChars(candidateChars(), SESSION_SIZE);
   const levelsBefore: Record<string, number> = {};
   for (const char of chars) {
     levelsBefore[char] = writing.getLevel(char);
@@ -40,7 +42,21 @@ function buildSession(writing: WritingProgressService): SessionPlan {
 
 export default function WritingSessionPage() {
   const { services, bumpRevision, showToast } = useApp();
-  const [session, setSession] = useState<SessionPlan>(() => buildSession(services.writing));
+  const [session, setSession] = useState<SessionPlan>(() => ({ chars: [], levelsBefore: {} }));
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void Promise.all([loadKana(), loadKanji()]).then(() => {
+      if (!cancelled) {
+        setSession(buildSession(services.writing));
+        setReady(true);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- one-shot dataset/session init on mount
+  }, []);
   const [index, setIndex] = useState(0);
   const [sessionKey, setSessionKey] = useState(0);
   const [pendingAdvance, setPendingAdvance] = useState(false);
@@ -175,7 +191,11 @@ export default function WritingSessionPage() {
         </p>
       </header>
 
-      {session.chars.length === 0 ? (
+      {!ready ? (
+        <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+          Memuat karakter...
+        </div>
+      ) : session.chars.length === 0 ? (
         <div className="theme-card p-6 text-sm text-[var(--color-text-secondary)]">
           Tidak ada karakter dengan data urutan goresan untuk dilatih.
         </div>

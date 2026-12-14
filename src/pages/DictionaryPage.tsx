@@ -1,8 +1,13 @@
 import { ArrowRight, NotebookPen, Search } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
-import { vocabularyList } from '@/src/content/contentRegistry';
+import {
+  loadGrammar,
+  loadKanji,
+  loadVocabulary,
+  vocabularyList,
+} from '@/src/content/contentRegistry';
 import { searchGrammar, searchKanji, searchVocabulary } from '@/src/services';
 import { useTheme } from '@/src/theme';
 
@@ -18,10 +23,20 @@ export default function DictionaryPage() {
   const [categoryFilter, setCategoryFilter] = useState('');
   const [levelFilter, setLevelFilter] = useState('');
   const { labels } = useTheme();
+  const [datasetsTick, setDatasetsTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void Promise.all([loadVocabulary(), loadKanji(), loadGrammar()]).then(() => {
+      if (!cancelled) setDatasetsTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const categories = useMemo(
     () => [...new Set(vocabularyList.map((v) => v.category))].sort(),
-    []
+    [datasetsTick]
   );
 
   const vocabResults = useMemo(
@@ -30,13 +45,15 @@ export default function DictionaryPage() {
         category: categoryFilter || undefined,
         levelCode: levelFilter || undefined,
       }),
-    [query, categoryFilter, levelFilter]
+    // datasetsTick invalidates the memo once lazy datasets arrive
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [query, categoryFilter, levelFilter, datasetsTick]
   );
 
-  const kanjiResults = useMemo(() => searchKanji(query), [query]);
+  const kanjiResults = useMemo(() => searchKanji(query), [query, datasetsTick]);
   const grammarResults = useMemo(
     () => searchGrammar(query, { levelCode: levelFilter || undefined }),
-    [query, levelFilter]
+    [query, levelFilter, datasetsTick]
   );
 
   const switchTab = (next: Tab) => {

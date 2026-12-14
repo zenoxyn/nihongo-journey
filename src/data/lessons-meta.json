@@ -1,0 +1,7141 @@
+[
+  {
+    "contentKey": "LES-WS-001",
+    "unitId": "UNIT-001",
+    "area": "writing_system",
+    "title": "Pengantar Sistem Tulisan Jepang",
+    "description": "Mengenal empat sistem tulisan yang dipakai dalam bahasa Jepang dan peran masing-masing.",
+    "sequence": 1,
+    "levelCode": "L0",
+    "pathPosition": 1,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-002",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris あ (a-i-u-e-o)",
+    "description": "Mempelajari baris あ (a-i-u-e-o) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 2,
+    "levelCode": "L0",
+    "pathPosition": 2,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-001"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-002"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-003"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-004"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-005"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-001"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-003",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris か (ka-ki-ku-ke-ko)",
+    "description": "Mempelajari baris か (ka-ki-ku-ke-ko) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 3,
+    "levelCode": "L0",
+    "pathPosition": 3,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-006"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-007"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-008"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-009"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-010"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-002"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-004",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris さ (sa-shi-su-se-so)",
+    "description": "Mempelajari baris さ (sa-shi-su-se-so) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 4,
+    "levelCode": "L0",
+    "pathPosition": 4,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-011"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-012"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-013"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-014"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-015"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-003"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-005",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris た (ta-chi-tsu-te-to)",
+    "description": "Mempelajari baris た (ta-chi-tsu-te-to) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 5,
+    "levelCode": "L0",
+    "pathPosition": 5,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-016"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-017"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-018"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-019"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-020"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-004"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-006",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris な (na-ni-nu-ne-no)",
+    "description": "Mempelajari baris な (na-ni-nu-ne-no) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 6,
+    "levelCode": "L0",
+    "pathPosition": 6,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-021"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-022"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-023"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-024"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-025"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-005"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-007",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris は (ha-hi-fu-he-ho)",
+    "description": "Mempelajari baris は (ha-hi-fu-he-ho) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 7,
+    "levelCode": "L0",
+    "pathPosition": 7,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-026"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-027"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-028"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-029"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-030"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-006"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-008",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris ま (ma-mi-mu-me-mo)",
+    "description": "Mempelajari baris ま (ma-mi-mu-me-mo) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 8,
+    "levelCode": "L0",
+    "pathPosition": 8,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-031"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-032"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-033"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-034"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-035"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-007"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-009",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro)",
+    "description": "Mempelajari baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 9,
+    "levelCode": "L0",
+    "pathPosition": 9,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-036"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-037"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-038"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-039"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-040"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-041"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-042"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-043"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-008"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-010",
+    "unitId": "UNIT-002",
+    "area": "writing_system",
+    "title": "Hiragana: baris わ (wa, wo, n)",
+    "description": "Mempelajari baris わ (wa, wo, n) dalam Hiragana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 10,
+    "levelCode": "L0",
+    "pathPosition": 10,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-044"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-045"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-046"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-009"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-011",
+    "unitId": "UNIT-003",
+    "area": "writing_system",
+    "title": "Hiragana: Dakuten (゛) — bunyi bersuara",
+    "description": "Mengubah konsonan tak bersuara menjadi bersuara dengan tanda tenten (゛).",
+    "sequence": 11,
+    "levelCode": "L0",
+    "pathPosition": 11,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-047"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-048"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-049"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-050"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-051"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-052"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-053"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-054"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-055"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-056"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-057"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-058"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-059"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-060"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-061"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-062"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-063"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-064"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-065"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-066"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-010"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-012",
+    "unitId": "UNIT-003",
+    "area": "writing_system",
+    "title": "Hiragana: Handakuten (゜) — bunyi p",
+    "description": "Mengubah baris は menjadi bunyi p dengan tanda maru (゜).",
+    "sequence": 12,
+    "levelCode": "L0",
+    "pathPosition": 12,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-067"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-068"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-069"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-070"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-071"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-011"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-013",
+    "unitId": "UNIT-003",
+    "area": "writing_system",
+    "title": "Sokuon (っ) dan Chōon (vokal panjang)",
+    "description": "Mempelajari konsonan ganda (っ) dan vokal panjang pada hiragana, serta pengaruhnya pada arti kata.",
+    "sequence": 13,
+    "levelCode": "L0",
+    "pathPosition": 13,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-WS-012"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-014",
+    "unitId": "UNIT-003",
+    "area": "writing_system",
+    "title": "Hiragana: Yōon (きゃ, しゃ, ちゃ, dll.)",
+    "description": "Menggabungkan huruf i-kolom dengan ゃ/ゅ/ょ kecil menjadi satu suku kata.",
+    "sequence": 14,
+    "levelCode": "L0",
+    "pathPosition": 14,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-072"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-073"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-074"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-075"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-076"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-077"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-078"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-079"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-080"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-081"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-082"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-083"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-084"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-085"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-086"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-087"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-088"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-089"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-090"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-091"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-092"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-093"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-094"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-095"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-096"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-097"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-098"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-099"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-100"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-101"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-102"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-103"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-HIR-104"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-013"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-015",
+    "unitId": "UNIT-003",
+    "area": "writing_system",
+    "title": "Pelafalan Khusus Partikel dan Karakter Hiragana yang Membingungkan",
+    "description": "Mengenal は/へ/を sebagai partikel dan melatih membedakan hiragana yang bentuknya mirip.",
+    "sequence": 15,
+    "levelCode": "L0",
+    "pathPosition": 15,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-WS-014"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-016",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: baris あ (a-i-u-e-o) dan baris か (ka-ki-ku-ke-ko)",
+    "description": "Mempelajari baris あ (a-i-u-e-o) dan baris か (ka-ki-ku-ke-ko) dalam Katakana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 16,
+    "levelCode": "L0",
+    "pathPosition": 16,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-001"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-002"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-003"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-004"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-005"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-006"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-007"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-008"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-009"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-010"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-015"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-017",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: baris さ (sa-shi-su-se-so) dan baris た (ta-chi-tsu-te-to) dan baris な (na-ni-nu-ne-no)",
+    "description": "Mempelajari baris さ (sa-shi-su-se-so) dan baris た (ta-chi-tsu-te-to) dan baris な (na-ni-nu-ne-no) dalam Katakana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 17,
+    "levelCode": "L0",
+    "pathPosition": 17,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-011"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-012"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-013"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-014"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-015"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-016"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-017"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-018"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-019"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-020"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-021"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-022"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-023"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-024"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-025"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-016"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-018",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: baris は (ha-hi-fu-he-ho) dan baris ま (ma-mi-mu-me-mo)",
+    "description": "Mempelajari baris は (ha-hi-fu-he-ho) dan baris ま (ma-mi-mu-me-mo) dalam Katakana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 18,
+    "levelCode": "L0",
+    "pathPosition": 18,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-026"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-027"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-028"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-029"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-030"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-031"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-032"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-033"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-034"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-035"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-017"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-019",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro) dan baris わ (wa, wo, n)",
+    "description": "Mempelajari baris や (ya-yu-yo) dan baris ら (ra-ri-ru-re-ro) dan baris わ (wa, wo, n) dalam Katakana: bentuk, bunyi, dan contoh kata.",
+    "sequence": 19,
+    "levelCode": "L0",
+    "pathPosition": 19,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-036"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-037"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-038"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-039"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-040"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-041"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-042"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-043"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-044"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-045"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-046"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-018"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-020",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: Dakuten, Handakuten, dan Yōon",
+    "description": "Menerapkan tanda ゛ ゜ dan kombinasi yōon pada katakana.",
+    "sequence": 20,
+    "levelCode": "L0",
+    "pathPosition": 20,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-047"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-048"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-049"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-050"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-051"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-052"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-053"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-054"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-055"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-056"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-057"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-058"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-059"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-060"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-061"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-062"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-063"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-064"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-065"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-066"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-067"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-068"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-069"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-070"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-071"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-072"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-073"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-074"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-075"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-076"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-077"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-078"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-079"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-080"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-081"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-082"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-083"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-084"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-085"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-086"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-087"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-088"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-089"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-090"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-091"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-092"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-093"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-094"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-095"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-096"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-097"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-098"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-099"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-100"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-101"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-102"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-103"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-104"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-019"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-021",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: ー, ッ, dan Kombinasi Khusus Kata Serapan",
+    "description": "Mempelajari penanda vokal panjang ー, sokuon ッ, dan kombinasi khusus (ファ, ティ, ウィ, dst.).",
+    "sequence": 21,
+    "levelCode": "L0",
+    "pathPosition": 21,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-105"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-106"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-107"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-108"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-109"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-110"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-111"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-112"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-113"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-114"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-115"
+      },
+      {
+        "targetType": "kana",
+        "targetId": "CHR-KAT-116"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-020"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-WS-022",
+    "unitId": "UNIT-004",
+    "area": "writing_system",
+    "title": "Katakana: Karakter yang Mudah Tertukar",
+    "description": "Latihan membedakan pasangan katakana yang mirip bentuknya, terutama シ/ツ dan ソ/ン.",
+    "sequence": 22,
+    "levelCode": "L0",
+    "pathPosition": 22,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-WS-021"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-001",
+    "unitId": "UNIT-006",
+    "area": "vocabulary",
+    "title": "Kosakata: Salam dan ungkapan sehari-hari (bagian 1)",
+    "description": "Mempelajari 13 kosakata bertema salam dan ungkapan sehari-hari.",
+    "sequence": 1,
+    "levelCode": "L1",
+    "pathPosition": 23,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-001"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-002"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-003"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-213"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-215"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-217"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-219"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-450"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-452"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-454"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-456"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-548"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-550"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-552"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-554"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-556"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-704"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-706"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-708"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-710"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-712"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-714"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-716"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-718"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-720"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-010"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-002",
+    "unitId": "UNIT-006",
+    "area": "vocabulary",
+    "title": "Kosakata: Salam dan ungkapan sehari-hari (bagian 2)",
+    "description": "Mempelajari 12 kosakata bertema salam dan ungkapan sehari-hari.",
+    "sequence": 2,
+    "levelCode": "L1",
+    "pathPosition": 24,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-004"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-005"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-006"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-214"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-216"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-218"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-220"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-451"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-453"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-455"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-547"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-549"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-551"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-553"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-555"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-557"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-705"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-707"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-709"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-711"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-713"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-715"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-717"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-719"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-721"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-001"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-001",
+    "unitId": "UNIT-031",
+    "area": "grammar",
+    "title": "Dasar kalimat: struktur dan 〜は〜です",
+    "description": "Mempelajari pola: Struktur kalimat dasar bahasa Jepang; N1 は N2 です (A adalah B).",
+    "sequence": 1,
+    "levelCode": "L1",
+    "pathPosition": 25,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-001"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-002"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-050"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-057"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-058"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-022",
+      "LES-VOC-001"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-003",
+    "unitId": "UNIT-007",
+    "area": "vocabulary",
+    "title": "Kosakata: Perkenalan diri",
+    "description": "Mempelajari 14 kosakata bertema perkenalan diri.",
+    "sequence": 3,
+    "levelCode": "L1",
+    "pathPosition": 26,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-007"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-008"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-002"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-004",
+    "unitId": "UNIT-008",
+    "area": "vocabulary",
+    "title": "Kosakata: Angka",
+    "description": "Mempelajari 15 kosakata bertema angka.",
+    "sequence": 4,
+    "levelCode": "L1",
+    "pathPosition": 27,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-009"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-010"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-003"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-002",
+    "unitId": "UNIT-031",
+    "area": "grammar",
+    "title": "Negatif, lampau, dan kalimat tanya dengan です",
+    "description": "Mempelajari pola: N1 は N2 じゃありません (bentuk negatif); N1 は N2 でした (bentuk lampau); Kalimat tanya dengan か.",
+    "sequence": 2,
+    "levelCode": "L1",
+    "pathPosition": 28,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-003"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-004"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-001"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-005",
+    "unitId": "UNIT-009",
+    "area": "vocabulary",
+    "title": "Kosakata: Waktu dan tanggal (bagian 1)",
+    "description": "Mempelajari 15 kosakata bertema waktu dan tanggal.",
+    "sequence": 5,
+    "levelCode": "L1",
+    "pathPosition": 29,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-011"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-081"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-085"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-091"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-095"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-100"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-106"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-004"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-006",
+    "unitId": "UNIT-009",
+    "area": "vocabulary",
+    "title": "Kosakata: Waktu dan tanggal (bagian 2)",
+    "description": "Mempelajari 15 kosakata bertema waktu dan tanggal.",
+    "sequence": 6,
+    "levelCode": "L1",
+    "pathPosition": 30,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-012"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-082"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-088"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-092"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-096"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-101"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-108"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-005"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-003",
+    "unitId": "UNIT-031",
+    "area": "grammar",
+    "title": "Kata tunjuk: これ・それ・あれ, この・その・あの, ここ・そこ・あそこ",
+    "description": "Mempelajari pola: Kata tunjuk benda: これ・それ・あれ・どれ; Kata tunjuk + benda: この・その・あの・どの; Kata tunjuk tempat dan arah: ここ・そこ・あそこ・どこ.",
+    "sequence": 3,
+    "levelCode": "L1",
+    "pathPosition": 31,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-005"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-002"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-007",
+    "unitId": "UNIT-009",
+    "area": "vocabulary",
+    "title": "Kosakata: Waktu dan tanggal (bagian 3)",
+    "description": "Mempelajari 13 kosakata bertema waktu dan tanggal.",
+    "sequence": 7,
+    "levelCode": "L1",
+    "pathPosition": 32,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-013"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-051"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-083"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-089"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-093"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-097"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-102"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-006"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-008",
+    "unitId": "UNIT-010",
+    "area": "vocabulary",
+    "title": "Kosakata: Keluarga (bagian 1)",
+    "description": "Mempelajari 10 kosakata bertema keluarga.",
+    "sequence": 8,
+    "levelCode": "L1",
+    "pathPosition": 33,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-014"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-135"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-137"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-139"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-141"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-143"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-145"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-352"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-354"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-356"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-358"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-360"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-362"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-007"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-004",
+    "unitId": "UNIT-032",
+    "area": "grammar",
+    "title": "Kata tanya",
+    "description": "Mempelajari pola: Kata tanya (なに, だれ, いつ, どこ, いくら, どう, どうして).",
+    "sequence": 4,
+    "levelCode": "L1",
+    "pathPosition": 34,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-006"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-003"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-009",
+    "unitId": "UNIT-010",
+    "area": "vocabulary",
+    "title": "Kosakata: Keluarga (bagian 2)",
+    "description": "Mempelajari 9 kosakata bertema keluarga.",
+    "sequence": 9,
+    "levelCode": "L1",
+    "pathPosition": 35,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-015"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-136"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-138"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-140"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-142"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-144"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-146"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-353"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-355"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-357"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-359"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-361"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-008"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-010",
+    "unitId": "UNIT-011",
+    "area": "vocabulary",
+    "title": "Kosakata: Orang dan pekerjaan (bagian 1)",
+    "description": "Mempelajari 9 kosakata bertema orang dan pekerjaan.",
+    "sequence": 10,
+    "levelCode": "L2",
+    "pathPosition": 36,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-016"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-363"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-364"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-365"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-366"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-367"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-368"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-369"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-009"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-005",
+    "unitId": "UNIT-032",
+    "area": "grammar",
+    "title": "Partikel の, も, dan は/が",
+    "description": "Mempelajari pola: Partikel の (kepemilikan dan hubungan); Partikel も (juga); Partikel は dan が.",
+    "sequence": 5,
+    "levelCode": "L2",
+    "pathPosition": 37,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-007"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-055"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-004"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-011",
+    "unitId": "UNIT-011",
+    "area": "vocabulary",
+    "title": "Kosakata: Orang dan pekerjaan (bagian 2)",
+    "description": "Mempelajari 9 kosakata bertema orang dan pekerjaan.",
+    "sequence": 11,
+    "levelCode": "L2",
+    "pathPosition": 38,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-017"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-010"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-012",
+    "unitId": "UNIT-012",
+    "area": "vocabulary",
+    "title": "Kosakata: Sekolah dan pendidikan",
+    "description": "Mempelajari 15 kosakata bertema sekolah dan pendidikan.",
+    "sequence": 12,
+    "levelCode": "L2",
+    "pathPosition": 39,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-018"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-019"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-011"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-006",
+    "unitId": "UNIT-032",
+    "area": "grammar",
+    "title": "Kata kerja bentuk ます, ません, ました",
+    "description": "Mempelajari pola: Bentuk ます (positif sopan); Bentuk ません (negatif sopan); Bentuk ました・ませんでした (lampau).",
+    "sequence": 6,
+    "levelCode": "L1",
+    "pathPosition": 40,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-008"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-048"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-005"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-LST-001",
+    "unitId": "UNIT-062",
+    "area": "listening",
+    "title": "Listening: Mengenali bunyi",
+    "description": "Latihan listening bertema mengenali bunyi dengan 6 materi.",
+    "sequence": 1,
+    "levelCode": "L1",
+    "pathPosition": 41,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-GRA-006"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-013",
+    "unitId": "UNIT-013",
+    "area": "vocabulary",
+    "title": "Kosakata: Rumah dan ruangan (bagian 1)",
+    "description": "Mempelajari 11 kosakata bertema rumah dan ruangan.",
+    "sequence": 13,
+    "levelCode": "L2",
+    "pathPosition": 42,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-020"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-147"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-151"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-155"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-301"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-305"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-309"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-313"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-317"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-591"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-595"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-599"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-603"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-607"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-611"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-615"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-012"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-014",
+    "unitId": "UNIT-013",
+    "area": "vocabulary",
+    "title": "Kosakata: Rumah dan ruangan (bagian 2)",
+    "description": "Mempelajari 10 kosakata bertema rumah dan ruangan.",
+    "sequence": 14,
+    "levelCode": "L2",
+    "pathPosition": 43,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-021"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-148"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-152"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-156"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-302"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-306"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-310"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-314"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-588"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-592"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-596"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-600"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-604"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-608"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-612"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-616"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-013"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-007",
+    "unitId": "UNIT-033",
+    "area": "grammar",
+    "title": "Partikel を, と, dan や",
+    "description": "Mempelajari pola: Partikel を (objek langsung); Partikel と dan や (dan; bersama).",
+    "sequence": 7,
+    "levelCode": "L1",
+    "pathPosition": 44,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-009"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-044"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-045"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-006"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-015",
+    "unitId": "UNIT-014",
+    "area": "vocabulary",
+    "title": "Kosakata: Benda sehari-hari (bagian 1)",
+    "description": "Mempelajari 15 kosakata bertema benda sehari-hari.",
+    "sequence": 15,
+    "levelCode": "L2",
+    "pathPosition": 45,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-022"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-149"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-153"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-157"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-303"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-307"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-311"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-315"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-589"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-593"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-597"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-601"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-605"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-609"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-613"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-617"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-014"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-016",
+    "unitId": "UNIT-014",
+    "area": "vocabulary",
+    "title": "Kosakata: Benda sehari-hari (bagian 2)",
+    "description": "Mempelajari 15 kosakata bertema benda sehari-hari.",
+    "sequence": 16,
+    "levelCode": "L2",
+    "pathPosition": 46,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-023"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-150"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-154"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-158"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-304"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-308"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-312"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-316"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-590"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-594"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-598"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-602"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-606"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-610"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-614"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-015"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-008",
+    "unitId": "UNIT-033",
+    "area": "grammar",
+    "title": "Partikel に, で, dan へ",
+    "description": "Mempelajari pola: Partikel に (waktu, tujuan, penerima, tempat); Partikel で (tempat aksi dan alat); Partikel へ (arah).",
+    "sequence": 8,
+    "levelCode": "L2",
+    "pathPosition": 47,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-010"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-007"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-RDG-001",
+    "unitId": "UNIT-061",
+    "area": "reading",
+    "title": "Reading: Kata dan frasa",
+    "description": "Latihan reading bertema kata dan frasa dengan 5 materi.",
+    "sequence": 1,
+    "levelCode": "L1",
+    "pathPosition": 48,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-GRA-006"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-017",
+    "unitId": "UNIT-015",
+    "area": "vocabulary",
+    "title": "Kosakata: Makanan dan minuman (bagian 1)",
+    "description": "Mempelajari 14 kosakata bertema makanan dan minuman.",
+    "sequence": 17,
+    "levelCode": "L2",
+    "pathPosition": 49,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-024"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-124"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-128"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-132"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-016"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-018",
+    "unitId": "UNIT-015",
+    "area": "vocabulary",
+    "title": "Kosakata: Makanan dan minuman (bagian 2)",
+    "description": "Mempelajari 13 kosakata bertema makanan dan minuman.",
+    "sequence": 18,
+    "levelCode": "L2",
+    "pathPosition": 50,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-025"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-052"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-125"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-130"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-133"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-017"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-009",
+    "unitId": "UNIT-033",
+    "area": "grammar",
+    "title": "Partikel から dan まで",
+    "description": "Mempelajari pola: Partikel から dan まで (dari ... sampai).",
+    "sequence": 9,
+    "levelCode": "L2",
+    "pathPosition": 51,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-011"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-052"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-053"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-008"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-019",
+    "unitId": "UNIT-016",
+    "area": "vocabulary",
+    "title": "Kosakata: Tempat (bagian 1)",
+    "description": "Mempelajari 12 kosakata bertema tempat.",
+    "sequence": 19,
+    "levelCode": "L2",
+    "pathPosition": 52,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-026"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-018"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-020",
+    "unitId": "UNIT-016",
+    "area": "vocabulary",
+    "title": "Kosakata: Tempat (bagian 2)",
+    "description": "Mempelajari 11 kosakata bertema tempat.",
+    "sequence": 20,
+    "levelCode": "L2",
+    "pathPosition": 53,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-027"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-019"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-010",
+    "unitId": "UNIT-034",
+    "area": "grammar",
+    "title": "あります/います dan kata lokasi",
+    "description": "Mempelajari pola: あります dan います (keberadaan); Posisi: N1 の 上・下・中・前・後ろ・隣.",
+    "sequence": 10,
+    "levelCode": "L2",
+    "pathPosition": 54,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-012"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-009"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-001",
+    "unitId": "UNIT-041",
+    "area": "kanji",
+    "title": "Kanji: Angka dan satuan (bagian 1)",
+    "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
+    "sequence": 1,
+    "levelCode": "L1",
+    "pathPosition": 55,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-001"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-002"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-003"
+      }
+    ],
+    "prerequisites": [
+      "LES-WS-010",
+      "LES-VOC-001"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-LST-002",
+    "unitId": "UNIT-062",
+    "area": "listening",
+    "title": "Listening: Kata dan frasa",
+    "description": "Latihan listening bertema kata dan frasa dengan 6 materi.",
+    "sequence": 2,
+    "levelCode": "L1",
+    "pathPosition": 56,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-LST-001"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-021",
+    "unitId": "UNIT-017",
+    "area": "vocabulary",
+    "title": "Kosakata: Transportasi",
+    "description": "Mempelajari 9 kosakata bertema transportasi.",
+    "sequence": 21,
+    "levelCode": "L2",
+    "pathPosition": 57,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-028"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-020"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-022",
+    "unitId": "UNIT-018",
+    "area": "vocabulary",
+    "title": "Kosakata: Cuaca dan musim",
+    "description": "Mempelajari 11 kosakata bertema cuaca dan musim.",
+    "sequence": 22,
+    "levelCode": "L2",
+    "pathPosition": 58,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-029"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-021"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-011",
+    "unitId": "UNIT-034",
+    "area": "grammar",
+    "title": "Kata sifat-i",
+    "description": "Mempelajari pola: Kata sifat-i (positif/negatif/lampau).",
+    "sequence": 11,
+    "levelCode": "L2",
+    "pathPosition": 59,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-013"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-010"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-002",
+    "unitId": "UNIT-041",
+    "area": "kanji",
+    "title": "Kanji: Angka dan satuan (bagian 2)",
+    "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
+    "sequence": 2,
+    "levelCode": "L1",
+    "pathPosition": 60,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-004"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-001"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-023",
+    "unitId": "UNIT-019",
+    "area": "vocabulary",
+    "title": "Kosakata: Warna",
+    "description": "Mempelajari 9 kosakata bertema warna.",
+    "sequence": 23,
+    "levelCode": "L2",
+    "pathPosition": 61,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-030"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-430"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-431"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-432"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-433"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-434"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-435"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-022"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-024",
+    "unitId": "UNIT-020",
+    "area": "vocabulary",
+    "title": "Kosakata: Hewan",
+    "description": "Mempelajari 7 kosakata bertema hewan.",
+    "sequence": 24,
+    "levelCode": "L2",
+    "pathPosition": 62,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-031"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-023"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-012",
+    "unitId": "UNIT-034",
+    "area": "grammar",
+    "title": "Kata sifat-na dan menerangkan kata benda",
+    "description": "Mempelajari pola: Kata sifat-na (positif/negatif/lampau); Menerangkan kata benda dengan kata sifat.",
+    "sequence": 12,
+    "levelCode": "L2",
+    "pathPosition": 63,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-014"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-011"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-003",
+    "unitId": "UNIT-042",
+    "area": "kanji",
+    "title": "Kanji: Hari dan unsur alam (bagian 1)",
+    "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+    "sequence": 3,
+    "levelCode": "L1",
+    "pathPosition": 64,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-005"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-103"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-108"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-109"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-114"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-115"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-116"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-119"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-120"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-121"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-122"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-002"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-RDG-002",
+    "unitId": "UNIT-061",
+    "area": "reading",
+    "title": "Reading: Kalimat dasar",
+    "description": "Latihan reading bertema kalimat dasar dengan 5 materi.",
+    "sequence": 2,
+    "levelCode": "L1",
+    "pathPosition": 65,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-RDG-001"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-025",
+    "unitId": "UNIT-021",
+    "area": "vocabulary",
+    "title": "Kosakata: Tubuh",
+    "description": "Mempelajari 13 kosakata bertema tubuh.",
+    "sequence": 25,
+    "levelCode": "L2",
+    "pathPosition": 66,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-032"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-024"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-026",
+    "unitId": "UNIT-022",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata kerja dasar (bagian 1)",
+    "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+    "sequence": 26,
+    "levelCode": "L2",
+    "pathPosition": 67,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-033"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-183"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-187"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-191"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-195"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-199"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-223"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-227"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-231"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-235"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-239"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-243"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-247"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-251"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-255"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-259"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-263"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-267"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-271"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-275"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-279"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-457"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-461"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-465"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-469"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-473"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-477"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-481"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-485"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-489"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-025"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-013",
+    "unitId": "UNIT-035",
+    "area": "grammar",
+    "title": "Menghubungkan kata sifat dan 〜く/〜に なります",
+    "description": "Mempelajari pola: Menghubungkan kata sifat (〜くて, 〜で); Bentuk adverbia (〜く, 〜に) dan なります.",
+    "sequence": 13,
+    "levelCode": "L3",
+    "pathPosition": 68,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-015"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-012"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-004",
+    "unitId": "UNIT-042",
+    "area": "kanji",
+    "title": "Kanji: Hari dan unsur alam (bagian 2)",
+    "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+    "sequence": 4,
+    "levelCode": "L1",
+    "pathPosition": 69,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-006"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-003"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-027",
+    "unitId": "UNIT-022",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata kerja dasar (bagian 2)",
+    "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+    "sequence": 27,
+    "levelCode": "L2",
+    "pathPosition": 70,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-034"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-184"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-188"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-192"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-196"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-200"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-224"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-228"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-232"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-236"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-240"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-244"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-248"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-252"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-256"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-260"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-264"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-268"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-272"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-276"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-280"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-458"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-462"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-466"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-470"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-474"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-478"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-482"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-486"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-490"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-026"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-028",
+    "unitId": "UNIT-022",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata kerja dasar (bagian 3)",
+    "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+    "sequence": 28,
+    "levelCode": "L2",
+    "pathPosition": 71,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-035"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-185"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-189"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-193"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-197"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-221"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-225"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-229"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-233"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-237"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-241"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-245"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-249"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-253"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-257"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-261"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-265"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-269"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-273"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-277"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-281"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-459"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-463"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-467"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-471"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-475"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-479"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-483"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-487"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-491"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-027"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-014",
+    "unitId": "UNIT-035",
+    "area": "grammar",
+    "title": "Waktu dan jumlah",
+    "description": "Mempelajari pola: Waktu: 〜時 〜分, に dan ごろ・ぐらい; Jumlah dan kata bantu hitung.",
+    "sequence": 14,
+    "levelCode": "L3",
+    "pathPosition": 72,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-016"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-013"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-005",
+    "unitId": "UNIT-043",
+    "area": "kanji",
+    "title": "Kanji: Manusia dan keluarga",
+    "description": "Mempelajari 7 kanji kelompok manusia dan keluarga.",
+    "sequence": 5,
+    "levelCode": "L1",
+    "pathPosition": 73,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-007"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-004"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-LST-003",
+    "unitId": "UNIT-062",
+    "area": "listening",
+    "title": "Listening: Percakapan pendek",
+    "description": "Latihan listening bertema percakapan pendek dengan 3 materi.",
+    "sequence": 3,
+    "levelCode": "L1",
+    "pathPosition": 74,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-LST-002"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-029",
+    "unitId": "UNIT-022",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata kerja dasar (bagian 4)",
+    "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
+    "sequence": 29,
+    "levelCode": "L2",
+    "pathPosition": 75,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-036"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-186"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-190"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-194"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-198"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-222"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-226"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-230"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-234"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-238"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-242"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-246"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-250"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-254"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-258"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-262"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-266"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-270"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-274"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-278"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-282"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-460"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-464"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-468"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-472"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-476"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-480"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-484"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-488"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-028"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-030",
+    "unitId": "UNIT-023",
+    "area": "vocabulary",
+    "title": "Kosakata: Hobi",
+    "description": "Mempelajari 15 kosakata bertema hobi.",
+    "sequence": 30,
+    "levelCode": "L2",
+    "pathPosition": 76,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-037"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-422"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-423"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-424"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-425"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-426"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-427"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-428"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-429"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-029"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-015",
+    "unitId": "UNIT-035",
+    "area": "grammar",
+    "title": "Ajakan dan keinginan: 〜ましょう, 〜たい",
+    "description": "Mempelajari pola: Ajakan: 〜ましょう dan 〜ませんか; V たいです (ingin melakukan).",
+    "sequence": 15,
+    "levelCode": "L2",
+    "pathPosition": 77,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-017"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-042"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-043"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-047"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-014"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-006",
+    "unitId": "UNIT-044",
+    "area": "kanji",
+    "title": "Kanji: Bagian tubuh",
+    "description": "Mempelajari 6 kanji kelompok bagian tubuh.",
+    "sequence": 6,
+    "levelCode": "L1",
+    "pathPosition": 78,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-008"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-005"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-031",
+    "unitId": "UNIT-024",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata sifat-i (bagian 1)",
+    "description": "Mempelajari 13 kosakata bertema kata sifat-i.",
+    "sequence": 31,
+    "levelCode": "L2",
+    "pathPosition": 79,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-038"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-201"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-204"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-207"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-210"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-389"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-392"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-395"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-398"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-401"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-404"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-558"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-561"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-564"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-568"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-572"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-575"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-578"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-581"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-030"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-032",
+    "unitId": "UNIT-024",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata sifat-i (bagian 2)",
+    "description": "Mempelajari 13 kosakata bertema kata sifat-i.",
+    "sequence": 32,
+    "levelCode": "L2",
+    "pathPosition": 80,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-039"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-202"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-205"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-208"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-387"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-390"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-393"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-396"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-399"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-402"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-405"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-559"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-562"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-566"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-569"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-573"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-576"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-579"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-582"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-031"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-016",
+    "unitId": "UNIT-036",
+    "area": "grammar",
+    "title": "Kesukaan dan kemampuan: 好き・上手・わかります",
+    "description": "Mempelajari pola: が 好きです・嫌いです・上手です・下手です; が わかります・できます・あります (kemampuan dan kepemilikan).",
+    "sequence": 16,
+    "levelCode": "L3",
+    "pathPosition": 81,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-018"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-049"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-061"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-015"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-007",
+    "unitId": "UNIT-045",
+    "area": "kanji",
+    "title": "Kanji: Posisi dan ukuran",
+    "description": "Mempelajari 7 kanji kelompok posisi dan ukuran.",
+    "sequence": 7,
+    "levelCode": "L1",
+    "pathPosition": 82,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-009"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-006"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-RDG-003",
+    "unitId": "UNIT-061",
+    "area": "reading",
+    "title": "Reading: Percakapan pendek",
+    "description": "Latihan reading bertema percakapan pendek dengan 5 materi.",
+    "sequence": 3,
+    "levelCode": "L2",
+    "pathPosition": 83,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-RDG-002"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-033",
+    "unitId": "UNIT-024",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata sifat-i (bagian 3)",
+    "description": "Mempelajari 13 kosakata bertema kata sifat-i.",
+    "sequence": 33,
+    "levelCode": "L2",
+    "pathPosition": 84,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-040"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-203"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-206"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-209"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-388"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-391"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-394"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-397"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-400"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-403"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-406"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-560"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-563"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-567"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-571"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-574"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-577"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-580"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-583"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-032"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-034",
+    "unitId": "UNIT-025",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata sifat-na",
+    "description": "Mempelajari 14 kosakata bertema kata sifat-na.",
+    "sequence": 34,
+    "levelCode": "L2",
+    "pathPosition": 85,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-041"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-050"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-211"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-212"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-407"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-408"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-409"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-410"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-411"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-412"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-413"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-414"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-415"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-416"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-417"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-418"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-419"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-420"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-421"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-565"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-570"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-584"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-585"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-586"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-587"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-033"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-017",
+    "unitId": "UNIT-036",
+    "area": "grammar",
+    "title": "Bentuk て",
+    "description": "Mempelajari pola: Bentuk て (pembentukan).",
+    "sequence": 17,
+    "levelCode": "L3",
+    "pathPosition": 86,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-019"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-046"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-056"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-060"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-016"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-008",
+    "unitId": "UNIT-046",
+    "area": "kanji",
+    "title": "Kanji: Sekolah dan bahasa",
+    "description": "Mempelajari 7 kanji kelompok sekolah dan bahasa.",
+    "sequence": 8,
+    "levelCode": "L1",
+    "pathPosition": 87,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-010"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-007"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-035",
+    "unitId": "UNIT-026",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata keterangan (bagian 1)",
+    "description": "Mempelajari 8 kosakata bertema kata keterangan.",
+    "sequence": 35,
+    "levelCode": "L3",
+    "pathPosition": 88,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-042"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-442"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-443"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-444"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-445"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-446"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-447"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-448"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-449"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-722"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-723"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-724"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-725"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-726"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-727"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-728"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-729"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-730"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-731"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-732"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-733"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-034"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-036",
+    "unitId": "UNIT-026",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata keterangan (bagian 2)",
+    "description": "Mempelajari 8 kosakata bertema kata keterangan.",
+    "sequence": 36,
+    "levelCode": "L3",
+    "pathPosition": 89,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-043"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-035"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-018",
+    "unitId": "UNIT-036",
+    "area": "grammar",
+    "title": "Permintaan dan keadaan: 〜てください, 〜ています",
+    "description": "Mempelajari pola: 〜てください (permintaan); 〜ています (sedang berlangsung dan kondisi).",
+    "sequence": 18,
+    "levelCode": "L3",
+    "pathPosition": 90,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-020"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-017"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-009",
+    "unitId": "UNIT-047",
+    "area": "kanji",
+    "title": "Kanji: Waktu (bagian 1)",
+    "description": "Mempelajari 5 kanji kelompok waktu.",
+    "sequence": 9,
+    "levelCode": "L1",
+    "pathPosition": 91,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-011"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-008"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-LST-004",
+    "unitId": "UNIT-062",
+    "area": "listening",
+    "title": "Listening: Teks aktivitas sehari-hari",
+    "description": "Latihan listening bertema teks aktivitas sehari-hari dengan 3 materi.",
+    "sequence": 4,
+    "levelCode": "L2",
+    "pathPosition": 92,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-LST-003"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-037",
+    "unitId": "UNIT-027",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata tunjuk (bagian 1)",
+    "description": "Mempelajari 8 kosakata bertema kata tunjuk.",
+    "sequence": 37,
+    "levelCode": "L1",
+    "pathPosition": 93,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-044"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-036"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-038",
+    "unitId": "UNIT-027",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata tunjuk (bagian 2)",
+    "description": "Mempelajari 8 kosakata bertema kata tunjuk.",
+    "sequence": 38,
+    "levelCode": "L1",
+    "pathPosition": 94,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-045"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-037"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-019",
+    "unitId": "UNIT-037",
+    "area": "grammar",
+    "title": "Izin, larangan, dan bentuk ない",
+    "description": "Mempelajari pola: 〜てもいいです・〜てはいけません (izin dan larangan); Bentuk ない dan 〜ないでください.",
+    "sequence": 19,
+    "levelCode": "L3",
+    "pathPosition": 95,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-021"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-018"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-010",
+    "unitId": "UNIT-047",
+    "area": "kanji",
+    "title": "Kanji: Waktu (bagian 2)",
+    "description": "Mempelajari 4 kanji kelompok waktu.",
+    "sequence": 10,
+    "levelCode": "L1",
+    "pathPosition": 96,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-012"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-009"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-039",
+    "unitId": "UNIT-028",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata tanya",
+    "description": "Mempelajari 9 kosakata bertema kata tanya.",
+    "sequence": 39,
+    "levelCode": "L1",
+    "pathPosition": 97,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-046"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-436"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-437"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-438"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-439"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-440"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-441"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-038"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-040",
+    "unitId": "UNIT-029",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata bantu hitung (bagian 1)",
+    "description": "Mempelajari 10 kosakata bertema kata bantu hitung.",
+    "sequence": 40,
+    "levelCode": "L2",
+    "pathPosition": 98,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-047"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-039"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-020",
+    "unitId": "UNIT-037",
+    "area": "grammar",
+    "title": "Perbandingan",
+    "description": "Mempelajari pola: Perbandingan: AはBより〜です / AとBとどちらが〜ですか / 一番.",
+    "sequence": 20,
+    "levelCode": "L3",
+    "pathPosition": 99,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-022"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-051"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-054"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-019"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-011",
+    "unitId": "UNIT-048",
+    "area": "kanji",
+    "title": "Kanji: Tempat dan arah (bagian 1)",
+    "description": "Mempelajari 5 kanji kelompok tempat dan arah.",
+    "sequence": 11,
+    "levelCode": "L1",
+    "pathPosition": 100,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-013"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-010"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-RDG-004",
+    "unitId": "UNIT-061",
+    "area": "reading",
+    "title": "Reading: Paragraf pendek",
+    "description": "Latihan reading bertema paragraf pendek dengan 5 materi.",
+    "sequence": 4,
+    "levelCode": "L2",
+    "pathPosition": 101,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-RDG-003"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-041",
+    "unitId": "UNIT-029",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata bantu hitung (bagian 2)",
+    "description": "Mempelajari 9 kosakata bertema kata bantu hitung.",
+    "sequence": 41,
+    "levelCode": "L2",
+    "pathPosition": 102,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-048"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-040"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-042",
+    "unitId": "UNIT-030",
+    "area": "vocabulary",
+    "title": "Kosakata: Kata penghubung dan kata lain",
+    "description": "Mempelajari 5 kosakata bertema kata penghubung dan kata lain.",
+    "sequence": 42,
+    "levelCode": "L3",
+    "pathPosition": 103,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-049"
+      }
+    ],
+    "prerequisites": [
+      "LES-VOC-041"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-021",
+    "unitId": "UNIT-037",
+    "area": "grammar",
+    "title": "Alasan dan kontras: 〜から, 〜が",
+    "description": "Mempelajari pola: Alasan: 〜から; Kontras: 〜が (tetapi) dan でも.",
+    "sequence": 21,
+    "levelCode": "L3",
+    "pathPosition": 104,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-023"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-059"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-020"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-012",
+    "unitId": "UNIT-048",
+    "area": "kanji",
+    "title": "Kanji: Tempat dan arah (bagian 2)",
+    "description": "Mempelajari 4 kanji kelompok tempat dan arah.",
+    "sequence": 12,
+    "levelCode": "L1",
+    "pathPosition": 105,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-014"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-011"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-022",
+    "unitId": "UNIT-038",
+    "area": "grammar",
+    "title": "Partikel akhir ね・よ dan pola sehari-hari",
+    "description": "Mempelajari pola: Partikel akhir kalimat ね dan よ; Pola sehari-hari: 〜をください dan 〜はいかがですか.",
+    "sequence": 22,
+    "levelCode": "L2",
+    "pathPosition": 106,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-024"
+      }
+    ],
+    "prerequisites": [
+      "LES-GRA-021"
+    ],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-013",
+    "unitId": "UNIT-049",
+    "area": "kanji",
+    "title": "Kanji: Kata kerja (bagian 1)",
+    "description": "Mempelajari 8 kanji kelompok kata kerja.",
+    "sequence": 13,
+    "levelCode": "L2",
+    "pathPosition": 107,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-015"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-012"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-LST-005",
+    "unitId": "UNIT-062",
+    "area": "listening",
+    "title": "Listening: Teks informasi sederhana",
+    "description": "Latihan listening bertema teks informasi sederhana dengan 3 materi.",
+    "sequence": 5,
+    "levelCode": "L2",
+    "pathPosition": 108,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-LST-004"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-014",
+    "unitId": "UNIT-049",
+    "area": "kanji",
+    "title": "Kanji: Kata kerja (bagian 2)",
+    "description": "Mempelajari 7 kanji kelompok kata kerja.",
+    "sequence": 14,
+    "levelCode": "L2",
+    "pathPosition": 109,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-016"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-013"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-015",
+    "unitId": "UNIT-050",
+    "area": "kanji",
+    "title": "Kanji: Kata sifat dan benda umum (bagian 1)",
+    "description": "Mempelajari 5 kanji kelompok kata sifat dan benda umum.",
+    "sequence": 15,
+    "levelCode": "L2",
+    "pathPosition": 110,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-017"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-106"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-113"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-117"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-118"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-123"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-133"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-014"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-RDG-005",
+    "unitId": "UNIT-061",
+    "area": "reading",
+    "title": "Reading: Teks aktivitas sehari-hari",
+    "description": "Latihan reading bertema teks aktivitas sehari-hari dengan 5 materi.",
+    "sequence": 5,
+    "levelCode": "L2",
+    "pathPosition": 111,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-RDG-004"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-016",
+    "unitId": "UNIT-050",
+    "area": "kanji",
+    "title": "Kanji: Kata sifat dan benda umum (bagian 2)",
+    "description": "Mempelajari 4 kanji kelompok kata sifat dan benda umum.",
+    "sequence": 16,
+    "levelCode": "L2",
+    "pathPosition": 112,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-018"
+      }
+    ],
+    "prerequisites": [
+      "LES-KAN-015"
+    ],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-LST-006",
+    "unitId": "UNIT-062",
+    "area": "listening",
+    "title": "Listening: Menentukan maksud pembicara",
+    "description": "Latihan listening bertema menentukan maksud pembicara dengan 6 materi.",
+    "sequence": 6,
+    "levelCode": "L3",
+    "pathPosition": 113,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-LST-005"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-RDG-006",
+    "unitId": "UNIT-061",
+    "area": "reading",
+    "title": "Reading: Teks informasi sederhana",
+    "description": "Latihan reading bertema teks informasi sederhana dengan 5 materi.",
+    "sequence": 6,
+    "levelCode": "L3",
+    "pathPosition": 114,
+    "hasEvaluation": true,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-RDG-005"
+    ],
+    "sources": [
+      "SRC-001",
+      "SRC-007"
+    ]
+  },
+  {
+    "contentKey": "LES-JLP-001",
+    "unitId": "UNIT-070",
+    "area": "jlpt_preparation",
+    "title": "Mengenal format ujian JLPT N5",
+    "description": "Mengenal format ujian JLPT N5",
+    "sequence": 1,
+    "levelCode": "L3",
+    "pathPosition": 115,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-GRA-022",
+      "LES-KAN-016"
+    ],
+    "sources": [
+      "SRC-006"
+    ]
+  },
+  {
+    "contentKey": "LES-JLP-002",
+    "unitId": "UNIT-070",
+    "area": "jlpt_preparation",
+    "title": "Strategi bagian aksara dan kosakata",
+    "description": "Strategi bagian aksara dan kosakata",
+    "sequence": 2,
+    "levelCode": "L3",
+    "pathPosition": 116,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-JLP-001"
+    ],
+    "sources": [
+      "SRC-006"
+    ]
+  },
+  {
+    "contentKey": "LES-JLP-003",
+    "unitId": "UNIT-070",
+    "area": "jlpt_preparation",
+    "title": "Strategi tata bahasa dan membaca",
+    "description": "Strategi tata bahasa dan membaca",
+    "sequence": 3,
+    "levelCode": "L3",
+    "pathPosition": 117,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-JLP-002"
+    ],
+    "sources": [
+      "SRC-006"
+    ]
+  },
+  {
+    "contentKey": "LES-JLP-004",
+    "unitId": "UNIT-070",
+    "area": "jlpt_preparation",
+    "title": "Strategi menyimak dan manajemen waktu",
+    "description": "Strategi menyimak dan manajemen waktu",
+    "sequence": 4,
+    "levelCode": "L3",
+    "pathPosition": 118,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [],
+    "prerequisites": [
+      "LES-JLP-003"
+    ],
+    "sources": [
+      "SRC-006"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-043",
+    "unitId": "UNIT-029",
+    "area": "vocabulary",
+    "title": "Kosakata: Angka & kata bantu bilangan lanjutan",
+    "description": "Mempelajari 12 kosakata bertema angka dan kata bantu bilangan lanjutan.",
+    "sequence": 42,
+    "levelCode": "L2",
+    "pathPosition": 119,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-053"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-060"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-063"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-067"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-068"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-069"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-071"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-072"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-074"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-075"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-078"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-079"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-054"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-055"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-056"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-057"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-058"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-059"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-061"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-062"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-064"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-065"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-066"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-073"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-076"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-077"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-044",
+    "unitId": "UNIT-009",
+    "area": "vocabulary",
+    "title": "Kosakata: Waktu, tanggal & durasi",
+    "description": "Mempelajari 12 kosakata bertema waktu dan tanggal.",
+    "sequence": 8,
+    "levelCode": "L2",
+    "pathPosition": 120,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-011"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-012"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-013"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-080"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-086"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-087"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-098"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-103"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-105"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-107"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-109"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-110"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-492"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-493"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-494"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-495"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-496"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-497"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-498"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-499"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-500"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-501"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-502"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-503"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-504"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-505"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-506"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-507"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-508"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-509"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-510"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-511"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-512"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-513"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-514"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-515"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-516"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-517"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-518"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-519"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-520"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-521"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-522"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-523"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-524"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-084"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-090"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-094"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-099"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-104"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-045",
+    "unitId": "UNIT-012",
+    "area": "vocabulary",
+    "title": "Kosakata: Sekolah, makanan & belanja",
+    "description": "Mempelajari 12 kosakata bertema sekolah, makanan, dan belanja.",
+    "sequence": 13,
+    "levelCode": "L2",
+    "pathPosition": 121,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-111"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-112"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-113"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-114"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-117"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-119"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-120"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-122"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-123"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-127"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-129"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-070"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-370"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-371"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-372"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-373"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-374"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-375"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-376"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-377"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-378"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-379"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-380"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-381"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-382"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-383"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-384"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-385"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-386"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-527"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-528"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-529"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-530"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-531"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-532"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-533"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-534"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-535"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-536"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-537"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-538"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-539"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-540"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-541"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-542"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-543"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-544"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-545"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-546"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-618"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-626"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-628"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-630"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-631"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-633"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-634"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-635"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-636"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-637"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-674"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-675"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-676"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-677"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-678"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-679"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-680"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-681"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-682"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-683"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-684"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-685"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-686"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-687"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-688"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-689"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-690"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-691"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-692"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-693"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-694"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-695"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-696"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-697"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-698"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-699"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-700"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-701"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-702"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-703"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-126"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-131"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-134"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-645"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-646"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-647"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-648"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-649"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-650"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-651"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-652"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-653"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-654"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-655"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-656"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-657"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-658"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-659"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-660"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-661"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-662"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-663"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-664"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-665"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-666"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-667"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-668"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-669"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-670"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-671"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-672"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-673"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-115"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-116"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-118"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-121"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-VOC-046",
+    "unitId": "UNIT-016",
+    "area": "vocabulary",
+    "title": "Kosakata: Tempat, transportasi & cuaca",
+    "description": "Mempelajari 12 kosakata bertema tempat, transportasi, dan cuaca.",
+    "sequence": 21,
+    "levelCode": "L2",
+    "pathPosition": 122,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-159"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-162"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-163"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-165"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-166"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-168"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-170"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-026"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-028"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-029"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-171"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-172"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-283"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-284"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-285"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-286"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-287"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-288"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-289"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-290"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-291"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-292"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-293"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-294"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-295"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-296"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-297"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-298"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-299"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-300"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-318"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-319"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-320"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-321"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-322"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-323"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-324"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-325"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-326"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-327"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-328"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-329"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-330"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-331"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-332"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-333"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-334"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-335"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-336"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-337"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-338"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-339"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-340"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-341"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-342"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-343"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-344"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-345"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-346"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-347"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-348"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-349"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-350"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-351"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-525"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-526"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-619"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-620"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-621"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-622"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-623"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-624"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-625"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-627"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-629"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-632"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-638"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-639"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-640"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-641"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-642"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-643"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-644"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-160"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-161"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-164"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-167"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-169"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-173"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-174"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-175"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-176"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-177"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-178"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-179"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-180"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-181"
+      },
+      {
+        "targetType": "vocabulary",
+        "targetId": "VOC-182"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-001",
+      "SRC-002",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-017",
+    "unitId": "UNIT-047",
+    "area": "kanji",
+    "title": "Kanji: Angka & waktu lanjutan",
+    "description": "Mempelajari 10 kanji kelompok angka dan waktu lanjutan.",
+    "sequence": 11,
+    "levelCode": "L2",
+    "pathPosition": 123,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-025"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-026"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-027"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-028"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-029"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-030"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-031"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-034"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-035"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-036"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-101"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-107"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-110"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-124"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-125"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-127"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-018",
+    "unitId": "UNIT-048",
+    "area": "kanji",
+    "title": "Kanji: Tempat & arah",
+    "description": "Mempelajari 8 kanji kelompok tempat dan arah.",
+    "sequence": 13,
+    "levelCode": "L2",
+    "pathPosition": 124,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-046"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-047"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-048"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-049"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-050"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-051"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-052"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-053"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-105"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-134"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-019",
+    "unitId": "UNIT-043",
+    "area": "kanji",
+    "title": "Kanji: Tubuh & keluarga",
+    "description": "Mempelajari 11 kanji kelompok manusia, keluarga, dan bagian tubuh.",
+    "sequence": 6,
+    "levelCode": "L2",
+    "pathPosition": 125,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-054"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-055"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-056"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-057"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-058"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-059"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-061"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-062"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-063"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-064"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-065"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-102"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-111"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-112"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-126"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-128"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-129"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-130"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-131"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-132"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-KAN-020",
+    "unitId": "UNIT-049",
+    "area": "kanji",
+    "title": "Kanji: Kata kerja & sekolah",
+    "description": "Mempelajari 10 kanji kelompok kata kerja dan sekolah.",
+    "sequence": 15,
+    "levelCode": "L2",
+    "pathPosition": 126,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-010"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-066"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-068"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-069"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-070"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-072"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-076"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-077"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-080"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-083"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-104"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-135"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-004",
+      "SRC-005"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-023",
+    "unitId": "UNIT-037",
+    "area": "grammar",
+    "title": "Izin, Permintaan & Bentuk ない Lanjutan",
+    "description": "Mempelajari pola: Izin 〜てもいいです; Larangan sopan 〜ないでください; Larangan 〜てはいけません; Kewajiban pengantar 〜なければなりません; Urutan 〜てから; Keinginan benda 〜ほしい; Saran pengantar 〜ほうがいい.",
+    "sequence": 22,
+    "levelCode": "L3",
+    "pathPosition": 127,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-025"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-026"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-027"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-028"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-029"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-034"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-039"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-040"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-041"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  },
+  {
+    "contentKey": "LES-GRA-024",
+    "unitId": "UNIT-037",
+    "area": "grammar",
+    "title": "Kondisional & Menyatakan Alasan Lanjutan",
+    "description": "Mempelajari pola: Kondisional 〜たら; Kondisional 〜と; Kondisional pengantar 〜ば; Berlebihan 〜すぎる; Contoh aksi bergantian 〜たり〜たり; Menghubungkan alasan 〜し; Konsesi 〜ても; Perubahan hasil pengantar 〜ようになります.",
+    "sequence": 23,
+    "levelCode": "L3",
+    "pathPosition": 128,
+    "hasEvaluation": false,
+    "status": "published",
+    "contentLinks": [
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-030"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-031"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-032"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-033"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-035"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-036"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-037"
+      },
+      {
+        "targetType": "grammar",
+        "targetId": "GRA-038"
+      }
+    ],
+    "prerequisites": [],
+    "sources": [
+      "SRC-003",
+      "SRC-001"
+    ]
+  }
+]

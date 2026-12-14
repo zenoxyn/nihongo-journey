@@ -1,21 +1,7 @@
 import modulesJson from '../data/curriculum/modules.json';
 import pathJson from '../data/curriculum/path.json';
 import unitsJson from '../data/curriculum/units.json';
-import exm01Json from '../data/datasets/examinations/exm-module-01.json';
-import exm02Json from '../data/datasets/examinations/exm-module-02.json';
-import exm03Json from '../data/datasets/examinations/exm-module-03.json';
-import exm04Json from '../data/datasets/examinations/exm-module-04.json';
-import exm05Json from '../data/datasets/examinations/exm-module-05.json';
-import lessonPracticeEvalJson from '../data/datasets/examinations/lesson-practice-eval.json';
-import practiceSetsJson from '../data/datasets/examinations/practice-sets.json';
-import simulationsJson from '../data/datasets/examinations/simulations-n5.json';
-import grammarExamplesJson from '../data/datasets/grammar/grammar-examples.json';
-import grammarPatternsJson from '../data/datasets/grammar/grammar-patterns.json';
-import kanjiJson from '../data/datasets/kanji/kanji.json';
-import vocabularyJson from '../data/datasets/vocabulary/vocabulary.json';
-import hiraganaJson from '../data/datasets/writing-system/hiragana.json';
-import katakanaJson from '../data/datasets/writing-system/katakana.json';
-import { ALL_LESSONS } from '../data/lessons-index';
+import lessonsMetaJson from '../data/lessons-meta.json';
 import manifestJson from '../data/manifest.json';
 import sourceListJson from '../data/references/source-list.json';
 import type {
@@ -38,16 +24,22 @@ export const contentManifest = manifestJson as ContentManifest;
 export const contentModules = modulesJson as unknown as ContentModule[];
 export const contentUnits = unitsJson as unknown as ContentUnit[];
 export const globalLessonPath = pathJson as unknown as string[];
-export const lessons = ALL_LESSONS;
+// Lesson metadata (no blocks) is eager; full lesson bodies are loaded
+// on demand via loadLessonById and replace the meta entry in place.
+export const lessons: Lesson[] = lessonsMetaJson as unknown as Lesson[];
 
-export const hiraganaList = hiraganaJson as unknown as KanaCharacter[];
-export const katakanaList = katakanaJson as unknown as KanaCharacter[];
-export const kanaList: KanaCharacter[] = [...hiraganaList, ...katakanaList];
+// Reference datasets (vocabulary/kanji/kana/grammar) are lazy-loaded (see
+// loaders below) so they stay out of the main bundle chunk. Arrays are
+// mutated in place; callers must await the relevant loader before the
+// synchronous lookups/searches that read them.
+export const hiraganaList: KanaCharacter[] = [];
+export const katakanaList: KanaCharacter[] = [];
+export const kanaList: KanaCharacter[] = [];
 
-export const vocabularyList = vocabularyJson as unknown as VocabularyEntry[];
-export const kanjiList = kanjiJson as unknown as KanjiEntry[];
-export const grammarPatterns = grammarPatternsJson as unknown as GrammarPattern[];
-export const grammarExamples = grammarExamplesJson as unknown as GrammarExample[];
+export const vocabularyList: VocabularyEntry[] = [];
+export const kanjiList: KanjiEntry[] = [];
+export const grammarPatterns: GrammarPattern[] = [];
+export const grammarExamples: GrammarExample[] = [];
 
 // Questions & passages are lazy-loaded per module (see loaders below) so
 // they stay out of the main bundle chunk. These arrays are mutated in place
@@ -58,35 +50,27 @@ export const passages: Passage[] = [];
 
 export const questions: Question[] = [];
 
-export const moduleExams: Assessment[] = [
-  ...(exm01Json as unknown as Assessment[]),
-  ...(exm02Json as unknown as Assessment[]),
-  ...(exm03Json as unknown as Assessment[]),
-  ...(exm04Json as unknown as Assessment[]),
-  ...(exm05Json as unknown as Assessment[]),
-];
-export const practiceSets = practiceSetsJson as unknown as Assessment[];
-export const simulations = simulationsJson as unknown as Assessment[];
-export const lessonPracticeEval = lessonPracticeEvalJson as unknown as Assessment[];
-export const assessments: Assessment[] = [
-  ...moduleExams,
-  ...practiceSets,
-  ...simulations,
-  ...lessonPracticeEval,
-];
+// Assessments are lazy-loaded per file (see loadAssessmentById below) so
+// examination datasets stay out of the main bundle chunk. Arrays are
+// mutated in place by the loaders, like questions/passages above.
+export const moduleExams: Assessment[] = [];
+export const practiceSets: Assessment[] = [];
+export const simulations: Assessment[] = [];
+export const lessonPracticeEval: Assessment[] = [];
+export const assessments: Assessment[] = [];
 
 export const contentSources = sourceListJson as unknown as ContentSource[];
 
 const moduleByIdMap = new Map(contentModules.map((m) => [m.contentKey, m]));
 const unitByIdMap = new Map(contentUnits.map((u) => [u.contentKey, u]));
 const lessonByIdMap = new Map(lessons.map((l) => [l.contentKey, l]));
-const vocabByIdMap = new Map(vocabularyList.map((v) => [v.contentKey, v]));
-const kanjiByIdMap = new Map(kanjiList.map((k) => [k.contentKey, k]));
-const kanaByIdMap = new Map(kanaList.map((k) => [k.contentKey, k]));
-const grammarByIdMap = new Map(grammarPatterns.map((g) => [g.contentKey, g]));
+const vocabByIdMap = new Map<string, VocabularyEntry>();
+const kanjiByIdMap = new Map<string, KanjiEntry>();
+const kanaByIdMap = new Map<string, KanaCharacter>();
+const grammarByIdMap = new Map<string, GrammarPattern>();
 const passageByIdMap = new Map<string, Passage>();
 const questionByIdMap = new Map<string, Question>();
-const assessmentByIdMap = new Map(assessments.map((a) => [a.contentKey, a]));
+const assessmentByIdMap = new Map<string, Assessment>();
 const sourceByIdMap = new Map(contentSources.map((s) => [s.contentKey, s]));
 
 // ---------------------------------------------------------------------------
@@ -275,6 +259,260 @@ export async function loadQuestionsForLesson(lessonId: string): Promise<void> {
   if (mod) await loadQuestionsForModules([mod.contentKey]);
 }
 
+// ---------------------------------------------------------------------------
+// Lazy assessment loading (examination datasets, per file)
+//
+// lesson-practice-eval.json is the big one; module exams, practice sets and
+// simulations are separate small files. Registration is in-place and
+// idempotent like questions above. Callers must await the relevant loader
+// before the synchronous getAssessmentById / service calls that need the
+// assessment (AttemptPage preloads, list pages load their file on mount).
+// ---------------------------------------------------------------------------
+
+export type AssessmentFileKind =
+  | 'lessonPracticeEval'
+  | 'practiceSets'
+  | 'simulations'
+  | 'exm01'
+  | 'exm02'
+  | 'exm03'
+  | 'exm04'
+  | 'exm05';
+
+function registerAssessment(assessment: Assessment): void {
+  if (!assessment?.contentKey || assessmentByIdMap.has(assessment.contentKey)) return;
+  assessmentByIdMap.set(assessment.contentKey, assessment);
+  assessments.push(assessment);
+  switch (assessment.assessmentType) {
+    case 'module_exam':
+      moduleExams.push(assessment);
+      break;
+    case 'practice_set':
+      practiceSets.push(assessment);
+      break;
+    case 'simulation':
+      simulations.push(assessment);
+      break;
+    default:
+      lessonPracticeEval.push(assessment);
+      break;
+  }
+}
+
+function importAssessmentFileJson(
+  kind: AssessmentFileKind,
+  options?: JsonImportOptions,
+): Promise<unknown> {
+  switch (kind) {
+    case 'lessonPracticeEval':
+      return import('../data/datasets/examinations/lesson-practice-eval.json', options as never);
+    case 'practiceSets':
+      return import('../data/datasets/examinations/practice-sets.json', options as never);
+    case 'simulations':
+      return import('../data/datasets/examinations/simulations-n5.json', options as never);
+    case 'exm01':
+      return import('../data/datasets/examinations/exm-module-01.json', options as never);
+    case 'exm02':
+      return import('../data/datasets/examinations/exm-module-02.json', options as never);
+    case 'exm03':
+      return import('../data/datasets/examinations/exm-module-03.json', options as never);
+    case 'exm04':
+      return import('../data/datasets/examinations/exm-module-04.json', options as never);
+    case 'exm05':
+      return import('../data/datasets/examinations/exm-module-05.json', options as never);
+    default:
+      return Promise.resolve([]);
+  }
+}
+
+const assessmentFileLoadPromises = new Map<AssessmentFileKind, Promise<void>>();
+
+export function loadAssessmentFile(kind: AssessmentFileKind): Promise<void> {
+  const existing = assessmentFileLoadPromises.get(kind);
+  if (existing) return existing;
+  const promise = (async () => {
+    const list = await importJsonList<Assessment>((options) =>
+      importAssessmentFileJson(kind, options),
+    );
+    for (const assessment of list) registerAssessment(assessment);
+  })();
+  assessmentFileLoadPromises.set(kind, promise);
+  promise.catch(() => {
+    if (assessmentFileLoadPromises.get(kind) === promise) {
+      assessmentFileLoadPromises.delete(kind);
+    }
+  });
+  return promise;
+}
+
+/** Load every examination dataset (history/list pages and test preloads). */
+export async function loadAllAssessments(): Promise<void> {
+  await Promise.all([
+    loadAssessmentFile('lessonPracticeEval'),
+    loadAssessmentFile('practiceSets'),
+    loadAssessmentFile('simulations'),
+    loadAssessmentFile('exm01'),
+    loadAssessmentFile('exm02'),
+    loadAssessmentFile('exm03'),
+    loadAssessmentFile('exm04'),
+    loadAssessmentFile('exm05'),
+  ]);
+}
+
+/**
+ * Load whichever file contains `id` (by key prefix) and return the
+ * assessment, or undefined when no file has it.
+ */
+export async function loadAssessmentById(id: string): Promise<Assessment | undefined> {
+  if (id.startsWith('PRAC-') || id.startsWith('EVAL-')) {
+    await loadAssessmentFile('lessonPracticeEval');
+  } else if (id.startsWith('PRC-')) {
+    await loadAssessmentFile('practiceSets');
+  } else if (id.startsWith('SIM-')) {
+    await loadAssessmentFile('simulations');
+  } else if (id.startsWith('EXM-')) {
+    await Promise.all([
+      loadAssessmentFile('exm01'),
+      loadAssessmentFile('exm02'),
+      loadAssessmentFile('exm03'),
+      loadAssessmentFile('exm04'),
+      loadAssessmentFile('exm05'),
+    ]);
+  } else {
+    await loadAllAssessments();
+  }
+  return getAssessmentById(id);
+}
+
+/** Load the practice/evaluation assessments for a lesson. */
+export async function loadAssessmentsForLesson(lessonId: string): Promise<void> {
+  void lessonId;
+  await loadAssessmentFile('lessonPracticeEval');
+}
+
+const EXM_KIND_BY_MODULE: Record<string, AssessmentFileKind> = {
+  'MOD-001': 'exm01',
+  'MOD-002': 'exm02',
+  'MOD-003': 'exm03',
+  'MOD-004': 'exm04',
+  'MOD-005': 'exm05',
+};
+
+/** Load the module-exam dataset for a module (MOD-006 has none). */
+export async function loadModuleExams(moduleId: string): Promise<void> {
+  const kind = EXM_KIND_BY_MODULE[moduleId];
+  if (kind) await loadAssessmentFile(kind);
+}
+
+// ---------------------------------------------------------------------------
+// Lazy reference-dataset loading (vocabulary / kanji / kana / grammar)
+// ---------------------------------------------------------------------------
+
+function registerVocabulary(entry: VocabularyEntry): void {
+  if (!entry?.contentKey || vocabByIdMap.has(entry.contentKey)) return;
+  vocabByIdMap.set(entry.contentKey, entry);
+  vocabularyList.push(entry);
+}
+
+function registerKanji(entry: KanjiEntry): void {
+  if (!entry?.contentKey || kanjiByIdMap.has(entry.contentKey)) return;
+  kanjiByIdMap.set(entry.contentKey, entry);
+  kanjiList.push(entry);
+}
+
+function registerKana(entry: KanaCharacter, bucket: KanaCharacter[]): void {
+  if (!entry?.contentKey || kanaByIdMap.has(entry.contentKey)) return;
+  kanaByIdMap.set(entry.contentKey, entry);
+  bucket.push(entry);
+  kanaList.push(entry);
+}
+
+function registerGrammarPattern(entry: GrammarPattern): void {
+  if (!entry?.contentKey || grammarByIdMap.has(entry.contentKey)) return;
+  grammarByIdMap.set(entry.contentKey, entry);
+  grammarPatterns.push(entry);
+}
+
+function registerGrammarExample(entry: GrammarExample): void {
+  if (!entry?.contentKey || grammarExamples.some((g) => g.contentKey === entry.contentKey)) return;
+  grammarExamples.push(entry);
+}
+
+type DatasetKind = 'vocabulary' | 'kanji' | 'hiragana' | 'katakana' | 'grammar';
+
+function importDatasetJson(kind: DatasetKind, options?: JsonImportOptions): Promise<unknown> {
+  switch (kind) {
+    case 'vocabulary':
+      return import('../data/datasets/vocabulary/vocabulary.json', options as never);
+    case 'kanji':
+      return import('../data/datasets/kanji/kanji.json', options as never);
+    case 'hiragana':
+      return import('../data/datasets/writing-system/hiragana.json', options as never);
+    case 'katakana':
+      return import('../data/datasets/writing-system/katakana.json', options as never);
+    case 'grammar':
+      return import('../data/datasets/grammar/grammar-patterns.json', options as never);
+    default:
+      return Promise.resolve([]);
+  }
+}
+
+const datasetLoadPromises = new Map<DatasetKind, Promise<void>>();
+
+function loadDatasetFile(kind: DatasetKind): Promise<void> {
+  const existing = datasetLoadPromises.get(kind);
+  if (existing) return existing;
+  const promise = (async () => {
+    const list = await importJsonList<never>((options) => importDatasetJson(kind, options));
+    for (const entry of list as unknown[]) {
+      if (kind === 'vocabulary') registerVocabulary(entry as VocabularyEntry);
+      else if (kind === 'kanji') registerKanji(entry as KanjiEntry);
+      else if (kind === 'hiragana') registerKana(entry as KanaCharacter, hiraganaList);
+      else if (kind === 'katakana') registerKana(entry as KanaCharacter, katakanaList);
+      else registerGrammarPattern(entry as GrammarPattern);
+    }
+    if (kind === 'grammar') {
+      const examples = await importJsonList<GrammarExample>((options) =>
+        import(
+          '../data/datasets/grammar/grammar-examples.json',
+          options as never
+        ),
+      );
+      for (const example of examples) registerGrammarExample(example);
+    }
+  })();
+  datasetLoadPromises.set(kind, promise);
+  promise.catch(() => {
+    if (datasetLoadPromises.get(kind) === promise) {
+      datasetLoadPromises.delete(kind);
+    }
+  });
+  return promise;
+}
+
+export function loadVocabulary(): Promise<void> {
+  return loadDatasetFile('vocabulary');
+}
+
+export function loadKanji(): Promise<void> {
+  return loadDatasetFile('kanji');
+}
+
+export function loadKana(): Promise<void> {
+  return Promise.all([loadDatasetFile('hiragana'), loadDatasetFile('katakana')]).then(
+    () => undefined,
+  );
+}
+
+export function loadGrammar(): Promise<void> {
+  return loadDatasetFile('grammar');
+}
+
+/** Load every reference dataset (review/progress pages, test preloads). */
+export async function loadAllDatasets(): Promise<void> {
+  await Promise.all([loadVocabulary(), loadKanji(), loadKana(), loadGrammar()]);
+}
+
 export function getModuleById(id: string): ContentModule | undefined {
   return moduleByIdMap.get(id);
 }
@@ -285,6 +523,58 @@ export function getUnitById(id: string): ContentUnit | undefined {
 
 export function getLessonById(id: string): Lesson | undefined {
   return lessonByIdMap.get(id);
+}
+
+const lessonBodyLoadPromises = new Map<string, Promise<Lesson | undefined>>();
+
+function importLessonJson(area: string, id: string): Promise<unknown> {
+  switch (area) {
+    case 'writing_system':
+      return import(`../data/lessons/writing-system/${id}.json`);
+    case 'vocabulary':
+      return import(`../data/lessons/vocabulary/${id}.json`);
+    case 'grammar':
+      return import(`../data/lessons/grammar/${id}.json`);
+    case 'kanji':
+      return import(`../data/lessons/kanji/${id}.json`);
+    case 'reading':
+      return import(`../data/lessons/reading/${id}.json`);
+    case 'listening':
+      return import(`../data/lessons/listening/${id}.json`);
+    case 'jlpt_preparation':
+      return import(`../data/lessons/jlpt-preparation/${id}.json`);
+    default:
+      return Promise.resolve(null);
+  }
+}
+
+/**
+ * Load a lesson's full body (blocks) on demand and replace its metadata
+ * entry in place. Returns the full lesson, or the metadata entry when the
+ * body cannot be loaded (callers that need blocks should check `.blocks`).
+ */
+export async function loadLessonById(id: string): Promise<Lesson | undefined> {
+  const meta = lessonByIdMap.get(id);
+  if (!meta) return undefined;
+  if (meta.blocks) return meta;
+  const existing = lessonBodyLoadPromises.get(id);
+  if (existing) return existing;
+  const promise = (async () => {
+    const mod = (await importLessonJson(meta.area, id)) as { default?: Lesson } | null;
+    const full = mod?.default;
+    if (!full) return meta;
+    lessonByIdMap.set(id, full);
+    const idx = lessons.findIndex((l) => l.contentKey === id);
+    if (idx >= 0) lessons[idx] = full;
+    return full;
+  })();
+  lessonBodyLoadPromises.set(id, promise);
+  promise.catch(() => {
+    if (lessonBodyLoadPromises.get(id) === promise) {
+      lessonBodyLoadPromises.delete(id);
+    }
+  });
+  return promise;
 }
 
 export function getVocabularyById(id: string): VocabularyEntry | undefined {

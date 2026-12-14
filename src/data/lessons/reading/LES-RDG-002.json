@@ -199,6 +199,157 @@
               "meaningId": "pekerjaan rumah (dari sekolah)"
             }
           ]
+        },
+        {
+          "id": "RDG-040",
+          "title": "Memo jadwal seminggu",
+          "type": "sentences",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "一週間の予定です。",
+              "reading": "いっしゅうかん の よてい です。",
+              "romaji": "Isshūkan no yotei desu.",
+              "translationId": "Ini jadwal satu minggu."
+            },
+            {
+              "speaker": null,
+              "japanese": "月曜日 / 午前九時から十一時まで / 日本語の授業",
+              "reading": "げつようび / ごぜん くじ から じゅういちじ まで / にほんご の じゅぎょう",
+              "romaji": "Getsuyōbi / gozen kuji kara jūichiji made / nihongo no jugyō",
+              "translationId": "Senin / dari pukul 9 sampai pukul 11 pagi / pelajaran bahasa Jepang"
+            },
+            {
+              "speaker": null,
+              "japanese": "水曜日 / 午後二時から四時まで / 図書館で勉強",
+              "reading": "すいようび / ごご にじ から よじ まで / としょかん で べんきょう",
+              "romaji": "Suiyōbi / gogo niji kara yoji made / toshokan de benkyō",
+              "translationId": "Rabu / dari pukul 2 sampai pukul 4 siang / belajar di perpustakaan"
+            },
+            {
+              "speaker": null,
+              "japanese": "金曜日 / 午後六時から八時まで / 友達と映画",
+              "reading": "きんようび / ごご ろくじ から はちじ まで / ともだち と えいが",
+              "romaji": "Kinyōbi / gogo rokuji kara hachiji made / tomodachi to eiga",
+              "translationId": "Jumat / dari pukul 6 sampai pukul 8 malam / film bersama teman"
+            },
+            {
+              "speaker": null,
+              "japanese": "日曜日 / 午前九時から十二時まで / 公園でサッカー",
+              "reading": "にちようび / ごぜん くじ から じゅうにじ まで / こうえん で サッカー",
+              "romaji": "Nichiyōbi / gozen kuji kara jūniji made / kōen de sakkā",
+              "translationId": "Minggu / dari pukul 9 sampai pukul 12 siang / sepak bola di taman"
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "予定",
+              "reading": "よてい",
+              "meaningId": "jadwal"
+            },
+            {
+              "word": "授業",
+              "reading": "じゅぎょう",
+              "meaningId": "pelajaran di kelas"
+            }
+          ]
+        },
+        {
+          "id": "RDG-041",
+          "title": "Memo jadwal kerja minggu ini",
+          "type": "sentences",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "会社からのメモです。来週の月曜日から、仕事は午前九時に始まります。",
+              "reading": "かいしゃ から の メモ です。らいしゅう の げつようび から、 しごと は ごぜん くじ に はじまります。",
+              "romaji": "Kaisha kara no memo desu. Raishū no getsuyōbi kara, shigoto wa gozen kuji ni hajimarimasu.",
+              "translationId": "Memo dari perusahaan. Mulai hari Senin minggu depan, pekerjaan dimulai pukul sembilan pagi."
+            },
+            {
+              "speaker": null,
+              "japanese": "朝の会議は九時十五分からです。会議室に来てください。",
+              "reading": "あさ の かいぎ は くじ じゅうごふん から です。かいぎしつ に きて ください。",
+              "romaji": "Asa no kaigi wa kuji jūgofun kara desu. Kaigishitsu ni kite kudasai.",
+              "translationId": "Rapat pagi dimulai pukul sembilan lewat lima belas menit. Tolong datang ke ruang rapat."
+            },
+            {
+              "speaker": null,
+              "japanese": "昼休みは十二時から一時までです。午後は五時に終わります。",
+              "reading": "ひるやすみ は じゅうにじ から いちじ まで です。ごご は ごじ に おわります。",
+              "romaji": "Hiruyasumi wa jūni-ji kara ichiji made desu. Gogo wa goji ni owarimasu.",
+              "translationId": "Istirahat siang dari pukul dua belas sampai pukul satu. Sore hari selesai pukul lima."
+            },
+            {
+              "speaker": null,
+              "japanese": "金曜日は早く帰ります。分からないことは、田中さんに聞いてください。",
+              "reading": "きんようび は はやく かえります。わからない こと は、 たなかさん に きいて ください。",
+              "romaji": "Kin'yōbi wa hayaku kaerimasu. Wakaranai koto wa, Tanaka-san ni kiite kudasai.",
+              "translationId": "Hari Jumat pulang lebih awal. Jika ada yang kurang jelas, tolong tanyakan kepada Tanaka-san."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "メモ",
+              "reading": "メモ",
+              "meaningId": "memo / catatan"
+            },
+            {
+              "word": "会議",
+              "reading": "かいぎ",
+              "meaningId": "rapat"
+            }
+          ]
+        },
+        {
+          "id": "RDG-042",
+          "title": "Memo permintaan pekerjaan",
+          "type": "sentences",
+          "level": "L1",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "事務所からのメモです。今日の午後三時までに、書類をコピーしてください。",
+              "reading": "じむしょ から の メモ です。きょう の ごご さんじ までに、 しょるい を コピー して ください。",
+              "romaji": "Jimusho kara no memo desu. Kyō no gogo sanji made ni, shorui o kopī shite kudasai.",
+              "translationId": "Memo dari kantor administrasi. Tolong fotokopi dokumen paling lambat pukul tiga sore hari ini."
+            },
+            {
+              "speaker": null,
+              "japanese": "コピーを田中さんの席に置いてください。それから、メールを送ってください。",
+              "reading": "コピー を たなかさん の せき に おいて ください。それから、 メール を おくって ください。",
+              "romaji": "Kopī o Tanaka-san no seki ni oite kudasai. Sorekara, mēru o okutte kudasai.",
+              "translationId": "Tolong letakkan fotokopinya di meja Tanaka-san. Setelah itu, tolong kirim email."
+            },
+            {
+              "speaker": null,
+              "japanese": "明日の朝、社長が書類を見ます。間違いがないか見てください。",
+              "reading": "あした の あさ、 しゃちょう が しょるい を みます。まちがい が ない か みて ください。",
+              "romaji": "Ashita no asa, shachō ga shorui o mimasu. Machigai ga nai ka mite kudasai.",
+              "translationId": "Besok pagi direktur akan melihat dokumen. Tolong periksa apakah ada kesalahan."
+            },
+            {
+              "speaker": null,
+              "japanese": "何か問題があれば、電話で知らせてください。よろしくお願いします。",
+              "reading": "なにか もんだい が あれば、でんわ で しらせて ください。よろしく おねがいします。",
+              "romaji": "Nanika mondai ga areba, denwa de shirasete kudasai. Yoroshiku onegaishimasu.",
+              "translationId": "Jika ada masalah, tolong beri tahu melalui telepon. Mohon kerjasamanya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "書類",
+              "reading": "しょるい",
+              "meaningId": "dokumen"
+            },
+            {
+              "word": "社長",
+              "reading": "しゃちょう",
+              "meaningId": "direktur perusahaan"
+            }
+          ]
         }
       ]
     }
@@ -211,5 +362,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "a2660e160c7f24a9d78c9b168eb5ed918ae31d4c0b3512b68dc556d5fc9b1c8c"
+  "contentHash": "110c478f29a542ea9f6fe981412984f9a07b2b02caafdfdc5b1c885cdce7cf4c"
 }

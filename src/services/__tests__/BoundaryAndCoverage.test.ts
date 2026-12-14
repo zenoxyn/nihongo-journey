@@ -7,6 +7,7 @@ import {
   contentModules,
   getLessonById,
   lessons,
+  loadAllAssessments,
   loadPassages,
   loadQuestionsForModules,
 } from '@/src/content/contentRegistry';
@@ -30,6 +31,7 @@ const T0 = '2026-11-20T03:00:00.000Z';
 before(async () => {
   await loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]);
   await loadPassages();
+  await loadAllAssessments();
 });
 
 function createServices() {

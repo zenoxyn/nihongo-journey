@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, { before } from 'node:test';
 import {
   getExamplesByGrammar,
   getGrammarById,
   getLessonById,
   grammarPatterns,
   lessons,
+  loadAllDatasets,
 } from '@/src/content/contentRegistry';
 import { createMemoryStorage, LocalStorageAdapter } from '@/src/persistence';
 import { ReviewScheduler } from '@/src/services/ReviewScheduler';
@@ -19,6 +20,10 @@ import { ReviewCardSchema } from '@/src/schemas/user';
 // pattern/example data the display resolves against.
 
 const T0 = '2026-11-20T10:00:00.000Z';
+
+before(async () => {
+  await loadAllDatasets();
+});
 
 function createScheduler(): ReviewScheduler {
   return new ReviewScheduler(new LocalStorageAdapter(createMemoryStorage()));

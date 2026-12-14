@@ -184,6 +184,102 @@
               "meaningId": "laut"
             }
           ]
+        },
+        {
+          "id": "RDG-031",
+          "title": "Email untuk Ana: belajar bahasa Jepang bersama",
+          "type": "email",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "あなさん、元気ですか。わたしは元気です。",
+              "reading": "あなさん、 げんき です か。わたし は げんき です。",
+              "romaji": "Ana-san, genki desu ka. Watashi wa genki desu.",
+              "translationId": "Ana-san, apa kabar? Saya baik-baik saja."
+            },
+            {
+              "speaker": null,
+              "japanese": "今週の日曜日、わたしの家で日本語を勉強したいです。",
+              "reading": "こんしゅう の にちようび、 わたし の いえ で にほんご を べんきょう したい です。",
+              "romaji": "Konshū no nichiyōbi, watashi no ie de nihongo o benkyō shitai desu.",
+              "translationId": "Hari Minggu minggu ini, saya ingin belajar bahasa Jepang di rumah saya."
+            },
+            {
+              "speaker": null,
+              "japanese": "午後二時から四時まで勉強します。そのあと、一緒にお茶を飲みましょう。",
+              "reading": "ごご にじ から よじ まで べんきょう します。その あと、 いっしょ に おちゃ を のみましょう。",
+              "romaji": "Gogo niji kara yoji made benkyō shimasu. Sono ato, issho ni ocha o nomimashō.",
+              "translationId": "Kami akan belajar dari pukul 2 siang sampai pukul 4. Setelah itu, mari minum teh bersama."
+            },
+            {
+              "speaker": null,
+              "japanese": "辞書とノートを持ってきてください。楽しみにしています。",
+              "reading": "じしょ と ノート を もってきて ください。たのしみ に しています。",
+              "romaji": "Jisho to nōto o motte kite kudasai. Tanoshimi ni shite imasu.",
+              "translationId": "Tolong bawa kamus dan buku catatan. Saya menantikannya."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "勉強",
+              "reading": "べんきょう",
+              "meaningId": "belajar"
+            },
+            {
+              "word": "辞書",
+              "reading": "じしょ",
+              "meaningId": "kamus"
+            }
+          ]
+        },
+        {
+          "id": "RDG-032",
+          "title": "Email tentang kucing baru",
+          "type": "email",
+          "level": "L2",
+          "lines": [
+            {
+              "speaker": null,
+              "japanese": "ゆうきさん、こんにちは。先週、新しい猫を買いました。",
+              "reading": "ゆうきさん、 こんにちは。せんしゅう、 あたらしい ねこ を かいました。",
+              "romaji": "Yūki-san, konnichiwa. Senshū, atarashii neko o kaimashita.",
+              "translationId": "Yuki-san, halo. Minggu lalu, saya membeli kucing baru."
+            },
+            {
+              "speaker": null,
+              "japanese": "猫の名前はモモです。モモは小さい白い猫です。",
+              "reading": "ねこ の なまえ は モモ です。モモ は ちいさい しろい ねこ です。",
+              "romaji": "Neko no namae wa Momo desu. Momo wa chīsai shiroi neko desu.",
+              "translationId": "Nama kucing itu Momo. Momo adalah kucing putih yang kecil."
+            },
+            {
+              "speaker": null,
+              "japanese": "モモは毎日牛乳を飲みます。昼は庭で遊びます。",
+              "reading": "モモ は まいにち ぎゅうにゅう を のみます。ひる は にわ で あそびます。",
+              "romaji": "Momo wa mainichi gyūnyū o nomimasu. Hiru wa niwa de asobimasu.",
+              "translationId": "Momo setiap hari minum susu. Siang hari ia bermain di kebun."
+            },
+            {
+              "speaker": null,
+              "japanese": "よかったら、来週の日曜日に猫を見に来てください。",
+              "reading": "よかったら、 らいしゅう の にちようび に ねこ を みに きて ください。",
+              "romaji": "Yokattara, raishū no nichiyōbi ni neko o mi ni kite kudasai.",
+              "translationId": "Kalau bisa, tolong datanglah melihat kucing itu hari Minggu minggu depan."
+            }
+          ],
+          "vocabulary": [
+            {
+              "word": "猫",
+              "reading": "ねこ",
+              "meaningId": "kucing"
+            },
+            {
+              "word": "牛乳",
+              "reading": "ぎゅうにゅう",
+              "meaningId": "susu"
+            }
+          ]
         }
       ]
     }
@@ -196,5 +292,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "9eb57ad0f2cecc1452830ecafa3ae90e69c60f76b1a9b23d96df618f7f351cd3"
+  "contentHash": "57f95be0cb16e58a18e97f553fd0bc6f18b9ecdc9b2095a045cf65f6d7deedeb"
 }

@@ -1,6 +1,7 @@
 import { AlertCircle, ArrowRight, Clock, FileCheck2 } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
-import { simulations } from '@/src/content/contentRegistry';
+import { loadAssessmentFile, simulations } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { useTheme } from '@/src/theme';
 
@@ -8,6 +9,16 @@ export default function SimulatorPage() {
   const { services, revision } = useApp();
   void revision;
   const { labels } = useTheme();
+  const [, setLoadedTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void loadAssessmentFile('simulations').then(() => {
+      if (!cancelled) setLoadedTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   return (
     <div className="space-y-4 sm:space-y-6">
@@ -16,10 +27,10 @@ export default function SimulatorPage() {
           {labels.simulatorTitle}
         </h1>
         <p className="text-xs sm:text-sm text-[var(--color-text-secondary)]">
-          <span className="sm:hidden">3 paket simulasi N5 berwaktu (4 bagian termasuk menyimak TTS).</span>
+          <span className="sm:hidden">3 paket simulasi N5 berwaktu (4 bagian termasuk menyimak).</span>
           <span className="hidden sm:inline">
             3 paket simulasi berwaktu dengan 4 bagian terstruktur: Aksara &amp; Kosakata, Tata Bahasa,
-            Membaca, dan Menyimak (audio Text-to-Speech browser + naskah).
+            Membaca, dan Menyimak (audio rekaman + naskah).
           </span>
         </p>
       </header>
@@ -31,12 +42,12 @@ export default function SimulatorPage() {
           <div className="font-semibold">Pernyataan Penting</div>
           <p className="leading-relaxed">
             <span className="sm:hidden">
-              Latihan orisinal berformat mirip JLPT N5 (bukan soal resmi JLPT). Audio menyimak memakai TTS browser.
+              Latihan orisinal berformat mirip JLPT N5 (bukan soal resmi JLPT). Audio menyimak memakai rekaman audio.
             </span>
             <span className="hidden sm:inline">
               Simulasi ini adalah latihan orisinal berformat mirip JLPT N5, bukan soal resmi JLPT dan
-              tidak memprediksi kelulusan resmi. Bagian 聴解 (Menyimak) diputar menggunakan
-              Text-to-Speech bawaan browser dan dilengkapi opsi naskah.
+              tidak memprediksi kelulusan resmi. Bagian 聴解 (Menyimak) diputar dari rekaman audio
+              dan dilengkapi opsi naskah.
             </span>
           </p>
         </div>

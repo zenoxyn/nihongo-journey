@@ -1,7 +1,13 @@
 import { ArrowRight, Layers } from 'lucide-react';
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router';
-import { contentModules, moduleExams, practiceSets } from '@/src/content/contentRegistry';
+import {
+  contentModules,
+  loadAssessmentFile,
+  loadModuleExams,
+  moduleExams,
+  practiceSets,
+} from '@/src/content/contentRegistry';
 import { useTheme } from '@/src/theme';
 
 export default function PracticePage() {
@@ -10,6 +16,20 @@ export default function PracticePage() {
   const moduleFilter = searchParams.get('modul') ?? 'ALL';
   const diffFilter = searchParams.get('kesulitan') ?? 'ALL';
   const { labels } = useTheme();
+  const [loadedTick, setLoadedTick] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+    void Promise.all([
+      loadAssessmentFile('practiceSets'),
+      ...contentModules.map((m) => loadModuleExams(m.contentKey)),
+    ]).then(() => {
+      if (!cancelled) setLoadedTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const updateFilter = (key: 'modul' | 'kesulitan', val: string) => {
     const next = new URLSearchParams(searchParams);
@@ -29,7 +49,7 @@ export default function PracticePage() {
       if (diffFilter !== 'ALL' && ps.difficulty !== diffFilter) return false;
       return true;
     });
-  }, [moduleFilter, diffFilter]);
+  }, [moduleFilter, diffFilter, loadedTick]);
 
   return (
     <div className="space-y-5 sm:space-y-8">

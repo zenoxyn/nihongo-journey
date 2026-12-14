@@ -28,6 +28,126 @@
           "romaji": "daidokoro",
           "meaning_id": "dapur",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-148",
+          "word": "トイレ",
+          "reading": "トイレ",
+          "romaji": "toire",
+          "meaning_id": "toilet",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-152",
+          "word": "いす",
+          "reading": "いす",
+          "romaji": "isu",
+          "meaning_id": "kursi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-156",
+          "word": "時計",
+          "reading": "とけい",
+          "romaji": "tokei",
+          "meaning_id": "jam",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-302",
+          "word": "電気",
+          "reading": "でんき",
+          "romaji": "denki",
+          "meaning_id": "lampu / listrik",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-306",
+          "word": "ソファ",
+          "reading": "ソファ",
+          "romaji": "sofā",
+          "meaning_id": "sofa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-310",
+          "word": "枕",
+          "reading": "まくら",
+          "romaji": "makura",
+          "meaning_id": "bantal",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-314",
+          "word": "炊飯器",
+          "reading": "すいはんき",
+          "romaji": "suihanki",
+          "meaning_id": "penanak nasi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-588",
+          "word": "財布",
+          "reading": "さいふ",
+          "romaji": "saifu",
+          "meaning_id": "dompet",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-592",
+          "word": "帽子",
+          "reading": "ぼうし",
+          "romaji": "bōshi",
+          "meaning_id": "topi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-596",
+          "word": "ズボン",
+          "reading": "ズボン",
+          "romaji": "zubon",
+          "meaning_id": "celana panjang",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-600",
+          "word": "コート",
+          "reading": "コート",
+          "romaji": "kōto",
+          "meaning_id": "mantel",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-604",
+          "word": "サンダル",
+          "reading": "サンダル",
+          "romaji": "sandaru",
+          "meaning_id": "sandal",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-608",
+          "word": "鏡",
+          "reading": "かがみ",
+          "romaji": "kagami",
+          "meaning_id": "cermin",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-612",
+          "word": "切手",
+          "reading": "きって",
+          "romaji": "kitte",
+          "meaning_id": "perangko",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-616",
+          "word": "袋",
+          "reading": "ふくろ",
+          "romaji": "fukuro",
+          "meaning_id": "kantong",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +192,66 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-021"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-148"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-152"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-156"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-302"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-306"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-310"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-314"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-588"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-592"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-596"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-600"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-604"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-608"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-612"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-616"
     }
   ],
   "prerequisites": [
@@ -82,5 +262,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "39236a2c31bd76f7b6491046f2849d5627b278fa095cc2737865a468b179d8f9"
+  "contentHash": "6779acc3425d279a979832d30cf90a7eb28e9682562b4777bfc704fcbdd419f5"
 }

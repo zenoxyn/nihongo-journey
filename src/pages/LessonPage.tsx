@@ -24,7 +24,12 @@ import {
   getModuleForLesson,
   getNextLessonById,
   getSourceById,
+  loadAssessmentsForLesson,
+  loadKana,
+  loadLessonById,
+  loadKanji,
   loadQuestionsForLesson,
+  loadVocabulary,
   getUnitById,
   getVocabularyById,
 } from '@/src/content/contentRegistry';
@@ -53,13 +58,21 @@ export default function LessonPage() {
       return;
     }
     bumpRevision();
-  }, [lesson?.contentKey]);
+  }, [lesson, services, showToast, bumpRevision]);
 
   // Questions are lazy-loaded per module now; preload this lesson's module
-  // so the flashcard count below is correct on a cold load.
+  // so the flashcard count below is correct on a cold load. Assessments
+  // (practice/evaluation buttons) are lazy too — load them alongside.
   useEffect(() => {
     let cancelled = false;
-    loadQuestionsForLesson(lessonId)
+    Promise.all([
+      loadQuestionsForLesson(lessonId),
+      loadAssessmentsForLesson(lessonId),
+      loadVocabulary(),
+      loadKanji(),
+      loadKana(),
+      loadLessonById(lessonId),
+    ])
       .then(() => {
         if (!cancelled) bumpRevision();
       })
@@ -69,7 +82,7 @@ export default function LessonPage() {
     return () => {
       cancelled = true;
     };
-  }, [lessonId]);
+  }, [lessonId, bumpRevision]);
 
   if (!lesson) {
     return (
@@ -80,6 +93,14 @@ export default function LessonPage() {
         <Link to="/path" className="text-sm text-[var(--color-primary)] hover:underline">
           ← Kembali ke {labels.curriculumSingular}
         </Link>
+      </div>
+    );
+  }
+
+  if (!lesson.blocks) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        Memuat lesson...
       </div>
     );
   }

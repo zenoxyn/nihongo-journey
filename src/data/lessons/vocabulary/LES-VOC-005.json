@@ -28,6 +28,54 @@
           "romaji": "kyō",
           "meaning_id": "hari ini",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-081",
+          "word": "火曜日",
+          "reading": "かようび",
+          "romaji": "kayōbi",
+          "meaning_id": "hari Selasa",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-085",
+          "word": "土曜日",
+          "reading": "どようび",
+          "romaji": "doyōbi",
+          "meaning_id": "hari Sabtu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-091",
+          "word": "五月",
+          "reading": "ごがつ",
+          "romaji": "gogatsu",
+          "meaning_id": "Mei",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-095",
+          "word": "九月",
+          "reading": "くがつ",
+          "romaji": "kugatsu",
+          "meaning_id": "September",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-100",
+          "word": "夏",
+          "reading": "なつ",
+          "romaji": "natsu",
+          "meaning_id": "musim panas",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-106",
+          "word": "来月",
+          "reading": "らいげつ",
+          "romaji": "raigetsu",
+          "meaning_id": "bulan depan",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +120,30 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-011"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-081"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-085"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-091"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-095"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-100"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-106"
     }
   ],
   "prerequisites": [
@@ -82,5 +154,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "ce964ca28512efa85aaf6f4cdc4797403d3ec7b5fa811ecf3b473c79a4183910"
+  "contentHash": "91c09b5db27d37f9dde23f7327d4208bfee805b10369588d6288688c7fc20d75"
 }

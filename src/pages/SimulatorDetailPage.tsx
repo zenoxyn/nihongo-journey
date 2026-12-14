@@ -4,6 +4,7 @@ import { Link, useParams } from 'react-router';
 import {
   ALL_QUESTION_MODULE_IDS,
   getAssessmentById,
+  loadAssessmentById,
   loadPassages,
   loadQuestionsForModules,
 } from '@/src/content/contentRegistry';
@@ -27,15 +28,23 @@ export default function SimulatorDetailPage() {
     void Promise.allSettled([
       loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]),
       loadPassages(),
+      loadAssessmentById(simulationId),
     ]).then(() => {
       if (!cancelled) setQuestionsReady(true);
     });
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [simulationId]);
 
   const sim = getAssessmentById(simulationId);
+  if (!sim && !questionsReady) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        Memuat simulasi...
+      </div>
+    );
+  }
   if (!sim || sim.assessmentType !== 'simulation') {
     return (
       <div className="theme-card p-6 space-y-3">

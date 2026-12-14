@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, { before } from 'node:test';
 import { XP_CONFIG } from '@/src/config/gamification';
+import { loadAllAssessments } from '@/src/content/contentRegistry';
 import {
   createMemoryStorage,
   DEFAULT_USER_SETTINGS,
@@ -21,6 +22,12 @@ import { STORAGE_KEYS } from '@/src/types/user';
 const T0 = '2026-11-20T01:00:00.000Z';
 const T1 = '2026-11-20T02:00:00.000Z';
 const T2 = '2026-11-20T03:00:00.000Z';
+
+// Assessments are lazy-loaded per file; preload once so the synchronous
+// AttemptService lookups below can resolve seeded attempts.
+before(async () => {
+  await loadAllAssessments();
+});
 
 function makeProgress(lessonId: string, at: string) {
   return {

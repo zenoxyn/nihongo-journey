@@ -1,8 +1,9 @@
 import { ArrowLeft, Check, NotebookPen, PlusCircle } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
-import { getVocabularyById } from '@/src/content/contentRegistry';
+import { getVocabularyById, loadVocabulary } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { useTheme } from '@/src/theme';
@@ -13,8 +14,25 @@ export default function VocabularyDetailPage() {
   const { services, bumpRevision, revision, showToast } = useApp();
   void revision;
   const { labels } = useTheme();
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void loadVocabulary().then(() => {
+      if (!cancelled) setReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [vocabId]);
 
   const entry = getVocabularyById(vocabId);
+  if (!entry && !ready) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
+        Memuat kosakata...
+      </div>
+    );
+  }
   if (!entry) {
     return (
       <div className="theme-card p-6 space-y-3">

@@ -17,8 +17,8 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router';
 import { QuestionPresenter } from '@/src/components/QuestionPresenter';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
-  getAssessmentById,
   getNextLessonById,
+  loadAssessmentById,
   loadQuestionsForAssessment,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
@@ -98,7 +98,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
           // questions can be loaded before getAttemptById below.
           const record = storage.getAttempts().find((a) => a.id === attemptId);
           const peekedAssessment = record
-            ? getAssessmentById(record.assessmentId)
+            ? await loadAssessmentById(record.assessmentId)
             : undefined;
           if (!record || !peekedAssessment) {
             if (!cancelled) setErrorMsg('Riwayat attempt tidak ditemukan.');
@@ -113,7 +113,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
             applyLoaded(res);
           }
         } else if (resolvedAssessmentId) {
-          const assessment = getAssessmentById(resolvedAssessmentId);
+          const assessment = await loadAssessmentById(resolvedAssessmentId);
           if (!assessment) {
             throw new Error(`Asesmen ${resolvedAssessmentId} tidak ditemukan`);
           }
@@ -164,7 +164,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
     tick();
     const timer = setInterval(tick, 1000);
     return () => clearInterval(timer);
-  }, [loaded?.attempt.id, loaded?.attempt.status, loaded?.attempt.expiresAt]);
+  }, [loaded, services, bumpRevision, showToast]);
 
   const orderedQuestions = useMemo(() => {
     if (!loaded) return [];
@@ -181,7 +181,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   useEffect(() => {
     if (!loaded || loaded.attempt.status !== 'in_progress') return;
     saveActiveIndex(loaded.attempt.id, safeIndex);
-  }, [loaded?.attempt.id, loaded?.attempt.status, safeIndex]);
+  }, [loaded, safeIndex]);
 
   // Keyboard Left/Right navigation outside text inputs
   useEffect(() => {
@@ -224,7 +224,6 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   const { attempt, assessment, responses } = loaded;
   const isFinal = attempt.status === 'submitted' || attempt.status === 'expired';
   const isPractice = assessment.assessmentType === 'lesson_practice';
-  const isSimulation = assessment.assessmentType === 'simulation';
 
   const scorableResponses = responses.filter(
     (r) => r.questionSnapshot.questionType !== 'flashcard'

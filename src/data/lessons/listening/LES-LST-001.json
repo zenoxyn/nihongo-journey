@@ -26,7 +26,7 @@
           "title": "Membedakan panjang vokal 1",
           "type": "sound",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -42,14 +42,15 @@
               "speaker": "A",
               "text": "おばあさん"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-001.mp3"
         },
         {
           "id": "LST-002",
           "title": "Membedakan panjang vokal 1 (2)",
           "type": "sound",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -65,14 +66,15 @@
               "speaker": "A",
               "text": "おばあさん"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-002.mp3"
         },
         {
           "id": "LST-003",
           "title": "Membedakan panjang vokal 1 (3)",
           "type": "sound",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -88,14 +90,15 @@
               "speaker": "A",
               "text": "おばあさん"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-003.mp3"
         },
         {
           "id": "LST-004",
           "title": "Membedakan panjang vokal 1 (4)",
           "type": "sound",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -111,14 +114,15 @@
               "speaker": "A",
               "text": "おばあさん"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-004.mp3"
         },
         {
           "id": "LST-005",
           "title": "Membedakan panjang vokal 1 (5)",
           "type": "sound",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -134,7 +138,8 @@
               "speaker": "A",
               "text": "おばあさん"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-005.mp3"
         }
       ]
     },
@@ -171,5 +176,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "58776acccde9ddf6858758dc5db06bf4f64c0fee9044343897b060d1421e865b"
+  "contentHash": "24738133b2c14507c20ecd3c5b2e7bfddf7901a61b27e24f1b845c0952b5a734"
 }

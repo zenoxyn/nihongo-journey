@@ -1,4 +1,5 @@
 import { ArrowLeft, FileCheck2 } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { LessonStatusText } from '@/src/components/StatusText';
 import {
@@ -6,6 +7,7 @@ import {
   getLessonsByUnit,
   getModuleById,
   getUnitsByModule,
+  loadModuleExams,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { getLessonDisplayState } from '@/src/services';
@@ -16,6 +18,17 @@ export default function ModulePage() {
   const { settings, services, revision } = useApp();
   void revision;
   const { labels } = useTheme();
+
+  const [, setExamsTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void loadModuleExams(moduleId).then(() => {
+      if (!cancelled) setExamsTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [moduleId]);
 
   const module = getModuleById(moduleId);
   if (!module) {

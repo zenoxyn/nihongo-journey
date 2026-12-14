@@ -380,6 +380,46 @@
           "romaji": "fuyuyasumi",
           "meaning_id": "liburan musim dingin",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-084",
+          "word": "金曜日",
+          "reading": "きんようび",
+          "romaji": "kinyōbi",
+          "meaning_id": "hari Jumat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-090",
+          "word": "四月",
+          "reading": "しがつ",
+          "romaji": "shigatsu",
+          "meaning_id": "April",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-094",
+          "word": "八月",
+          "reading": "はちがつ",
+          "romaji": "hachigatsu",
+          "meaning_id": "Agustus",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-099",
+          "word": "春",
+          "reading": "はる",
+          "romaji": "haru",
+          "meaning_id": "musim semi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-104",
+          "word": "来週",
+          "reading": "らいしゅう",
+          "romaji": "raishū",
+          "meaning_id": "minggu depan",
+          "pos": "kata benda"
         }
       ]
     },
@@ -614,6 +654,26 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-524"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-084"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-090"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-094"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-099"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-104"
     }
   ],
   "prerequisites": [],
@@ -622,5 +682,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "614502122aaa88fd5fa40d8f78b64a2caa4a28fce914a34e023973463ec00714"
+  "contentHash": "5bacdf89005a34ef7d635b3d4d013388697acc81440713cda3dc06d646af9b7f"
 }

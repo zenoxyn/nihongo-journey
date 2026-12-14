@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test, { before } from 'node:test';
 import {
   ALL_QUESTION_MODULE_IDS,
+  loadAllAssessments,
   loadPassages,
   loadQuestionsForModules,
 } from '@/src/content/contentRegistry';
@@ -17,6 +18,7 @@ import { XpService } from '@/src/services/XpService';
 before(async () => {
   await loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]);
   await loadPassages();
+  await loadAllAssessments();
 });
 
 function createServices() {

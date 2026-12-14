@@ -116,6 +116,118 @@
           "romaji": "futari",
           "meaning_id": "dua orang",
           "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-054",
+          "word": "四",
+          "reading": "し",
+          "romaji": "shi",
+          "meaning_id": "empat",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-055",
+          "word": "五",
+          "reading": "ご",
+          "romaji": "go",
+          "meaning_id": "lima",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-056",
+          "word": "六",
+          "reading": "ろく",
+          "romaji": "roku",
+          "meaning_id": "enam",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-057",
+          "word": "七",
+          "reading": "しち",
+          "romaji": "shichi",
+          "meaning_id": "tujuh",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-058",
+          "word": "八",
+          "reading": "はち",
+          "romaji": "hachi",
+          "meaning_id": "delapan",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-059",
+          "word": "九",
+          "reading": "きゅう",
+          "romaji": "kyū",
+          "meaning_id": "sembilan",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-061",
+          "word": "十一",
+          "reading": "じゅういち",
+          "romaji": "jūichi",
+          "meaning_id": "sebelas",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-062",
+          "word": "十二",
+          "reading": "じゅうに",
+          "romaji": "jūni",
+          "meaning_id": "dua belas",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-064",
+          "word": "二十一",
+          "reading": "にじゅういち",
+          "romaji": "nijūichi",
+          "meaning_id": "dua puluh satu",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-065",
+          "word": "三十",
+          "reading": "さんじゅう",
+          "romaji": "sanjū",
+          "meaning_id": "tiga puluh",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-066",
+          "word": "三十一",
+          "reading": "さんじゅういち",
+          "romaji": "sanjūichi",
+          "meaning_id": "tiga puluh satu",
+          "pos": "angka"
+        },
+        {
+          "vocab_id": "VOC-073",
+          "word": "匹",
+          "reading": "ひき",
+          "romaji": "hiki",
+          "meaning_id": "kata bantu bilangan untuk hewan kecil",
+          "pos": "kata bantu hitung"
+        },
+        {
+          "vocab_id": "VOC-076",
+          "word": "時間",
+          "reading": "じかん",
+          "romaji": "jikan",
+          "meaning_id": "waktu / jam (lama waktu)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-077",
+          "word": "いくつ",
+          "reading": "いくつ",
+          "romaji": "ikutsu",
+          "meaning_id": "berapa banyak / berapa buah",
+          "pos": "kata tanya"
         }
       ]
     },
@@ -218,6 +330,62 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-079"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-054"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-055"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-056"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-057"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-058"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-059"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-061"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-062"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-064"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-065"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-066"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-073"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-076"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-077"
     }
   ],
   "prerequisites": [],
@@ -226,5 +394,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "f0e0348d8bfd893f71d3ad7f2b5bd4c7969e674c3bff3a2410d42ec20256c32e"
+  "contentHash": "024c751e2850b0fa76606fb34cd56674b3fe25838dfdb97bf9cd34f6bb592e7f"
 }

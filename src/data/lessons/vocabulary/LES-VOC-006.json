@@ -28,6 +28,54 @@
           "romaji": "ashita",
           "meaning_id": "besok",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-082",
+          "word": "水曜日",
+          "reading": "すいようび",
+          "romaji": "suiyōbi",
+          "meaning_id": "hari Rabu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-088",
+          "word": "二月",
+          "reading": "にがつ",
+          "romaji": "nigatsu",
+          "meaning_id": "Februari",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-092",
+          "word": "六月",
+          "reading": "ろくがつ",
+          "romaji": "rokugatsu",
+          "meaning_id": "Juni",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-096",
+          "word": "十月",
+          "reading": "じゅうがつ",
+          "romaji": "jūgatsu",
+          "meaning_id": "Oktober",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-101",
+          "word": "秋",
+          "reading": "あき",
+          "romaji": "aki",
+          "meaning_id": "musim gugur",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-108",
+          "word": "毎週",
+          "reading": "まいしゅう",
+          "romaji": "maishū",
+          "meaning_id": "setiap minggu",
+          "pos": "kata keterangan"
         }
       ]
     },
@@ -72,6 +120,30 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-012"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-082"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-088"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-092"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-096"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-101"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-108"
     }
   ],
   "prerequisites": [
@@ -82,5 +154,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "e1f1cda03a0c350647e26fe6f57760b4f246d64851bc5cf723b5b6e66dfb8880"
+  "contentHash": "e5b6db6bd53dc9f0d016a0f8a49c5241a76f2b809cbde74e2589ac7a59fa9fbb"
 }

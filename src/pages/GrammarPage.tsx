@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight, Printer, Search } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { loadGrammar } from '@/src/content/contentRegistry';
 import { searchGrammar } from '@/src/services';
 import { useTheme } from '@/src/theme';
 
@@ -8,10 +9,22 @@ export default function GrammarPage() {
   const [query, setQuery] = useState('');
   const [level, setLevel] = useState('');
   const { labels } = useTheme();
+  const [datasetsTick, setDatasetsTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void loadGrammar().then(() => {
+      if (!cancelled) setDatasetsTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const items = useMemo(
     () => searchGrammar(query, { levelCode: level || undefined }),
-    [query, level]
+    // datasetsTick invalidates the memo after the lazy dataset arrives
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [query, level, datasetsTick]
   );
 
   return (

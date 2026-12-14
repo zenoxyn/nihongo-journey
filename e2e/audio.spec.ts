@@ -104,6 +104,21 @@ test('ListeningAudioPlayer menampilkan banner role="alert" saat TTS gagal', asyn
   await instrumentSpeechSynthesis(page);
   await page.goto('/lessons/LES-LST-001');
 
+  // Listening passages now ship pre-generated MP3s as the primary source.
+  // Force the media element into its error state (invalid src + load())
+  // so the player falls back to the TTS path under test here. (Routing
+  // interception cannot reach requests issued by the service worker.)
+  await expect(page.locator('audio[data-testid^="listening-audio-"]').first()).toBeVisible({
+    timeout: 15_000,
+  });
+  await page.evaluate(() => {
+    const el = document.querySelector<HTMLAudioElement>('audio[data-testid^="listening-audio-"]');
+    if (el) {
+      el.src = '/audio/listening/does-not-exist.mp3';
+      el.load();
+    }
+  });
+
   const playButton = page.locator('button[data-testid^="listening-play-btn-"]').first();
   await expect(playButton).toBeVisible({ timeout: 15_000 });
 

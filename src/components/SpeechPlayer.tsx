@@ -110,6 +110,9 @@ export function SpeechButton({
 interface ListeningAudioPlayerProps {
   speechId: string;
   segments: SpeechSegment[];
+  /** Pre-generated MP3 (public/audio/...). When present it is the primary
+   * source and TTS below is only the fallback after a load error. */
+  audioPath?: string | null;
   showScriptToggle?: boolean;
   scriptVisible?: boolean;
   onToggleScript?: () => void;
@@ -119,6 +122,7 @@ interface ListeningAudioPlayerProps {
 export function ListeningAudioPlayer({
   speechId,
   segments,
+  audioPath,
   showScriptToggle = false,
   scriptVisible = false,
   onToggleScript,
@@ -140,6 +144,7 @@ export function ListeningAudioPlayer({
 
   const isThisPlaying = status === 'playing' && activeId === speechId;
   const thisError = error?.id === speechId ? error : null;
+  const [audioError, setAudioError] = useState(false);
 
   useEffect(() => {
     return () => {
@@ -149,6 +154,55 @@ export function ListeningAudioPlayer({
       }
     };
   }, [speechId]);
+
+  // Pre-generated audio is primary: consistent neural voice on every
+  // device and works in browsers without a Japanese TTS voice. TTS
+  // remains the fallback below if the file fails to load.
+  if (audioPath && !audioError) {
+    return (
+      <div
+        className={`rounded-xl border border-[var(--color-border)] bg-[var(--color-surface-subtle)] ${
+          compact ? 'p-3' : 'p-3.5'
+        } space-y-2.5`}
+        data-testid={`listening-player-${speechId}`}
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--color-text)]">
+            <Volume2 className="w-4 h-4 shrink-0" aria-hidden="true" />
+            Audio Rekaman
+          </span>
+          {showScriptToggle && onToggleScript && (
+            <button
+              type="button"
+              onClick={onToggleScript}
+              data-testid={`toggle-script-btn-${speechId}`}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 theme-btn-secondary text-xs font-medium whitespace-nowrap"
+            >
+              {scriptVisible ? (
+                <>
+                  <EyeOff className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Sembunyikan Naskah</span>
+                </>
+              ) : (
+                <>
+                  <Eye className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>Tampilkan Naskah</span>
+                </>
+              )}
+            </button>
+          )}
+        </div>
+        <audio
+          controls
+          preload="metadata"
+          src={audioPath}
+          data-testid={`listening-audio-${speechId}`}
+          onError={() => setAudioError(true)}
+          className="w-full"
+        />
+      </div>
+    );
+  }
 
   if (!supported) {
     return (

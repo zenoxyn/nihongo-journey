@@ -115,7 +115,6 @@ export function AppLayout() {
     document.addEventListener('keydown', onKeyDown);
     return () => document.removeEventListener('keydown', onKeyDown);
     // closeDrawer only touches refs/setState, so it is stable enough here.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [drawerOpen]);
 
   // Quick theme menu: Escape closes and returns focus to its trigger.

@@ -245,7 +245,9 @@ function main() {
     }
   }
 
-  // Passages & DATA-012 (script_only with null audioPath)
+  // Passages & DATA-012: reading passages carry no audio; listening
+  // scripts must ship a generated MP3 (scripts/generate-audio.py) whose
+  // bytes match public/audio/manifest.json.
   for (const p of readingPassages) {
     if (!lessonKeys.has(p.lessonId)) {
       throw new Error(`Reading passage ${p.contentKey} missing lesson ${p.lessonId}`);
@@ -254,12 +256,37 @@ function main() {
       throw new Error(`Reading passage ${p.contentKey} unexpectedly has audioPath`);
     }
   }
+  const audioManifestPath = path.join(ROOT, 'public/audio/manifest.json');
+  const audioManifest = fs.existsSync(audioManifestPath)
+    ? (JSON.parse(fs.readFileSync(audioManifestPath, 'utf8')) as {
+        files?: Record<string, { bytes?: number; sha256?: string }>;
+      })
+    : null;
   for (const s of listeningScripts) {
     if (!lessonKeys.has(s.lessonId)) {
       throw new Error(`Listening script ${s.contentKey} missing lesson ${s.lessonId}`);
     }
-    if (s.audioStatus !== 'script_only' || s.audioPath !== null) {
-      throw new Error(`Listening script ${s.contentKey} violates DATA-012 script_only rule`);
+    const expectedPath = `/audio/listening/${s.contentKey}.mp3`;
+    if (s.audioStatus !== 'available' || s.audioPath !== expectedPath) {
+      throw new Error(
+        `Listening script ${s.contentKey} violates DATA-012 audio rule (expected available + ${expectedPath})`,
+      );
+    }
+    const absAudio = path.join(ROOT, 'public', expectedPath);
+    if (!fs.existsSync(absAudio)) {
+      throw new Error(`Listening script ${s.contentKey} missing audio file ${expectedPath}`);
+    }
+    const entry = audioManifest?.files?.[expectedPath];
+    if (!entry) {
+      throw new Error(`Listening script ${s.contentKey} missing from public/audio/manifest.json`);
+    }
+    const bytes = fs.readFileSync(absAudio);
+    if (entry.bytes !== bytes.length || entry.sha256 !== sha256(bytes.toString('binary'))) {
+      // sha256 of raw bytes: recompute with buffer hashing (text helper above hashes utf8 string)
+      const actual = crypto.createHash('sha256').update(bytes).digest('hex');
+      if (entry.sha256 !== actual || entry.bytes !== bytes.length) {
+        throw new Error(`Listening script ${s.contentKey} audio hash/size mismatch vs manifest`);
+      }
     }
   }
 

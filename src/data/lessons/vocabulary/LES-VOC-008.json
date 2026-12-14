@@ -28,6 +28,102 @@
           "romaji": "kazoku",
           "meaning_id": "keluarga",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-135",
+          "word": "父",
+          "reading": "ちち",
+          "romaji": "chichi",
+          "meaning_id": "ayah (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-137",
+          "word": "お母さん",
+          "reading": "おかあさん",
+          "romaji": "okāsan",
+          "meaning_id": "ibu (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-139",
+          "word": "姉",
+          "reading": "あね",
+          "romaji": "ane",
+          "meaning_id": "kakak perempuan (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-141",
+          "word": "妹",
+          "reading": "いもうと",
+          "romaji": "imōto",
+          "meaning_id": "adik perempuan (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-143",
+          "word": "友達",
+          "reading": "ともだち",
+          "romaji": "tomodachi",
+          "meaning_id": "teman",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-145",
+          "word": "看護師",
+          "reading": "かんごし",
+          "romaji": "kangoshi",
+          "meaning_id": "perawat",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-352",
+          "word": "祖父",
+          "reading": "そふ",
+          "romaji": "sofu",
+          "meaning_id": "kakek (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-354",
+          "word": "おじいさん",
+          "reading": "おじいさん",
+          "romaji": "ojīsan",
+          "meaning_id": "kakek (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-356",
+          "word": "両親",
+          "reading": "りょうしん",
+          "romaji": "ryōshin",
+          "meaning_id": "kedua orang tua",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-358",
+          "word": "娘",
+          "reading": "むすめ",
+          "romaji": "musume",
+          "meaning_id": "anak perempuan (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-360",
+          "word": "夫",
+          "reading": "おっと",
+          "romaji": "otto",
+          "meaning_id": "suami (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-362",
+          "word": "夫婦",
+          "reading": "ふうふ",
+          "romaji": "fūfu",
+          "meaning_id": "suami istri",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +168,54 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-014"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-135"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-137"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-139"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-141"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-143"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-145"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-352"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-354"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-356"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-358"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-360"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-362"
     }
   ],
   "prerequisites": [
@@ -82,5 +226,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "87423aec1853ed4b89db0345a801db735954b3c32c20b6d969a92b4551c9277a"
+  "contentHash": "cd6b40b7fe20d291e6c9e8cfed3a6baebbb9d3b6322f30c14b6489c625dcafcb"
 }

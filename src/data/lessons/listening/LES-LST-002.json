@@ -26,7 +26,7 @@
           "title": "Membedakan kata dan frasa",
           "type": "words",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -42,14 +42,15 @@
               "speaker": "A",
               "text": "きってを 買います。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-006.mp3"
         },
         {
           "id": "LST-007",
           "title": "Membedakan kata dan frasa (2)",
           "type": "words",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -65,14 +66,15 @@
               "speaker": "A",
               "text": "きってを 買います。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-007.mp3"
         },
         {
           "id": "LST-008",
           "title": "Membedakan kata dan frasa (3)",
           "type": "words",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -88,14 +90,15 @@
               "speaker": "A",
               "text": "きってを 買います。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-008.mp3"
         },
         {
           "id": "LST-009",
           "title": "Membedakan kata dan frasa (4)",
           "type": "words",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -111,14 +114,15 @@
               "speaker": "A",
               "text": "きってを 買います。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-009.mp3"
         },
         {
           "id": "LST-010",
           "title": "Membedakan kata dan frasa (5)",
           "type": "words",
           "level": "L1",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -134,7 +138,8 @@
               "speaker": "A",
               "text": "きってを 買います。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-010.mp3"
         }
       ]
     },
@@ -171,5 +176,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "065799c613ce03cd5cb228b25c65b59363b19a52f822737f7397437e9544c905"
+  "contentHash": "1c6a3586ef39f6799b6354396fffc2ac3fb114098ff2c78af5d981c1075534d6"
 }

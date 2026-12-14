@@ -28,6 +28,30 @@
           "romaji": "pan",
           "meaning_id": "roti",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-124",
+          "word": "朝ごはん",
+          "reading": "あさごはん",
+          "romaji": "asagohan",
+          "meaning_id": "sarapan / makan pagi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-128",
+          "word": "牛乳",
+          "reading": "ぎゅうにゅう",
+          "romaji": "gyūnyū",
+          "meaning_id": "susu",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-132",
+          "word": "肉",
+          "reading": "にく",
+          "romaji": "niku",
+          "meaning_id": "daging",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +96,18 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-024"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-124"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-128"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-132"
     }
   ],
   "prerequisites": [
@@ -82,5 +118,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "d2da45f373815251f3dfff1e6e935d470ee81fa31cfcc9aad962c100c67dbe0a"
+  "contentHash": "9adad8334b240ff8f004ebcd75d575b24b3443991a74d13fb33dcff80a6468e1"
 }

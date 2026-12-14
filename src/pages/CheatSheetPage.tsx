@@ -1,15 +1,25 @@
 import { ArrowLeft, ArrowRight, Printer, Search } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
-import { getExamplesByGrammar } from '@/src/content/contentRegistry';
+import { getExamplesByGrammar, loadGrammar } from '@/src/content/contentRegistry';
 import { searchGrammar } from '@/src/services';
 
 export default function CheatSheetPage() {
   const [query, setQuery] = useState('');
+  const [datasetsTick, setDatasetsTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void loadGrammar().then(() => {
+      if (!cancelled) setDatasetsTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   // Same registry access as GrammarPage (searchGrammar over all patterns);
   // an empty query returns every pattern.
-  const items = useMemo(() => searchGrammar(query), [query]);
+  const items = useMemo(() => searchGrammar(query), [query, datasetsTick]);
 
   return (
     <div className="space-y-6">

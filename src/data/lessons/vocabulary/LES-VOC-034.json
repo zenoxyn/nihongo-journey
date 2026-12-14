@@ -36,6 +36,190 @@
           "romaji": "genki",
           "meaning_id": "sehat / bersemangat",
           "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-211",
+          "word": "有名",
+          "reading": "ゆうめい",
+          "romaji": "yūmei",
+          "meaning_id": "terkenal",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-212",
+          "word": "簡単",
+          "reading": "かんたん",
+          "romaji": "kantan",
+          "meaning_id": "mudah / sederhana",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-407",
+          "word": "安全",
+          "reading": "あんぜん",
+          "romaji": "anzen",
+          "meaning_id": "aman",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-408",
+          "word": "便利",
+          "reading": "べんり",
+          "romaji": "benri",
+          "meaning_id": "praktis",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-409",
+          "word": "大切",
+          "reading": "たいせつ",
+          "romaji": "taisetsu",
+          "meaning_id": "penting",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-410",
+          "word": "親切",
+          "reading": "しんせつ",
+          "romaji": "shinsetsu",
+          "meaning_id": "baik hati",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-411",
+          "word": "大丈夫",
+          "reading": "だいじょうぶ",
+          "romaji": "daijōbu",
+          "meaning_id": "tidak apa-apa",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-412",
+          "word": "上手",
+          "reading": "じょうず",
+          "romaji": "jōzu",
+          "meaning_id": "mahir",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-413",
+          "word": "下手",
+          "reading": "へた",
+          "romaji": "heta",
+          "meaning_id": "tidak pandai",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-414",
+          "word": "真面目",
+          "reading": "まじめ",
+          "romaji": "majime",
+          "meaning_id": "serius",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-415",
+          "word": "立派",
+          "reading": "りっぱ",
+          "romaji": "rippa",
+          "meaning_id": "hebat",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-416",
+          "word": "丁寧",
+          "reading": "ていねい",
+          "romaji": "teinei",
+          "meaning_id": "sopan",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-417",
+          "word": "暇",
+          "reading": "ひま",
+          "romaji": "hima",
+          "meaning_id": "luang",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-418",
+          "word": "きれい",
+          "reading": "きれい",
+          "romaji": "kirei",
+          "meaning_id": "bersih",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-419",
+          "word": "危険",
+          "reading": "きけん",
+          "romaji": "kiken",
+          "meaning_id": "berbahaya",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-420",
+          "word": "自由",
+          "reading": "じゆう",
+          "romaji": "jiyū",
+          "meaning_id": "bebas",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-421",
+          "word": "素敵",
+          "reading": "すてき",
+          "romaji": "suteki",
+          "meaning_id": "bagus",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-565",
+          "word": "賑やか",
+          "reading": "にぎやか",
+          "romaji": "nigiyaka",
+          "meaning_id": "ramai",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-570",
+          "word": "滑らか",
+          "reading": "なめらか",
+          "romaji": "nameraka",
+          "meaning_id": "halus",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-584",
+          "word": "必要",
+          "reading": "ひつよう",
+          "romaji": "hitsuyō",
+          "meaning_id": "perlu",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-585",
+          "word": "丈夫",
+          "reading": "じょうぶ",
+          "romaji": "jōbu",
+          "meaning_id": "kokoh",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-586",
+          "word": "好き",
+          "reading": "すき",
+          "romaji": "suki",
+          "meaning_id": "suka",
+          "pos": "kata sifat-na"
+        },
+        {
+          "vocab_id": "VOC-587",
+          "word": "嫌い",
+          "reading": "きらい",
+          "romaji": "kirai",
+          "meaning_id": "tidak suka",
+          "pos": "kata sifat-na"
         }
       ]
     },
@@ -90,6 +274,98 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-050"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-211"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-212"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-407"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-408"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-409"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-410"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-411"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-412"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-413"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-414"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-415"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-416"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-417"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-418"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-419"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-420"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-421"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-565"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-570"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-584"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-585"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-586"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-587"
     }
   ],
   "prerequisites": [
@@ -100,5 +376,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "3abd4db8f899e47f92795f5dc95659581551e40071f30339f1ddf3ac75593302"
+  "contentHash": "93c9d2a2a63fb6c1c664f58862a67239e515d755923fb4aaf44624ff7f182bc6"
 }

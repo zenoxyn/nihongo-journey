@@ -1,0 +1,115 @@
+{
+  "voice": "ja-JP-NanamiNeural",
+  "rate": "-5%",
+  "generator": "scripts/generate-audio.py (edge-tts)",
+  "files": {
+    "/audio/listening/LST-001.mp3": {
+      "bytes": 11232,
+      "sha256": "6582ca3566f7d8ae01c359cb47028226e62a5a412d21029b32dae10c20e5ca6d"
+    },
+    "/audio/listening/LST-002.mp3": {
+      "bytes": 11232,
+      "sha256": "b5a0095c5ff670fc642e0810f51f783e25dc2c5fce60fa3353343137114106d4"
+    },
+    "/audio/listening/LST-003.mp3": {
+      "bytes": 11232,
+      "sha256": "41a85d1f35b872569456ffe2a3f738c4d1a5444dae13abb7298b4309b7aa9e80"
+    },
+    "/audio/listening/LST-004.mp3": {
+      "bytes": 11232,
+      "sha256": "6cc583624ccf062522a0478f394576aac69150589f7dbf208877134b6ee13e94"
+    },
+    "/audio/listening/LST-005.mp3": {
+      "bytes": 11232,
+      "sha256": "c10a2dfb9c2feb701d1e583b631c88edfc4044a2fd1f208ba1d6e03f6857b6e4"
+    },
+    "/audio/listening/LST-006.mp3": {
+      "bytes": 13680,
+      "sha256": "b0b80a4887385fe19ba7ded0450a30bdeddbe047ffbeaa403a3b594f2cc89829"
+    },
+    "/audio/listening/LST-007.mp3": {
+      "bytes": 13680,
+      "sha256": "d5f3b48f5cbf15775ec670414c96dd9d89c7650582d5c9d4055e58ad90a1daf6"
+    },
+    "/audio/listening/LST-008.mp3": {
+      "bytes": 13680,
+      "sha256": "e4e1656caa5e0525f404bde88ea431731f4aba726f75f0ca976e882b78c5d082"
+    },
+    "/audio/listening/LST-009.mp3": {
+      "bytes": 13680,
+      "sha256": "e88dafbcdf948415d08b7322d19fc28e52d73ea402d1a994172272ecd8e1cc2f"
+    },
+    "/audio/listening/LST-010.mp3": {
+      "bytes": 13680,
+      "sha256": "18c9db5bda534e8e6cbf199cc5209cee7b49d62bf01c37ef5dfb4c3452fd2783"
+    },
+    "/audio/listening/LST-011.mp3": {
+      "bytes": 33552,
+      "sha256": "488afa50a7718981b53954004c9b6037343e012680cc0d2283451e5361c47e38"
+    },
+    "/audio/listening/LST-012.mp3": {
+      "bytes": 33552,
+      "sha256": "1fa66f646e85f585d24a01e158d9fa719722dc27304b84f62b24461c1429e490"
+    },
+    "/audio/listening/LST-013.mp3": {
+      "bytes": 33552,
+      "sha256": "df52cfaec60d56118e121034c6d442328bd6ac7119be312fd0b772dd39778b11"
+    },
+    "/audio/listening/LST-014.mp3": {
+      "bytes": 33552,
+      "sha256": "f395cce1a66a5ed0877dab06b0bfe6f2550171be1f5892f5898807f9ee983e8c"
+    },
+    "/audio/listening/LST-015.mp3": {
+      "bytes": 33552,
+      "sha256": "ec398b88f420f7c9dc326e37f92095571b3331094b2888f913ee9258d4b4d389"
+    },
+    "/audio/listening/LST-016.mp3": {
+      "bytes": 26208,
+      "sha256": "340160c85ea3615cecd308502c7cf6e6bc52db6abcc187795a79539ecef5887b"
+    },
+    "/audio/listening/LST-017.mp3": {
+      "bytes": 26208,
+      "sha256": "72a05912d88f55eddbfb39e05c2fa791458ba4a38438dbf3794ef03d05966fef"
+    },
+    "/audio/listening/LST-018.mp3": {
+      "bytes": 26208,
+      "sha256": "e2702746968820611ac83e8d9f44415f0c629db1a92268c2f9b36ae0c3c61d8d"
+    },
+    "/audio/listening/LST-019.mp3": {
+      "bytes": 26208,
+      "sha256": "6453495bfb8adeada3ecee423c3fa772fd73579040a5e5890a7e47897df13f0d"
+    },
+    "/audio/listening/LST-020.mp3": {
+      "bytes": 34704,
+      "sha256": "5574b2de2ff64f8cc7e1ccbb1f3f5d52ffc6f5bd43f58da188882e3fa2add736"
+    },
+    "/audio/listening/LST-021.mp3": {
+      "bytes": 34704,
+      "sha256": "427c87af1f324d68b12e69fd32eeb10c963e697d61faea12789b426bdf70a504"
+    },
+    "/audio/listening/LST-022.mp3": {
+      "bytes": 34704,
+      "sha256": "e1d8f56089f46084e9e32dff3c4c8fde6c1cac9790831c9e8164d196776e9636"
+    },
+    "/audio/listening/LST-023.mp3": {
+      "bytes": 34704,
+      "sha256": "cb0fad503f3414096b60cfb767a60c826c5086a3b56d08c4b087df516082efef"
+    },
+    "/audio/listening/LST-024.mp3": {
+      "bytes": 48672,
+      "sha256": "55a1d1ebe8ffa28cce4408c7c362083f879688cc7a54a279f2d421007e5b116e"
+    },
+    "/audio/listening/LST-025.mp3": {
+      "bytes": 48672,
+      "sha256": "84f874c7fd94c56ea0953af3e1cc5fcf070a8adfa9f38f7536d2e2fba763eeff"
+    },
+    "/audio/listening/LST-026.mp3": {
+      "bytes": 48672,
+      "sha256": "53cca5bdbc3f88935b107d66ccdfe8708b73113bcbcc3d3f5c34634bbc01c049"
+    },
+    "/audio/listening/LST-027.mp3": {
+      "bytes": 48672,
+      "sha256": "160dd6ead7f20460a50104ef5ddedda43aae706fc0712b31bace44c082b6adfd"
+    }
+  }
+}

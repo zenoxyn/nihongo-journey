@@ -1,5 +1,10 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, { before } from 'node:test';
+import { loadAllDatasets } from '@/src/content/contentRegistry';
+
+before(async () => {
+  await loadAllDatasets();
+});
 import {
   createMemoryStorage,
   LocalStorageAdapter,

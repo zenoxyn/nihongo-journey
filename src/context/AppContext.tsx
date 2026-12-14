@@ -87,6 +87,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
   const [showOtherTabWarning, setShowOtherTabWarning] = useState(false);
   const otherTabDismissedAtRef = useRef(0);
+  const [showUpdateBanner, setShowUpdateBanner] = useState(false);
+  const updateRegistrationRef = useRef<ServiceWorkerRegistration | null>(null);
+  const updateAcceptedRef = useRef(false);
 
   const resolvedTheme: 'light' | 'dark' =
     settings.theme === 'dark' || (settings.theme === 'system' && systemPrefersDark)
@@ -147,6 +150,52 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     otherTabDismissedAtRef.current = Date.now();
   }, []);
 
+  // Service-worker update prompt: a new worker is waiting. Accepting sends
+  // SKIP_WAITING; the controllerchange listener then reloads exactly once.
+  useEffect(() => {
+    if (typeof window === 'undefined' || !('serviceWorker' in navigator)) return;
+    const onUpdate = (e: Event) => {
+      const detail = (e as CustomEvent<{ registration?: ServiceWorkerRegistration }>).detail;
+      if (detail?.registration) updateRegistrationRef.current = detail.registration;
+      setShowUpdateBanner(true);
+    };
+    const onControllerChange = () => {
+      if (updateAcceptedRef.current) window.location.reload();
+    };
+    window.addEventListener('nihongo:update-available', onUpdate);
+    navigator.serviceWorker.addEventListener('controllerchange', onControllerChange);
+    return () => {
+      window.removeEventListener('nihongo:update-available', onUpdate);
+      navigator.serviceWorker.removeEventListener('controllerchange', onControllerChange);
+    };
+  }, []);
+
+  const acceptSwUpdate = useCallback(() => {
+    updateAcceptedRef.current = true;
+    setShowUpdateBanner(false);
+    const worker =
+      updateRegistrationRef.current?.waiting ?? updateRegistrationRef.current?.installing;
+    worker?.postMessage({ type: 'SKIP_WAITING' });
+  }, []);
+
+  // Storage hydration gate: the IndexedDB-hybrid backend preloads any
+  // overflowed keys asynchronously; children must not read/write user
+  // data until that (and boot migrations/journal recovery) finished.
+  // Synchronous backends resolve immediately, so this is a no-op there.
+  const [storageReady, setStorageReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void storage.ready.then(() => {
+      if (!cancelled) {
+        setSettings(services.settings.getSettings());
+        setStorageReady(true);
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [storage, services]);
+
   const updateSettings = useCallback(
     (patch: Partial<UserSettings>) => {
       try {
@@ -200,6 +249,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     return services.review.getDueCounts(new Date().toISOString(), settings.timezone).dueNow;
   }, [services, settings.timezone, revision]);
 
+  if (!storageReady) {
+    return (
+      <div
+        role="status"
+        aria-live="polite"
+        aria-busy="true"
+        className="theme-card p-8 text-center text-sm text-[var(--color-muted)] m-4"
+      >
+        Memuat data belajar...
+      </div>
+    );
+  }
+
   const value: AppContextValue = {
     storage,
     storageIsPersistent,
@@ -243,6 +305,32 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
             className="px-3 py-1.5 rounded-md font-medium text-[var(--color-text-secondary)]"
           >
             Tutup
+          </button>
+        </div>
+      ) : null}
+      {showUpdateBanner ? (
+        <div
+          role="alert"
+          className="flex flex-wrap items-center gap-2 px-4 py-2.5 text-xs sm:text-sm border-b border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text)]"
+        >
+          <span className="flex-1 min-w-[200px]">
+            Versi baru aplikasi tersedia. Muat ulang untuk menggunakannya — progres belajarmu
+            aman tersimpan.
+          </span>
+          <button
+            type="button"
+            onClick={acceptSwUpdate}
+            className="px-3 py-1.5 rounded-md border border-[var(--color-border)] font-medium"
+          >
+            Muat ulang
+          </button>
+          <button
+            type="button"
+            onClick={() => setShowUpdateBanner(false)}
+            aria-label="Tutup"
+            className="px-3 py-1.5 rounded-md font-medium text-[var(--color-text-secondary)]"
+          >
+            Nanti
           </button>
         </div>
       ) : null}

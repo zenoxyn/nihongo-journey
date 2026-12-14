@@ -28,6 +28,150 @@
           "romaji": "takai",
           "meaning_id": "tinggi / mahal",
           "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-203",
+          "word": "安い",
+          "reading": "やすい",
+          "romaji": "yasui",
+          "meaning_id": "murah",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-206",
+          "word": "暑い",
+          "reading": "あつい",
+          "romaji": "atsui",
+          "meaning_id": "panas (udara)",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-209",
+          "word": "忙しい",
+          "reading": "いそがしい",
+          "romaji": "isogashii",
+          "meaning_id": "sibuk",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-388",
+          "word": "黒い",
+          "reading": "くろい",
+          "romaji": "kuroi",
+          "meaning_id": "hitam",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-391",
+          "word": "明るい",
+          "reading": "あかるい",
+          "romaji": "akarui",
+          "meaning_id": "terang",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-394",
+          "word": "狭い",
+          "reading": "せまい",
+          "romaji": "semai",
+          "meaning_id": "sempit",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-397",
+          "word": "速い",
+          "reading": "はやい",
+          "romaji": "hayai",
+          "meaning_id": "cepat",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-400",
+          "word": "弱い",
+          "reading": "よわい",
+          "romaji": "yowai",
+          "meaning_id": "lemah",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-403",
+          "word": "易しい",
+          "reading": "やさしい",
+          "romaji": "yasashii",
+          "meaning_id": "mudah",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-406",
+          "word": "嬉しい",
+          "reading": "うれしい",
+          "romaji": "ureshii",
+          "meaning_id": "senang",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-560",
+          "word": "辛い",
+          "reading": "からい",
+          "romaji": "karai",
+          "meaning_id": "pedas",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-563",
+          "word": "多い",
+          "reading": "おおい",
+          "romaji": "ōi",
+          "meaning_id": "banyak",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-567",
+          "word": "しょっぱい",
+          "reading": "しょっぱい",
+          "romaji": "shoppai",
+          "meaning_id": "asin",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-571",
+          "word": "苦しい",
+          "reading": "くるしい",
+          "romaji": "kurushii",
+          "meaning_id": "sesak",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-574",
+          "word": "うるさい",
+          "reading": "うるさい",
+          "romaji": "urusai",
+          "meaning_id": "berisik",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-577",
+          "word": "深い",
+          "reading": "ふかい",
+          "romaji": "fukai",
+          "meaning_id": "dalam",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-580",
+          "word": "短い",
+          "reading": "みじかい",
+          "romaji": "mijikai",
+          "meaning_id": "pendek",
+          "pos": "kata sifat-i"
+        },
+        {
+          "vocab_id": "VOC-583",
+          "word": "悲しい",
+          "reading": "かなしい",
+          "romaji": "kanashii",
+          "meaning_id": "sedih",
+          "pos": "kata sifat-i"
         }
       ]
     },
@@ -72,6 +216,78 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-040"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-203"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-206"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-209"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-388"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-391"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-394"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-397"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-400"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-403"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-406"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-560"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-563"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-567"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-571"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-574"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-577"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-580"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-583"
     }
   ],
   "prerequisites": [
@@ -82,5 +298,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "acda2215348a7786e1be38645b4db2df87398f47ea4a65cae3b847b58585af25"
+  "contentHash": "ff4e768d9dcf333f1f9e33439144ac9a804f252beb95bfb3cc3aad1f4c8614e4"
 }

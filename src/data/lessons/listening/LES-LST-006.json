@@ -26,7 +26,7 @@
           "title": "Menentukan maksud pembicara",
           "type": "dialogue",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -42,14 +42,15 @@
               "speaker": "A",
               "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-024.mp3"
         },
         {
           "id": "LST-025",
           "title": "Menentukan maksud pembicara (2)",
           "type": "dialogue",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -65,14 +66,15 @@
               "speaker": "A",
               "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-025.mp3"
         },
         {
           "id": "LST-026",
           "title": "Menentukan maksud pembicara (3)",
           "type": "dialogue",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -88,14 +90,15 @@
               "speaker": "A",
               "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-026.mp3"
         },
         {
           "id": "LST-027",
           "title": "Menentukan maksud pembicara (4)",
           "type": "dialogue",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -111,7 +114,8 @@
               "speaker": "A",
               "text": "A：今日いっしょに図書館へ行きませんか。B：すみません、今日は用事があります。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-027.mp3"
         }
       ]
     },
@@ -148,5 +152,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "db31b1c7db800123db5046b4e9d5ad9d750b4fefef3278d72489e5f328e9ff23"
+  "contentHash": "c225b64ed2e5ed2ec5fcff9bb3b98fe2e7560c055210c940562603b1636acbec"
 }

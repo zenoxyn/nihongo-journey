@@ -1,5 +1,5 @@
 import { CheckCircle2, Eye, Layers, RefreshCw, RotateCw, Shuffle } from 'lucide-react';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
@@ -10,6 +10,7 @@ import {
   getKanaById,
   getKanjiById,
   getVocabularyById,
+  loadAllDatasets,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { hasJapaneseText, shuffleItems } from '@/src/services';
@@ -60,10 +61,20 @@ export default function ReviewPage() {
   const [showAnswer, setShowAnswer] = useState(false);
   const [cardShownAt, setCardShownAt] = useState<number>(() => Date.now());
   const [ratedCount, setRatedCount] = useState(0);
+  const [datasetsReady, setDatasetsReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    void loadAllDatasets().then(() => {
+      if (!cancelled) setDatasetsReady(true);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const nowUtc = new Date().toISOString();
   const dueCounts = services.review.getDueCounts(nowUtc, settings.timezone);
-  const dueQueue = useMemo(() => services.review.getDueQueue(nowUtc), [services, revision, nowUtc]);
+  const dueQueue = useMemo(() => services.review.getDueQueue(nowUtc), [services, nowUtc]);
 
   const activeQueue = sessionCards ?? dueQueue;
   const currentCard = activeQueue[cursor];
@@ -212,6 +223,14 @@ export default function ReviewPage() {
       meaning: 'Item review',
     };
   };
+
+  if (!datasetsReady) {
+    return (
+      <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)] max-w-3xl mx-auto">
+        Memuat materi review...
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-4 sm:space-y-6 max-w-3xl mx-auto">

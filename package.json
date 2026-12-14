@@ -11,8 +11,11 @@
     "build": "vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit",
-    "test": "tsx --test src/services/__tests__/*.test.ts src/theme/__tests__/*.test.ts"
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src e2e scripts/validate-content.ts",
+    "test": "tsx --test src/services/__tests__/*.test.ts src/theme/__tests__/*.test.ts",
+    "test:component": "tsx --test src/components/__tests__/*.test.tsx",
+    "bundle:check": "node scripts/check-bundle.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
@@ -28,12 +31,19 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",
+    "@types/jsdom": "^30.0.0",
     "@types/node": "^22.14.0",
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.1",
     "autoprefixer": "^10.4.21",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "jsdom": "^29.1.1",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.21.0",
-    "typescript": "^7.0.2"
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0"
   }
 }

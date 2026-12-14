@@ -39,11 +39,14 @@ function katakanaToHiragana(text: string): string {
 }
 
 /**
- * Gloss dictionary index, built once from the vocabulary + kanji datasets.
- * Vocabulary surfaces come first so compound words win over single kanji.
- * Kanji readings prefer the (hiragana) kun'yomi with okurigana dots removed.
+ * Gloss dictionary index, built lazily once the vocabulary + kanji
+ * datasets have loaded (LessonPage preloads them). Vocabulary surfaces
+ * come first so compound words win over single kanji. Kanji readings
+ * prefer the (hiragana) kun'yomi with okurigana dots removed.
  */
-const glossIndex: GlossIndex = (() => {
+let cachedGlossIndex: GlossIndex | null = null;
+function getGlossIndex(): GlossIndex {
+  if (cachedGlossIndex) return cachedGlossIndex;
   const entries: GlossDictEntry[] = [];
   for (const entry of vocabularyList) {
     const surfaces = [...new Set([entry.kanjiForm, entry.word].filter(Boolean) as string[])];
@@ -60,8 +63,11 @@ const glossIndex: GlossIndex = (() => {
       meaningId: entry.meaningId,
     });
   }
-  return buildGlossIndex(entries);
-})();
+  const built = buildGlossIndex(entries);
+  // Only cache once datasets are actually in (avoid caching an empty index).
+  if (vocabularyList.length > 0) cachedGlossIndex = built;
+  return built;
+}
 
 export function LessonBlocksRenderer({ blocks }: { blocks: LessonBlock[] }) {
   const showStrokeAttribution = blocksContainStrokeDiagram(blocks);
@@ -334,7 +340,9 @@ function BlockBody({ block }: { block: LessonBlock }) {
     );
   }
 
-  // main_material
+  // main_material — payload shapes vary per block kind (kana/kanji/vocab/
+  // grammar/passages) and are validated as JSON content upstream.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const items = Array.isArray(payload) ? (payload as Array<Record<string, any>>) : [];
   if (items.length === 0) {
     return (
@@ -615,6 +623,8 @@ function PassageCard({
   passage: p,
   index,
 }: {
+  // Lesson payload passages are untyped JSON from content authoring.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   passage: Record<string, any>;
   index: number;
 }) {
@@ -655,7 +665,7 @@ function PassageCard({
           <BookOpen className="w-4 h-4 text-[var(--color-primary)] shrink-0" />
           <span>{String(p.title)}</span>
         </h3>
-        {p.audio_status !== 'script_only' && segments.length > 0 && (
+        {!p.audio_path && p.audio_status !== 'script_only' && segments.length > 0 && (
           <SpeechButton
             speechId={passageKey}
             text={passageLines.map((l) => String(l.japanese ?? '')).join('。')}
@@ -665,14 +675,22 @@ function PassageCard({
         )}
       </div>
 
-      {p.audio_status === 'script_only' && segments.length > 0 && (
+      {p.audio_path && segments.length > 0 && (
+        <ListeningAudioPlayer
+          speechId={passageKey}
+          segments={segments}
+          audioPath={String(p.audio_path)}
+          compact
+        />
+      )}
+      {!p.audio_path && p.audio_status === 'script_only' && segments.length > 0 && (
         <ListeningAudioPlayer speechId={passageKey} segments={segments} compact />
       )}
 
       <div className="space-y-2.5">
         {passageLines.map((line, li) => {
           const japanese = String(line.japanese ?? '');
-          const glossSegments = glossEnabled ? segmentGloss(japanese, glossIndex) : [];
+          const glossSegments = glossEnabled ? segmentGloss(japanese, getGlossIndex()) : [];
           const hasGloss = glossSegments.some((s) => s.gloss);
           const lineActiveGloss =
             activeGloss?.lineIndex === li ? activeGloss : null;

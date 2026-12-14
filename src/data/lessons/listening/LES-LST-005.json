@@ -26,7 +26,7 @@
           "title": "Informasi kereta ke Tokyo",
           "type": "announcement",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -42,14 +42,15 @@
               "speaker": "A",
               "text": "次の電車は東京行きです。三番線から出ます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-020.mp3"
         },
         {
           "id": "LST-021",
           "title": "Informasi kereta ke Tokyo (2)",
           "type": "announcement",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -65,14 +66,15 @@
               "speaker": "A",
               "text": "次の電車は東京行きです。三番線から出ます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-021.mp3"
         },
         {
           "id": "LST-022",
           "title": "Informasi kereta ke Tokyo (3)",
           "type": "announcement",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -88,14 +90,15 @@
               "speaker": "A",
               "text": "次の電車は東京行きです。三番線から出ます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-022.mp3"
         },
         {
           "id": "LST-023",
           "title": "Informasi kereta ke Tokyo (4)",
           "type": "announcement",
           "level": "L3",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -111,7 +114,8 @@
               "speaker": "A",
               "text": "次の電車は東京行きです。三番線から出ます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-023.mp3"
         }
       ]
     },
@@ -148,5 +152,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "b797e2c5821fcbcb7bf1711d88c03ab2043bd910f9e5c86c229d0a741978b670"
+  "contentHash": "ec14a42bfe45cd187c3b1f1376e125d40bafe50ef20ba629290a25daf753327f"
 }

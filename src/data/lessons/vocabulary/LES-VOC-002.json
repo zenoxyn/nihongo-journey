@@ -44,6 +44,182 @@
           "romaji": "sumimasen",
           "meaning_id": "maaf / permisi",
           "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-214",
+          "word": "ごめんなさい",
+          "reading": "ごめんなさい",
+          "romaji": "gomennasai",
+          "meaning_id": "maaf (sopan)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-216",
+          "word": "よろしくお願いします",
+          "reading": "よろしくおねがいします",
+          "romaji": "yoroshiku onegaishimasu",
+          "meaning_id": "mohon bantuannya / senang berkenalan",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-218",
+          "word": "いただきます",
+          "reading": "いただきます",
+          "romaji": "itadakimasu",
+          "meaning_id": "selamat makan (sebelum makan)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-220",
+          "word": "おやすみなさい",
+          "reading": "おやすみなさい",
+          "romaji": "oyasuminasai",
+          "meaning_id": "selamat tidur",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-451",
+          "word": "またね",
+          "reading": "またね",
+          "romaji": "matane",
+          "meaning_id": "sampai jumpa lagi (akrab)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-453",
+          "word": "いらっしゃいませ",
+          "reading": "いらっしゃいませ",
+          "romaji": "irasshaimase",
+          "meaning_id": "selamat datang (di toko)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-455",
+          "word": "失礼します",
+          "reading": "しつれいします",
+          "romaji": "shitsureishimasu",
+          "meaning_id": "permisi",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-547",
+          "word": "また明日",
+          "reading": "またあした",
+          "romaji": "matāshita",
+          "meaning_id": "sampai besok lagi",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-549",
+          "word": "お疲れ様です",
+          "reading": "おつかれさまです",
+          "romaji": "otsukaresamadesu",
+          "meaning_id": "terima kasih atas kerja kerasnya",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-551",
+          "word": "どういたしまして",
+          "reading": "どういたしまして",
+          "romaji": "dōitashimashite",
+          "meaning_id": "sama-sama",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-553",
+          "word": "お大事に",
+          "reading": "おだいじに",
+          "romaji": "odaijini",
+          "meaning_id": "semoga lekas sembuh",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-555",
+          "word": "ただいま",
+          "reading": "ただいま",
+          "romaji": "tadaima",
+          "meaning_id": "saya sudah pulang",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-557",
+          "word": "久しぶりです",
+          "reading": "ひさしぶりです",
+          "romaji": "hisashiburidesu",
+          "meaning_id": "sudah lama tidak bertemu",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-705",
+          "word": "いいえ",
+          "reading": "いいえ",
+          "romaji": "iie",
+          "meaning_id": "tidak",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-707",
+          "word": "ごめん",
+          "reading": "ごめん",
+          "romaji": "gomen",
+          "meaning_id": "maaf (akrab)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-709",
+          "word": "お疲れ様でした",
+          "reading": "おつかれさまでした",
+          "romaji": "otsukaresamadeshita",
+          "meaning_id": "terima kasih atas kerja kerasnya (sesudah selesai)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-711",
+          "word": "頑張ってください",
+          "reading": "がんばってください",
+          "romaji": "ganbattekudasai",
+          "meaning_id": "semangat ya / lakukan yang terbaik",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-713",
+          "word": "気をつけて",
+          "reading": "きをつけて",
+          "romaji": "kiotsukete",
+          "meaning_id": "hati-hati ya",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-715",
+          "word": "じゃあね",
+          "reading": "じゃあね",
+          "romaji": "jāne",
+          "meaning_id": "sampai jumpa ya (akrab)",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-717",
+          "word": "また今度",
+          "reading": "またこんど",
+          "romaji": "matakondo",
+          "meaning_id": "sampai lain kali",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-719",
+          "word": "そうですね",
+          "reading": "そうですね",
+          "romaji": "sōdesune",
+          "meaning_id": "iya ya / betul juga ya",
+          "pos": "ungkapan"
+        },
+        {
+          "vocab_id": "VOC-721",
+          "word": "もちろん",
+          "reading": "もちろん",
+          "romaji": "mochiron",
+          "meaning_id": "tentu saja",
+          "pos": "ungkapan"
         }
       ]
     },
@@ -108,6 +284,94 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-006"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-214"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-216"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-218"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-220"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-451"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-453"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-455"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-547"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-549"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-551"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-553"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-555"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-557"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-705"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-707"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-709"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-711"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-713"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-715"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-717"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-719"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-721"
     }
   ],
   "prerequisites": [
@@ -118,5 +382,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "3e5e66a0318c70e313944618fa4c594d9f7bca7f735b8b88c267df2852e3c37d"
+  "contentHash": "29d216b488fabde2d757d8a0746c784cf2b24c2eb674e326343627aacc84e13b"
 }

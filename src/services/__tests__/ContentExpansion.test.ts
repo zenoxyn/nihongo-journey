@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import test from 'node:test';
-import { vocabularyList } from '@/src/content/contentRegistry';
+import test, { before } from 'node:test';
+import { loadAllDatasets, vocabularyList } from '@/src/content/contentRegistry';
 import verbsJson from '../../data/datasets/verbs/verbs-n5.json';
 
 interface VerbDatasetEntry {
@@ -12,6 +12,10 @@ interface VerbDatasetEntry {
 }
 
 const verbs = verbsJson as unknown as VerbDatasetEntry[];
+
+before(async () => {
+  await loadAllDatasets();
+});
 
 test('[Ekspansi kata kerja] setiap kata di dataset konjugasi verbs-n5 ada di kamus kosakata', () => {
   const vocabWords = new Set(vocabularyList.map((v) => v.word));

@@ -16,6 +16,7 @@ import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
   getFlashcardQuestionsForLesson,
   getLessonById,
+  loadAssessmentsForLesson,
   loadQuestionsForLesson,
 } from '@/src/content/contentRegistry';
 import type { Question } from '@/src/types/content';
@@ -50,7 +51,10 @@ export default function LessonFlashcardsPage() {
 
     const load = async () => {
       try {
-        await loadQuestionsForLesson(lessonId);
+        await Promise.all([
+          loadQuestionsForLesson(lessonId),
+          loadAssessmentsForLesson(lessonId),
+        ]);
       } catch {
         if (!cancelled) {
           showToast('Gagal memuat flashcard lesson ini. Coba lagi.', 'error');

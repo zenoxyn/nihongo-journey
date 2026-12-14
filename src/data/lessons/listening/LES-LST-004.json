@@ -26,7 +26,7 @@
           "title": "Aktivitas pagi hari",
           "type": "monologue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -42,14 +42,15 @@
               "speaker": "A",
               "text": "毎朝六時に起きて、コーヒーを飲みます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-016.mp3"
         },
         {
           "id": "LST-017",
           "title": "Aktivitas pagi hari (2)",
           "type": "monologue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -65,14 +66,15 @@
               "speaker": "A",
               "text": "毎朝六時に起きて、コーヒーを飲みます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-017.mp3"
         },
         {
           "id": "LST-018",
           "title": "Aktivitas pagi hari (3)",
           "type": "monologue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -88,14 +90,15 @@
               "speaker": "A",
               "text": "毎朝六時に起きて、コーヒーを飲みます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-018.mp3"
         },
         {
           "id": "LST-019",
           "title": "Aktivitas pagi hari (4)",
           "type": "monologue",
           "level": "L2",
-          "audio_status": "script_only",
+          "audio_status": "available",
           "lines": [
             {
               "speaker": "A",
@@ -111,7 +114,8 @@
               "speaker": "A",
               "text": "毎朝六時に起きて、コーヒーを飲みます。"
             }
-          ]
+          ],
+          "audio_path": "/audio/listening/LST-019.mp3"
         }
       ]
     },
@@ -148,5 +152,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "1be4f93c2879ca0f6e40fbb9ba0ceaeec53667cb353ca97423bdef9bfe181cd7"
+  "contentHash": "c7ab6963372c1298c5ab746cb803f7cb780163e44df2b9a4592141865f8df907"
 }

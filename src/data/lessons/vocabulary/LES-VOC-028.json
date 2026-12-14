@@ -28,6 +28,238 @@
           "romaji": "nomu",
           "meaning_id": "minum",
           "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-185",
+          "word": "起きる",
+          "reading": "おきる",
+          "romaji": "okiru",
+          "meaning_id": "bangun",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-189",
+          "word": "話す",
+          "reading": "はなす",
+          "romaji": "hanasu",
+          "meaning_id": "berbicara / bercakap-cakap",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-193",
+          "word": "買う",
+          "reading": "かう",
+          "romaji": "kau",
+          "meaning_id": "membeli",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-197",
+          "word": "洗う",
+          "reading": "あらう",
+          "romaji": "arau",
+          "meaning_id": "mencuci",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-221",
+          "word": "教える",
+          "reading": "おしえる",
+          "romaji": "oshieru",
+          "meaning_id": "mengajar",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-225",
+          "word": "閉める",
+          "reading": "しめる",
+          "romaji": "shimeru",
+          "meaning_id": "menutup",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-229",
+          "word": "増える",
+          "reading": "ふえる",
+          "romaji": "fueru",
+          "meaning_id": "bertambah",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-233",
+          "word": "覚える",
+          "reading": "おぼえる",
+          "romaji": "oboeru",
+          "meaning_id": "menghafal / mengingat",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-237",
+          "word": "生まれる",
+          "reading": "うまれる",
+          "romaji": "umareru",
+          "meaning_id": "lahir",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-241",
+          "word": "決める",
+          "reading": "きめる",
+          "romaji": "kimeru",
+          "meaning_id": "memutuskan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-245",
+          "word": "思う",
+          "reading": "おもう",
+          "romaji": "omō",
+          "meaning_id": "berpikir / merasa",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-249",
+          "word": "笑う",
+          "reading": "わらう",
+          "romaji": "warau",
+          "meaning_id": "tertawa",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-253",
+          "word": "置く",
+          "reading": "おく",
+          "romaji": "oku",
+          "meaning_id": "meletakkan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-257",
+          "word": "注ぐ",
+          "reading": "そそぐ",
+          "romaji": "sosogu",
+          "meaning_id": "menuangkan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-261",
+          "word": "返す",
+          "reading": "かえす",
+          "romaji": "kaesu",
+          "meaning_id": "mengembalikan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-265",
+          "word": "立つ",
+          "reading": "たつ",
+          "romaji": "tatsu",
+          "meaning_id": "berdiri",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-269",
+          "word": "死ぬ",
+          "reading": "しぬ",
+          "romaji": "shinu",
+          "meaning_id": "meninggal / mati",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-273",
+          "word": "住む",
+          "reading": "すむ",
+          "romaji": "sumu",
+          "meaning_id": "tinggal",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-277",
+          "word": "走る",
+          "reading": "はしる",
+          "romaji": "hashiru",
+          "meaning_id": "berlari",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-281",
+          "word": "取る",
+          "reading": "とる",
+          "romaji": "toru",
+          "meaning_id": "mengambil",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-459",
+          "word": "乗る",
+          "reading": "のる",
+          "romaji": "noru",
+          "meaning_id": "menaiki kendaraan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-463",
+          "word": "始まる",
+          "reading": "はじまる",
+          "romaji": "hajimaru",
+          "meaning_id": "dimulai",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-467",
+          "word": "楽しむ",
+          "reading": "たのしむ",
+          "romaji": "tanoshimu",
+          "meaning_id": "menikmati",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-471",
+          "word": "渡る",
+          "reading": "わたる",
+          "romaji": "wataru",
+          "meaning_id": "menyeberang",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-475",
+          "word": "座る",
+          "reading": "すわる",
+          "romaji": "suwaru",
+          "meaning_id": "duduk",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-479",
+          "word": "居る",
+          "reading": "いる",
+          "romaji": "iru",
+          "meaning_id": "ada (orang atau hewan)",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-483",
+          "word": "続ける",
+          "reading": "つづける",
+          "romaji": "tsuzukeru",
+          "meaning_id": "melanjutkan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-487",
+          "word": "入れる",
+          "reading": "いれる",
+          "romaji": "ireru",
+          "meaning_id": "memasukkan",
+          "pos": "kata kerja"
+        },
+        {
+          "vocab_id": "VOC-491",
+          "word": "まとめる",
+          "reading": "まとめる",
+          "romaji": "matomeru",
+          "meaning_id": "merangkum",
+          "pos": "kata kerja"
         }
       ]
     },
@@ -72,6 +304,122 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-035"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-185"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-189"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-193"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-197"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-221"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-225"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-229"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-233"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-237"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-241"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-245"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-249"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-253"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-257"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-261"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-265"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-269"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-273"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-277"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-281"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-459"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-463"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-467"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-471"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-475"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-479"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-483"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-487"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-491"
     }
   ],
   "prerequisites": [
@@ -82,5 +430,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "d03bda0b8df229c38dca0803c2a9489293e92cefbcbc7ac1347509c556e494d5"
+  "contentHash": "ef0427d50f5e977d602f7b1a6188c07c638f01dad8210fac8672ad8081ea541d"
 }

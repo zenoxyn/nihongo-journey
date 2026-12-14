@@ -684,6 +684,126 @@
           "romaji": "jimusho",
           "meaning_id": "kantor",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-160",
+          "word": "レストラン",
+          "reading": "レストラン",
+          "romaji": "resutoran",
+          "meaning_id": "restoran",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-161",
+          "word": "病院",
+          "reading": "びょういん",
+          "romaji": "byōin",
+          "meaning_id": "rumah sakit",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-164",
+          "word": "郵便局",
+          "reading": "ゆうびんきょく",
+          "romaji": "yūbinkyoku",
+          "meaning_id": "kantor pos",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-167",
+          "word": "タクシー",
+          "reading": "タクシー",
+          "romaji": "takushī",
+          "meaning_id": "taksi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-169",
+          "word": "車",
+          "reading": "くるま",
+          "romaji": "kuruma",
+          "meaning_id": "mobil",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-173",
+          "word": "山",
+          "reading": "やま",
+          "romaji": "yama",
+          "meaning_id": "gunung",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-174",
+          "word": "海",
+          "reading": "うみ",
+          "romaji": "umi",
+          "meaning_id": "laut",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-175",
+          "word": "川",
+          "reading": "かわ",
+          "romaji": "kawa",
+          "meaning_id": "sungai",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-176",
+          "word": "犬",
+          "reading": "いぬ",
+          "romaji": "inu",
+          "meaning_id": "anjing",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-177",
+          "word": "鳥",
+          "reading": "とり",
+          "romaji": "tori",
+          "meaning_id": "burung",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-178",
+          "word": "馬",
+          "reading": "うま",
+          "romaji": "uma",
+          "meaning_id": "kuda",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-179",
+          "word": "耳",
+          "reading": "みみ",
+          "romaji": "mimi",
+          "meaning_id": "telinga",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-180",
+          "word": "口",
+          "reading": "くち",
+          "romaji": "kuchi",
+          "meaning_id": "mulut",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-181",
+          "word": "手",
+          "reading": "て",
+          "romaji": "te",
+          "meaning_id": "tangan",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-182",
+          "word": "足",
+          "reading": "あし",
+          "romaji": "ashi",
+          "meaning_id": "kaki",
+          "pos": "kata benda"
         }
       ]
     },
@@ -1070,6 +1190,66 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-644"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-160"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-161"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-164"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-167"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-169"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-173"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-174"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-175"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-176"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-177"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-178"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-179"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-180"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-181"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-182"
     }
   ],
   "prerequisites": [],
@@ -1078,5 +1258,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "e6ceae5bf40948e4f4e5afc96c34e69a757470be0c4f2e9c3025dbbfb5944dfa"
+  "contentHash": "c10a486bb956fd95028d496812bda346fb93365cce7585315089c7668e7ff34a"
 }

@@ -17,8 +17,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-001.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -26,7 +26,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "a70bd5a77c17b956afc6725c8c485bf6f433832a60260ce209dfde7ee7eb67d2"
+    "contentHash": "868f0bfbb5d918c9763c09ab405b7e646eba326d0fae31894d77b1f7d04e9565"
   },
   {
     "contentKey": "LST-002",
@@ -46,8 +46,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-002.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -55,7 +55,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "1d121aa757115857c205289da1b8e0c2e0390912fd466ee1c3f06c4f0b65a536"
+    "contentHash": "b32fb2280d1b34ecd9b2ca5d6805904fc0c97003f0fc51325294aa5aa8f570ad"
   },
   {
     "contentKey": "LST-003",
@@ -75,8 +75,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-003.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -84,7 +84,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "b8197d0c9490f483b5bd022b0ad4297ab35480e722a216c7b4e94653f5652d92"
+    "contentHash": "cb60d5ba3427b77e538fc6b5d07a18c6ef0eba4b19c00e7c375aebddae3fa21d"
   },
   {
     "contentKey": "LST-004",
@@ -104,8 +104,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-004.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -113,7 +113,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "5fbd023429e235eca99df6239aa24e86b465cdf37756ba2382f60c8e4b2614ae"
+    "contentHash": "5dad863a9f856c13e7066e89957967081436d5222fd06ed91ac219b4c11d0009"
   },
   {
     "contentKey": "LST-005",
@@ -133,8 +133,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-005.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -142,7 +142,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "62a5d283e98addc79d39b959be0064bcdc301f39af530295c6ee8b6701c42a15"
+    "contentHash": "1f87e73105eb1be9566208236e5f9c68c660e931ad7ec496ee7117b6b75af018"
   },
   {
     "contentKey": "LST-006",
@@ -162,8 +162,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-006.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -171,7 +171,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "43f0e47c4517d36feee38fe1ceac6c9212d5b4c0550b2110d7e73eb5b83bc2e4"
+    "contentHash": "03acfadb76efde9128e932cbfe8b6ad8c620f26ccdec9dccced42182b587fbc8"
   },
   {
     "contentKey": "LST-007",
@@ -191,8 +191,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-007.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -200,7 +200,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "604c6b5dc77d47b1aa366bd45b24ecde64804380ba751274fed9051cb74f0020"
+    "contentHash": "995c1d4f879dd0e1528ff3369b62b95b721dde3a7c042b25f81cdf956ce5f8bc"
   },
   {
     "contentKey": "LST-008",
@@ -220,8 +220,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-008.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -229,7 +229,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "2137910f6e7cae5ea9515a1edbaf5719d218710b957a14a4e5ac241fe07d1bbe"
+    "contentHash": "51e6c44f671fe9b6c300153f6fdb16c633e131de2d78b4d64528a3a8c03470a1"
   },
   {
     "contentKey": "LST-009",
@@ -249,8 +249,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-009.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -258,7 +258,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "151ddaa85381df9a36544914b0b7ab5278bb87784df36f6c28a0cc2cc6bb1731"
+    "contentHash": "acb4d44239f58548bc8af03420f8bfd7033a586838a265c65bf715650a815d5b"
   },
   {
     "contentKey": "LST-010",
@@ -278,8 +278,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-010.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -287,7 +287,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "423428278541223156a6068dcd2eda4ce974fbdc4771b4f23bd924c05a6f2ba8"
+    "contentHash": "17f4150d72064f746bce7827e648b800d40c3fbd2a83679a7851e7aeee31d41f"
   },
   {
     "contentKey": "LST-011",
@@ -307,8 +307,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-011.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -316,7 +316,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "86091fffa6cb63984a789f3ec58fc3eaa657c4c54e92340e016fc420b094173c"
+    "contentHash": "4ac37e1da1bc1306eb40c298a2777387271047a78f571bb17be8e0a05468e349"
   },
   {
     "contentKey": "LST-012",
@@ -336,8 +336,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-012.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -345,7 +345,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "aad21b993b613c526efa59ce96a37c7a4a03ddc512302d2898d576fdafc4621c"
+    "contentHash": "22da51a49159b0e145b9f342fd9e5c09e87b626e1216986fcbbd1b800f5a77c2"
   },
   {
     "contentKey": "LST-013",
@@ -365,8 +365,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-013.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -374,7 +374,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "5fb9fbd980cba8e33de125fad73aa786a801453dd4e7655b2e58e8f7f083d41d"
+    "contentHash": "88e00d53bb7c66871126f26a2ae96e8902886408f4e50ec0a69a458be2ae5283"
   },
   {
     "contentKey": "LST-014",
@@ -394,8 +394,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-014.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -403,7 +403,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "e16bdc6ac180367c5cbd99188f26afdfd557418eaa7bd9a3147cd22599a47d02"
+    "contentHash": "d328142fccc07a307c905eb11e75ffb224b0a443e2f99e998afa77bdde9eacfc"
   },
   {
     "contentKey": "LST-015",
@@ -423,8 +423,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-015.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -432,7 +432,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "a51f1be485f2be80d29622e9231187a43906a3c31bd3f7e38e63c01f445045d6"
+    "contentHash": "a101934d34f12269d1145939c1ccdbdbbd590bb424bc7c9fca509b8084ac7886"
   },
   {
     "contentKey": "LST-016",
@@ -452,8 +452,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-016.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -461,7 +461,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "10b0abefe8700a6c8fc531cdddf989371e53fb1c48f37ab18265941ff3d9ffde"
+    "contentHash": "3bed2fa37d53cdd0226aa41aa494972cd82995e5cdf980956816b9f8f1db1350"
   },
   {
     "contentKey": "LST-017",
@@ -481,8 +481,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-017.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -490,7 +490,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "9e34a23205198a607977b3cd076ab7d44418e86bfe870a13d1407ad885a9fd65"
+    "contentHash": "e59237c13a0bfd8c3141ad3b66cb3148c512612ef51f5cbed79333d474b841d3"
   },
   {
     "contentKey": "LST-018",
@@ -510,8 +510,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-018.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -519,7 +519,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "841e88361ed0e5859e53fe512f7b47b755b53e68072d3ff69b2d4e84e97bfcbd"
+    "contentHash": "3ccdc73ef995a6acd64b7bd9a6a558f1ae59ee5832194cdb838e6479e1c240b5"
   },
   {
     "contentKey": "LST-019",
@@ -539,8 +539,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-019.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -548,7 +548,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "24094fb66e1e94940b7d6ea08587bb7ed81cedf31fcc8a97e924a30d8e8c8c2b"
+    "contentHash": "8c99348bfafbaba41b1a883320aa7513ec23f803e15a310c60c4a8bef515a803"
   },
   {
     "contentKey": "LST-020",
@@ -568,8 +568,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-020.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -577,7 +577,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "f8756d54cf6a78fb20240a88c95bfaef69422f1dc2fe695ad671f9d63ded8cec"
+    "contentHash": "8fbb83f250c29a530fcf32c194474c50c95e06ee3b51f644d8f5014ff0de0cc8"
   },
   {
     "contentKey": "LST-021",
@@ -597,8 +597,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-021.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -606,7 +606,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "ab7562a45e53fb3a243db2409309d0f290876df460ccb8ce543f7ba59488fc1f"
+    "contentHash": "17fea60c2866eb06fabeccbf4f1766a2ffde1fbbeb7e02295d49283a86036de6"
   },
   {
     "contentKey": "LST-022",
@@ -626,8 +626,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-022.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -635,7 +635,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "5c17b9d73130b4aa6c78f7cb1091483e5fa7eb3786f25ca8684bf035de3f6b53"
+    "contentHash": "cdcf9e44179e6606231d75af49f78c9506df287e88054eeb46dea2234b4e066a"
   },
   {
     "contentKey": "LST-023",
@@ -655,8 +655,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-023.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -664,7 +664,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "037fa0837fcbfce408f85006b211904168a882c694aa2e9ab0975495c1070072"
+    "contentHash": "804f7029c01909a0811ea6d2e7e68bcb9a3e4a28e2db9b166946cd002fabcce8"
   },
   {
     "contentKey": "LST-024",
@@ -684,8 +684,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-024.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -693,7 +693,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "aab6e0a925c9183f5a7301dfaac95607125846c9f59791e11d974d536f6ccc1c"
+    "contentHash": "f0456c58c59eba9679397eeeff4f798099d1edcbb5178ee8b3711dbfc497f13f"
   },
   {
     "contentKey": "LST-025",
@@ -713,8 +713,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-025.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -722,7 +722,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "dff1b32169757f737e7310803f44029ad58d1a493f0aef274bf0f4974c5268d8"
+    "contentHash": "111f1506b56f7e0161eb125e2311d2f4939485fbce31e570f5d1338b5ff21eb6"
   },
   {
     "contentKey": "LST-026",
@@ -742,8 +742,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-026.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -751,7 +751,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "94314c762598b1711aac1d3beef75217772c82d795d051134345a813168621f1"
+    "contentHash": "bd21c9b3353c5287ecc6f8d6e2dac14b839f15decb0bab677a80a91b35e1bd90"
   },
   {
     "contentKey": "LST-027",
@@ -771,8 +771,8 @@
       }
     ],
     "vocabulary": [],
-    "audioStatus": "script_only",
-    "audioPath": null,
+    "audioStatus": "available",
+    "audioPath": "/audio/listening/LST-027.mp3",
     "ttsScript": [
       {
         "speaker": "A",
@@ -780,6 +780,6 @@
       }
     ],
     "status": "published",
-    "contentHash": "c22f49165d5f9ba9d1341d2d8b89a5fb5121d8f9df61b2de9080866bdfc42f36"
+    "contentHash": "76b2387087ce5feb06d874c7e3458890dcd864a61eb81d1b79907c3d9d4b64ad"
   }
 ]

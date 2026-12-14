@@ -34,14 +34,17 @@ test('a. manifest valid dan ikon-ikonnya benar-benar ada', async ({ request }) =
   }
 });
 
-test('b. service worker terlayani dengan versi cache nihongo-v1', async ({ request }) => {
+test('b. service worker terlayani dengan versi cache hasil inject build', async ({ request }) => {
   const response = await request.get('/sw.js');
   expect(response.status()).toBe(200);
 
   const body = await response.text();
-  expect(body).toContain('nihongo-v1');
+  // Build injects nihongo-<hash8>; the manual v1 literal and the raw
+  // token must both be gone, and activation stays prompt-driven.
+  expect(body).toMatch(/nihongo-[0-9a-f]{8}/);
+  expect(body).not.toContain('__CACHE_VERSION__');
   expect(body).toContain('/index.html');
-  expect(body).toContain('skipWaiting');
+  expect(body).toContain('SKIP_WAITING');
 });
 
 test('c. offline: beranda tetap tampil dari cache setelah SW aktif', async ({ page, context }) => {

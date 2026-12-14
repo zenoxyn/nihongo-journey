@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test, { before } from 'node:test';
 import {
   ALL_QUESTION_MODULE_IDS,
+  loadAllAssessments,
   loadPassages,
   loadQuestionsForModules,
 } from '@/src/content/contentRegistry';
@@ -20,6 +21,7 @@ import { STORAGE_KEYS, type AttemptResponse } from '@/src/types/user';
 before(async () => {
   await loadQuestionsForModules([...ALL_QUESTION_MODULE_IDS]);
   await loadPassages();
+  await loadAllAssessments();
 });
 
 const T1 = '2026-11-20T01:00:00.000Z';

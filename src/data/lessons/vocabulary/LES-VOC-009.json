@@ -28,6 +28,94 @@
           "romaji": "haha",
           "meaning_id": "ibu (sendiri)",
           "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-136",
+          "word": "お父さん",
+          "reading": "おとうさん",
+          "romaji": "otōsan",
+          "meaning_id": "ayah (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-138",
+          "word": "兄",
+          "reading": "あに",
+          "romaji": "ani",
+          "meaning_id": "kakak laki-laki (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-140",
+          "word": "弟",
+          "reading": "おとうと",
+          "romaji": "otōto",
+          "meaning_id": "adik laki-laki (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-142",
+          "word": "子供",
+          "reading": "こども",
+          "romaji": "kodomo",
+          "meaning_id": "anak",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-144",
+          "word": "医者",
+          "reading": "いしゃ",
+          "romaji": "isha",
+          "meaning_id": "dokter",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-146",
+          "word": "歌手",
+          "reading": "かしゅ",
+          "romaji": "kashu",
+          "meaning_id": "penyanyi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-353",
+          "word": "祖母",
+          "reading": "そぼ",
+          "romaji": "sobo",
+          "meaning_id": "nenek (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-355",
+          "word": "おばあさん",
+          "reading": "おばあさん",
+          "romaji": "obāsan",
+          "meaning_id": "nenek (sopan)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-357",
+          "word": "息子",
+          "reading": "むすこ",
+          "romaji": "musuko",
+          "meaning_id": "anak laki-laki (sendiri)",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-359",
+          "word": "赤ちゃん",
+          "reading": "あかちゃん",
+          "romaji": "akachan",
+          "meaning_id": "bayi",
+          "pos": "kata benda"
+        },
+        {
+          "vocab_id": "VOC-361",
+          "word": "妻",
+          "reading": "つま",
+          "romaji": "tsuma",
+          "meaning_id": "istri (sendiri)",
+          "pos": "kata benda"
         }
       ]
     },
@@ -72,6 +160,50 @@
     {
       "targetType": "vocabulary",
       "targetId": "VOC-015"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-136"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-138"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-140"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-142"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-144"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-146"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-353"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-355"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-357"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-359"
+    },
+    {
+      "targetType": "vocabulary",
+      "targetId": "VOC-361"
     }
   ],
   "prerequisites": [
@@ -82,5 +214,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "61c22697a061601cb1086565b73532c3d7a3860ae561d55c735a3d91e393a68a"
+  "contentHash": "034c78c94221b582c138759daffae02c23143b4d140b9cf0dcfcf80c16349766"
 }

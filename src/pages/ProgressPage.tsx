@@ -1,4 +1,5 @@
 import { Award, CheckCircle2, Flame, Lock, Sparkles, Stamp, Target } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import StudyStatsCard from '@/src/components/StudyStatsCard';
 import { ACHIEVEMENT_DEFINITIONS } from '@/src/config/gamification';
@@ -7,6 +8,8 @@ import {
   getLessonsByModule,
   kanaList,
   kanjiList,
+  loadAllAssessments,
+  loadAllDatasets,
   vocabularyList,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
@@ -18,6 +21,16 @@ export default function ProgressPage() {
   const { settings, services, storage, revision } = useApp();
   void revision;
   const { themeId, labels } = useTheme();
+  const [, setAssessmentsTick] = useState(0);
+  useEffect(() => {
+    let cancelled = false;
+    void Promise.all([loadAllAssessments(), loadAllDatasets()]).then(() => {
+      if (!cancelled) setAssessmentsTick((t) => t + 1);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const nowUtc = new Date().toISOString();
   const progressList = services.progress.getAllProgress();

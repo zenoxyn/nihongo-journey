@@ -1,9 +1,13 @@
 // Service worker Nihongo Journey (ditulis tangan, tanpa dependensi).
 // Strategi selaras header deploy: HTML tidak immutable sehingga navigasi
 // network-first, sedangkan aset ter-hash di /assets/ immutable (cache-first).
-// Naikkan CACHE_NAME setiap mengubah strategi/precache agar cache lama dibersihkan.
+// CACHE_NAME di-inject saat build dari hash aset (vite.config.ts plugin
+// 'sw-cache-version') — jangan hardcode versi di sini. Worker baru TIDAK
+// langsung skipWaiting: aplikasi menampilkan prompt muat-ulang dan
+// mengirim pesan SKIP_WAITING setelah pengguna menyetujuinya, agar tab
+// lama tidak tertukar ke chunk lazy yang sudah tidak ada di server.
 
-const CACHE_NAME = 'nihongo-v1';
+const CACHE_NAME = '__CACHE_VERSION__';
 const PRECACHE_URLS = ['/', '/index.html', '/manifest.webmanifest'];
 
 function offlineResponse() {
@@ -88,13 +92,15 @@ self.addEventListener('install', (event) => {
       } catch {
         // Precache gagal sebagian tidak boleh menghalangi aktivasi.
       }
-      try {
-        await self.skipWaiting();
-      } catch {
-        // Diabaikan.
-      }
     })(),
   );
+});
+
+// Aktivasi worker baru hanya atas persetujuan pengguna (prompt di aplikasi).
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting().catch(() => {});
+  }
 });
 
 self.addEventListener('activate', (event) => {
@@ -137,6 +143,13 @@ self.addEventListener('fetch', (event) => {
     }
 
     if (url.origin === self.location.origin && url.pathname.startsWith('/assets/')) {
+      event.respondWith(cacheFirst(request).catch(() => offlineResponse()));
+      return;
+    }
+
+    if (url.origin === self.location.origin && url.pathname.startsWith('/audio/')) {
+      // Generated listening MP3s: cache-first so repeat plays and offline
+      // listening work after the first streaming play.
       event.respondWith(cacheFirst(request).catch(() => offlineResponse()));
       return;
     }

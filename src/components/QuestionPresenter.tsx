@@ -86,6 +86,7 @@ export function QuestionPresenter({
         <ListeningAudioPlayer
           speechId={`question-${item.id}`}
           segments={listeningSegments}
+          audioPath={passage?.audioPath ?? undefined}
           showScriptToggle={!revealFeedback && speechSupported}
           scriptVisible={showListeningScript}
           onToggleScript={() => setShowListeningScript((v) => !v)}

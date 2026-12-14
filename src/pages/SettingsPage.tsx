@@ -33,8 +33,24 @@ const COMMON_TIMEZONES = [
   'UTC',
 ];
 
+function estimateLocalStorageBytes(): number {
+  let total = 0;
+  try {
+    for (let i = 0; i < window.localStorage.length; i += 1) {
+      const key = window.localStorage.key(i);
+      if (key?.startsWith('nihongo:')) {
+        total += (key.length + (window.localStorage.getItem(key)?.length ?? 0)) * 2;
+      }
+    }
+  } catch {
+    // Storage unavailable (private mode): report 0 rather than crash.
+  }
+  return total;
+}
+
 export default function SettingsPage() {
-  const { settings, updateSettings, resetSettings, services, bumpRevision, showToast } = useApp();
+  const { settings, updateSettings, resetSettings, services, bumpRevision, showToast, storage, revision } =
+    useApp();
   const { themeId, themeMode, setTheme, setThemeMode } = useTheme();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -281,7 +297,11 @@ export default function SettingsPage() {
           Tampilan Bacaan
         </h2>
 
-        <label className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer">
+        <label
+          htmlFor="toggle-romaji"
+          aria-label="Tampilkan Romaji"
+          className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer"
+        >
           <div>
             <div className="text-sm font-medium text-[var(--color-text)]">Tampilkan Romaji</div>
             <p className="text-xs text-[var(--color-text-secondary)]">
@@ -290,6 +310,7 @@ export default function SettingsPage() {
             </p>
           </div>
           <input
+            id="toggle-romaji"
             type="checkbox"
             checked={settings.showRomaji}
             onChange={(e) => {
@@ -303,7 +324,11 @@ export default function SettingsPage() {
           />
         </label>
 
-        <label className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer pt-4 border-t theme-divider">
+        <label
+          htmlFor="toggle-reading-line"
+          aria-label="Tampilkan Baris Bacaan (Kana)"
+          className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer pt-4 border-t theme-divider"
+        >
           <div>
             <div className="text-sm font-medium text-[var(--color-text)]">
               Tampilkan Baris Bacaan (Kana)
@@ -313,6 +338,7 @@ export default function SettingsPage() {
             </p>
           </div>
           <input
+            id="toggle-reading-line"
             type="checkbox"
             checked={settings.showReadingLine}
             onChange={(e) => {
@@ -326,7 +352,11 @@ export default function SettingsPage() {
           />
         </label>
 
-        <label className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer pt-4 border-t theme-divider">
+        <label
+          htmlFor="toggle-furigana"
+          aria-label="Tampilkan Furigana (Bacaan per Kata)"
+          className="flex items-start justify-between gap-3 sm:gap-4 cursor-pointer pt-4 border-t theme-divider"
+        >
           <div>
             <div className="text-sm font-medium text-[var(--color-text)]">
               Tampilkan Furigana (Bacaan per Kata)
@@ -337,6 +367,7 @@ export default function SettingsPage() {
             </p>
           </div>
           <input
+            id="toggle-furigana"
             type="checkbox"
             checked={settings.showFurigana}
             onChange={(e) => {
@@ -349,6 +380,49 @@ export default function SettingsPage() {
             className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-primary)]"
           />
         </label>
+      </section>
+
+      {/* Storage usage (LocalStorage quota + IndexedDB overflow) */}
+      <section className="theme-card p-4 sm:p-6 space-y-3 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+          Penyimpanan Lokal
+        </h2>
+        {(() => {
+          void revision;
+          const bytes = estimateLocalStorageBytes();
+          const pct = Math.min(100, (bytes / (5 * 1024 * 1024)) * 100);
+          const overflowKeys = storage.getOverflowKeys();
+          return (
+            <>
+              <p className="text-xs text-[var(--color-text-secondary)] tabular-nums">
+                {(bytes / 1024 / 1024).toFixed(2)} MB di LocalStorage (batas lama ±5 MB)
+                {overflowKeys.length > 0
+                  ? ` · ${overflowKeys.length} koleksi besar tersimpan di IndexedDB`
+                  : ''}
+                .
+              </p>
+              <div
+                className="h-2 w-full rounded-full theme-progress-track overflow-hidden"
+                role="meter"
+                aria-label="Pemakaian LocalStorage"
+                aria-valuemin={0}
+                aria-valuemax={100}
+                aria-valuenow={Math.round(pct)}
+              >
+                <div
+                  className={`h-full ${pct > 70 ? 'bg-[var(--color-warning)]' : 'theme-progress-fill'}`}
+                  style={{ width: `${pct}%` }}
+                />
+              </div>
+              {pct > 70 && (
+                <p className="text-xs text-[var(--color-warning)]">
+                  Mendekati batas lama — koleksi besar otomatis dialihkan ke IndexedDB, tidak ada
+                  data yang hilang. Tetap ekspor cadangan secara berkala.
+                </p>
+              )}
+            </>
+          );
+        })()}
       </section>
 
       {/* Mastery Threshold & Timezone */}

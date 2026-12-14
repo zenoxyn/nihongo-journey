@@ -745,5 +745,329 @@
     "group": "irregular",
     "status": "published",
     "contentHash": "790d1e8bd41e6a9a3fe99454b1000b2614e0b488a07ab9544cf618c67493b142"
+  },
+  {
+    "contentKey": "VERB-084",
+    "word": "勉強する",
+    "reading": "べんきょうする",
+    "meaningId": "belajar",
+    "group": "irregular",
+    "status": "published",
+    "contentHash": "1902a2c8498593c2e29bd4c200eeb20eee80f1816b7777e341b6111155e99399"
+  },
+  {
+    "contentKey": "VERB-085",
+    "word": "休む",
+    "reading": "やすむ",
+    "meaningId": "beristirahat / mengambil libur",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "060b1f7d964ac87c340c83e261e522de469f515da77a0f68376425005cf77e4f"
+  },
+  {
+    "contentKey": "VERB-086",
+    "word": "分かる",
+    "reading": "わかる",
+    "meaningId": "mengerti / memahami",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "c3a2c9f16fec7aa22de2668bb2d73fd5865a026fb5de86adc7366057b699e4db"
+  },
+  {
+    "contentKey": "VERB-087",
+    "word": "乗る",
+    "reading": "のる",
+    "meaningId": "menaiki kendaraan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "1cc447718f92ea16feb24ac8a34870c3e36e4ae828f6827562fdfa83fcf94e13"
+  },
+  {
+    "contentKey": "VERB-088",
+    "word": "着く",
+    "reading": "つく",
+    "meaningId": "tiba / sampai",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "28ab998e5ad33b7f782a1f62d4aa6c677b57848b761e2c357fa6f177a83a297a"
+  },
+  {
+    "contentKey": "VERB-089",
+    "word": "戻る",
+    "reading": "もどる",
+    "meaningId": "kembali",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "c00d995566d40efcbbfdb4a6a7d1a22f90e4f4c799cdf1eeefbc0575bcce52b3"
+  },
+  {
+    "contentKey": "VERB-090",
+    "word": "終わる",
+    "reading": "おわる",
+    "meaningId": "berakhir / selesai",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "2b1c001a6f6fbd99e96b4095b4b1501d408a0b55c92f449919b4065e999888e1"
+  },
+  {
+    "contentKey": "VERB-091",
+    "word": "始まる",
+    "reading": "はじまる",
+    "meaningId": "dimulai",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "901998f2380e3d7db47a31663bed35b97688e1b63b174be97714df3a32bc0bb0"
+  },
+  {
+    "contentKey": "VERB-092",
+    "word": "履く",
+    "reading": "はく",
+    "meaningId": "memakai (sepatu)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "69db5b97534caf91f67e1292e62b1c98205732aa5cfa4cbc082f2bad26ed2991"
+  },
+  {
+    "contentKey": "VERB-093",
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "meaningId": "melepas (pakaian/sepatu)",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "6ed8539ebd3f523b177d48ea119ad4684ec6063c3e1c1d8cce1ae973bebca5d5"
+  },
+  {
+    "contentKey": "VERB-094",
+    "word": "歌う",
+    "reading": "うたう",
+    "meaningId": "bernyanyi",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "5e72aaf5b89301e52208787d68e9998ed4236963e12fbc87425904683c340b33"
+  },
+  {
+    "contentKey": "VERB-095",
+    "word": "楽しむ",
+    "reading": "たのしむ",
+    "meaningId": "menikmati",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "c6f651f04007cbb30f073d5e31f2967c4830ffe13e349f7a48e4add82bbf4207"
+  },
+  {
+    "contentKey": "VERB-096",
+    "word": "泣く",
+    "reading": "なく",
+    "meaningId": "menangis",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "b4e0bc30fba9ddffb3d0fda6caec168d1c7bb862441670264dce4c48ae414018"
+  },
+  {
+    "contentKey": "VERB-097",
+    "word": "選ぶ",
+    "reading": "えらぶ",
+    "meaningId": "memilih",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "1af97989c4dafc32b4a1310f0f9084b74e7b72b8bef53df7659b281cf193ab5b"
+  },
+  {
+    "contentKey": "VERB-098",
+    "word": "払う",
+    "reading": "はらう",
+    "meaningId": "membayar",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "2b3ddd8c77499a74e01fa10f8b098b47fa1d769700f133f79edec588fc05eb67"
+  },
+  {
+    "contentKey": "VERB-099",
+    "word": "渡る",
+    "reading": "わたる",
+    "meaningId": "menyeberang",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "71704b9626c572547c6f5f1f1eb4ced17f2be53d13110ae480daf02938b8cdec"
+  },
+  {
+    "contentKey": "VERB-100",
+    "word": "渡す",
+    "reading": "わたす",
+    "meaningId": "menyerahkan",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "4456794aa91141249c16c0a9c9c8d0897777a85bb133220995df1abe14ed9737"
+  },
+  {
+    "contentKey": "VERB-101",
+    "word": "曲がる",
+    "reading": "まがる",
+    "meaningId": "berbelok",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "d33430d3095b179d00c7d612b7fd0d2d4dac7550c6ddbcbd4ca2c42e13430cc0"
+  },
+  {
+    "contentKey": "VERB-102",
+    "word": "登る",
+    "reading": "のぼる",
+    "meaningId": "mendaki",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "b3e9500c7a17d0a720efb2ae10d015dcc146060b88be6d7cbe26de851fc8ddba"
+  },
+  {
+    "contentKey": "VERB-103",
+    "word": "座る",
+    "reading": "すわる",
+    "meaningId": "duduk",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "b3152c8c35de4131e77a3d51d65043c6f6d58a732633dbb0e9dc2900756126b3"
+  },
+  {
+    "contentKey": "VERB-104",
+    "word": "手伝う",
+    "reading": "てつだう",
+    "meaningId": "membantu",
+    "group": "godan",
+    "status": "published",
+    "contentHash": "3d6b9caa69d9074b7da613d77a0468589e6943bf7ffa95289f8020a25e972eb9"
+  },
+  {
+    "contentKey": "VERB-105",
+    "word": "降りる",
+    "reading": "おりる",
+    "meaningId": "turun (dari kendaraan)",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "6999c59decfaeae2a4b96e622f5b56e0aca3e9fc8170be6c818db9ea1515eee1"
+  },
+  {
+    "contentKey": "VERB-106",
+    "word": "出かける",
+    "reading": "でかける",
+    "meaningId": "pergi keluar",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "33366ac4969849a922723deba1c33497365944b55c2d7ccbaa3a74ecd458965f"
+  },
+  {
+    "contentKey": "VERB-107",
+    "word": "居る",
+    "reading": "いる",
+    "meaningId": "ada (orang atau hewan)",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "33ba73abfca5996221d18b61f1abf44f7af2fc534d902b8dd53a087f694a3ed1"
+  },
+  {
+    "contentKey": "VERB-108",
+    "word": "考える",
+    "reading": "かんがえる",
+    "meaningId": "berpikir",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "e3b07402691c01ce5374e381a646bb0983fb62283a7c3bf61ecbccc8571168d7"
+  },
+  {
+    "contentKey": "VERB-109",
+    "word": "調べる",
+    "reading": "しらべる",
+    "meaningId": "menyelidiki",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "8ce53d7ab3d05b6fd26d7d0946c896e088551cfa4e436338d12b7d8020742cae"
+  },
+  {
+    "contentKey": "VERB-110",
+    "word": "間違える",
+    "reading": "まちがえる",
+    "meaningId": "membuat kesalahan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "1fcdb2203c8fd323b1ed58a7f8a6820b589b5d3bd47058230af9117c2b78d7df"
+  },
+  {
+    "contentKey": "VERB-111",
+    "word": "続ける",
+    "reading": "つづける",
+    "meaningId": "melanjutkan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "d33e97b1bcf27f5758ac8083427a112831f948f3880e5df669766e1fcdef36b6"
+  },
+  {
+    "contentKey": "VERB-112",
+    "word": "見つける",
+    "reading": "みつける",
+    "meaningId": "menemukan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "c1cf9f0ea5445c389e80bf4f742785eb74ce0aa960db59f7fac0683af90fbcf9"
+  },
+  {
+    "contentKey": "VERB-113",
+    "word": "遅れる",
+    "reading": "おくれる",
+    "meaningId": "terlambat",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "83d77fc596458c3574be725515eba736ae95e3bd70a6c6239d1f908ed24f7fe6"
+  },
+  {
+    "contentKey": "VERB-114",
+    "word": "疲れる",
+    "reading": "つかれる",
+    "meaningId": "menjadi lelah",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "e81a85d236aa36a0312cc043966ce6797b4221303ae61bb6aa9dbbf468a47145"
+  },
+  {
+    "contentKey": "VERB-115",
+    "word": "入れる",
+    "reading": "いれる",
+    "meaningId": "memasukkan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "8dbb2ce92226b63f2259af60c0b7d3964ccc9ddce6091c9b63476eff5b86bc25"
+  },
+  {
+    "contentKey": "VERB-116",
+    "word": "つける",
+    "reading": "つける",
+    "meaningId": "menyalakan",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "3f6cabffadfa7b933a31cfaa19ac9421ec9e42736f46ca59214db76168eabef4"
+  },
+  {
+    "contentKey": "VERB-117",
+    "word": "見える",
+    "reading": "みえる",
+    "meaningId": "terlihat",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "f020516d2090decbf409248d0e3dc6406a72c8cf1d38696d763605eb4928620a"
+  },
+  {
+    "contentKey": "VERB-118",
+    "word": "負ける",
+    "reading": "まける",
+    "meaningId": "kalah",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "ecbba53b6896b6aa7c17b603d9cea03f76b312e9039b633e0970103cf6db4a22"
+  },
+  {
+    "contentKey": "VERB-119",
+    "word": "まとめる",
+    "reading": "まとめる",
+    "meaningId": "merangkum",
+    "group": "ichidan",
+    "status": "published",
+    "contentHash": "4af63453333aca3dec4d5158990ffcbfed398dff9b5a0d1a172bb95ddbaab7f2"
   }
 ]

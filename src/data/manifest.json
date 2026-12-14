@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-14T16:24:03.380Z",
-  "manifestHash": "ef069d3f21fc70058e0e4dd6b44df6891a4780610cbd01d39fa48a80c01de563",
+  "generatedAt": "2026-12-14T16:26:27.262Z",
+  "manifestHash": "f75e9c80e66f08a5453c0283c6bd830a637e875c7256083298ef423c9a9283c1",
   "counts": {
     "modules": 6,
     "units": 50,
@@ -37,7 +37,7 @@
     "datasets/grammar/grammar-examples.json": "2bf9c70dce677aa493dc54cf95c481e9db089081771a4091f9ee0819a0f3ecd2",
     "datasets/grammar/grammar-patterns.json": "d1dfe790962e6a8cdd55bd1c436c59095f5d889fc687559e7810837a3f6f5c84",
     "datasets/kanji/kanji.json": "ba62b4763c34d4d2995d463a99bee8d13f92e53e73e35f3d18c2fe2c6ef0ea1b",
-    "datasets/questions/listening-scripts.json": "00e29d890d6a1f4415f253e6252990dcb3fd09096ba7e6e6c56f8ccf805c2b45",
+    "datasets/questions/listening-scripts.json": "40670473a1f481791da16ed7efada08dfcb9b92ee1c35e6629661822bab62719",
     "datasets/questions/questions-module-01.json": "56a0f507196fb13e1ed873c61b6f87d6acf63a36891f9e64d07cd67d17e945fd",
     "datasets/questions/questions-module-02.json": "981a5a8aa708dced5f1708d39299a6f5d23819ce041737c8d278cbf457845b7b",
     "datasets/questions/questions-module-03.json": "af1d24f62182e52e3324bb9c83a2734d0f854a3927fad904d1cc9bfbaecfbece",
@@ -45,7 +45,8 @@
     "datasets/questions/questions-module-05.json": "e1a1c717bb9e4f48563c4482eccecc7db05fdbeb9e6919588b88aa469a5dfe94",
     "datasets/questions/questions-module-06.json": "0084efc92b01cc92d518f8cfb836b62ef9e321bf9575c6dc7478d6247e104e63",
     "datasets/questions/reading-passages.json": "d58a70d385eba9ab7375c906b35db27beba86faad9a86f8e82cef3d61ebabbe7",
-    "datasets/verbs/verbs-n5.json": "e87247d5141dd6b9e41cb4c062cd28e6eb39ce46a7d62223f9fa9fa361cf6414",
+    "datasets/verbs/adjectives-n5.json": "9ae96d26d249c0ad3bdc0bbc619e6be54a90aa4b9a38c755b00db2305a09decb",
+    "datasets/verbs/verbs-n5.json": "c1a93e80b0a408adc9bad426dec934c5a789ae6f49009198617155597fb29209",
     "datasets/vocabulary/vocabulary.json": "fd019870da3271429195c3a714d3afa2c220e47b53e3d321ac859593c2746526",
     "datasets/writing-system/hiragana.json": "eb929e8787d2dc569e5804eace627735b6cb5252d36c240e65708902ed64768b",
     "datasets/writing-system/katakana.json": "7562e676139b6cc7da2a7fc51b0115b54a9c4692e905f5a41bb5d0a8aae3ea0b",

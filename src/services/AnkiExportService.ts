@@ -202,3 +202,34 @@ export function buildAnkiCsv(
 ): string {
   return serializeAnkiCsv(buildAnkiRows(cards, resolvers));
 }
+
+/**
+ * Kartu cloze-deletion Anki dari kalimat contoh kosakata (F7): kemunculan
+ * pertama bentuk kata (kanji, lalu kana) di `exampleJp` diganti
+ * `{{c1::<bentuk>}}` agar Anki menampilkan rumpang untuk diisi. Entri yang
+ * kalimat contohnya tidak memuat kata/kana-nya dilewati.
+ */
+export function buildClozeRows(entries: readonly AnkiVocabularyLike[]): AnkiCsvRow[] {
+  const rows: AnkiCsvRow[] = [];
+  for (const e of entries) {
+    const sentence = e.exampleJp?.trim() ?? '';
+    if (!sentence) continue;
+    const target = sentence.includes(e.word)
+      ? e.word
+      : e.kana && sentence.includes(e.kana)
+        ? e.kana
+        : null;
+    if (!target) continue;
+    const front = sentence.replace(target, `{{c1::${target}}}`);
+    const head = e.kana && e.kana !== e.word ? `${e.word} (${e.kana})` : e.word;
+    const back = joinNonEmpty([head, e.meaningId, e.exampleTranslationId], '\n');
+    if (!back) continue;
+    rows.push({ front, back, tags: 'nihongo::cloze' });
+  }
+  return rows;
+}
+
+/** Bangun teks CSV Anki cloze lengkap (header `Front,Back,Tags` + baris). */
+export function buildClozeCsv(entries: readonly AnkiVocabularyLike[]): string {
+  return serializeAnkiCsv(buildClozeRows(entries));
+}

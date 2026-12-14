@@ -4,6 +4,8 @@ import { createMemoryStorage, StorageWriteError, type StorageBackend } from '@/s
 import {
   buildAnkiCsv,
   buildAnkiRows,
+  buildClozeCsv,
+  buildClozeRows,
   createAnkiResolvers,
   escapeCsvField,
   type AnkiCardLike,
@@ -118,6 +120,52 @@ test('escapeCsvField applies RFC4180 quoting only when needed', () => {
   assert.equal(escapeCsvField('@SUM(A1)'), "'@SUM(A1)");
   assert.equal(escapeCsvField('+62-812'), "'+62-812");
   assert.equal(escapeCsvField('=1,"2'), '"\'=1,""2"');
+});
+
+test('buildClozeRows turns the first word occurrence in the example into a cloze', () => {
+  const rows = buildClozeRows([
+    {
+      word: '先生',
+      kana: 'せんせい',
+      meaningId: 'guru',
+      romaji: 'sensei',
+      exampleJp: '先生は学校にいます。先生です。',
+      exampleTranslationId: 'Guru ada di sekolah.',
+    },
+    {
+      word: 'ごはん',
+      kana: 'ごはん',
+      meaningId: 'nasi',
+      romaji: 'gohan',
+      exampleJp: 'ごはんを食べます。',
+      exampleTranslationId: 'Makan nasi.',
+    },
+    {
+      // Example does not contain the word or its kana -> skipped.
+      word: '猫',
+      kana: 'ねこ',
+      meaningId: 'kucing',
+      romaji: 'neko',
+      exampleJp: '犬がいます。',
+      exampleTranslationId: 'Ada anjing.',
+    },
+    {
+      // No example at all -> skipped.
+      word: '犬',
+      kana: 'いぬ',
+      meaningId: 'anjing',
+      romaji: 'inu',
+      exampleJp: null,
+      exampleTranslationId: null,
+    },
+  ]);
+  assert.equal(rows.length, 2);
+  // Only the FIRST occurrence is cloze-deleted.
+  assert.equal(rows[0]?.front, '{{c1::先生}}は学校にいます。先生です。');
+  assert.equal(rows[0]?.back, '先生 (せんせい)\nguru\nGuru ada di sekolah.');
+  assert.equal(rows[0]?.tags, 'nihongo::cloze');
+  assert.equal(rows[1]?.front, '{{c1::ごはん}}を食べます。');
+  assert.equal(buildClozeCsv([]), 'Front,Back,Tags\n');
 });
 
 test('buildAnkiCsv emits header only for an empty card list', () => {

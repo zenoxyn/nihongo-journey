@@ -12,6 +12,7 @@ import { useApp } from '@/src/context/AppContext';
 import { isValidTimezone } from '@/src/schemas/user';
 import {
   buildAnkiRows,
+  buildClozeRows,
   createAnkiResolvers,
   serializeAnkiCsv,
 } from '@/src/services/AnkiExportService';
@@ -143,6 +144,31 @@ export default function SettingsPage() {
       );
     } else {
       showToast(`CSV Anki berhasil diunduh (${rows.length} kartu).`, 'success');
+    }
+  };
+
+  const handleExportAnkiCloze = () => {
+    const enrolledVocab = services.review
+      .getActiveCards()
+      .filter((c) => c.targetType === 'vocabulary')
+      .map((c) => getVocabularyById(c.targetId))
+      .filter((v) => v !== undefined);
+    const rows = buildClozeRows(enrolledVocab);
+    const csv = serializeAnkiCsv(rows);
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `nihongo-anki-cloze-${new Date().toISOString().slice(0, 10).replace(/-/g, '')}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+    if (rows.length === 0) {
+      showToast(
+        'Tidak ada kosakata review dengan kalimat contoh yang memuat kata target. File CSV berisi header saja.',
+        'info'
+      );
+    } else {
+      showToast(`CSV Anki Cloze berhasil diunduh (${rows.length} kartu).`, 'success');
     }
   };
 
@@ -552,7 +578,7 @@ export default function SettingsPage() {
           Seluruh progres, riwayat asesmen, kartu review SRS, kosakata pribadi, XP, dan pencapaian
           disimpan lokal di browser Anda. Unduh cadangan secara berkala untuk memindahkan data antar
           perangkat. Kartu review SRS yang aktif juga dapat diunduh sebagai CSV untuk Anki (kolom
-          Front, Back, Tags).
+          Front, Back, Tags), termasuk varian kartu cloze dari kalimat contoh kosakata.
         </p>
 
         <p className="text-xs text-[var(--color-muted)]" data-testid="last-backup-text">
@@ -581,6 +607,15 @@ export default function SettingsPage() {
           >
             <Download className="w-4 h-4" />
             Unduh Anki (CSV)
+          </button>
+          <button
+            type="button"
+            data-testid="export-anki-cloze"
+            onClick={handleExportAnkiCloze}
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 theme-btn-secondary text-xs font-medium"
+          >
+            <Download className="w-4 h-4" />
+            Unduh Anki Cloze (CSV)
           </button>
         </div>
 

@@ -63,13 +63,13 @@ const ADJECTIVE_FORM_OPTIONS: Array<{
 
 const ADJECTIVE_GROUP_FILTER_OPTIONS: Array<{ value: AdjectiveGroupFilter; label: string }> = [
   { value: 'all', label: 'Semua grup' },
-  { value: 'adj-i', label: 'i-adjective (akhiran い)' },
-  { value: 'adj-na', label: 'na-adjective (akhiran な)' },
+  { value: 'adj-i', label: 'Kata sifat-i (akhiran い)' },
+  { value: 'adj-na', label: 'Kata sifat-na (akhiran な)' },
 ];
 
 const ADJECTIVE_GROUP_LABELS: Record<AdjectiveGroup, string> = {
-  'adj-i': 'i-adjective',
-  'adj-na': 'na-adjective',
+  'adj-i': 'Kata sifat-i',
+  'adj-na': 'Kata sifat-na',
 };
 
 const ADJECTIVE_ENDINGS: Record<AdjectiveDrillForm, string> = {
@@ -87,8 +87,8 @@ const FORM_OPTIONS: Array<{ form: DrillForm; label: string; radioLabel: string }
   { form: 'nai', label: 'NAI (ない)', radioLabel: 'NAI (ない) — bentuk negatif ("tidak ...")' },
   { form: 'ta', label: 'TA (た)', radioLabel: 'TA (た) — bentuk lampau ("sudah ...")' },
   { form: 'tai', label: 'TAI (たい)', radioLabel: 'TAI (たい) — keinginan ("ingin ...")' },
-  { form: 'volitional', label: 'VOLITIONAL (よう)', radioLabel: 'VOLITIONAL (よう) — ajakan ("ayo ...!")' },
-  { form: 'potential', label: 'POTENTIAL (できる)', radioLabel: 'POTENTIAL (できる) — kemampuan ("bisa ...")' },
+  { form: 'volitional', label: 'AJAKAN (よう)', radioLabel: 'AJAKAN (よう) — bentuk ajakan ("ayo ...!")' },
+  { form: 'potential', label: 'POTENSIAL (できる)', radioLabel: 'POTENSIAL (できる) — kemampuan ("bisa ...")' },
 ];
 
 const GROUP_FILTER_OPTIONS: Array<{ value: GroupFilter; label: string }> = [
@@ -312,7 +312,7 @@ export default function ConjugationPage() {
         <p className="text-sm text-[var(--color-text-secondary)]">
           {mode === 'sifat'
             ? 'Latih perubahan bentuk kata sifat N5 (た / ない / なかった / て) langsung dari bentuk kamusnya. Tulis jawaban dalam kanji/kana — keduanya diterima.'
-            : 'Latih perubahan bentuk kata kerja N5 (て / ない / た / たい / よう / potential) langsung dari bentuk kamusnya. Tulis jawaban dalam kanji/kana — keduanya diterima.'}
+            : 'Latih perubahan bentuk kata kerja N5 (て / ない / た / たい / よう / potensial) langsung dari bentuk kamusnya. Tulis jawaban dalam kanji/kana — keduanya diterima.'}
         </p>
       </header>
 

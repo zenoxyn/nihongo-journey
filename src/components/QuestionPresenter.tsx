@@ -664,7 +664,7 @@ function formatQuestionTypeLabel(t: string): string {
     fill_in_blank: 'Isi Rumpang',
     sentence_arrangement: 'Susun Kalimat',
     reading_comprehension: 'Pemahaman Bacaan',
-    listening_comprehension: 'Menyimak (Audio TTS)',
+    listening_comprehension: 'Menyimak (Audio)',
     character_recognition: 'Pengenalan Karakter',
     vocabulary_recall: 'Ingatan Kosakata',
     reading: 'Cara Baca',

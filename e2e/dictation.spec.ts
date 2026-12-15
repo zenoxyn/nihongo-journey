@@ -29,7 +29,7 @@ test.describe('latihan dengar (dictation + shadowing)', () => {
   }) => {
     // Enter via the sidebar nav link registered for /dictation.
     await page.goto('/');
-    await page.getByRole('link', { name: 'Latihan Dengar' }).first().click();
+    await page.getByRole('link', { name: 'Latihan Mendengar dan Menulis' }).first().click();
     await expect(page).toHaveURL(/\/dictation$/);
     await expect(page.getByRole('heading', { name: 'Latihan Dengar' })).toBeVisible();
 

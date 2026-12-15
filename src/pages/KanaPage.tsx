@@ -112,8 +112,8 @@ export default function KanaPage() {
     bumpRevision();
     showToast(
       res.created
-        ? `Karakter ${kana.kanaChar} ditambahkan ke Review SRS.`
-        : `Karakter ${kana.kanaChar} sudah terdaftar di Review SRS.`,
+        ? `Karakter ${kana.kanaChar} ditambahkan ke antrean pengulangan.`
+        : `Karakter ${kana.kanaChar} sudah ada di Pengulangan.`,
       'success'
     );
   };
@@ -165,7 +165,7 @@ export default function KanaPage() {
             to={validFrom}
             className="hidden lg:inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
           >
-            ← Kembali ke lesson
+            ← Kembali ke pelajaran
           </Link>
         )}
         <div className="pt-1.5">
@@ -262,7 +262,7 @@ export default function KanaPage() {
               to={validFrom}
               className="inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
             >
-              ← Kembali ke lesson
+              ← Kembali ke pelajaran
             </Link>
           )}
           {!selected ? (
@@ -282,7 +282,9 @@ export default function KanaPage() {
                   </div>
                   <div>
                     <div className="text-xs uppercase text-[var(--color-muted)]">
-                      {selected.script} · {selected.groupType}
+                      {selected.script} ·{' '}
+                      {GROUP_LABELS.find((g) => g.key === selected.groupType)?.label ??
+                        selected.groupType}
                     </div>
                     <div className="text-2xl font-bold text-[var(--color-text)]">
                       {selected.romaji}
@@ -392,7 +394,7 @@ export default function KanaPage() {
                 }`}
               >
                 {selectedCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
-                {selectedCard ? 'Sudah di Review SRS' : 'Tambahkan ke Review SRS'}
+                {selectedCard ? 'Sudah di Pengulangan' : 'Tambahkan ke Pengulangan'}
               </button>
             </>
           )}
@@ -406,7 +408,7 @@ export default function KanaPage() {
             to={validFrom}
             className="inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
           >
-            ← Kembali ke lesson
+            ← Kembali ke pelajaran
           </Link>
         </div>
       )}
@@ -423,7 +425,7 @@ export default function KanaPage() {
               to={validFrom}
               className="inline-block text-sm font-medium text-[var(--color-primary)] hover:underline"
             >
-              ← Kembali ke lesson
+              ← Kembali ke pelajaran
             </Link>
           )}
           <div className="flex items-start justify-between gap-3">
@@ -436,7 +438,9 @@ export default function KanaPage() {
               </div>
               <div className="min-w-0">
                 <div className="text-[11px] uppercase text-[var(--color-muted)]">
-                  {selected.script} · {selected.groupType}
+                  {selected.script} ·{' '}
+                  {GROUP_LABELS.find((g) => g.key === selected.groupType)?.label ??
+                    selected.groupType}
                 </div>
                 <div className="text-xl font-bold text-[var(--color-text)]">{selected.romaji}</div>
                 <div className="text-xs text-[var(--color-text-secondary)] tabular-nums">
@@ -548,7 +552,7 @@ export default function KanaPage() {
             }`}
           >
             {selectedCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
-            {selectedCard ? 'Sudah di Review SRS' : 'Tambahkan ke Review SRS'}
+            {selectedCard ? 'Sudah di Pengulangan' : 'Tambahkan ke Pengulangan'}
           </button>
         </div>
       )}

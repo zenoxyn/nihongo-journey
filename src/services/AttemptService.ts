@@ -105,7 +105,7 @@ export class AttemptService {
   ): LoadedAttempt {
     const assessment = getAssessmentById(assessmentId);
     if (!assessment) {
-      throw new Error(`Asesmen ${assessmentId} tidak ditemukan`);
+      throw new Error('Asesmen tidak ditemukan');
     }
 
     const attempts = this.storage.getAttempts();
@@ -133,7 +133,7 @@ export class AttemptService {
       // Questions are lazy-loaded per module; creating an attempt with a
       // silently truncated question set would corrupt scoring.
       throw new Error(
-        `Soal asesmen ${assessmentId} belum dimuat (${resolvedQuestions.length} dari ${assessment.questionIds.length}). Muat questions modulnya terlebih dahulu.`,
+        `Soal asesmen belum dimuat (${resolvedQuestions.length} dari ${assessment.questionIds.length}). Muat soal modulnya terlebih dahulu.`,
       );
     }
 
@@ -188,11 +188,11 @@ export class AttemptService {
   } {
     const loaded = this.getAttemptById(attemptId, nowUtc);
     if (!loaded) {
-      throw new Error(`Attempt ${attemptId} tidak ditemukan`);
+      throw new Error('Pengerjaan tidak ditemukan');
     }
     if (loaded.attempt.status !== 'in_progress') {
       const existingResp = loaded.responses.find((r) => r.questionId === questionId);
-      if (!existingResp) throw new Error(`Soal ${questionId} tidak ditemukan`);
+      if (!existingResp) throw new Error('Soal tidak ditemukan');
       return {
         loaded,
         savedResponse: existingResp,
@@ -223,7 +223,7 @@ export class AttemptService {
     });
 
     if (!updatedResp) {
-      throw new Error(`Soal ${questionId} tidak ada di attempt ${attemptId}`);
+      throw new Error('Soal tidak ada di pengerjaan ini');
     }
 
     this.storage.saveResponses(nextAll);
@@ -235,7 +235,7 @@ export class AttemptService {
     const attempts = this.storage.getAttempts();
     const attempt = attempts.find((a) => a.id === attemptId);
     if (!attempt) {
-      throw new Error(`Attempt ${attemptId} tidak ditemukan`);
+      throw new Error('Pengerjaan tidak ditemukan');
     }
     if (attempt.status !== 'in_progress') {
       return this.getAttemptById(attemptId, nowUtc)!;
@@ -326,10 +326,10 @@ export class AttemptService {
   ): LoadedAttempt {
     const attempts = this.storage.getAttempts();
     const attemptIdx = attempts.findIndex((a) => a.id === attemptId);
-    if (attemptIdx === -1) throw new Error(`Attempt ${attemptId} tidak ditemukan`);
+    if (attemptIdx === -1) throw new Error('Pengerjaan tidak ditemukan');
     const attempt = attempts[attemptIdx];
     const assessment = getAssessmentById(attempt.assessmentId);
-    if (!assessment) throw new Error(`Asesmen ${attempt.assessmentId} tidak ditemukan`);
+    if (!assessment) throw new Error('Asesmen tidak ditemukan');
 
     const allResponses = this.storage.getResponses();
     const attemptResponses = allResponses

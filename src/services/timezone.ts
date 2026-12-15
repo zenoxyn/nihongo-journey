@@ -1,7 +1,7 @@
 export function getLocalDateString(isoUtc: string, timezone: string): string {
   const date = new Date(isoUtc);
   if (Number.isNaN(date.getTime())) {
-    throw new Error(`Timestamp UTC tidak valid: ${isoUtc}`);
+    throw new Error('Waktu tidak valid');
   }
   try {
     // en-CA yields YYYY-MM-DD deterministically

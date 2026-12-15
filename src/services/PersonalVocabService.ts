@@ -64,7 +64,7 @@ export class PersonalVocabService {
     const list = this.storage.getPersonalVocab();
     const idx = list.findIndex((p) => p.id === id && p.deletedAt === null);
     if (idx === -1) {
-      throw new Error(`Kosakata pribadi ${id} tidak ditemukan`);
+      throw new Error('Kosakata pribadi tidak ditemukan');
     }
     const existing = list[idx];
     const updated = PersonalVocabularySchema.parse({

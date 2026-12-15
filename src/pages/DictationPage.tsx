@@ -1,7 +1,7 @@
 import { ArrowLeft, Headphones, Mic, Square } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
-import { listeningScripts, loadPassages } from '@/src/content/contentRegistry';
+import { lessons, listeningScripts, loadPassages } from '@/src/content/contentRegistry';
 import {
   gradeDictationSession,
   type DictationSessionResult,
@@ -15,9 +15,9 @@ interface ShadowingError {
 }
 
 const UNSUPPORTED_RECORDING_MESSAGE =
-  'Browser ini tidak mendukung perekaman suara (getUserMedia/MediaRecorder tidak tersedia), jadi shadowing tidak dapat digunakan di perangkat ini.';
+  'Browser ini tidak mendukung perekaman suara, jadi meniru pengucapan tidak dapat digunakan di perangkat ini.';
 const PERMISSION_RECORDING_MESSAGE =
-  'Izin mikrofon ditolak atau mikrofon tidak tersedia. Izinkan akses mikrofon untuk merekam shadowing, atau lanjutkan dictation tanpa shadowing.';
+  'Izin mikrofon ditolak atau mikrofon tidak tersedia. Izinkan akses mikrofon untuk merekam suara, atau lanjutkan latihan tanpa meniru pengucapan.';
 
 function formatElapsed(totalSeconds: number): string {
   const minutes = Math.floor(totalSeconds / 60);
@@ -203,7 +203,7 @@ export default function DictationPage() {
         setShadowingError({
           index,
           message:
-            'Perekaman suara gagal di tengah jalan. Coba lagi, atau lanjutkan dictation tanpa shadowing.',
+            'Perekaman suara gagal di tengah jalan. Coba lagi, atau lanjutkan latihan tanpa meniru pengucapan.',
         });
       }
     };
@@ -311,8 +311,9 @@ export default function DictationPage() {
           Latihan Dengar
         </h1>
         <p className="text-sm text-[var(--color-text-secondary)]">
-          Latihan dictation: dengarkan setiap kalimat, tuliskan yang kamu dengar, lalu periksa.
-          Kamu juga bisa merekam suaramu untuk shadowing dan membandingkannya dengan audio TTS.
+          Latihan mendengar dan menulis: dengarkan setiap kalimat, tuliskan yang kamu dengar, lalu
+          periksa. Kamu juga bisa merekam suaramu untuk meniru pengucapan dan membandingkannya
+          dengan audio contoh.
         </p>
       </header>
 
@@ -351,7 +352,8 @@ export default function DictationPage() {
                       {script.title}
                     </h3>
                     <span className="text-[11px] sm:text-xs text-[var(--color-muted)]">
-                      {script.lessonId} · {script.lines.length} kalimat
+                      {lessons.find((l) => l.contentKey === script.lessonId)?.title ?? 'Materi listening'} ·{' '}
+                      {script.lines.length} kalimat
                     </span>
                   </div>
                   <button
@@ -367,14 +369,15 @@ export default function DictationPage() {
           )}
         </section>
       ) : (
-        <section aria-label="Latihan dictation" className="space-y-4">
+        <section aria-label="Latihan mendengar dan menulis" className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="space-y-0.5">
               <h2 className="text-base sm:text-lg font-semibold text-[var(--color-text)]">
                 {selected.title}
               </h2>
               <p className="text-xs text-[var(--color-muted)]">
-                {selected.lessonId} · {selected.lines.length} kalimat
+                {lessons.find((l) => l.contentKey === selected.lessonId)?.title ?? 'Materi listening'} ·{' '}
+                {selected.lines.length} kalimat
               </p>
             </div>
             <button
@@ -445,7 +448,7 @@ export default function DictationPage() {
 
                     <div className="space-y-2 border-t theme-divider pt-3">
                       <p className="text-xs font-semibold uppercase tracking-wider text-[var(--color-muted)]">
-                        Shadowing
+                        Meniru Pengucapan
                       </p>
                       {isRecordingThis ? (
                         <div className="flex flex-wrap items-center gap-2">

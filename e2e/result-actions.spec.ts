@@ -82,7 +82,7 @@ test('desktop: Ulangi, Kembali, dan Lesson Berikutnya sejajar satu baris', async
   await page.goto('/attempts/att-test-result');
 
   const retry = page.getByRole('button', { name: /Ulangi Asesmen/ });
-  const back = page.getByRole('link', { name: /Kembali ke Lesson/ });
+  const back = page.getByRole('link', { name: /Kembali ke Pelajaran/ });
   const next = page.getByTestId('attempt-next-lesson-btn');
   await expect(next).toBeVisible();
 

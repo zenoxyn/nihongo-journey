@@ -20,6 +20,7 @@ import {
   selectDrillQuestions,
   type MasterySkillStat,
 } from '@/src/services/MasteryMap';
+import { skillGroupLabel } from '@/src/components/displayLabels';
 import type { Question } from '@/src/types/content';
 import type { AttemptResponse, QuestionSnapshot } from '@/src/types/user';
 
@@ -210,7 +211,7 @@ export default function WeaknessDrillPage() {
                       className="flex items-center justify-between gap-2 text-sm border border-[var(--color-border)] bg-[var(--color-surface)] rounded-lg px-3 py-2"
                     >
                       <span className="min-w-0">
-                        <span className="text-[var(--color-muted)]">{s.group} · </span>
+                        <span className="text-[var(--color-muted)]">{skillGroupLabel(s.group)} · </span>
                         <span className="font-medium text-[var(--color-text)]">{s.skill}</span>
                       </span>
                       <span className="tabular-nums text-[var(--color-text-secondary)] shrink-0">
@@ -243,7 +244,7 @@ export default function WeaknessDrillPage() {
             Skor sesi: {correctCount}/{session.length} benar
           </p>
           <p className="text-sm text-[var(--color-text-secondary)]">
-            Terlatih: {trainedSkills.map((s) => `${s.group} — ${s.skill}`).join(' · ')}
+            Terlatih: {trainedSkills.map((s) => `${skillGroupLabel(s.group)} — ${s.skill}`).join(' · ')}
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <button

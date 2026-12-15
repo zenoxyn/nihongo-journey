@@ -17,6 +17,7 @@ import {
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { buildMasteryMap, pickWeakSkills } from '@/src/services/MasteryMap';
+import { skillGroupLabel } from '@/src/components/displayLabels';
 import { calculateStreak, getLocalDateString } from '@/src/services';
 import { getTargetExamDate } from '@/src/services/GoalStorage';
 import { useTheme } from '@/src/theme';
@@ -149,18 +150,18 @@ export default function ProgressPage() {
       <header className="space-y-0.5 sm:space-y-1">
         <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display">
           {themeId === 'rpg'
-            ? 'Adventure Log & Collectibles'
+            ? 'Catatan Petualangan & Koleksi'
             : themeId === 'travel'
-              ? 'Stamp Collection & Travel Records'
+              ? 'Koleksi Stempel & Catatan Perjalanan'
               : 'Laporan Progres & Pencapaian'}
         </h1>
         <p className="hidden sm:block text-sm text-[var(--color-text-secondary)]">
           Ringkasan penyelesaian kurikulum, penguasaan materi (ambang{' '}
-          {settings.masteryThresholdPercent}%), XP, streak, dan riwayat asesmen.
+          {settings.masteryThresholdPercent}%), poin, rentetan hari belajar, dan riwayat asesmen.
         </p>
         <p className="text-xs text-[var(--color-muted)]">
-          XP adalah poin belajar, streak adalah hari berturut-turut belajar, dan ambang adalah
-          skor minimum ({settings.masteryThresholdPercent}%) agar lesson dianggap dikuasai.
+          Poin adalah skor belajar, rentetan adalah hari berturut-turut belajar, dan ambang adalah
+          skor minimum ({settings.masteryThresholdPercent}%) agar pelajaran dianggap dikuasai.
         </p>
       </header>
 
@@ -187,19 +188,19 @@ export default function ProgressPage() {
         <div className="min-w-0 theme-card p-3 sm:p-4 space-y-0.5 sm:space-y-1">
           <div className="text-[11px] sm:text-xs text-[var(--color-muted)] flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-[var(--color-primary)] shrink-0" />
-            <span>Total XP</span>
+            <span>Total poin</span>
           </div>
           <div className="text-lg sm:text-2xl font-bold tabular-nums text-[var(--color-text)]">
             {totalXp}
           </div>
           <div className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
-            Hari ini: +{todayXp} XP
+            Hari ini: +{todayXp} poin
           </div>
         </div>
         <div className="min-w-0 theme-card p-3 sm:p-4 space-y-0.5 sm:space-y-1">
           <div className="text-[11px] sm:text-xs text-[var(--color-muted)] flex items-center gap-1.5">
             <Flame className="w-3.5 h-3.5 text-[var(--color-accent)] shrink-0" />
-            <span>Streak</span>
+            <span>Rentetan Hari Belajar</span>
           </div>
           <div className="text-lg sm:text-2xl font-bold tabular-nums text-[var(--color-text)]">
             {streak.currentStreak} hari
@@ -242,7 +243,7 @@ export default function ProgressPage() {
             },
             { label: 'Kanji yang sedang diulang', done: enrolledKanjiCount, total: kanjiList.length },
             {
-              label: 'Grammar (MOD-003)',
+              label: 'Tata Bahasa',
               done: grammarCompletedCount,
               total: grammarModuleLessons.length,
             },
@@ -277,12 +278,12 @@ export default function ProgressPage() {
             >
               {dueCounts.dueNow} kartu jatuh tempo
             </Link>{' '}
-            untuk direview hari ini.
+            untuk diulang hari ini.
           </p>
           <p className="text-[var(--color-text-secondary)]">
             {unenrolledCount > 0
               ? `Pelajari hingga ${newCardRecommendation} kartu baru (kosakata/kanji belum terdaftar) sebagai tambahan hari ini.`
-              : 'Semua kosakata dan kanji di kamus sudah terdaftar di review.'}
+              : 'Semua kosakata dan kanji di kamus sudah terdaftar di pengulangan.'}
           </p>
         </div>
       </section>
@@ -311,7 +312,7 @@ export default function ProgressPage() {
           masteryMap.map((group) => (
             <div key={group.group} className="space-y-1.5">
               <div className="flex items-baseline justify-between gap-2 text-sm">
-                <span className="font-medium text-[var(--color-text)]">{group.group}</span>
+                <span className="font-medium text-[var(--color-text)]">{skillGroupLabel(group.group)}</span>
                 <span className="text-xs text-[var(--color-text-secondary)] tabular-nums">
                   {Math.round(group.accuracy * 100)}% · {group.correct}/{group.total} benar
                 </span>
@@ -357,7 +358,7 @@ export default function ProgressPage() {
                   to={`/modules/${m.module.contentKey}`}
                   className="font-medium text-[var(--color-text)] hover:text-[var(--color-primary)]"
                 >
-                  {m.module.contentKey} · {m.module.title}
+                  {labels.moduleSingular} {m.module.position} · {m.module.title}
                 </Link>
                 <span className="text-xs text-[var(--color-text-secondary)] tabular-nums shrink-0">
                   {m.completedLessons}/{m.totalLessons} selesai · {m.masteredLessons} dikuasai
@@ -449,7 +450,7 @@ export default function ProgressPage() {
                 >
                   <div className="min-w-0">
                     <div className="text-sm font-medium text-[var(--color-text)]">
-                      {assess?.title ?? a.assessmentId}
+                      {assess?.title ?? 'Penilaian'}
                     </div>
                     <div className="text-xs text-[var(--color-muted)] tabular-nums">
                       {new Date(a.submittedAt ?? a.startedAt).toLocaleString('id-ID')}

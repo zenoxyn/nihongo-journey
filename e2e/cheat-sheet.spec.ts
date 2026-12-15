@@ -12,7 +12,7 @@ test.describe('cheat sheet grammar (WS16)', () => {
     await page.goto('/grammar/cheat-sheet');
 
     await expect(
-      page.getByRole('heading', { name: 'Cheat Sheet Grammar' }),
+      page.getByRole('heading', { name: 'Ringkasan Tata Bahasa' }),
     ).toBeVisible();
 
     // First pattern in the registry (GRA-001) renders with structure + example.
@@ -29,7 +29,7 @@ test.describe('cheat sheet grammar (WS16)', () => {
   test('grammar page links to the cheat sheet', async ({ page }) => {
     await page.goto('/grammar');
 
-    const link = page.getByRole('link', { name: /Cheat Sheet Grammar/ }).first();
+    const link = page.getByRole('link', { name: /Ringkasan Tata Bahasa/ }).first();
     await expect(link).toBeVisible();
     await expect(link).toHaveAttribute('href', '/grammar/cheat-sheet');
   });

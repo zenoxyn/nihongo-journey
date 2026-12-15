@@ -1,6 +1,7 @@
 import { ArrowLeft, FileCheck2 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { LessonStatusText } from '@/src/components/StatusText';
 import {
   getExamsByModule,
@@ -62,8 +63,9 @@ export default function ModulePage() {
 
       <header className="theme-card p-3.5 sm:p-6 space-y-1.5 sm:space-y-2">
         <div className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
-          <span>{labels.moduleSingular}</span>
-          <span className="hidden sm:inline"> · {module.contentKey}</span>
+          <span>
+            {labels.moduleSingular} {module.position}
+          </span>
         </div>
         <h1 className="text-lg sm:text-2xl font-bold text-[var(--color-text)] theme-display leading-snug">
           {module.title}
@@ -88,9 +90,6 @@ export default function ModulePage() {
                 className="theme-card-interactive p-4 flex items-start justify-between gap-3"
               >
                 <div className="space-y-1">
-                  <div className="text-xs font-semibold text-[var(--color-primary)]">
-                    {ex.contentKey}
-                  </div>
                   <div className="font-medium text-sm text-[var(--color-text)]">{ex.title}</div>
                   <div className="text-xs text-[var(--color-muted)] tabular-nums">
                     {ex.questionIds.length} soal · ±{ex.suggestedMinutes ?? 15} menit
@@ -115,7 +114,7 @@ export default function ModulePage() {
               <div className="px-4 sm:px-5 py-3.5 bg-[var(--color-surface-subtle)] border-b theme-divider flex flex-wrap items-center justify-between gap-2">
                 <div className="min-w-0">
                   <span className="hidden sm:inline text-xs font-semibold text-[var(--color-primary)] mr-2">
-                    {u.contentKey}
+                    {labels.unitSingular} {u.position}
                   </span>
                   <span className="font-semibold text-sm text-[var(--color-text)]">{u.title}</span>
                 </div>
@@ -136,10 +135,7 @@ export default function ModulePage() {
                       <div className="min-w-0">
                         <div className="text-xs text-[var(--color-muted)] tabular-nums">
                           <span>#{les.pathPosition}</span>
-                          <span className="hidden sm:inline">
-                            {' '}
-                            · {les.contentKey} · Level {les.levelCode}
-                          </span>
+                          <span className="hidden sm:inline"> · Level {levelLabel(les.levelCode)}</span>
                         </div>
                         <div className="text-sm font-medium text-[var(--color-text)]">
                           {les.title}

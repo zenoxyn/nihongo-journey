@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight, Printer, Search } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { getExamplesByGrammar, loadGrammar } from '@/src/content/contentRegistry';
 import { searchGrammar } from '@/src/services';
 
@@ -34,7 +35,7 @@ export default function CheatSheetPage() {
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div className="space-y-1">
           <h1 className="text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display">
-            Cheat Sheet Grammar
+            Ringkasan Tata Bahasa
           </h1>
           <p className="text-sm text-[var(--color-text-secondary)]">
             Ringkasan semua pola tata bahasa N5 — struktur, fungsi, dan satu contoh tiap pola.
@@ -61,7 +62,7 @@ export default function CheatSheetPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Saring pola (mis. は, て, keberadaan)..."
-            aria-label="Cari pola grammar"
+            aria-label="Cari pola tata bahasa"
             className="w-full pl-9 pr-3 py-2.5 sm:py-2 text-sm theme-input"
           />
         </div>
@@ -86,7 +87,7 @@ export default function CheatSheetPage() {
                 <div className="flex items-start justify-between gap-2">
                   <h2 className="font-semibold text-[var(--color-primary)]">{pattern.name}</h2>
                   <span className="text-xs text-[var(--color-muted)] whitespace-nowrap shrink-0">
-                    {pattern.contentKey} · {pattern.levelCode}
+                    Level {levelLabel(pattern.levelCode)}
                   </span>
                 </div>
                 <div lang="ja" className="text-base font-medium text-[var(--color-text)]">

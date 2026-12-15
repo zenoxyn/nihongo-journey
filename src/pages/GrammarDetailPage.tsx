@@ -1,6 +1,7 @@
 import { ArrowLeft, BookmarkPlus, Check, PlusCircle } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import {
   getExamplesByGrammar,
@@ -60,8 +61,8 @@ export default function GrammarDetailPage() {
     bumpRevision();
     showToast(
       res.created
-        ? `"${pattern.name}" ditambahkan ke antrean Review SRS.`
-        : `"${pattern.name}" sudah terdaftar di Review SRS.`,
+        ? `"${pattern.name}" ditambahkan ke antrean pengulangan.`
+        : `"${pattern.name}" sudah ada di Pengulangan.`,
       'success'
     );
   };
@@ -88,7 +89,7 @@ export default function GrammarDetailPage() {
           word,
           reading: reading.trim() ? reading : null,
           meaningId,
-          notes: `Grammar ${pattern.contentKey}`,
+          notes: `Tata Bahasa: ${pattern.name}`,
         },
         new Date().toISOString()
       );
@@ -113,7 +114,7 @@ export default function GrammarDetailPage() {
 
       <header className="theme-card p-4 sm:p-6 space-y-3">
         <div className="text-xs text-[var(--color-muted)]">
-          {pattern.contentKey} · Level {pattern.levelCode}
+          Level {levelLabel(pattern.levelCode)}
           {pattern.focusParticle ? ` · Fokus partikel: ${pattern.focusParticle}` : ''}
         </div>
         <h1 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] theme-display">
@@ -135,7 +136,7 @@ export default function GrammarDetailPage() {
             }`}
           >
             {existingCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
-            {existingCard ? 'Terdaftar di Review SRS' : 'Tambahkan ke Review SRS'}
+            {existingCard ? 'Sudah di Pengulangan' : 'Tambahkan ke Pengulangan'}
           </button>
         </div>
       </header>

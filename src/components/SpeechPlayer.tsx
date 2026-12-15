@@ -70,14 +70,14 @@ export function SpeechButton({
       aria-pressed={isThisPlaying}
       title={
         !supported
-          ? 'Browser ini tidak mendukung Text-to-Speech'
+          ? 'Browser ini tidak mendukung pelafalan suara'
           : isThisPlaying
             ? 'Hentikan audio'
             : thisError
               ? thisError.message
               : !hasJapaneseVoice
                 ? 'Suara bahasa Jepang tidak ditemukan di perangkat ini — pelafalan mungkin tidak akurat'
-                : 'Putar pelafalan (Text-to-Speech)'
+                : 'Putar pelafalan'
       }
       data-testid={`tts-btn-${speechId}`}
       onClick={(e) => {
@@ -250,7 +250,7 @@ export function ListeningAudioPlayer({
       <div className="flex flex-wrap items-center justify-between gap-2 p-3 theme-banner-warning text-xs">
         <span className="inline-flex items-center gap-2">
           <VolumeX className="w-4 h-4 shrink-0" aria-hidden="true" />
-          <span>Browser Anda tidak mendukung Text-to-Speech — gunakan naskah di bawah.</span>
+          <span>Browser Anda tidak mendukung pelafalan suara — gunakan naskah di bawah.</span>
         </span>
       </div>
     );
@@ -313,7 +313,7 @@ export function ListeningAudioPlayer({
             ) : (
               <>
                 <Volume2 className="w-4 h-4 shrink-0" aria-hidden="true" />
-                <span>Putar Audio (TTS)</span>
+                <span>Putar Audio</span>
               </>
             )}
           </button>
@@ -373,7 +373,7 @@ export function ListeningAudioPlayer({
           )}
           {!showScriptToggle && (
             <span className="text-[11px] font-medium text-[var(--color-muted)] whitespace-nowrap">
-              Audio TTS Browser
+              Audio Browser
             </span>
           )}
         </div>

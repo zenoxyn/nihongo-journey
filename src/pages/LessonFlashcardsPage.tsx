@@ -57,7 +57,7 @@ export default function LessonFlashcardsPage() {
         ]);
       } catch {
         if (!cancelled) {
-          showToast('Gagal memuat flashcard lesson ini. Coba lagi.', 'error');
+          showToast('Gagal memuat kartu pelajaran ini. Coba lagi.', 'error');
         }
       }
       if (cancelled) return;
@@ -89,7 +89,7 @@ export default function LessonFlashcardsPage() {
     setIsShuffled(true);
     setIndex(0);
     setFlipped(false);
-    showToast('Urutan flashcard diacak.', 'info');
+    showToast('Urutan kartu diacak.', 'info');
   }, [deck.length, originalCards, showToast]);
 
   const handleResetOrder = useCallback(() => {
@@ -97,7 +97,7 @@ export default function LessonFlashcardsPage() {
     setIsShuffled(false);
     setIndex(0);
     setFlipped(false);
-    showToast('Urutan flashcard dikembalikan ke awal.', 'info');
+    showToast('Urutan kartu dikembalikan ke awal.', 'info');
   }, [originalCards, showToast]);
 
   const handleRandomCard = useCallback(() => {
@@ -157,8 +157,8 @@ export default function LessonFlashcardsPage() {
     bumpRevision();
     showToast(
       added > 0
-        ? `${added} kartu ditambahkan ke antrean Review SRS.`
-        : 'Kartu dari lesson ini sudah terdaftar di Review SRS.',
+        ? `${added} kartu ditambahkan ke antrean pengulangan.`
+        : 'Kartu dari pelajaran ini sudah ada di Pengulangan.',
       'success'
     );
   };
@@ -179,13 +179,13 @@ export default function LessonFlashcardsPage() {
           className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-primary)] hover:underline py-1"
         >
           <PlusCircle className="w-3.5 h-3.5" />
-          Daftarkan ke Review SRS
+          Daftarkan ke Pengulangan
         </button>
       </div>
 
       <header className="space-y-1">
         <div className="text-xs font-semibold text-[var(--color-primary)]">
-          FLASHCARDS · {lesson.contentKey}
+          KARTU BELAJAR
         </div>
         <h1 className="text-lg sm:text-xl font-bold text-[var(--color-text)] theme-display">
           {lesson.title}
@@ -194,11 +194,11 @@ export default function LessonFlashcardsPage() {
 
       {!cardsLoaded ? (
         <div className="theme-card p-6 text-center text-sm text-[var(--color-muted)]">
-          Memuat flashcard...
+          Memuat kartu belajar...
         </div>
       ) : deck.length === 0 || !current ? (
         <div className="theme-card p-6 text-center text-sm text-[var(--color-muted)]">
-          Belum ada flashcard khusus untuk materi ini.
+          Belum ada kartu belajar khusus untuk materi ini.
         </div>
       ) : (
         <div className="space-y-4">

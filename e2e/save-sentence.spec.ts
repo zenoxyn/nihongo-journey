@@ -30,7 +30,7 @@ test.describe('simpan kalimat (WS15)', () => {
 
     await expect(page.getByText('あめ', { exact: true }).first()).toBeVisible();
     await expect(page.getByText('hujan', { exact: true }).first()).toBeVisible();
-    await expect(page.getByText(/Lesson LES-WS-002/).first()).toBeVisible();
+    await expect(page.getByText(/Pelajaran: Hiragana/).first()).toBeVisible();
   });
 
   test('saving an already-saved sentence after a reload shows the duplicate info toast instead of erroring', async ({

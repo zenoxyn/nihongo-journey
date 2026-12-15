@@ -7,6 +7,7 @@ import {
 } from '@/src/components/StrokeOrderDiagram';
 import { StrokeTracer } from '@/src/components/StrokeTracer';
 import { Link, useParams, useSearchParams } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { getKanjiById, loadKanji } from '@/src/content/contentRegistry';
@@ -103,8 +104,8 @@ export default function KanjiDetailPage() {
     bumpRevision();
     showToast(
       res.created
-        ? `Kanji ${entry.kanjiChar} ditambahkan ke Review SRS.`
-        : `Kanji ${entry.kanjiChar} sudah ada di Review SRS.`,
+        ? `Kanji ${entry.kanjiChar} ditambahkan ke antrean pengulangan.`
+        : `Kanji ${entry.kanjiChar} sudah ada di Pengulangan.`,
       'success'
     );
   };
@@ -117,7 +118,7 @@ export default function KanjiDetailPage() {
             to={validFrom}
             className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--color-primary)] hover:underline"
           >
-            ← Kembali ke lesson
+            ← Kembali ke pelajaran
           </Link>
         )}
         <Link
@@ -140,8 +141,7 @@ export default function KanjiDetailPage() {
             </div>
             <div className="space-y-1 min-w-0">
               <div className="text-xs text-[var(--color-muted)] tabular-nums">
-                {entry.contentKey} · {entry.groupName} · {entry.strokeCount} goresan · Level{' '}
-                {entry.levelCode}
+                {entry.groupName} · {entry.strokeCount} goresan · Level {levelLabel(entry.levelCode)}
               </div>
               <h1 className="text-xl sm:text-2xl font-bold text-[var(--color-text)] theme-display">
                 {entry.meaningId}
@@ -157,7 +157,7 @@ export default function KanjiDetailPage() {
             }`}
           >
             {existingCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
-            {existingCard ? 'Terdaftar di Review SRS' : 'Tambahkan ke Review SRS'}
+            {existingCard ? 'Sudah di Pengulangan' : 'Tambahkan ke Pengulangan'}
           </button>
         </div>
 

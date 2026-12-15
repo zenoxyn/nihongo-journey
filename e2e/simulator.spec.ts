@@ -45,9 +45,9 @@ test.describe('simulator N5 (WS5)', () => {
     await expect(page.getByRole('heading', { name: /Simulasi Ujian N5 #1/ })).toBeVisible();
 
     // Detail page section structure lists the rebalanced counts.
-    await expect(page.getByText(/20 soal · ±20 mnt/)).toBeVisible();
-    await expect(page.getByText(/15 soal · ±20 mnt/).first()).toBeVisible();
-    await expect(page.getByText(/20 soal · ±30 mnt/)).toBeVisible();
+    await expect(page.getByText(/20 soal · ±20 menit/)).toBeVisible();
+    await expect(page.getByText(/15 soal · ±20 menit/).first()).toBeVisible();
+    await expect(page.getByText(/20 soal · ±30 menit/)).toBeVisible();
 
     await page.getByRole('link', { name: /Mulai Simulasi/ }).click();
     await expect(page).toHaveURL(new RegExp(`/assessments/${SIM_ID}/attempt$`));

@@ -1,7 +1,7 @@
 import { useId, useState } from 'react';
 import { ArrowRight, BookOpen, BookmarkPlus, Check } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
-import { kanaList, kanjiList, vocabularyList } from '@/src/content/contentRegistry';
+import { kanaList, kanjiList, lessons, vocabularyList } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
 import { JapaneseText, RomajiText } from '@/src/components/JapaneseText';
 import { ListeningAudioPlayer, SpeechButton } from '@/src/components/SpeechPlayer';
@@ -140,7 +140,9 @@ function BlockBody({ block }: { block: LessonBlock }) {
           word,
           reading: input.reading?.trim() ? input.reading : null,
           meaningId,
-          notes: lessonId ? `Lesson ${lessonId}` : 'Lesson',
+          notes: lessonId
+            ? `Pelajaran: ${lessons.find((l) => l.contentKey === lessonId)?.title ?? 'Pelajaran'}`
+            : 'Pelajaran',
         },
         new Date().toISOString(),
       );

@@ -190,7 +190,7 @@ export class ExportImportService {
     for (const r of incoming.responses) {
       if (!attemptIdsForRefs.has(r.attemptId)) {
         throw new Error(
-          `Impor ditolak: terdapat referensi yatim — response "${r.id}" merujuk attemptId "${r.attemptId}" yang tidak ada.`
+          'Impor ditolak: terdapat referensi yatim — jawaban merujuk pengerjaan yang tidak ada.'
         );
       }
     }
@@ -202,7 +202,7 @@ export class ExportImportService {
     for (const l of incoming.reviewLogs) {
       if (!cardIdsForRefs.has(l.reviewCardId)) {
         throw new Error(
-          `Impor ditolak: terdapat referensi yatim — reviewLog "${l.id}" merujuk reviewCardId "${l.reviewCardId}" yang tidak ada.`
+          'Impor ditolak: terdapat referensi yatim — catatan pengulangan merujuk kartu pengulangan yang tidak ada.'
         );
       }
     }

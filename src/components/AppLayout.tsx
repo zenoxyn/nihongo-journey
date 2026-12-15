@@ -34,7 +34,7 @@ import { type AppThemeId, THEME_LIST, useTheme } from '@/src/theme';
 // Kunci restorasi per pathname (+hash), bukan location.key bawaan:
 // perubahan searchParams dalam halaman yang sama (tab Kana/Dictionary,
 // filter Practice) adalah perubahan tampilan sehalaman, bukan pindah
-// halaman — posisinya dipertahankan. Link "Kembali ke lesson" dari
+// halaman — posisinya dipertahankan. Link "Kembali ke pelajaran" dari
 // /kana adalah PUSH ke pathname lesson yang sama, jadi posisi seksi
 // Materi Terkaitnya pulih. Hash tetap bagian kunci agar navigasi
 // berjangkar ke elemennya, bukan ke posisi tersimpan pathname.
@@ -136,8 +136,8 @@ export function AppLayout() {
   useEffect(() => {
     const path = location.pathname;
     const prefixes: Array<[string, string]> = [
-      ['/grammar/cheat-sheet', 'Cheat Sheet Grammar'],
-      ['/lessons/', 'Lesson'],
+      ['/grammar/cheat-sheet', 'Ringkasan Tata Bahasa'],
+      ['/lessons/', 'Pelajaran'],
       ['/modules/', 'Modul'],
       ['/vocabulary/', 'Detail Kosakata'],
       ['/kanji/', 'Detail Kanji'],
@@ -145,7 +145,7 @@ export function AppLayout() {
       ['/personal-vocabulary/', 'Kosakata Pribadi'],
       ['/simulator/', 'Simulasi JLPT N5'],
       ['/assessments/', 'Latihan Soal'],
-      ['/attempts/', 'Percobaan Latihan'],
+      ['/attempts/', 'Pengerjaan Latihan'],
     ];
     const exact: Record<string, string> = {
       '/': 'Nihongo Journey — Belajar Bahasa Jepang N5',
@@ -155,10 +155,10 @@ export function AppLayout() {
       '/grammar': 'Tata Bahasa',
       '/writing': 'Latihan Menulis',
       '/personal-vocabulary': 'Kosakata Pribadi',
-      '/review': 'Review SRS',
+      '/review': 'Pengulangan',
       '/mistakes': 'Buku Salah',
       '/conjugation': 'Latihan Konjugasi',
-      '/dictation': 'Latihan Dengar',
+      '/dictation': 'Latihan Mendengar dan Menulis',
       '/practice': 'Latihan Tambahan',
       '/simulator': 'Simulasi JLPT N5',
       '/progress': 'Progres Belajar',
@@ -219,7 +219,7 @@ export function AppLayout() {
         {
           to: '/review',
           label: labels.navReview,
-          shortLabel: 'Review',
+          shortLabel: 'Pengulangan',
           icon: themeId === 'default' ? RefreshCw : Sparkles,
           badge: true,
         },
@@ -242,8 +242,8 @@ export function AppLayout() {
         },
         {
           to: '/dictation',
-          label: 'Latihan Dengar',
-          shortLabel: 'Latihan Dengar',
+          label: 'Latihan Mendengar dan Menulis',
+          shortLabel: 'Latihan Mendengar dan Menulis',
           icon: Headphones,
         },
       ],
@@ -324,7 +324,7 @@ export function AppLayout() {
           {themeId === 'rpg' && (
             <div className="pt-2 border-t border-[var(--color-border)] flex items-center justify-between text-xs tabular-nums">
               <span className="font-semibold text-[var(--color-primary)]">Lv. {rpgLevel} Adventurer</span>
-              <span className="text-[var(--color-text-secondary)]">{totalXp} XP</span>
+              <span className="text-[var(--color-text-secondary)]">{totalXp} poin</span>
             </div>
           )}
         </div>

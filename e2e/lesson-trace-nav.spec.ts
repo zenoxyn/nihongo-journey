@@ -7,7 +7,7 @@ test('dari lesson WS-002: Latihan menulis あ membuka /kana terpilih dengan trac
   page.on('pageerror', (err) => pageErrors.push(err.message));
 
   await page.goto('/lessons/LES-WS-002');
-  await expect(page.getByRole('heading', { name: 'Materi Terkait & Kartu Review SRS' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Materi Terkait & Kartu Pengulangan' })).toBeVisible();
 
   // Kartu pertama di seksi Materi Terkait adalah あ (CHR-HIR-001).
   const related = page
@@ -29,7 +29,7 @@ test('dari lesson WS-002: Latihan menulis あ membuka /kana terpilih dengan trac
   await expect(page.locator('aside').getByText('あ', { exact: true })).toBeVisible();
   await expect(page.getByText('Goresan 1 dari 3').first()).toBeVisible();
 
-  const back = page.getByRole('link', { name: /Kembali ke lesson/ }).first();
+  const back = page.getByRole('link', { name: /Kembali ke pelajaran/ }).first();
   await expect(back).toBeVisible();
   await back.click();
   await expect(page).toHaveURL(/\/lessons\/LES-WS-002$/);
@@ -62,7 +62,7 @@ test('dari lesson KAN-001: Latihan menulis kanji pertama membuka tracer dan link
   );
   await expect(page.getByText('Goresan 1 dari 1')).toBeVisible();
 
-  const back = page.getByRole('link', { name: /Kembali ke lesson/ });
+  const back = page.getByRole('link', { name: /Kembali ke pelajaran/ });
   await expect(back).toBeVisible();
   await back.click();
   await expect(page).toHaveURL(/\/lessons\/LES-KAN-001$/);
@@ -78,7 +78,7 @@ test('tanpa param: /kana polos tetap seperti semula (tidak ada tombol kembali)',
 
   await page.goto('/kana');
   await expect(page.getByRole('heading', { name: /Tabel Hiragana/ })).toBeVisible();
-  await expect(page.getByRole('link', { name: /Kembali ke lesson/ })).toHaveCount(0);
+  await expect(page.getByRole('link', { name: /Kembali ke pelajaran/ })).toHaveCount(0);
 
   // Tanpa deep-link tidak ada karakter terpilih / tracer terbuka otomatis.
   await expect(page.getByText('Goresan 1 dari')).toHaveCount(0);

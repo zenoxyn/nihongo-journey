@@ -1,6 +1,7 @@
 import { ArrowRight, NotebookPen, Search } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import {
   loadGrammar,
@@ -147,9 +148,9 @@ export default function DictionaryPage() {
             className={`px-2.5 sm:px-3 py-2 text-xs sm:text-sm theme-input ${tab === 'grammar' ? 'col-span-2 sm:col-span-1' : ''}`}
           >
             <option value="">Semua Level</option>
-            <option value="L1">L1</option>
-            <option value="L2">L2</option>
-            <option value="L3">L3</option>
+            <option value="L1">{levelLabel('L1')}</option>
+            <option value="L2">{levelLabel('L2')}</option>
+            <option value="L3">{levelLabel('L3')}</option>
           </select>
         )}
       </div>
@@ -176,7 +177,7 @@ export default function DictionaryPage() {
                     {v.meaningId}
                   </div>
                   <div className="text-[11px] sm:text-xs text-[var(--color-muted)] truncate">
-                    {v.posLabel} · {v.levelCode}
+                    {v.posLabel} · {levelLabel(v.levelCode)}
                   </div>
                 </div>
               </Link>
@@ -232,7 +233,7 @@ export default function DictionaryPage() {
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-sm sm:text-base font-semibold text-[var(--color-primary)]">{g.name}</span>
                   <span className="text-[11px] sm:text-xs text-[var(--color-muted)] shrink-0">
-                    {g.contentKey} · {g.levelCode}
+                    Level {levelLabel(g.levelCode)}
                   </span>
                 </div>
                 <div lang="ja" className="text-sm sm:text-base font-medium text-[var(--color-text)]">

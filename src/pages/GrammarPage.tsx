@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight, Printer, Search } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { loadGrammar } from '@/src/content/contentRegistry';
 import { searchGrammar } from '@/src/services';
 import { useTheme } from '@/src/theme';
@@ -54,7 +55,7 @@ export default function GrammarPage() {
           <Printer className="w-5 h-5 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
           <span className="min-w-0">
             <span className="block font-semibold text-[var(--color-text)]">
-              Cheat Sheet Grammar
+              Ringkasan Tata Bahasa
             </span>
             <span className="block text-xs text-[var(--color-text-secondary)]">
               Ringkasan semua pola dalam satu halaman — siap dicetak.
@@ -76,15 +77,15 @@ export default function GrammarPage() {
           />
         </div>
         <select
-          aria-label="Filter level grammar"
+          aria-label="Filter level tata bahasa"
           value={level}
           onChange={(e) => setLevel(e.target.value)}
           className="w-full sm:w-auto px-3 py-2.5 sm:py-2 text-sm theme-input"
         >
           <option value="">Semua Level</option>
-          <option value="L1">L1</option>
-          <option value="L2">L2</option>
-          <option value="L3">L3</option>
+          <option value="L1">{levelLabel('L1')}</option>
+          <option value="L2">{levelLabel('L2')}</option>
+          <option value="L3">{levelLabel('L3')}</option>
         </select>
       </div>
 
@@ -98,7 +99,7 @@ export default function GrammarPage() {
             <div className="flex items-center justify-between gap-2">
               <span className="font-semibold text-[var(--color-primary)]">{g.name}</span>
               <span className="text-xs text-[var(--color-muted)]">
-                {g.contentKey} · {g.levelCode}
+                Level {levelLabel(g.levelCode)}
               </span>
             </div>
             <div lang="ja" className="text-base font-medium text-[var(--color-text)]">

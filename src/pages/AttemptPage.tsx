@@ -15,6 +15,7 @@ import {
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router';
 import { QuestionPresenter } from '@/src/components/QuestionPresenter';
+import { assessmentTypeLabel } from '@/src/components/displayLabels';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import {
   getNextLessonById,
@@ -148,21 +149,21 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
             ? await loadAssessmentById(record.assessmentId)
             : undefined;
           if (!record || !peekedAssessment) {
-            if (!cancelled) setErrorMsg('Riwayat attempt tidak ditemukan.');
+            if (!cancelled) setErrorMsg('Riwayat pengerjaan tidak ditemukan.');
             return;
           }
           await loadQuestions(peekedAssessment);
           if (cancelled) return;
           const res = services.attempts.getAttemptById(attemptId, now);
           if (!res) {
-            setErrorMsg('Riwayat attempt tidak ditemukan.');
+            setErrorMsg('Riwayat pengerjaan tidak ditemukan.');
           } else {
             applyLoaded(res);
           }
         } else if (resolvedAssessmentId) {
           const assessment = await loadAssessmentById(resolvedAssessmentId);
           if (!assessment) {
-            throw new Error(`Asesmen ${resolvedAssessmentId} tidak ditemukan`);
+            throw new Error('Asesmen tidak ditemukan');
           }
           await loadQuestions(assessment);
           if (cancelled) return;
@@ -493,7 +494,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
       {/* Assessment Header */}
       <header className="theme-card p-3 sm:p-4 space-y-1.5 sm:space-y-2">
         <div className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-[var(--color-primary)]">
-          {assessment.contentKey} · {formatAssessmentType(assessment.assessmentType)}
+          {assessmentTypeLabel(assessment.assessmentType)}
         </div>
         <h1
           title={assessment.title}
@@ -580,7 +581,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
                     ? `Memenuhi ambang penguasaan (${settings.masteryThresholdPercent}%).`
                     : `Belum mencapai ambang penguasaan (${settings.masteryThresholdPercent}%). Anda dapat mengulang kapan saja.`}
                   {!lessonProgress?.completedAt &&
-                    ' Tandai materi selesai di halaman lesson untuk melengkapi status lesson.'}
+                    ' Tandai materi selesai di halaman pelajaran untuk melengkapi status pelajaran.'}
                 </p>
               )}
               {assessment.scoringNote && (
@@ -608,7 +609,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
                 }`}
               >
                 {backHref.startsWith('/lessons/')
-                  ? 'Kembali ke Lesson'
+                  ? 'Kembali ke Pelajaran'
                   : backHref.startsWith('/practice')
                     ? 'Kembali ke Latihan'
                     : 'Selesai'}
@@ -619,7 +620,7 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
                   data-testid="attempt-next-lesson-btn"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 sm:py-2 theme-btn-primary text-sm font-medium whitespace-nowrap"
                 >
-                  <span>Lesson Berikutnya</span>
+                  <span>Pelajaran Berikutnya</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               )}
@@ -940,13 +941,3 @@ export default function AttemptPage({ mode = 'attempt' }: AttemptPageProps) {
   );
 }
 
-function formatAssessmentType(t: string): string {
-  const map: Record<string, string> = {
-    lesson_practice: 'Latihan Lesson',
-    lesson_evaluation: 'Evaluasi Lesson',
-    module_exam: 'Evaluasi Modul',
-    practice_set: 'Set Latihan',
-    simulation: 'Simulasi N5',
-  };
-  return map[t] ?? t;
-}

@@ -2,6 +2,7 @@ import { Edit3, Plus, Search, Trash2 } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
+import { sanitizeLegacyNoteText } from '@/src/components/displayLabels';
 import { useApp } from '@/src/context/AppContext';
 import { searchPersonalVocabulary } from '@/src/services';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
@@ -27,7 +28,7 @@ export default function PersonalVocabularyPage() {
     }
     setConfirmDeleteId(null);
     bumpRevision();
-    showToast('Kosakata pribadi dihapus & kartu SRS terkait ditangguhkan.', 'info');
+    showToast('Kosakata pribadi dihapus & kartu pengulangan terkait ditangguhkan.', 'info');
   };
 
   return (
@@ -38,10 +39,10 @@ export default function PersonalVocabularyPage() {
             {labels.personalVocabTitle}
           </h1>
           <p className="text-xs sm:text-sm text-[var(--color-text-secondary)]">
-            <span className="sm:hidden">Catatan kata pribadi otomatis masuk antrean Review SRS.</span>
+            <span className="sm:hidden">Catatan kata pribadi otomatis masuk antrean Pengulangan.</span>
             <span className="hidden sm:inline">
               Simpan catatan kata pribadi Anda sendiri. Setiap kata baru otomatis didaftarkan ke
-              antrean Review SRS.
+              antrean Pengulangan.
             </span>
           </p>
         </div>
@@ -101,7 +102,11 @@ export default function PersonalVocabularyPage() {
                     <span lang="ja">{item.ownSentence}</span>
                   </div>
                 )}
-                {item.notes && <div className="text-xs text-[var(--color-muted)]">{item.notes}</div>}
+                {item.notes && (
+                  <div className="text-xs text-[var(--color-muted)]">
+                    {sanitizeLegacyNoteText(item.notes)}
+                  </div>
+                )}
               </div>
 
               <div className="flex items-center gap-2 shrink-0">

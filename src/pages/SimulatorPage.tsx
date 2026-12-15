@@ -70,7 +70,7 @@ export default function SimulatorPage() {
               <div className="space-y-1.5 sm:space-y-2">
                 <div className="flex items-center justify-between text-xs text-[var(--color-muted)]">
                   <span className="font-semibold text-[var(--color-primary)]">
-                    {sim.contentKey}
+                    Simulasi
                   </span>
                   <span className="inline-flex items-center gap-1 tabular-nums">
                     <Clock className="w-3.5 h-3.5" />

@@ -119,7 +119,7 @@ export function setLastExportAt(
   const trimmed = value?.trim() ?? '';
   const normalized = trimmed === '' ? null : normalizeLastExportAt(trimmed);
   if (trimmed !== '' && normalized === null) {
-    throw new Error('Format waktu ekspor tidak valid. Gunakan timestamp ISO.');
+    throw new Error('Format waktu ekspor tidak valid. Gunakan format tanggal tahun-bulan-tanggal.');
   }
   try {
     if (normalized === null) {

@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { LessonBlocksRenderer } from '@/src/components/LessonBlocksRenderer';
 import { storageErrorMessage } from '@/src/services/storageErrorToast';
 import { LessonStatusText } from '@/src/components/StatusText';
@@ -100,7 +101,7 @@ export default function LessonPage() {
   if (!lesson.blocks) {
     return (
       <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)]">
-        Memuat lesson...
+        Memuat pelajaran...
       </div>
     );
   }
@@ -188,9 +189,9 @@ export default function LessonPage() {
     }
     bumpRevision();
     if (res.newlyCompleted) {
-      showToast(`Lesson selesai! +${res.xpAwarded} XP`, 'success');
+      showToast(`Pelajaran selesai! +${res.xpAwarded} poin`, 'success');
     } else if (lesson.hasEvaluation && !progress?.evaluationSubmittedAt) {
-      showToast('Materi ditandai selesai. Kirim evaluasi untuk menyelesaikan lesson ini.', 'info');
+      showToast('Materi ditandai selesai. Kirim evaluasi untuk menyelesaikan pelajaran ini.', 'info');
     } else {
       showToast('Status materi diperbarui.', 'success');
     }
@@ -209,7 +210,7 @@ export default function LessonPage() {
     if (added > 0) {
       showToast(`${added} item baru ditambahkan ke antrean pengulangan.`, 'success');
     } else {
-      showToast('Semua item pada lesson ini sudah terdaftar di pengulangan.', 'info');
+      showToast('Semua item pada pelajaran ini sudah terdaftar di pengulangan.', 'info');
     }
   };
 
@@ -251,7 +252,7 @@ export default function LessonPage() {
         <div className="flex flex-wrap items-start justify-between gap-2 sm:gap-3">
           <div className="space-y-1 min-w-0">
             <div className="hidden sm:block text-[11px] sm:text-xs font-medium text-[var(--color-muted)] tabular-nums">
-              {lesson.contentKey} · #{lesson.pathPosition} · {lesson.levelCode}
+              {labels.lessonSingular} #{lesson.pathPosition} · Level {levelLabel(lesson.levelCode)}
             </div>
             <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display leading-snug">
               {lesson.title}
@@ -495,7 +496,7 @@ export default function LessonPage() {
             >
               <div className="flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)]">
                 <Layers className="w-4 h-4" />
-                Flashcards
+                Kartu Belajar
               </div>
               <p className="text-xs text-[var(--color-text-secondary)] tabular-nums">
                 {flashcards.length} kartu belajar cepat

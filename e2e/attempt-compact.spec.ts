@@ -113,7 +113,7 @@ test.describe('attempt compact navigation', () => {
     await expectActivePaletteTile(page, displayNumber);
 
     // Compact assessment header: < 170px tall on desktop.
-    const header = page.locator('header').filter({ hasText: 'EVAL-LES-WS-002' });
+    const header = page.locator('header').filter({ hasText: 'Evaluasi:' });
     const headerBox = await header.boundingBox();
     expect(headerBox, 'assessment header must have a bounding box').not.toBeNull();
     console.log(`attempt-compact desktop header boundingBox=${JSON.stringify(headerBox)}`);

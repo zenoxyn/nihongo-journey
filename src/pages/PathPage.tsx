@@ -1,6 +1,7 @@
 import { AlertCircle, Search } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { LessonStatusText } from '@/src/components/StatusText';
 import { ThemeCurriculumMap } from '@/src/components/ThemeVisuals';
 import {
@@ -86,7 +87,7 @@ export default function PathPage() {
           <option value="ALL">Semua {labels.moduleSingular} (6)</option>
           {contentModules.map((m) => (
             <option key={m.contentKey} value={m.contentKey}>
-              {m.contentKey} · {m.title}
+              {m.position}. {m.title}
             </option>
           ))}
         </select>
@@ -128,8 +129,6 @@ export default function PathPage() {
                     <span className="font-semibold text-[var(--color-primary)] tabular-nums">
                       #{les.pathPosition}
                     </span>
-                    <span className="hidden sm:inline">·</span>
-                    <span className="hidden sm:inline">{les.contentKey}</span>
                     {mod && (
                       <>
                         <span className="hidden sm:inline">·</span>
@@ -137,7 +136,7 @@ export default function PathPage() {
                       </>
                     )}
                     <span className="hidden sm:inline">·</span>
-                    <span className="hidden sm:inline">{les.levelCode}</span>
+                    <span className="hidden sm:inline">{levelLabel(les.levelCode)}</span>
                   </div>
                   <div className="text-sm font-medium text-[var(--color-text)] leading-snug">
                     {les.title}
@@ -146,7 +145,10 @@ export default function PathPage() {
                     <div className="inline-flex items-center gap-1 text-[11px] text-[var(--color-warning)]">
                       <AlertCircle className="w-3 h-3 shrink-0" />
                       <span>
-                        Prasyarat: {prereq.missingIds.join(', ')}
+                        Prasyarat:{' '}
+                        {prereq.missingIds
+                          .map((id) => lessons.find((l) => l.contentKey === id)?.title ?? id)
+                          .join(', ')}
                       </span>
                     </div>
                   )}

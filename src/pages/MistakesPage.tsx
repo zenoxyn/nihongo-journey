@@ -242,7 +242,7 @@ export default function MistakesPage() {
               <section key={item.questionId} className="theme-card p-4 sm:p-5 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)]">
-                    {item.questionId}
+                    Soal yang salah
                   </span>
                   <span className="text-[11px] sm:text-xs text-[var(--color-muted)] tabular-nums">
                     Salah {item.wrongCount} kali

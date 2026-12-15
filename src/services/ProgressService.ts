@@ -78,7 +78,7 @@ export class ProgressService {
   } {
     const lesson = getLessonById(lessonId);
     if (!lesson) {
-      throw new Error(`Lesson ${lessonId} tidak ditemukan`);
+      throw new Error('Pelajaran tidak ditemukan');
     }
     const list = this.storage.getProgress();
     const idx = list.findIndex((p) => p.lessonId === lessonId);
@@ -128,7 +128,7 @@ export class ProgressService {
   } {
     const lesson = getLessonById(lessonId);
     if (!lesson) {
-      throw new Error(`Lesson ${lessonId} tidak ditemukan`);
+      throw new Error('Pelajaran tidak ditemukan');
     }
     const list = this.storage.getProgress();
     const idx = list.findIndex((p) => p.lessonId === lessonId);
@@ -238,7 +238,7 @@ export class ProgressService {
         id: `prog:${p.lessonId}`,
         kind: 'lesson',
         title: les.title,
-        subtitle: p.completedAt ? 'Lesson selesai' : 'Sedang dipelajari',
+        subtitle: p.completedAt ? 'Pelajaran selesai' : 'Sedang dipelajari',
         timestamp: p.completedAt ?? p.lastOpenedAt,
         href: `/lessons/${les.contentKey}`,
       });

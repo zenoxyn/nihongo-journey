@@ -11,6 +11,17 @@ import {
 import { useApp } from '@/src/context/AppContext';
 import { useTheme } from '@/src/theme';
 
+function attemptStatusLabel(status: string): string {
+  const labels: Record<string, string> = {
+    in_progress: 'Sedang berlangsung',
+    completed: 'Selesai',
+    submitted: 'Terkirim',
+    expired: 'Kedaluwarsa',
+    abandoned: 'Ditinggalkan',
+  };
+  return labels[status] ?? status;
+}
+
 export default function SimulatorDetailPage() {
   const { simulationId = '' } = useParams();
   const { services, revision } = useApp();
@@ -81,9 +92,6 @@ export default function SimulatorDetailPage() {
       <header className="theme-card p-3.5 sm:p-6 space-y-3 sm:space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4">
           <div className="space-y-1 min-w-0">
-            <div className="text-xs font-semibold text-[var(--color-primary)]">
-              {sim.contentKey}
-            </div>
             <h1 className="text-lg sm:text-2xl font-bold text-[var(--color-text)] theme-display">
               {sim.title}
             </h1>
@@ -162,7 +170,7 @@ export default function SimulatorDetailPage() {
                 </div>
               </div>
               <div className="text-xs text-[var(--color-muted)] tabular-nums whitespace-nowrap">
-                {sec.questionIds?.length ?? 0} soal · ±{sec.suggestedMinutes ?? 10} mnt
+                {sec.questionIds?.length ?? 0} soal · ±{sec.suggestedMinutes ?? 10} menit
               </div>
             </div>
           ))}
@@ -183,7 +191,7 @@ export default function SimulatorDetailPage() {
                 className="py-3 first:pt-0 last:pb-0 flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-3 text-sm text-[var(--color-text)] hover:text-[var(--color-primary)]"
               >
                 <div>
-                  <div className="font-medium capitalize">{a.status.replace('_', ' ')}</div>
+                  <div className="font-medium capitalize">{attemptStatusLabel(a.status)}</div>
                   <div className="text-xs text-[var(--color-muted)] tabular-nums">
                     {new Date(a.startedAt).toLocaleString('id-ID')}
                   </div>

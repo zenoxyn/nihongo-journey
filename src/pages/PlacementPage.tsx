@@ -180,8 +180,8 @@ export default function PlacementPage() {
       setAppliedModules((prev) => new Set(prev).add(moduleId));
       showToast(
         marked > 0
-          ? `${marked} lesson ${moduleTitle(moduleId)} ditandai selesai dari hasil tes penempatan.`
-          : `Lesson ${moduleTitle(moduleId)} sudah selesai sebelumnya.`,
+          ? `${marked} pelajaran ${moduleTitle(moduleId)} ditandai selesai dari hasil tes penempatan.`
+          : `Pelajaran ${moduleTitle(moduleId)} sudah selesai sebelumnya.`,
         'success'
       );
     } catch (err) {
@@ -199,7 +199,7 @@ export default function PlacementPage() {
           Tes Penempatan
         </h1>
         <p className="text-sm text-[var(--color-text-secondary)]">
-          40 soal dari MOD-001 sampai MOD-005 untuk menemukan titik mulainya. Modul yang kamu
+          40 soal dari modul pertama sampai modul kelima untuk menemukan titik mulainya. Modul yang kamu
           kuasai (skor ≥75%) bisa ditandai selesai agar tidak perlu diulang dari awal.
         </p>
       </header>
@@ -213,7 +213,7 @@ export default function PlacementPage() {
           <p className="text-sm text-[var(--color-text-secondary)]">
             Tes ini memakai soal latihan yang sama dengan aplikasi (bukan ujian resmi). Kamu bisa
             mengulanginya kapan saja; hasilnya hanya memengaruhi rekomendasi jalur belajar dan
-            penandaan lesson selesai yang kamu setujui sendiri.
+            penandaan pelajaran selesai yang kamu setujui sendiri.
           </p>
           <button
             type="button"
@@ -253,7 +253,7 @@ export default function PlacementPage() {
                     data-testid={`placement-apply-${r.moduleId}`}
                     className="theme-btn-secondary inline-flex items-center px-3 py-1.5 text-xs font-medium"
                   >
-                    Tandai semua lesson modul ini selesai
+                    Tandai semua pelajaran modul ini selesai
                   </button>
                 )}
                 {r.eligibleToSkip && appliedModules.has(r.moduleId) && (
@@ -301,7 +301,7 @@ export default function PlacementPage() {
               Soal {cursor + 1} dari {session.length}
             </span>
             <span>
-              {currentItem.moduleId} · {moduleTitle(currentItem.moduleId)}
+              {moduleTitle(currentItem.moduleId)}
             </span>
           </div>
 

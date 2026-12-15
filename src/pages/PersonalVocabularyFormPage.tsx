@@ -46,7 +46,7 @@ export default function PersonalVocabularyFormPage() {
         showToast('Kosakata pribadi diperbarui.', 'success');
       } else {
         services.personalVocab.create({ word, reading, meaningId, notes, ownSentence }, now);
-        showToast('Kosakata pribadi ditambahkan & didaftarkan ke Review SRS.', 'success');
+        showToast('Kosakata pribadi ditambahkan & didaftarkan ke Pengulangan.', 'success');
       }
       bumpRevision();
       navigate('/personal-vocabulary');
@@ -158,7 +158,7 @@ export default function PersonalVocabularyFormPage() {
             className="w-full px-3.5 py-2.5 theme-input text-sm"
           />
           <p className="text-[11px] text-[var(--color-muted)]">
-            Kalimatmu tampil di kartu review agar kata lebih mudah diingat dalam konteks.
+            Kalimatmu tampil di kartu pengulangan agar kata lebih mudah diingat dalam konteks.
           </p>
         </div>
 

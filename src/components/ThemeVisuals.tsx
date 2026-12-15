@@ -37,7 +37,7 @@ export function ThemeCurriculumMap({ moduleSummaries }: ThemeCurriculumMapProps)
                 <div className="flex items-start justify-between gap-2">
                   <div className="space-y-0.5 min-w-0">
                     <div className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-[var(--color-primary)]">
-                      {labels.moduleSingular} 0{idx + 1} · {ms.module.contentKey}
+                      {labels.moduleSingular} 0{idx + 1}
                     </div>
                     <div className="text-xs sm:text-sm font-bold text-[var(--color-text)] theme-display truncate">
                       {ms.module.title}
@@ -114,7 +114,7 @@ export function ThemeCurriculumMap({ moduleSummaries }: ThemeCurriculumMapProps)
                     </span>
                     <div className="min-w-0">
                       <div className="text-[10px] sm:text-[11px] font-medium text-[var(--color-muted)]">
-                        {ms.module.contentKey}
+                        {labels.moduleSingular} {ms.module.position}
                       </div>
                       <div className="text-xs sm:text-sm font-bold text-[var(--color-text)] theme-display truncate">
                         {ms.module.title}
@@ -150,7 +150,7 @@ export function ThemeCurriculumMap({ moduleSummaries }: ThemeCurriculumMapProps)
           className="theme-card-interactive min-w-[148px] sm:min-w-0 p-2.5 sm:p-3.5 space-y-0.5 sm:space-y-1 shrink-0 sm:shrink"
         >
           <div className="text-[10px] sm:text-[11px] font-semibold text-[var(--color-primary)]">
-            {ms.module.contentKey}
+            {labels.moduleSingular} {ms.module.position}
           </div>
           <div className="text-xs font-medium text-[var(--color-text)] truncate sm:whitespace-normal sm:line-clamp-2">
             {ms.module.title}

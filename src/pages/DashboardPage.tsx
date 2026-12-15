@@ -1,5 +1,6 @@
 import { AlertTriangle, ArrowRight, Download, Shield, TrainFront } from 'lucide-react';
 import { Link } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { LessonStatusText } from '@/src/components/StatusText';
 import { ThemeDashboardAccent } from '@/src/components/ThemeVisuals';
 import { useApp } from '@/src/context/AppContext';
@@ -78,8 +79,8 @@ export default function DashboardPage() {
     backupStale && (global.completedLessons > 0 || totalXp > 0 || attemptCount > 0);
 
   const metricParts = [
-    ...(streak.currentStreak > 0 ? [`${streak.currentStreak} hari streak`] : []),
-    ...(totalXp > 0 ? [`${totalXp} XP`] : []),
+    ...(streak.currentStreak > 0 ? [`rentetan ${streak.currentStreak} hari belajar`] : []),
+    ...(totalXp > 0 ? [`${totalXp} poin`] : []),
     ...(targetCountdownText ? [targetCountdownText] : []),
   ];
 
@@ -89,14 +90,14 @@ export default function DashboardPage() {
       : themeId === 'travel'
         ? `Tujuan Berikutnya: ${primaryLesson.title}`
         : `Lanjutkan: ${primaryLesson.title}`
-    : `Selamat, seluruh ${global.totalLessons} lesson N5 telah diselesaikan!`;
+    : `Selamat, seluruh ${global.totalLessons} pelajaran N5 telah diselesaikan!`;
 
   const heroActionLabel = primaryLesson
     ? themeId === 'rpg'
       ? `Mulai Quest #${primaryLesson.pathPosition}`
       : themeId === 'travel'
         ? `Berangkat ke #${primaryLesson.pathPosition}`
-        : `Buka Lesson #${primaryLesson.pathPosition}`
+        : `Buka Pelajaran #${primaryLesson.pathPosition}`
     : '';
 
   return (
@@ -129,7 +130,7 @@ export default function DashboardPage() {
             <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] line-clamp-2 sm:line-clamp-none">
               {primaryLesson
                 ? primaryLesson.description
-                : 'Anda dapat meninjau ulang materi mana saja, memperdalam review SRS, atau mencoba simulasi ujian.'}
+                : 'Anda dapat meninjau ulang materi mana saja, memperdalam pengulangan, atau mencoba simulasi ujian.'}
             </p>
             {modeBaru && targetCountdownText && (
               <p className="pt-1">
@@ -213,13 +214,13 @@ export default function DashboardPage() {
           <p className="flex-1 text-xs sm:text-sm text-[var(--color-text-secondary)] tabular-nums">
             <span className="font-medium text-[var(--color-text)]">Ritme menuju ujian: </span>
             {pacing.remainingLessons === 0
-              ? 'semua lesson selesai — fokus review & simulasi sampai hari ujian.'
-              : `±${pacing.lessonsPerDay} lesson/hari selama ${pacing.daysLeft} hari (${pacing.remainingLessons} lesson tersisa)`}
+              ? 'semua pelajaran selesai — fokus pengulangan & simulasi sampai hari ujian.'
+              : `±${pacing.lessonsPerDay} pelajaran/hari selama ${pacing.daysLeft} hari (${pacing.remainingLessons} pelajaran tersisa)`}
             {pacing.dueReviewsToday > 0 && (
               <>
                 {' · '}
                 <Link to="/review" className="font-medium text-[var(--color-primary)] hover:underline">
-                  {pacing.dueReviewsToday} review jatuh tempo hari ini
+                  {pacing.dueReviewsToday} pengulangan jatuh tempo hari ini
                 </Link>
               </>
             )}
@@ -244,7 +245,7 @@ export default function DashboardPage() {
             to="/review"
             className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 theme-btn-primary text-xs font-medium whitespace-nowrap shrink-0"
           >
-            Review →
+            Pengulangan →
           </Link>
         </section>
       )}
@@ -306,10 +307,7 @@ export default function DashboardPage() {
                 <div className="flex-1 min-w-0">
                   <div className="text-xs text-[var(--color-muted)] tabular-nums">
                     <span>Urutan #{les.pathPosition}</span>
-                    <span className="hidden sm:inline">
-                      {' '}
-                      · {les.contentKey} · Level {les.levelCode}
-                    </span>
+                    <span className="hidden sm:inline"> · Level {levelLabel(les.levelCode)}</span>
                   </div>
                   <div className="font-medium text-[var(--color-text)] group-hover:text-[var(--color-primary)] leading-snug">
                     {les.title}
@@ -343,7 +341,7 @@ export default function DashboardPage() {
               <div className="flex items-baseline justify-between gap-2">
                 <span className="min-w-0">
                   <span className="text-[11px] font-semibold text-[var(--color-primary)] uppercase tracking-wider mr-2">
-                    {m.module.contentKey}
+                    {labels.moduleSingular} {m.module.position}
                   </span>
                   <span className="text-sm font-medium text-[var(--color-text)]">{m.module.title}</span>
                 </span>

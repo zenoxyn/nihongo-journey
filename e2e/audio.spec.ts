@@ -91,7 +91,7 @@ test('TTS gagal di /kana: title tombol bicara menampilkan pesan error dan tombol
   expect(calls[0]?.text).toContain('あ');
 
   // Tombol kembali ke lesson tetap bisa diklik setelah error.
-  await page.getByRole('link', { name: /Kembali ke lesson/ }).first().click();
+  await page.getByRole('link', { name: /Kembali ke pelajaran/ }).first().click();
   await expect(page).toHaveURL(/\/lessons\/LES-WS-002/);
 
   expect(pageErrors).toEqual([]);

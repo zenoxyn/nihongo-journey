@@ -1,6 +1,7 @@
 import { ArrowLeft, Check, NotebookPen, PlusCircle } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
+import { levelLabel } from '@/src/components/displayLabels';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { getVocabularyById, loadVocabulary } from '@/src/content/contentRegistry';
@@ -57,8 +58,8 @@ export default function VocabularyDetailPage() {
     bumpRevision();
     showToast(
       res.created
-        ? `"${entry.word}" ditambahkan ke antrean Review SRS.`
-        : `"${entry.word}" sudah terdaftar di Review SRS.`,
+        ? `"${entry.word}" ditambahkan ke antrean pengulangan.`
+        : `"${entry.word}" sudah ada di Pengulangan.`,
       'success'
     );
   };
@@ -99,7 +100,7 @@ export default function VocabularyDetailPage() {
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
           <div className="space-y-2 min-w-0">
             <div className="text-xs text-[var(--color-muted)]">
-              {entry.contentKey} · {entry.posLabel} · {entry.category} · Level {entry.levelCode}
+              {entry.posLabel} · {entry.category} · Level {levelLabel(entry.levelCode)}
             </div>
             <div className="flex flex-wrap items-center gap-3">
               <JapaneseText
@@ -135,7 +136,7 @@ export default function VocabularyDetailPage() {
               }`}
             >
               {existingCard ? <Check className="w-4 h-4" /> : <PlusCircle className="w-4 h-4" />}
-              {existingCard ? 'Terdaftar di Review SRS' : 'Tambahkan ke Review SRS'}
+              {existingCard ? 'Sudah di Pengulangan' : 'Tambahkan ke Pengulangan'}
             </button>
             <button
               type="button"
@@ -158,7 +159,7 @@ export default function VocabularyDetailPage() {
           <div>
             <div className="text-xs text-[var(--color-muted)]">Jenis Kata</div>
             <div className="font-medium text-[var(--color-text)]">
-              {entry.posLabel} ({entry.posCode})
+              {entry.posLabel}
             </div>
           </div>
           <div>

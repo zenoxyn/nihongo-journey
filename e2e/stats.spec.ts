@@ -67,13 +67,13 @@ test.describe('dashboard weekly stats & backup reminder (WS13/WS14)', () => {
     await page.goto('/progress');
     const statsCard = page.getByTestId('study-stats-card');
     await expect(statsCard).toBeVisible();
-    await expect(statsCard.getByText(/XP minggu ini: 42/)).toBeVisible();
+    await expect(statsCard.getByText(/Poin minggu ini: 42/)).toBeVisible();
     await expect(page.getByTestId('study-stats-bar')).toHaveCount(7);
 
     // Toggle 28 hari memperluas seri tanpa mengubah total fixture.
     await page.getByTestId('study-stats-range-28').click();
     await expect(page.getByTestId('study-stats-bar')).toHaveCount(28);
-    await expect(statsCard.getByText(/XP 28 hari terakhir: 42/)).toBeVisible();
+    await expect(statsCard.getByText(/Poin 28 hari terakhir: 42/)).toBeVisible();
   });
 
   test('banner backup tampil bila lastExportAt 40 hari lalu', async ({ page }) => {

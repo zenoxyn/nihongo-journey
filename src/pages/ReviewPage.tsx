@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { JapaneseText } from '@/src/components/JapaneseText';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
+import { sanitizeLegacyNoteText } from '@/src/components/displayLabels';
 import { formatIntervalHint, REVIEW_CONFIG } from '@/src/config/review';
 import {
   getExamplesByGrammar,
@@ -96,7 +97,7 @@ export default function ReviewPage() {
     setCursor(0);
     setShowAnswer(false);
     setCardShownAt(Date.now());
-    showToast('Urutan kartu review diacak.', 'info');
+    showToast('Urutan kartu pengulangan diacak.', 'info');
   };
 
   const handleRate = (rating: ReviewRating) => {
@@ -121,7 +122,7 @@ export default function ReviewPage() {
     setRatedCount((c) => c + 1);
     bumpRevision();
     if (res.xpAwarded > 0) {
-      showToast(`Review tercatat (+${res.xpAwarded} XP)`, 'success');
+      showToast(`Pengulangan tercatat (+${res.xpAwarded} poin)`, 'success');
     }
 
     if (cursor + 1 < frozenQueue.length) {
@@ -178,7 +179,7 @@ export default function ReviewPage() {
       const example = pattern ? getExamplesByGrammar(pattern.contentKey)[0] : undefined;
       if (pattern && example) {
         return {
-          badge: `Tata Bahasa · ${pattern.contentKey}`,
+          badge: `Tata Bahasa`,
           front: buildGrammarCloze(pattern.focusParticle, example.japanese),
           frontTitle: pattern.name,
           frontSub: pattern.structure,
@@ -192,7 +193,7 @@ export default function ReviewPage() {
       }
       if (pattern) {
         return {
-          badge: `Tata Bahasa · ${pattern.contentKey}`,
+          badge: `Tata Bahasa`,
           front: pattern.structure,
           frontTitle: pattern.name,
           reading: null,
@@ -211,23 +212,23 @@ export default function ReviewPage() {
           front: pv.word,
           reading: pv.reading,
           romaji: null,
-          meaning: `${pv.meaningId}${pv.ownSentence ? ` · Contohku: ${pv.ownSentence}` : ''}${pv.notes ? ` · ${pv.notes}` : ''}`,
+          meaning: `${pv.meaningId}${pv.ownSentence ? ` · Contohku: ${pv.ownSentence}` : ''}${pv.notes ? ` · ${sanitizeLegacyNoteText(pv.notes)}` : ''}`,
         };
       }
     }
     return {
-      badge: card.targetType,
-      front: card.targetId,
+      badge: 'Pengulangan',
+      front: 'Kartu tidak ditemukan',
       reading: null,
       romaji: null,
-      meaning: 'Item review',
+      meaning: 'Item pengulangan',
     };
   };
 
   if (!datasetsReady) {
     return (
       <div className="theme-card p-8 text-center text-sm text-[var(--color-muted)] max-w-3xl mx-auto">
-        Memuat materi review...
+        Memuat materi pengulangan...
       </div>
     );
   }
@@ -272,7 +273,7 @@ export default function ReviewPage() {
           <CheckCircle2 className="w-10 h-10 text-[var(--color-success)] mx-auto" />
           <div className="space-y-1">
             <h2 className="text-lg font-semibold text-[var(--color-text)] theme-display">
-              Sesi Review Selesai!
+              Sesi Pengulangan Selesai!
             </h2>
             <p className="text-sm text-[var(--color-text-secondary)] tabular-nums">
               Anda telah menilai {ratedCount} kartu pada sesi ini.
@@ -306,7 +307,7 @@ export default function ReviewPage() {
             </h2>
             <p className="text-sm text-[var(--color-text-secondary)] max-w-md mx-auto">
               {dueCounts.totalActive === 0
-                ? 'Tambahkan karakter Kana, Kosakata, Kanji, Tata Bahasa, atau Kosakata Pribadi ke Review SRS untuk mulai berlatih.'
+                ? 'Tambahkan karakter Kana, Kosakata, Kanji, Tata Bahasa, atau Kosakata Pribadi ke Pengulangan untuk mulai berlatih.'
                 : 'Semua kartu terjadwal sudah ditinjau untuk saat ini. Cek lagi nanti atau tambah kosakata baru.'}
             </p>
           </div>
@@ -326,8 +327,11 @@ export default function ReviewPage() {
             <section className="space-y-5">
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--color-muted)] tabular-nums">
                 <span>
-                  Kartu {cursor + 1} dari {activeQueue.length} · Status: {currentCard.state} (ke-
-                  {currentCard.reviewCount + 1})
+                  Kartu {cursor + 1} dari {activeQueue.length} · Status:{' '}
+                  {{ new: 'Baru', learning: 'Sedang dipelajari', review: 'Sedang diulang' }[
+                    currentCard.state
+                  ] ?? currentCard.state}{' '}
+                  (ke-{currentCard.reviewCount + 1})
                 </span>
                 <button
                   type="button"

@@ -31,7 +31,7 @@ export class ErrorBoundary extends React.Component<
               Aplikasi mengalami kesalahan tak terduga. Data belajar Anda tetap tersimpan di browser.
             </p>
             <p className="text-xs font-mono text-[var(--color-muted)] theme-card-subtle p-3">
-              {this.state.message}
+              Terjadi kesalahan pada tampilan aplikasi.
             </p>
             <div className="flex gap-3">
               <button

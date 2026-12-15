@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 const scrollY = (page: import('@playwright/test').Page) =>
   page.evaluate(() => window.scrollY);
 
-test('lesson discroll ke Materi Terkait → Latihan menulis あ: /kana di atas; Kembali ke lesson memulihkan posisi seksi', async ({
+test('pelajaran discroll ke Materi Terkait → Latihan menulis あ: /kana di atas; Kembali ke pelajaran memulihkan posisi seksi', async ({
   page,
 }) => {
   const pageErrors: string[] = [];
@@ -39,7 +39,7 @@ test('lesson discroll ke Materi Terkait → Latihan menulis あ: /kana di atas; 
     .poll(() => scrollY(page), { timeout: 5_000 })
     .toBe(0);
 
-  await page.getByRole('link', { name: /Kembali ke lesson/ }).first().click();
+  await page.getByRole('link', { name: /Kembali ke pelajaran/ }).first().click();
 
   await expect(page).toHaveURL(/\/lessons\/LES-WS-002$/);
   await expect(page.getByRole('heading', { name: /Materi Terkait/ })).toBeVisible();

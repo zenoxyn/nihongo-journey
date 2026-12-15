@@ -5,10 +5,10 @@ import { expect, test, type Page } from '@playwright/test';
  * Profil baru = context bersih tanpa seed localStorage (kecuali kasus tema).
  * CTA hero dashboard tidak punya testid; ditemukan lewat link di section
  * hero pertama yang teksnya berisi label aksi tema
- * (default "Buka Lesson #n", rpg "Mulai Quest #n", travel "Berangkat ke #n").
+ * (default "Buka Pelajaran #n", rpg "Mulai Quest #n", travel "Berangkat ke #n").
  */
 
-const HERO_CTA_NAME = /Buka Lesson|Mulai Quest|Berangkat ke|Mulai belajar/;
+const HERO_CTA_NAME = /Buka Pelajaran|Mulai Quest|Berangkat ke|Mulai belajar/;
 
 function heroCta(page: Page) {
   return page.locator('section').first().getByRole('link', { name: HERO_CTA_NAME });
@@ -190,9 +190,9 @@ test('5: CTA sticky lesson terlihat di atas bottom nav pada scrollY 0; klik meng
 
   // Implementasi aktual (LessonPage handleCompleteContent): lesson ber-evaluasi
   // yang belum dikirim -> toast "Materi ditandai selesai..."; bila lesson langsung
-  // selesai -> "Lesson selesai! +XP".
+  // selesai -> "Pelajaran selesai! +poin".
   await expect(
-    page.getByRole('status').filter({ hasText: /Materi ditandai selesai|Lesson selesai/ }),
+    page.getByRole('status').filter({ hasText: /Materi ditandai selesai|Pelajaran selesai/ }),
   ).toBeVisible();
 
   const primaryCta = page.getByTestId('lesson-primary-cta');

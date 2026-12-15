@@ -91,7 +91,7 @@ export default function SettingsPage() {
   const handleSaveTimezone = (tz: string) => {
     setTimezoneInput(tz);
     if (!isValidTimezone(tz)) {
-      showToast('Zona waktu IANA tidak valid.', 'error');
+      showToast('Zona waktu tidak valid.', 'error');
       return;
     }
     const applied = updateSettings({ timezone: tz });
@@ -140,8 +140,8 @@ export default function SettingsPage() {
     if (rows.length === 0) {
       showToast(
         cards.length === 0
-          ? 'Belum ada kartu review. File CSV berisi header saja.'
-          : 'Tidak ada kartu review yang bisa diekspor. File CSV berisi header saja.',
+          ? 'Belum ada kartu pengulangan. File CSV berisi header saja.'
+          : 'Tidak ada kartu pengulangan yang bisa diekspor. File CSV berisi header saja.',
         'info'
       );
     } else {
@@ -167,7 +167,7 @@ export default function SettingsPage() {
     URL.revokeObjectURL(url);
     if (rows.length === 0) {
       showToast(
-        'Tidak ada kosakata review dengan kalimat contoh yang memuat kata target. File CSV berisi header saja.',
+        'Tidak ada kosakata pengulangan dengan kalimat contoh yang memuat kata target. File CSV berisi header saja.',
         'info'
       );
     } else {
@@ -208,7 +208,7 @@ export default function SettingsPage() {
       setTimezoneInput(latest.timezone);
       bumpRevision();
       showToast(
-        `Impor (${summary.mode}) berhasil: ${summary.progressCount} lesson, ${summary.reviewCardsCount} kartu SRS.`,
+        `Impor (${summary.mode === 'merge' ? 'gabung' : 'timpa'}) berhasil: ${summary.progressCount} pelajaran, ${summary.reviewCardsCount} kartu pengulangan.`,
         'success'
       );
     } catch (err) {
@@ -242,10 +242,12 @@ export default function SettingsPage() {
           Pengaturan &amp; Cadangan Data
         </h1>
         <p className="text-xs sm:text-sm text-[var(--color-text-secondary)]">
-          <span className="sm:hidden">Atur tema, tampilan aksara, streak, dan cadangan JSON.</span>
+          <span className="sm:hidden">
+            Atur tema, tampilan aksara, rentetan hari belajar, dan cadangan JSON.
+          </span>
           <span className="hidden sm:inline">
-            Atur tema tampilan aplikasi, teks Jepang, zona waktu lokal untuk streak, ambang penguasaan,
-            serta ekspor atau impor data belajar Anda dalam format JSON.
+            Atur tema tampilan aplikasi, teks Jepang, zona waktu lokal untuk rentetan hari belajar,
+            ambang penguasaan, serta ekspor atau impor data belajar Anda dalam format JSON.
           </span>
         </p>
       </header>
@@ -256,7 +258,7 @@ export default function SettingsPage() {
           <div>
             <div className="text-xs font-semibold uppercase tracking-wider text-[var(--color-primary)] flex items-center gap-1.5">
               <Palette className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>Appearance → Theme</span>
+              <span>Tampilan → Tema</span>
             </div>
             <h2 className="text-base font-semibold text-[var(--color-text)] mt-0.5 theme-display">
               Pilih Tema &amp; Mode Terang / Gelap
@@ -306,7 +308,7 @@ export default function SettingsPage() {
         <div
           className="grid sm:grid-cols-3 gap-4"
           role="radiogroup"
-          aria-label="Appearance Theme"
+          aria-label="Tema tampilan"
         >
           {THEME_LIST.map((def) => (
             <ThemePreviewCard
@@ -359,8 +361,8 @@ export default function SettingsPage() {
               Mode Romaji
             </label>
             <p className="text-xs text-[var(--color-text-secondary)]">
-              Otomatis menyembunyikan romaji pada materi lanjutan (level L3) agar bacaan kana
-              terlatih; soal yang menguji romaji tetap menampilkan opsi romaji.
+              Otomatis menyembunyikan romaji pada materi lanjutan agar bacaan kana terlatih; soal
+              yang menguji romaji tetap menampilkan opsi romaji.
             </p>
           </div>
           <select
@@ -372,7 +374,7 @@ export default function SettingsPage() {
               updateSettings({ romajiMode: mode });
               showToast(
                 mode === 'auto'
-                  ? 'Mode romaji otomatis (sembunyi di materi L3).'
+                  ? 'Mode romaji otomatis (sembunyi di materi Lanjutan).'
                   : mode === 'always'
                     ? 'Romaji selalu ditampilkan (sesuai sakelar di atas).'
                     : 'Romaji disembunyikan di semua materi.',
@@ -381,7 +383,7 @@ export default function SettingsPage() {
             }}
             className="w-full sm:w-auto px-2.5 sm:px-3 py-2 text-sm theme-input"
           >
-            <option value="auto">Otomatis (fade di L3)</option>
+            <option value="auto">Otomatis (tersembunyi di Lanjutan)</option>
             <option value="always">Selalu tampilkan</option>
             <option value="never">Jangan tampilkan</option>
           </select>
@@ -499,10 +501,10 @@ export default function SettingsPage() {
             htmlFor="threshold-input"
             className="block text-sm font-medium text-[var(--color-text)]"
           >
-            Ambang Penguasaan Lesson (%)
+            Ambang Penguasaan Pelajaran (%)
           </label>
           <p className="text-xs text-[var(--color-text-secondary)]">
-            Skor evaluasi minimum agar lesson berstatus &ldquo;Dikuasai&rdquo; (aturan aplikasi,
+            Skor evaluasi minimum agar pelajaran berstatus &ldquo;Dikuasai&rdquo; (aturan aplikasi,
             default 80%).
           </p>
           <div className="flex items-center gap-2">
@@ -530,11 +532,11 @@ export default function SettingsPage() {
             htmlFor="timezone-select"
             className="block text-sm font-medium text-[var(--color-text)]"
           >
-            Zona Waktu Lokal (IANA)
+            Zona Waktu Lokal
           </label>
           <p className="text-xs text-[var(--color-text-secondary)]">
-            Digunakan untuk menghitung batas hari pada streak, batas harian XP review, dan ringkasan
-            jatuh tempo hari ini.
+            Digunakan untuk menghitung batas hari pada rentetan hari belajar, batas harian poin
+            pengulangan, dan ringkasan jatuh tempo hari ini.
           </p>
           <div className="flex flex-col sm:flex-row gap-2">
             <select
@@ -557,7 +559,7 @@ export default function SettingsPage() {
             <div className="flex gap-2 flex-1 min-w-0">
               <input
                 type="text"
-                aria-label="Zona waktu IANA kustom"
+                aria-label="Zona waktu khusus"
                 value={timezoneInput}
                 onChange={(e) => setTimezoneInput(e.target.value)}
                 className="flex-1 min-w-0 px-3 py-2.5 sm:py-2 theme-input text-sm"
@@ -612,14 +614,14 @@ export default function SettingsPage() {
           Ekspor &amp; Impor Data (JSON)
         </h2>
         <p className="text-xs text-[var(--color-text-secondary)]">
-          Seluruh progres, riwayat asesmen, kartu review SRS, kosakata pribadi, XP, dan pencapaian
+          Seluruh progres, riwayat asesmen, kartu pengulangan, kosakata pribadi, poin, dan pencapaian
           disimpan lokal di browser Anda. Unduh cadangan secara berkala untuk memindahkan data antar
-          perangkat. Kartu review SRS yang aktif juga dapat diunduh sebagai CSV untuk Anki (kolom
+          perangkat. Kartu pengulangan yang aktif juga dapat diunduh sebagai CSV untuk Anki (kolom
           Front, Back, Tags), termasuk varian kartu cloze dari kalimat contoh kosakata.
         </p>
 
         <p className="text-xs text-[var(--color-muted)]" data-testid="last-backup-text">
-          Terakhir backup:{' '}
+          Terakhir dicadangkan:{' '}
           {lastExportAt
             ? new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' }).format(
                 new Date(lastExportAt)
@@ -667,7 +669,7 @@ export default function SettingsPage() {
                 onChange={() => setImportMode('merge')}
                 className="accent-[var(--color-primary)]"
               />
-              Gabungkan (Merge)
+              Gabungkan
             </label>
             <label className="inline-flex items-center gap-1.5 py-1 cursor-pointer">
               <input
@@ -677,7 +679,7 @@ export default function SettingsPage() {
                 onChange={() => setImportMode('replace')}
                 className="accent-[var(--color-primary)]"
               />
-              Timpa Semua (Replace)
+              Timpa Semua
             </label>
           </div>
           <div>
@@ -707,8 +709,8 @@ export default function SettingsPage() {
           Atur Ulang Data Lokal
         </h2>
         <p className="text-xs text-[var(--color-text-secondary)]">
-          Menghapus seluruh progres belajar, kartu review, kosakata pribadi, dan riwayat XP dari
-          browser ini. Tindakan ini tidak dapat dibatalkan tanpa cadangan JSON.
+          Menghapus seluruh progres belajar, kartu pengulangan, kosakata pribadi, dan riwayat poin
+          dari browser ini. Tindakan ini tidak dapat dibatalkan tanpa cadangan JSON.
         </p>
         {!confirmReset ? (
           <button

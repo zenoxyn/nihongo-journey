@@ -60,16 +60,16 @@ export default function StudyStatsCard() {
 
       <p className="text-xs sm:text-sm text-[var(--color-text-secondary)] tabular-nums">
         {statsRangeDays === 7
-          ? `XP minggu ini: ${dailyTotals.xp}`
-          : `XP ${statsRangeDays} hari terakhir: ${dailyTotals.xp}`}{' '}
-        · {dailyTotals.reviews} review · {dailyStudyMinutes} menit belajar
+          ? `Poin minggu ini: ${dailyTotals.xp}`
+          : `Poin ${statsRangeDays} hari terakhir: ${dailyTotals.xp}`}{' '}
+        · {dailyTotals.reviews} pengulangan · {dailyStudyMinutes} menit belajar
       </p>
 
       <div>
         <div
           className="flex items-end gap-1 h-32 sm:h-40 border-b theme-divider"
           role="img"
-          aria-label={`Grafik XP harian ${statsRangeDays} hari terakhir, total ${dailyTotals.xp} XP`}
+          aria-label={`Grafik poin harian ${statsRangeDays} hari terakhir, total ${dailyTotals.xp} poin`}
         >
           {dailySeries.map((point) => {
             const barPercent =
@@ -77,7 +77,7 @@ export default function StudyStatsCard() {
                 ? Math.max(Math.round((point.xp / maxDailyXp) * 100), point.xp > 0 ? 4 : 0)
                 : 0;
             const pointMinutes = Math.round(point.studyMs / 60_000);
-            const pointLabel = `${point.dateLocal}: ${point.xp} XP · ${point.reviews} review · ${pointMinutes} menit`;
+            const pointLabel = `${point.dateLocal}: ${point.xp} poin · ${point.reviews} pengulangan · ${pointMinutes} menit`;
             return (
               <div
                 key={point.dateLocal}
@@ -112,7 +112,7 @@ export default function StudyStatsCard() {
 
       {dailyTotals.xp === 0 && dailyTotals.reviews === 0 && (
         <p className="text-xs text-[var(--color-muted)]">
-          Belum ada XP atau review pada periode ini — batang nol tetap ditampilkan.
+          Belum ada poin atau pengulangan pada periode ini — batang nol tetap ditampilkan.
         </p>
       )}
     </section>

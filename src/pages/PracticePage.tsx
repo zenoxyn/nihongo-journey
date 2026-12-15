@@ -9,6 +9,7 @@ import {
   practiceSets,
 } from '@/src/content/contentRegistry';
 import { useTheme } from '@/src/theme';
+import { difficultyLabel } from '@/src/components/displayLabels';
 
 export default function PracticePage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -147,9 +148,9 @@ export default function PracticePage() {
               className="w-full sm:w-auto px-2.5 sm:px-3 py-2 text-xs theme-input"
             >
               <option value="ALL">Semua Kesulitan</option>
-              <option value="easy">Easy</option>
-              <option value="medium">Medium</option>
-              <option value="hard">Hard</option>
+              <option value="easy">Mudah</option>
+              <option value="medium">Sedang</option>
+              <option value="hard">Sulit</option>
             </select>
           </div>
         </div>
@@ -164,7 +165,7 @@ export default function PracticePage() {
             >
               <div className="space-y-0.5 sm:space-y-1">
                 <div className="text-[11px] sm:text-xs font-semibold text-[var(--color-primary)]">
-                  {ps.contentKey} · {ps.difficulty ?? 'medium'}
+                  Tingkat {difficultyLabel(ps.difficulty ?? 'medium')}
                 </div>
                 <div className="font-medium text-xs sm:text-sm text-[var(--color-text)] leading-snug">
                   {ps.title}
@@ -197,7 +198,7 @@ export default function PracticePage() {
             >
               <div className="space-y-0.5 min-w-0">
                 <div className="text-[11px] sm:text-xs text-[var(--color-muted)]">
-                  {ex.contentKey} · {ex.moduleId} · ±{ex.suggestedMinutes ?? 15} mnt
+                  ±{ex.suggestedMinutes ?? 15} menit
                 </div>
                 <div className="font-medium text-xs sm:text-sm text-[var(--color-text)] leading-snug">
                   {ex.title}

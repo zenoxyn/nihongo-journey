@@ -151,7 +151,7 @@ export class ReviewScheduler {
     const cards = this.storage.getReviewCards();
     const idx = cards.findIndex((c) => c.id === cardId);
     if (idx === -1) {
-      throw new Error(`Kartu review ${cardId} tidak ditemukan`);
+      throw new Error('Kartu pengulangan tidak ditemukan');
     }
     const card = cards[idx];
     const rule = REVIEW_CONFIG.ratings[rating];

@@ -51,7 +51,7 @@ test.describe('target N5 dashboard & Anki export', () => {
 
     expect(download.suggestedFilename()).toMatch(/^nihongo-anki-\d{8}\.csv$/);
     await expect(
-      page.getByRole('status').filter({ hasText: /Belum ada kartu review/ })
+      page.getByRole('status').filter({ hasText: /Belum ada kartu pengulangan/ })
     ).toBeVisible();
   });
 });

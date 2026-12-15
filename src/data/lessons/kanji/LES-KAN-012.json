@@ -6,7 +6,7 @@
   "description": "Mempelajari 4 kanji kelompok tempat dan arah.",
   "sequence": 12,
   "levelCode": "L1",
-  "pathPosition": 105,
+  "pathPosition": 112,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -85,5 +85,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "c417540b678313f667bf0f7d75843b19a3569e0672b0f2a245c4e6ba065743cf"
+  "contentHash": "8672eded3163febe786368e0f9b205a2a3704902543b9dd59b4bfcdc4d291e90"
 }

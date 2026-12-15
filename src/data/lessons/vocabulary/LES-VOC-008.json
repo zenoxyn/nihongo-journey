@@ -6,7 +6,7 @@
   "description": "Mempelajari 10 kosakata bertema keluarga.",
   "sequence": 8,
   "levelCode": "L1",
-  "pathPosition": 33,
+  "pathPosition": 34,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -274,5 +274,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "8dbd86647f0973035052dd6530c036a49a4a1c74ede430d84aff132a2fcdcb9f"
+  "contentHash": "bf307c4640ddcd03d7601f36bbc73223dfbdd73ebce13a4ce479dd3d4316c9ba"
 }

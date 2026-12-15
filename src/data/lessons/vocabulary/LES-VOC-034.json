@@ -6,7 +6,7 @@
   "description": "Mempelajari 14 kosakata bertema kata sifat-na.",
   "sequence": 34,
   "levelCode": "L2",
-  "pathPosition": 85,
+  "pathPosition": 89,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -496,5 +496,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "231ab4995a65fc1d94e2d17eb5bff6342b90612cb4b1d2ad8fceab8bad584ba0"
+  "contentHash": "954ce5a997ea1240f4b726aa941d0b2a46a0040131040b66ac3211d9c459b408"
 }

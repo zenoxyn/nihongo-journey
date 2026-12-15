@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Partikel を (objek langsung); Partikel と dan や (dan; bersama).",
   "sequence": 7,
   "levelCode": "L1",
-  "pathPosition": 44,
+  "pathPosition": 46,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -109,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "324fa3a33fc21bfeb456bf89607f7cf72bd96b56c800906f634af6f934f0e653"
+  "contentHash": "88a8705971e4c3bec4fcad328e36b8f1ff63f1c6f650e44d9b3d8fd4221717dd"
 }

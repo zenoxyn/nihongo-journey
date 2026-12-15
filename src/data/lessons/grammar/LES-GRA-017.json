@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Bentuk て (pembentukan).",
   "sequence": 17,
   "levelCode": "L3",
-  "pathPosition": 86,
+  "pathPosition": 90,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -227,5 +227,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "a97a5b1071544aebcad433740943b592daca1ffbc48fd9dbbd6c9c3ea4c0949c"
+  "contentHash": "2f700b6f68faff1e4603e022e6ca12b36e0d09288608eb545ba3e1f3b7a723ec"
 }

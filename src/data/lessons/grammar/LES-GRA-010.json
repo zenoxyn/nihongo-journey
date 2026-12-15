@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: あります dan います (keberadaan); Posisi: N1 の 上・下・中・前・後ろ・隣.",
   "sequence": 10,
   "levelCode": "L2",
-  "pathPosition": 54,
+  "pathPosition": 56,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -77,5 +77,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "f08decb02e98fd611ce2e9438f4f09701f66df907eed5995171dd7f5d8594f78"
+  "contentHash": "ed64db0be2d7cd0338ff70758f9c8d3363df83ac76bd4872ae2a93c9f7865bc3"
 }

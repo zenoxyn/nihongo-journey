@@ -6,7 +6,7 @@
   "description": "Mempelajari 11 kosakata bertema tempat.",
   "sequence": 20,
   "levelCode": "L2",
-  "pathPosition": 53,
+  "pathPosition": 55,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -94,5 +94,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "1275521397265c9ffa85be3f3de202664c60c65fea740ca29a2a00cd2a9a1341"
+  "contentHash": "53f3f6d1758b4154caa466ecf3513fbdbe94948e8ad99df13b149917190547ab"
 }

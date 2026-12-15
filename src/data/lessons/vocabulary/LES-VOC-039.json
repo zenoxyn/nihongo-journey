@@ -6,7 +6,7 @@
   "description": "Mempelajari 9 kosakata bertema kata tanya.",
   "sequence": 39,
   "levelCode": "L1",
-  "pathPosition": 97,
+  "pathPosition": 103,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -262,5 +262,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "9d2c7fc0a37f4c7304a90f113c60e840355912d0c15235c7400db63985e8e606"
+  "contentHash": "32caeef9ccbc97c562059665ab6ca4c430a08b6bafe75764f7330a3b0b36a488"
 }

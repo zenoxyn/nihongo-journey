@@ -6,7 +6,7 @@
   "description": "Mempelajari 7 kanji kelompok sekolah dan bahasa.",
   "sequence": 8,
   "levelCode": "L1",
-  "pathPosition": 87,
+  "pathPosition": 91,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -199,5 +199,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "0f2eaae4a8dcd05c45968f052caddbc693597c6b26c5a1954d0dabb7f0b50490"
+  "contentHash": "66727a60b3b91617e8da599c855c24988cca361b32f0e00f62f36fab5fb74b59"
 }

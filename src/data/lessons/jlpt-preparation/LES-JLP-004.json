@@ -6,7 +6,7 @@
   "description": "Strategi menyimak dan manajemen waktu",
   "sequence": 4,
   "levelCode": "L3",
-  "pathPosition": 118,
+  "pathPosition": 128,
   "hasEvaluation": false,
   "status": "published",
   "blocks": [
@@ -67,5 +67,5 @@
   "sources": [
     "SRC-006"
   ],
-  "contentHash": "c250d32290389a0092b09f8f6c92cb6988c440c3be04c7ec4ab36f08769590a5"
+  "contentHash": "639f14e409cc7175c2074b90a2265de96d58307018073dcc00429573b2cb549e"
 }

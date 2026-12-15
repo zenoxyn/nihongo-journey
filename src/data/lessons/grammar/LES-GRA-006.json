@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Bentuk ます (positif sopan); Bentuk ません (negatif sopan); Bentuk ました・ませんでした (lampau).",
   "sequence": 6,
   "levelCode": "L1",
-  "pathPosition": 40,
+  "pathPosition": 42,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -205,5 +205,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "4093fd496adc6d257efffbb19a53ebad360fabeb9a8352485aab7bafb6caab9e"
+  "contentHash": "b47e4798b3dd41a32a9162bf52f9c6c6690f3a831a249bb90a82b650e86f2400"
 }

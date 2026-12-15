@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Alasan: 〜から; Kontras: 〜が (tetapi) dan でも.",
   "sequence": 21,
   "levelCode": "L3",
-  "pathPosition": 104,
+  "pathPosition": 111,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -93,5 +93,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "802fb6d95e3b22df763ff57586049a8f5d79556f0ccc429d38d9381b7c81fc69"
+  "contentHash": "2db68629ded139bde88cac5be9e670d442937d0e42cb20c208901087bebe2f6b"
 }

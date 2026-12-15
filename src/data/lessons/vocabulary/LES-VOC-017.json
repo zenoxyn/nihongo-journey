@@ -6,7 +6,7 @@
   "description": "Mempelajari 14 kosakata bertema makanan dan minuman.",
   "sequence": 17,
   "levelCode": "L2",
-  "pathPosition": 49,
+  "pathPosition": 51,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -190,5 +190,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "399b830dcf92ce0c147f06ba52875a51c29f2e30b62334cd8127dfeb440f46e8"
+  "contentHash": "74b542ef784b0b5666204caae0d90e27cfa2a17c2f0be6705f4bcbd2de7ab396"
 }

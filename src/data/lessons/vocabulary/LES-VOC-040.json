@@ -6,7 +6,7 @@
   "description": "Mempelajari 10 kosakata bertema kata bantu hitung.",
   "sequence": 40,
   "levelCode": "L2",
-  "pathPosition": 98,
+  "pathPosition": 104,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -178,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "7f79a625d367bd35c1590c0bf04983dbfa9db8e6684dfff6e21e9109248f3564"
+  "contentHash": "fca5b1d3ba9642182bca0801030f92100921035af71428acb2de4ad3c3c70a22"
 }

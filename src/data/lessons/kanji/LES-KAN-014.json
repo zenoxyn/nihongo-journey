@@ -6,7 +6,7 @@
   "description": "Mempelajari 7 kanji kelompok kata kerja.",
   "sequence": 14,
   "levelCode": "L2",
-  "pathPosition": 109,
+  "pathPosition": 118,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -117,5 +117,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "e2591e6ade050f0a0af2cf4f27d8c99b7cc2dd3feaa6032f5d6a016569391aa9"
+  "contentHash": "ab52e64335bf701bcf96912b48db19604d48b99378fe7b626b6b71237789dfe2"
 }

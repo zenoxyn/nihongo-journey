@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Perbandingan: AはBより〜です / AとBとどちらが〜ですか / 一番.",
   "sequence": 20,
   "levelCode": "L3",
-  "pathPosition": 99,
+  "pathPosition": 105,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -119,5 +119,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "8e7a1e4c03542ef67f07b13f0e8915115a2035b9853889e16b6f56423b1955e3"
+  "contentHash": "1d44d5d50ae5253e6edfd9cf478e9054f7c33406f60bf00ed8b852be62d5bd98"
 }

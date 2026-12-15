@@ -6,7 +6,7 @@
   "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
   "sequence": 2,
   "levelCode": "L1",
-  "pathPosition": 60,
+  "pathPosition": 63,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -117,5 +117,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "3ba610670a9dec66de05a272241c27062c616cae42b45c5b67d02c3f74baa293"
+  "contentHash": "bad2e7e3f6484ae427c2b0e07e05da7eebae138834e03faffe9f7908c858a82d"
 }

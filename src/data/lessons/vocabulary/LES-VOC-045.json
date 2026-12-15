@@ -6,8 +6,8 @@
   "description": "Mempelajari 12 kosakata bertema sekolah, makanan, dan belanja.",
   "sequence": 13,
   "levelCode": "L2",
-  "pathPosition": 121,
-  "hasEvaluation": false,
+  "pathPosition": 41,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -1606,5 +1606,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "933878e1d4b0f69cd4d1aca18859a95117b961e22bd35c5f29e5f2920e20b40b"
+  "contentHash": "b32b4a98b38e812a6e86420bcfcf7363c896f631b55583c82dedaef360676fcd"
 }

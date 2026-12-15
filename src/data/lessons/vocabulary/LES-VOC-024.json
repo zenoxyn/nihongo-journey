@@ -6,7 +6,7 @@
   "description": "Mempelajari 7 kosakata bertema hewan.",
   "sequence": 24,
   "levelCode": "L2",
-  "pathPosition": 62,
+  "pathPosition": 65,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -106,5 +106,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "e281fb705b7c3d7d68d15f632df9415dcf1695615730b3af1d0f1064d7ee5ed2"
+  "contentHash": "6482d99360fe3a9976abf45fcbd09eca089f6e3c0db72cbdc5accc27b548905a"
 }

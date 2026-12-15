@@ -6,7 +6,7 @@
   "description": "Mempelajari 8 kosakata bertema kata tunjuk.",
   "sequence": 38,
   "levelCode": "L1",
-  "pathPosition": 94,
+  "pathPosition": 98,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -178,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "0f392e886736498bb1a19236dcba267b7f29e48eb3bed628c83caf93f9cbd597"
+  "contentHash": "1dcb7e9ddec8d78b0c482bc506220a7fd6784264e8fda45753d0b73d056e6de6"
 }

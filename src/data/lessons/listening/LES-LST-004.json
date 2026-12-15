@@ -6,7 +6,7 @@
   "description": "Latihan listening bertema teks aktivitas sehari-hari dengan 3 materi.",
   "sequence": 4,
   "levelCode": "L2",
-  "pathPosition": 92,
+  "pathPosition": 96,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -152,5 +152,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "c7ab6963372c1298c5ab746cb803f7cb780163e44df2b9a4592141865f8df907"
+  "contentHash": "f33b1a2dac60543dc6a29b0c4c7b7d4ae7cc9979f3253669018c14badd0f5678"
 }

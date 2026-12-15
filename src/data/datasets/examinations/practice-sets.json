@@ -9,7 +9,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "easy",
     "status": "published",
     "sections": [],
@@ -27,7 +27,7 @@
       "QST-WS-0026",
       "QST-WS-0027"
     ],
-    "contentHash": "376845550f3cb870db1316c95b03609dfdbf9d1cda5b55e4cba5b28d79ca0d7c"
+    "contentHash": "6e2bb5b24b60f073f497274a9b91914b9bb8852ce194b90b544509a1ced1b0f0"
   },
   {
     "contentKey": "PRC-WS-MEDIUM",
@@ -39,7 +39,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -57,7 +57,7 @@
       "QST-WS-0056",
       "QST-WS-0057"
     ],
-    "contentHash": "a791fa06c2d1d5c795569a4225911e47c7fd6921ff65d90fe980213397f25840"
+    "contentHash": "1ce2c0fa548ac29a0b2da53728cfda74195007f530c732946c251b2024ce8923"
   },
   {
     "contentKey": "PRC-WS-HARD",
@@ -69,7 +69,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "hard",
     "status": "published",
     "sections": [],
@@ -87,14 +87,14 @@
       "QST-WS-0086",
       "QST-WS-0087"
     ],
-    "contentHash": "599708a6b7dc936d8777dce43099fb40cccb54e8c9459c6c58eedbbf7430ec5c"
+    "contentHash": "46ec38a1e9cd4cc355886409ec153760d67816e20823f05076e7c7e5ac0c743a"
   },
   {
-    "contentKey": "PRC-VOC-EASY",
+    "contentKey": "PRC-VOC-EASY-A",
     "assessmentType": "practice_set",
     "lessonId": null,
     "moduleId": "MOD-002",
-    "title": "Latihan kategori Kosakata (easy)",
+    "title": "Latihan kategori Kosakata (easy) — Bagian A",
     "instructions": "Jawab semua soal latihan campuran berikut.",
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
@@ -124,7 +124,25 @@
       "QST-JLP-0006",
       "QST-JLP-0007",
       "QST-JLP-0008",
-      "QST-JLP-0009",
+      "QST-JLP-0009"
+    ],
+    "contentHash": "7fb45fc962cd27a878715e6c74af533c4a4cd0bc76a90de3d25edce68b42cc38"
+  },
+  {
+    "contentKey": "PRC-VOC-EASY-B",
+    "assessmentType": "practice_set",
+    "lessonId": null,
+    "moduleId": "MOD-002",
+    "title": "Latihan kategori Kosakata (easy) — Bagian B",
+    "instructions": "Jawab semua soal latihan campuran berikut.",
+    "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
+    "scoringNote": null,
+    "suggestedPassingRatio": 0.7,
+    "suggestedMinutes": 15,
+    "difficulty": "easy",
+    "status": "published",
+    "sections": [],
+    "questionIds": [
       "QST-JLP-0010",
       "QST-JLP-0038",
       "QST-JLP-0039",
@@ -147,14 +165,14 @@
       "QST-JLP-0083",
       "QST-JLP-0084"
     ],
-    "contentHash": "913d4d2476e8b201db9f2419376735520df79cedc349cb81558b0a011de233bb"
+    "contentHash": "7eba0c1db60ccfd6e52b6f872984503420258858bbb3db3de8b786e3c22f39cb"
   },
   {
-    "contentKey": "PRC-VOC-MEDIUM",
+    "contentKey": "PRC-VOC-MEDIUM-A",
     "assessmentType": "practice_set",
     "lessonId": null,
     "moduleId": "MOD-002",
-    "title": "Latihan kategori Kosakata (medium)",
+    "title": "Latihan kategori Kosakata (medium) — Bagian A",
     "instructions": "Jawab semua soal latihan campuran berikut.",
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
@@ -184,7 +202,25 @@
       "QST-JLP-0016",
       "QST-JLP-0017",
       "QST-JLP-0018",
-      "QST-JLP-0019",
+      "QST-JLP-0019"
+    ],
+    "contentHash": "e8da5c12e5a6dc58f1e9fcf9f159a2f9a0e4d353b9b55c78e36f1c4d37d854ea"
+  },
+  {
+    "contentKey": "PRC-VOC-MEDIUM-B",
+    "assessmentType": "practice_set",
+    "lessonId": null,
+    "moduleId": "MOD-002",
+    "title": "Latihan kategori Kosakata (medium) — Bagian B",
+    "instructions": "Jawab semua soal latihan campuran berikut.",
+    "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
+    "scoringNote": null,
+    "suggestedPassingRatio": 0.7,
+    "suggestedMinutes": 15,
+    "difficulty": "medium",
+    "status": "published",
+    "sections": [],
+    "questionIds": [
       "QST-JLP-0020",
       "QST-JLP-0048",
       "QST-JLP-0049",
@@ -207,7 +243,7 @@
       "QST-JLP-0093",
       "QST-JLP-0094"
     ],
-    "contentHash": "2a8288deccbd0d4b58eee0fb6f4b8496f32e4622f5e5de83da39547477a7ba42"
+    "contentHash": "d9f0aebf32028b5b40c1978d80a1668d6834a5eaaecbebe61da2a01a7c2a9e06"
   },
   {
     "contentKey": "PRC-VOC-HARD",
@@ -219,7 +255,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "hard",
     "status": "published",
     "sections": [],
@@ -237,7 +273,7 @@
       "QST-VOC-0050",
       "QST-VOC-0051"
     ],
-    "contentHash": "42f8e84f45a7724116cfa5d58111e117789754f36aa7a254b7b802d7ee38c0f5"
+    "contentHash": "bbba47be9289a9dc406824975b0a1191ef0b341b5567590b06cbee50180da321"
   },
   {
     "contentKey": "PRC-GRA-EASY",
@@ -249,7 +285,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "easy",
     "status": "published",
     "sections": [],
@@ -267,7 +303,7 @@
       "QST-GRA-0014",
       "QST-GRA-0015"
     ],
-    "contentHash": "c21776582b66e9c90713692c686ac8f039ec91cb32e127fee5c11fbb6c2213ce"
+    "contentHash": "cfa0b5de76a9cc0875a2fe4445ad88f35870b5e21e4b3b9e2726d0ec0d125872"
   },
   {
     "contentKey": "PRC-GRA-MEDIUM",
@@ -279,7 +315,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 20,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -312,7 +348,7 @@
       "QST-JLP-0098",
       "QST-JLP-0099"
     ],
-    "contentHash": "6aa49668f79405ff93bf7db51d94c98f600442737ada48f1a82ed4acbe1e1fcf"
+    "contentHash": "3d55c015a6a7d7082c85906d4cf7af73b78719c8e82833b90f69f541d85005d5"
   },
   {
     "contentKey": "PRC-GRA-HARD",
@@ -324,7 +360,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 25,
     "difficulty": "hard",
     "status": "published",
     "sections": [],
@@ -360,7 +396,7 @@
       "QST-JLP-0104",
       "QST-JLP-0105"
     ],
-    "contentHash": "1ff1e67ab3c2594bd432ddec68c585e131799ee0870f91fd1d2a122f28d34640"
+    "contentHash": "a1e2c8b373d44cb2718a5e29a2f3713ff984b1bbb88dc3b7fdbe09cecf3758a4"
   },
   {
     "contentKey": "PRC-KAN-EASY",
@@ -372,7 +408,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "easy",
     "status": "published",
     "sections": [],
@@ -390,7 +426,7 @@
       "QST-KAN-0014",
       "QST-KAN-0015"
     ],
-    "contentHash": "4c98f1748896b2b43f5fa5f07b6c9662667e36fcf2c01737525d45f2c614f2c6"
+    "contentHash": "f33e5fcd5b98be3e6167b85ab47bda079fc5ec01e270f52948703341f7a1b560"
   },
   {
     "contentKey": "PRC-KAN-MEDIUM",
@@ -402,7 +438,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -420,7 +456,7 @@
       "QST-KAN-0032",
       "QST-KAN-0033"
     ],
-    "contentHash": "990e5f58637fa00f7cf9330cd96cd2de3b415f4ea2df796289a899610e9f86a7"
+    "contentHash": "6cfccf8d67e6557910f5f70fa5e730431f3ef30f93cec25ecb7b6648a6f4076c"
   },
   {
     "contentKey": "PRC-KAN-HARD",
@@ -432,7 +468,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "hard",
     "status": "published",
     "sections": [],
@@ -450,7 +486,7 @@
       "QST-KAN-0050",
       "QST-KAN-0051"
     ],
-    "contentHash": "d36c38cba8adef3efb95400c6872e5d74b1d766e63abdfd2c444c4fbacbc0550"
+    "contentHash": "b38f0c72ecd0021cfff22c24e156007fbb8b2122a7b09977cf607a23d821ed5d"
   },
   {
     "contentKey": "PRC-RDG-EASY",
@@ -492,7 +528,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 25,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -522,7 +558,7 @@
       "QST-JLP-0108",
       "QST-JLP-0109"
     ],
-    "contentHash": "473255dccdd8d5d14cecee5f791a7eceeb7d43bad3a35288d87bbcc462679c25"
+    "contentHash": "35b8e108d0f492cfd4102e4cb68f0d0c2d12f3abf99295f82c1c28b1a8cdabf5"
   },
   {
     "contentKey": "PRC-LST-MEDIUM",
@@ -550,15 +586,9 @@
       "QST-RL-0006",
       "QST-RL-0007",
       "QST-RL-0045",
-      "QST-RL-0046",
-      "QST-JLP-0036",
-      "QST-JLP-0037",
-      "QST-JLP-0073",
-      "QST-JLP-0074",
-      "QST-JLP-0110",
-      "QST-JLP-0111"
+      "QST-RL-0046"
     ],
-    "contentHash": "d1dbb3e0f9dde952bcaf8dbabe43fad7e84ca182305b34b324332fba74c746cd"
+    "contentHash": "33c24581f366680123d375ebb6cee8147af1e810baab3432b56616043557371e"
   },
   {
     "contentKey": "MIX-001",
@@ -570,7 +600,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "easy",
     "status": "published",
     "sections": [],
@@ -591,7 +621,7 @@
       "QST-RL-0002",
       "QST-RL-0003"
     ],
-    "contentHash": "5712a4f02a836533379374095199c8dec17438faa1e2617864239d496fa90635"
+    "contentHash": "5698099017cff4f7c09cdf7b3f2556088a6892aa604d4614a4af61e3b75208ed"
   },
   {
     "contentKey": "MIX-002",
@@ -603,7 +633,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -624,7 +654,7 @@
       "QST-RL-0013",
       "QST-RL-0014"
     ],
-    "contentHash": "42450d7c182ec9f0463b40f663a71066f11c0f985b7c7a55db727c05de915549"
+    "contentHash": "b79ded2b42d7494469854fb418d5da1b48653673460c7243422ec7e96737ca31"
   },
   {
     "contentKey": "MIX-003",
@@ -636,7 +666,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -657,7 +687,7 @@
       "QST-RL-0024",
       "QST-RL-0025"
     ],
-    "contentHash": "3c555c08f0b58e6eb77ec5955427b691eb1c22f66b13473d74d488387d8dc52c"
+    "contentHash": "e705845b95ab0ec34c197bdb77795e92b8d201e9867a8d670c5ba2b169599caa"
   },
   {
     "contentKey": "MIX-004",
@@ -735,7 +765,7 @@
     "disclaimer": "Latihan orisinal, bukan soal resmi JLPT.",
     "scoringNote": null,
     "suggestedPassingRatio": 0.7,
-    "suggestedMinutes": 15,
+    "suggestedMinutes": 10,
     "difficulty": "medium",
     "status": "published",
     "sections": [],
@@ -756,6 +786,6 @@
       "QST-RL-0002",
       "QST-RL-0003"
     ],
-    "contentHash": "a20c948777f3f78580ac266f457aff8f6e4f67bef6eafc4eb09ce84295fa8a45"
+    "contentHash": "1d52fb0f16a93bad2bbf7d9f283571ef8bdaaa146423cd75e44cd06809d6d200"
   }
 ]

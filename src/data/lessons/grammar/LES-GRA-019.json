@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: 〜てもいいです・〜てはいけません (izin dan larangan); Bentuk ない dan 〜ないでください.",
   "sequence": 19,
   "levelCode": "L3",
-  "pathPosition": 95,
+  "pathPosition": 99,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -189,5 +189,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "a1575b07523629f27c91a3466c60d4c65f2ace80cbce27d5fec89505e7b04319"
+  "contentHash": "6a4493547620c41fdde502d4921b8cd3ac974f12859a2bbd5ac196089ab9be80"
 }

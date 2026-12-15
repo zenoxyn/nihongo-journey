@@ -114,6 +114,12 @@
         "reading": "さんがつ",
         "romaji": "sangatsu",
         "meaningId": "Maret"
+      },
+      {
+        "word": "三つ",
+        "reading": "みっつ",
+        "romaji": "mittsu",
+        "meaningId": "tiga (benda)"
       }
     ],
     "exampleSentence": {
@@ -128,7 +134,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "三 tiga サン みっ.つ san mittsu san mittsu angka dan satuan",
     "status": "published",
-    "contentHash": "21805876d713cde9dd9fe9a47a4790dd3a1c63913bfddaf15067a51de5ce69df"
+    "contentHash": "4f2039169686253de5ce34f5a38624d30c04c348e651c334443868c04702396f"
   },
   {
     "contentKey": "KAN-004",
@@ -153,6 +159,12 @@
         "reading": "じゅうがつ",
         "romaji": "jūgatsu",
         "meaningId": "Oktober"
+      },
+      {
+        "word": "十",
+        "reading": "とお",
+        "romaji": "tō",
+        "meaningId": "sepuluh"
       }
     ],
     "exampleSentence": {
@@ -167,7 +179,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "十 sepuluh ジュウ とお jū tō ju to angka dan satuan",
     "status": "published",
-    "contentHash": "68f6e59851493a66cfc452c0300575cafd74b3cc7641fa41626d36046b905216"
+    "contentHash": "f9ce9105fc1e6eab4eaa09bcabd07c4e6ef5755292323c2c01291374989e1acf"
   },
   {
     "contentKey": "KAN-005",
@@ -241,6 +253,12 @@
         "reading": "すいようび",
         "romaji": "suiyōbi",
         "meaningId": "hari Rabu"
+      },
+      {
+        "word": "水",
+        "reading": "みず",
+        "romaji": "mizu",
+        "meaningId": "air"
       }
     ],
     "exampleSentence": {
@@ -255,7 +273,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "水 air スイ みず sui mizu sui mizu hari dan unsur alam",
     "status": "published",
-    "contentHash": "90e51f5d18b66802d0e80f8b82024d4950a04cbe721f2e045d45951355e300c6"
+    "contentHash": "bb64121b0c291483910e908752b689751c6589c052a98cda6b8b5cb4f7a54dca"
   },
   {
     "contentKey": "KAN-007",
@@ -282,6 +300,12 @@
         "reading": "にほんじん",
         "romaji": "nihonjin",
         "meaningId": "orang Jepang"
+      },
+      {
+        "word": "人",
+        "reading": "ひと",
+        "romaji": "hito",
+        "meaningId": "orang"
       }
     ],
     "exampleSentence": {
@@ -296,7 +320,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "人 orang ジン ニン ひと jin nin hito jin nin hito manusia dan keluarga",
     "status": "published",
-    "contentHash": "d27f392b5aed40e8cee10229ae999449c476c110edced545e5120fa9bcc49950"
+    "contentHash": "4e530a5dbfbaae4c09bc91ead63d5ffc220a800a66d5b8add3e9de8aefb4493c"
   },
   {
     "contentKey": "KAN-008",
@@ -321,6 +345,12 @@
         "reading": "もくてき",
         "romaji": "mokuteki",
         "meaningId": "tujuan"
+      },
+      {
+        "word": "目",
+        "reading": "め",
+        "romaji": "me",
+        "meaningId": "mata"
       }
     ],
     "exampleSentence": {
@@ -335,7 +365,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "目 mata モク め moku me moku me bagian tubuh",
     "status": "published",
-    "contentHash": "2dd5b18326741f26ac3092c79f88c083dcf7cddf34efdde8cc18994b9028e05a"
+    "contentHash": "0a6aecd11fcf472ccf0e8e81ea94c3bdf1db40ed201ec08124b9ee7f4c3aa5a6"
   },
   {
     "contentKey": "KAN-009",
@@ -362,6 +392,12 @@
         "reading": "だいがく",
         "romaji": "daigaku",
         "meaningId": "universitas"
+      },
+      {
+        "word": "大きい",
+        "reading": "おおきい",
+        "romaji": "ōkii",
+        "meaningId": "besar"
       }
     ],
     "exampleSentence": {
@@ -376,7 +412,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "大 besar ダイ タイ おお.きい dai tai ōkii dai tai okii posisi dan ukuran",
     "status": "published",
-    "contentHash": "d5530795fec03101d66c9872b92003d85152b2663a1ef99ccf079801b719a3c8"
+    "contentHash": "1c81d49fa932b09695495e738145c70540c8ce5ff225b242dd4aed7c761439b7"
   },
   {
     "contentKey": "KAN-010",
@@ -446,6 +482,12 @@
         "reading": "じかん",
         "romaji": "jikan",
         "meaningId": "waktu"
+      },
+      {
+        "word": "時々",
+        "reading": "ときどき",
+        "romaji": "tokidoki",
+        "meaningId": "kadang-kadang"
       }
     ],
     "exampleSentence": {
@@ -460,7 +502,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "時 waktu / jam ジ とき ji toki ji toki waktu",
     "status": "published",
-    "contentHash": "a7ad0ccc50d86f9019359705ee2c0d18e46dbebeb8140510e10e9f4f6b20bc74"
+    "contentHash": "60939b88e3f8adbd68a984f3a677e6197cf1dbdc36b2783fa8d5756ed36ab5c0"
   },
   {
     "contentKey": "KAN-012",
@@ -522,6 +564,12 @@
         "reading": "えきまえ",
         "romaji": "ekimae",
         "meaningId": "depan stasiun"
+      },
+      {
+        "word": "駅",
+        "reading": "えき",
+        "romaji": "eki",
+        "meaningId": "stasiun"
       }
     ],
     "exampleSentence": {
@@ -536,7 +584,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "駅 stasiun エキ eki eki tempat dan arah",
     "status": "published",
-    "contentHash": "30438510b57bf189cb2ecc6d2252dd3587b7e76177cf5de27648dee1e1e98d2a"
+    "contentHash": "89a3c11335c340f5018c3bfb9133c330b9d80cf6751275db4b54865d961e3e1f"
   },
   {
     "contentKey": "KAN-014",
@@ -561,6 +609,12 @@
         "reading": "とうきょう",
         "romaji": "tōkyō",
         "meaningId": "Tokyo"
+      },
+      {
+        "word": "東",
+        "reading": "ひがし",
+        "romaji": "higashi",
+        "meaningId": "timur"
       }
     ],
     "exampleSentence": {
@@ -575,7 +629,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "東 timur トウ ひがし tō higashi to higashi tempat dan arah",
     "status": "published",
-    "contentHash": "d586f9ac98020d2d6006d32472b387a10a48e1050d583e427c4f0eb0579f37c6"
+    "contentHash": "51efbf52c5821401e45ec9356baa27d0567629241248282bb7757e92caccdf0b"
   },
   {
     "contentKey": "KAN-015",
@@ -602,6 +656,12 @@
         "reading": "ぎんこう",
         "romaji": "ginkō",
         "meaningId": "bank"
+      },
+      {
+        "word": "行く",
+        "reading": "いく",
+        "romaji": "iku",
+        "meaningId": "pergi"
       }
     ],
     "exampleSentence": {
@@ -616,7 +676,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "行 pergi コウ ギョウ い.く kō gyō iku ko gyo iku kata kerja",
     "status": "published",
-    "contentHash": "7cb85dfef70a637bda24eced8084b1803d2c1ec17b6dda9b5f678ece3083e451"
+    "contentHash": "c76207212e20b5ea7939d9bf38e6aeaff44ac304ef68c88b87efa717e7e0e49f"
   },
   {
     "contentKey": "KAN-016",
@@ -641,6 +701,12 @@
         "reading": "しょくじ",
         "romaji": "shokuji",
         "meaningId": "makan (jamuan)"
+      },
+      {
+        "word": "食べる",
+        "reading": "たべる",
+        "romaji": "taberu",
+        "meaningId": "makan"
       }
     ],
     "exampleSentence": {
@@ -655,7 +721,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "食 makan ショク た.べる shoku taberu shoku taberu kata kerja",
     "status": "published",
-    "contentHash": "7bc5b7e15beb8433d84bc8749b0170f55ed2cb6b2a9aed49376760eaadd6ea99"
+    "contentHash": "bae41b691ad91ad321a5a9a5d4ed3e27dc44107b43075a0fdb646d1e322e3f20"
   },
   {
     "contentKey": "KAN-017",
@@ -680,6 +746,12 @@
         "reading": "しんぶん",
         "romaji": "shinbun",
         "meaningId": "koran"
+      },
+      {
+        "word": "新しい",
+        "reading": "あたらしい",
+        "romaji": "atarashii",
+        "meaningId": "baru"
       }
     ],
     "exampleSentence": {
@@ -694,7 +766,7 @@
     "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
     "searchText": "新 baru シン あたら.しい shin atarashii shin atarashii kata sifat dan benda umum",
     "status": "published",
-    "contentHash": "7d70fd1c9e749c4028521926b31a83420f4ba6ce53985341412344d124d8917a"
+    "contentHash": "06674c53cd6f63f19f3ec595580acb5fffeb7a0de658fb7b1d7dc51d1a839429"
   },
   {
     "contentKey": "KAN-018",

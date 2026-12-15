@@ -6,7 +6,7 @@
   "description": "Latihan reading bertema percakapan pendek dengan 5 materi.",
   "sequence": 3,
   "levelCode": "L2",
-  "pathPosition": 83,
+  "pathPosition": 87,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -605,5 +605,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "6cbb8a5a8fcfa13dcbd03d68f133be925214d9f9b8b70e4325cb231a67f2f9d1"
+  "contentHash": "3bb96c0563bd896c3fb7b445c9623d71f95dd1d725480af1258b87518de54221"
 }

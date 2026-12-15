@@ -6,8 +6,8 @@
   "description": "Mempelajari pola: Kondisional 〜たら; Kondisional 〜と; Kondisional pengantar 〜ば; Berlebihan 〜すぎる; Contoh aksi bergantian 〜たり〜たり; Menghubungkan alasan 〜し; Konsesi 〜ても; Perubahan hasil pengantar 〜ようになります.",
   "sequence": 23,
   "levelCode": "L3",
-  "pathPosition": 128,
-  "hasEvaluation": false,
+  "pathPosition": 115,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -178,5 +178,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "4d9d8a0307312908cdaaa01bc00e56d6ecad93ad0ce5ca88e0e331eb6db2d3d4"
+  "contentHash": "c8781236508eb3ded9a47cafac75520d6f63ed5a338cd19ff3fcc184fe5abc01"
 }

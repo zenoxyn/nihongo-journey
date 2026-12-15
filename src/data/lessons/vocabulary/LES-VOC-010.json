@@ -6,7 +6,7 @@
   "description": "Mempelajari 9 kosakata bertema orang dan pekerjaan.",
   "sequence": 10,
   "levelCode": "L2",
-  "pathPosition": 36,
+  "pathPosition": 37,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -346,5 +346,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "e1f869896ebb75db7f4738b9fec7623faa9bc1ffef97a648e3fc1a5b5934844b"
+  "contentHash": "f8215ac443f29319d81d2767f53081dbc9c5bd35668a2ffbf18f29a401fd290d"
 }

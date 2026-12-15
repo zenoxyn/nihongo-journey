@@ -6,8 +6,8 @@
   "description": "Mempelajari 11 kanji kelompok manusia, keluarga, dan bagian tubuh.",
   "sequence": 6,
   "levelCode": "L2",
-  "pathPosition": 125,
-  "hasEvaluation": false,
+  "pathPosition": 82,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -409,5 +409,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "2fdf17009d65974a41497d48be03a4c7f5250bf7dd4bc5c55a7d1663f05efc82"
+  "contentHash": "751c50af757163b9426c0f8c800ba0cc9b1b5e8b285dc6814ee1313a88dfb699"
 }

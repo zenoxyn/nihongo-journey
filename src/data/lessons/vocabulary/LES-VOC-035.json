@@ -6,7 +6,7 @@
   "description": "Mempelajari 8 kosakata bertema kata keterangan.",
   "sequence": 35,
   "levelCode": "L3",
-  "pathPosition": 88,
+  "pathPosition": 92,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -382,5 +382,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "990aa32bed4bf63b55bdc82de86ca879da35d672e134683c6dbacd27a896bd60"
+  "contentHash": "73b68b8c603eaf69b5c0baebe7f57259ff4d3f1167de7a35599f185630afdbec"
 }

@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Menghubungkan kata sifat (〜くて, 〜で); Bentuk adverbia (〜く, 〜に) dan なります.",
   "sequence": 13,
   "levelCode": "L3",
-  "pathPosition": 68,
+  "pathPosition": 71,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -77,5 +77,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "93972d2b147be135fc4341ff9f808ff09fac3d8169f7fd4a38964a8146d7d5a2"
+  "contentHash": "47ff72e80e041955805617c9a6223259365f9392584b56eaf1c75e1da70ca6ad"
 }

@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Ajakan: 〜ましょう dan 〜ませんか; V たいです (ingin melakukan).",
   "sequence": 15,
   "levelCode": "L2",
-  "pathPosition": 77,
+  "pathPosition": 80,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -135,5 +135,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "5c02a541f14604f1c63dd155bc99a46c1749e755e40edb0145dd3f558234599f"
+  "contentHash": "a24790df5b4963382c9467c18d26dcccaad3298316ea033d1d11020bffc17fae"
 }

@@ -714,10 +714,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "ヲ adalah kana historis untuk bunyi wo; kata modern yang memakai bunyi ini umumnya ditulis dengan オ, sehingga tidak ada kata katakana umum yang lazim ditulis dengan ヲ.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "288d41dd28dcb98e2b18cb717c7384103332c1ce97a6a98e6de52da4692344a0"
+    "contentHash": "e37044648129c825c24f1dc8bd37e874d531db41f963146dac7a0c0f37092a8c"
   },
   {
     "contentKey": "CHR-KAT-046",
@@ -922,10 +922,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "ヂ adalah varian dakuten historis; bunyi ji pada kata katakana modern umumnya ditulis dengan ジ, sehingga tidak ada kata katakana umum yang lazim ditulis dengan ヂ.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "24439c4dcb151a6f4d60c6027e1e45b28f8aaf2f71268bd1cb59294b8b652d3a"
+    "contentHash": "bc494ce1424e45462e162ae24c5d1ea2e0520bf56fb6f931b418a6f5c4dc570d"
   },
   {
     "contentKey": "CHR-KAT-059",
@@ -938,10 +938,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "ヅ adalah varian dakuten historis; bunyi zu pada kata katakana modern umumnya ditulis dengan ズ, sehingga tidak ada kata katakana umum yang lazim ditulis dengan ヅ.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "21ff06cdd405e2430abbbc68c0cc05f853edd52e215e4f88a247fbfb6605f2d9"
+    "contentHash": "7fbe7b0e4f67850ada4750e635e26e796372d5c1e81c52c09a143c30f1a03e96"
   },
   {
     "contentKey": "CHR-KAT-060",
@@ -1175,13 +1175,13 @@
     "groupType": "yoon",
     "rowKey": "k",
     "strokeCount": 6,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "キョロキョロ",
+    "exampleRomaji": "kyorokyoro",
+    "exampleMeaningId": "melirik ke sana kemari (tiruan bunyi)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "06ce2c03b613c0d23404dfde511b9db207309235673bb27e9d33ec67d4f77d44"
+    "contentHash": "34cac75fdbe637248078c5af17d99f3b7056b3e5f93f485c06679fca26a6bf21"
   },
   {
     "contentKey": "CHR-KAT-075",
@@ -1287,13 +1287,13 @@
     "groupType": "yoon",
     "rowKey": "n",
     "strokeCount": 6,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ニャンコ",
+    "exampleRomaji": "nyanko",
+    "exampleMeaningId": "anak kucing (kata akrab)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "ab8f77cf3b3b2078a6eecdc8132a16b267c4af809cffd930874d06897b872b1f"
+    "contentHash": "871c0af7696d547bf279db11fba6c838b0897bbaf2cb402739b2cfffa446ed04"
   },
   {
     "contentKey": "CHR-KAT-082",
@@ -1319,13 +1319,13 @@
     "groupType": "yoon",
     "rowKey": "n",
     "strokeCount": 5,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ニョロニョロ",
+    "exampleRomaji": "nyoronyoro",
+    "exampleMeaningId": "bergerak menggeliat (tiruan bunyi)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "c5e8f462a3c1b6d85d466d569bc5923e7a72a7cfebab85a7275faaa3b19e5591"
+    "contentHash": "f3f05ec1dc930b62317f36518bca15c2b03c559d5cda7a05b6cecd06102b90cf"
   },
   {
     "contentKey": "CHR-KAT-084",
@@ -1335,13 +1335,13 @@
     "groupType": "yoon",
     "rowKey": "h",
     "strokeCount": 4,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ヒャヒャ",
+    "exampleRomaji": "hyahya",
+    "exampleMeaningId": "tertawa terbahak (tiruan bunyi)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "69a5d7320525b16fb07febe216db4cce22bf97ac44c435891cc956cc992f9a64"
+    "contentHash": "1a543970b62ea6ba6af1cd1bfe0db22e39603e58559f1d20b7a5d3775e043792"
   },
   {
     "contentKey": "CHR-KAT-085",
@@ -1351,13 +1351,13 @@
     "groupType": "yoon",
     "rowKey": "h",
     "strokeCount": 3,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ヒューマン",
+    "exampleRomaji": "hyūman",
+    "exampleMeaningId": "manusia",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "cd7f098cd86d84dc93d62b2a975f03d0f65f131ab5235ffa32eb3a0f781a4828"
+    "contentHash": "69f49c567f52c27628734088e453196d8c0db2f8c5767d3b9fa387e48e17ac29"
   },
   {
     "contentKey": "CHR-KAT-086",
@@ -1367,13 +1367,13 @@
     "groupType": "yoon",
     "rowKey": "h",
     "strokeCount": 3,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ヒョウ",
+    "exampleRomaji": "hyō",
+    "exampleMeaningId": "macan tutul",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "c4ebb027723ca7973bc6c1bf67e46d021da90a055ba9db55e405e8d44425a792"
+    "contentHash": "018d0a0411358b2af1e3151a66b4632da9ee9aada9e4d2bae268a9b16b8c0831"
   },
   {
     "contentKey": "CHR-KAT-087",
@@ -1383,13 +1383,13 @@
     "groupType": "yoon",
     "rowKey": "m",
     "strokeCount": 5,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ミャンマー",
+    "exampleRomaji": "myanmā",
+    "exampleMeaningId": "Myanmar",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "b519f105dfeb3409b49d0969769cf38f46be24475d1aa43dcaa6deda68a90f94"
+    "contentHash": "8376ae5b0594fe9119d3dd8489f74a97551c07366af7f9abfb771881e35998cb"
   },
   {
     "contentKey": "CHR-KAT-088",
@@ -1415,13 +1415,13 @@
     "groupType": "yoon",
     "rowKey": "m",
     "strokeCount": 4,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ミョウガ",
+    "exampleRomaji": "myōga",
+    "exampleMeaningId": "myoga (jahe Jepang)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "daa06489e87bc9ce477bd17b73d2ff223d7c2a930de979580bf9a79bbdd22a9c"
+    "contentHash": "effb8548557702634d60b3672c20633fefd6cee36fa520c910856929be9e5465"
   },
   {
     "contentKey": "CHR-KAT-090",
@@ -1434,10 +1434,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "Tidak ada kata katakana umum yang lazim mengandung リャ; bunyi ini hampir hanya muncul pada transliterasi nama asing.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "6a1cc8e729e96f71291371962dd33cd74c8dbbc6532577dbedb5784d7202bd3f"
+    "contentHash": "3e976b83bef9e833793fcced4ee8196709589a95793b69f3234b2b6a069ffd64"
   },
   {
     "contentKey": "CHR-KAT-091",
@@ -1466,10 +1466,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "Tidak ada kata katakana umum yang lazim mengandung リョ; bunyi ini hampir hanya muncul pada transliterasi nama asing.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "e6a25a9b3fe3fb7516e985b3b76a1efc96e19bede8a588d10940de7ee6eddc4e"
+    "contentHash": "76ba8eb7a7ddb1052eb21ec388ac737a3b097ddbb9e6694db6e20684b53e778d"
   },
   {
     "contentKey": "CHR-KAT-093",
@@ -1495,13 +1495,13 @@
     "groupType": "yoon",
     "rowKey": "g",
     "strokeCount": 8,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ギュウギュウ",
+    "exampleRomaji": "gyūgyū",
+    "exampleMeaningId": "penuh sesak (tiruan bunyi)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "371e7cb8c08b5e13982903265f22bf68df4edd3b09b41c0a170b6b4bfdccca05"
+    "contentHash": "408b4fb36f8e32334125e01283374ee90ee547968cb660fa742d016666756c14"
   },
   {
     "contentKey": "CHR-KAT-095",
@@ -1511,13 +1511,13 @@
     "groupType": "yoon",
     "rowKey": "g",
     "strokeCount": 8,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ギョーザ",
+    "exampleRomaji": "gyōza",
+    "exampleMeaningId": "pangsit gyoza",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "fb6319234284207f75d6b3ad10f09aa3e0666c6c3a8a92feb3a24cc4afdf9b42"
+    "contentHash": "b9def6dea0c23d85213849c2a613dd15f48d8e435e57aba7facd4ba6aab7dd7b"
   },
   {
     "contentKey": "CHR-KAT-096",
@@ -1578,10 +1578,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "Tidak ada kata katakana umum yang lazim mengandung ビャ; bunyi ini hampir hanya muncul pada transliterasi nama asing.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "d1e8551ac6136b9cca6a0c59a1dcc37034c7ca0d9cdebe1ce3b7367e1b97210a"
+    "contentHash": "a18c0b786cb191b41e09ee775006a283ce8b3c44bc3b49fbf3f3b388a11aecd4"
   },
   {
     "contentKey": "CHR-KAT-100",
@@ -1591,13 +1591,13 @@
     "groupType": "yoon",
     "rowKey": "b",
     "strokeCount": 5,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ビューティー",
+    "exampleRomaji": "byūtī",
+    "exampleMeaningId": "kecantikan (beauty)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "f8e28803c1591638b5be3ea27f13f86a2b431e267e1d1e2c29b87bf3f02bcf2a"
+    "contentHash": "bee7237fd35b6da9aee8feaa1ea25a0a8fc837b5c4049d286cd095219c6fe7e6"
   },
   {
     "contentKey": "CHR-KAT-101",
@@ -1610,10 +1610,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "Tidak ada kata katakana umum yang lazim mengandung ビョ; bunyi ini hampir hanya muncul pada transliterasi nama asing.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "cb5255df6b82cf0c2e5476605c9d5dfa727abcebec7ffdbe67cd39fc65e5bf34"
+    "contentHash": "6db6a9466d47ddc463a8b4b1baaaece0add016ebf545b598596570ad0010ae6e"
   },
   {
     "contentKey": "CHR-KAT-102",
@@ -1626,10 +1626,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "Tidak ada kata katakana umum yang lazim mengandung ピャ; bunyi ini hampir hanya muncul pada transliterasi nama asing.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "206f73ffb37d4ad038dedb5644b6143a834c3e42833c3d4c5cf63d2b4538469a"
+    "contentHash": "908da8c00bb625c73208036ca8d8a83437dc0eaa67b46d96a6126d1edd4ea015"
   },
   {
     "contentKey": "CHR-KAT-103",
@@ -1655,13 +1655,13 @@
     "groupType": "yoon",
     "rowKey": "p",
     "strokeCount": 4,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "ピョコピョコ",
+    "exampleRomaji": "pyokopyoko",
+    "exampleMeaningId": "melompat-lompat kecil (tiruan bunyi)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "578eb57a61fae78be16fd0c56f24927431dda8d61c2bfd5a04e38d652819bcad"
+    "contentHash": "10cd1bc5312b2c3961d9a31ad739c5e260f004ef78997b4dc944c7aa86521c8c"
   },
   {
     "contentKey": "CHR-KAT-105",

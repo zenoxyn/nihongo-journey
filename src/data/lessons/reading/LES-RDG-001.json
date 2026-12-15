@@ -6,7 +6,7 @@
   "description": "Latihan reading bertema kata dan frasa dengan 5 materi.",
   "sequence": 1,
   "levelCode": "L1",
-  "pathPosition": 48,
+  "pathPosition": 50,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -211,5 +211,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "528c268d6b0a3825d0b036269c98e0c652f797d1153cb0e6899aafc497f20539"
+  "contentHash": "66ec01e6933f76d27c0a89ffb2b199755c809adfc574fc309b538a1d310e548c"
 }

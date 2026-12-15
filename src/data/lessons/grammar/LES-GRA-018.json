@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: 〜てください (permintaan); 〜ています (sedang berlangsung dan kondisi).",
   "sequence": 18,
   "levelCode": "L3",
-  "pathPosition": 90,
+  "pathPosition": 94,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -107,5 +107,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "68d6dd56daba0d34467f686049e644f17f2cb944696c3229a016c227d74ef6cf"
+  "contentHash": "899c398bf1edee8f7eb321ccaaa69cbec622fdcaeae143c97de5b9954f02abed"
 }

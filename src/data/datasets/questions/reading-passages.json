@@ -39,70 +39,84 @@
     "lessonId": "LES-RDG-001",
     "kind": "reading",
     "passageType": "words",
-    "title": "Tanda di stasiun (2)",
+    "title": "Tanda di perpustakaan",
     "levelCode": "L1",
     "position": 2,
     "lines": [
       {
         "speaker": null,
-        "japanese": "入口 / 出口 / 切符売り場",
-        "reading": "いりぐち / でぐち / きっぷうりば",
-        "romaji": "iriguchi / deguchi / kippu-uriba",
-        "translationId": "Pintu masuk / Pintu keluar / Loket tiket"
+        "japanese": "貸出窓口 / 読書室 / 資料室",
+        "reading": "かしだしまどぐち / どくしょしつ / しりょうしつ",
+        "romaji": "kashidashi-madoguchi / dokushoshitsu / shiryōshitsu",
+        "translationId": "Loket peminjaman / Ruang baca / Ruang bahan bacaan"
+      },
+      {
+        "speaker": null,
+        "japanese": "本棚 / 返却口 / 受付",
+        "reading": "ほんだな / へんきゃくぐち / うけつけ",
+        "romaji": "hondana / henkyaku-guchi / uketsuke",
+        "translationId": "Rak buku / Tempat pengembalian / Meja penerima"
       }
     ],
     "vocabulary": [
       {
-        "word": "入口",
-        "reading": "いりぐち",
-        "meaningId": "pintu masuk"
+        "word": "貸出窓口",
+        "reading": "かしだしまどぐち",
+        "meaningId": "loket peminjaman buku"
       },
       {
-        "word": "出口",
-        "reading": "でぐち",
-        "meaningId": "pintu keluar"
+        "word": "読書室",
+        "reading": "どくしょしつ",
+        "meaningId": "ruang baca"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "42631872adb743beb9c36de4054e410d7051b8ff67f45c24d12df8f159335154"
+    "contentHash": "34773bbea50e68d4f643d7163ad6cf376370c32dd906d05a2960e41ba1875518"
   },
   {
     "contentKey": "RDG-003",
     "lessonId": "LES-RDG-001",
     "kind": "reading",
     "passageType": "words",
-    "title": "Tanda di stasiun (3)",
+    "title": "Tanda di toko",
     "levelCode": "L1",
     "position": 3,
     "lines": [
       {
         "speaker": null,
-        "japanese": "入口 / 出口 / 切符売り場",
-        "reading": "いりぐち / でぐち / きっぷうりば",
-        "romaji": "iriguchi / deguchi / kippu-uriba",
-        "translationId": "Pintu masuk / Pintu keluar / Loket tiket"
+        "japanese": "営業中 / 売店 / レジ",
+        "reading": "えいぎょうちゅう / ばいてん / レジ",
+        "romaji": "eigyōchū / baiten / reji",
+        "translationId": "Sedang buka / Tempat penjualan / Kasir"
+      },
+      {
+        "speaker": null,
+        "japanese": "試着室 / 割引中 / 休み",
+        "reading": "したくしつ / わりびきちゅう / やすみ",
+        "romaji": "shitakushitsu / waribikichū / yasumi",
+        "translationId": "Ruang coba pakaian / Sedang diskon / Hari tutup"
       }
     ],
     "vocabulary": [
       {
-        "word": "入口",
-        "reading": "いりぐち",
-        "meaningId": "pintu masuk"
+        "word": "営業中",
+        "reading": "えいぎょうちゅう",
+        "meaningId": "sedang buka"
       },
       {
-        "word": "出口",
-        "reading": "でぐち",
-        "meaningId": "pintu keluar"
+        "word": "試着室",
+        "reading": "したくしつ",
+        "meaningId": "ruang coba pakaian"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "e5d4ff796ee112bc390527ff719f8e44c179df8adefe8e8fc8a378ee279aa602"
+    "contentHash": "ce102e587ed02167308a9b52cab1efd1af770849df884e50c9e18f6793853237"
   },
   {
     "contentKey": "RDG-004",
@@ -119,6 +133,13 @@
         "reading": "わたし は まいにち しちじ に おきます。あさごはん を たべて、 はちじ に がっこう へ いきます。",
         "romaji": "Watashi wa mainichi shichiji ni okimasu. Asagohan o tabete, hachiji ni gakkō e ikimasu.",
         "translationId": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+      },
+      {
+        "speaker": null,
+        "japanese": "授業が終わった後、友達と話して家へ帰ります。家で宿題をしてから夜ごはんを食べます。",
+        "reading": "じゅぎょう が おわった あと、 ともだち と はなして いえ へ かえります。いえ で しゅくだい を してから よるごはん を たべます。",
+        "romaji": "Jugyō ga owatta ato, tomodachi to hanashite ie e kaerimasu. Ie de shukudai o shite kara yorugohan o tabemasu.",
+        "translationId": "Setelah pelajaran selesai, saya berbicara dengan teman lalu pulang ke rumah. Setelah mengerjakan PR di rumah, saya makan malam."
       }
     ],
     "vocabulary": [
@@ -131,83 +152,102 @@
         "word": "学校",
         "reading": "がっこう",
         "meaningId": "sekolah"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "meaningId": "pekerjaan rumah (dari sekolah)"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "f3f7b6a0429a130379f9c8a8503df07fbda1740ae868ea94b42f39d7ded05b8c"
+    "contentHash": "0cfed9db6215f06a8c461b7e88a7d57d7440dfdbb4db6db2162dbd941a33ebc5"
   },
   {
     "contentKey": "RDG-005",
     "lessonId": "LES-RDG-002",
     "kind": "reading",
     "passageType": "sentences",
-    "title": "Kalimat jadwal harian (2)",
+    "title": "Kalimat jadwal hari kerja",
     "levelCode": "L1",
     "position": 2,
     "lines": [
       {
         "speaker": null,
-        "japanese": "私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。",
-        "reading": "わたし は まいにち しちじ に おきます。あさごはん を たべて、 はちじ に がっこう へ いきます。",
-        "romaji": "Watashi wa mainichi shichiji ni okimasu. Asagohan o tabete, hachiji ni gakkō e ikimasu.",
-        "translationId": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+        "japanese": "私は平日に六時半に起きます。シャワーを浴びて、朝ごはんにパンと牛乳を食べます。",
+        "reading": "わたし は へいじつ に ろくじはん に おきます。シャワー を あびて、 あさごはん に パン と ぎゅうにゅう を たべます。",
+        "romaji": "Watashi wa heijitsu ni rokujihan ni okimasu. Shawā o abite, asagohan ni pan to gyūnyū o tabemasu.",
+        "translationId": "Saya pada hari kerja bangun pukul setengah tujuh. Mandi, lalu untuk sarapan saya makan roti dan susu."
+      },
+      {
+        "speaker": null,
+        "japanese": "七時十五分にバスで会社へ行きます。仕事は九時に始まります。",
+        "reading": "しちじじゅうごふん に バス で かいしゃ へ いきます。しごと は くじ に はじまります。",
+        "romaji": "Shichiji-jūgofun ni basu de kaisha e ikimasu. Shigoto wa kuji ni hajimarimasu.",
+        "translationId": "Pukul tujuh lewat lima belas menit saya naik bus ke kantor. Pekerjaan dimulai pukul sembilan."
       }
     ],
     "vocabulary": [
       {
-        "word": "毎日",
-        "reading": "まいにち",
-        "meaningId": "setiap hari"
+        "word": "平日",
+        "reading": "へいじつ",
+        "meaningId": "hari kerja"
       },
       {
-        "word": "学校",
-        "reading": "がっこう",
-        "meaningId": "sekolah"
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaningId": "kantor"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "3a099f35b8c3dd8028ccb492c5b593091daf9f8b939fd39d5c7610f6e3c4b175"
+    "contentHash": "b2aefd7f19d376303180c760e695de674b22a16b0bfea4b213d7922e8a89a461"
   },
   {
     "contentKey": "RDG-006",
     "lessonId": "LES-RDG-002",
     "kind": "reading",
     "passageType": "sentences",
-    "title": "Kalimat jadwal harian (3)",
+    "title": "Kalimat rutinitas hari Sabtu",
     "levelCode": "L1",
     "position": 3,
     "lines": [
       {
         "speaker": null,
-        "japanese": "私は毎日七時に起きます。朝ごはんを食べて、八時に学校へ行きます。",
-        "reading": "わたし は まいにち しちじ に おきます。あさごはん を たべて、 はちじ に がっこう へ いきます。",
-        "romaji": "Watashi wa mainichi shichiji ni okimasu. Asagohan o tabete, hachiji ni gakkō e ikimasu.",
-        "translationId": "Saya setiap hari bangun jam 7. Makan sarapan lalu pergi ke sekolah jam 8."
+        "japanese": "土曜日の朝、わたしは八時に掃除を始めます。部屋の窓を開けて、床を拭きます。",
+        "reading": "どようび の あさ、 わたし は はちじ に そうじ を はじめます。へや の まど を あけて、 ゆか を ふきます。",
+        "romaji": "Doyōbi no asa, watashi wa hachiji ni sōji o hajimemasu. Heya no mado o akete, yuka o fukimasu.",
+        "translationId": "Sabtu pagi, saya mulai membersihkan pada pukul delapan. Saya membuka jendela kamar dan mengelap lantai."
+      },
+      {
+        "speaker": null,
+        "japanese": "十時に母の手伝いをして、庭で野菜に水をあげます。昼ごはんの後、少し休みます。",
+        "reading": "じゅうじ に はは の てつだい を して、 にわ で やさい に みず を あげます。ひるごはん の あと、 すこし やすみます。",
+        "romaji": "Jūji ni haha no tetsudai o shite, niwa de yasai ni mizu o agemasu. Hirugohan no ato, sukoshi yasumimasu.",
+        "translationId": "Pukul sepuluh saya membantu ibu, lalu menyiram sayur di kebun. Setelah makan siang, saya beristirahat sebentar."
       }
     ],
     "vocabulary": [
       {
-        "word": "毎日",
-        "reading": "まいにち",
-        "meaningId": "setiap hari"
+        "word": "掃除",
+        "reading": "そうじ",
+        "meaningId": "bersih-bersih"
       },
       {
-        "word": "学校",
-        "reading": "がっこう",
-        "meaningId": "sekolah"
+        "word": "手伝い",
+        "reading": "てつだい",
+        "meaningId": "membantu"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "8e4429408166279977f73db862509d54636f9cbd7175626f32ff3b599d946e98"
+    "contentHash": "658edda9c31049af4a132aebf6c67ad064464616c73d82f0cd3ccbb8dd96f5a7"
   },
   {
     "contentKey": "RDG-007",
@@ -224,6 +264,13 @@
         "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 にほんご の じしょ は あります か。てんいん：はい、 あちら です。",
         "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, nihongo no jisho wa arimasu ka. Tenin: Hai, achira desu.",
         "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana."
+      },
+      {
+        "speaker": null,
+        "japanese": "客：ありがとうございます。では、そちらへ行きます。店員：どうぞ、ゆっくり見てください。分からないことがあれば、聞いてください。",
+        "reading": "きゃく：ありがとう ございます。では、 そちら へ いきます。てんいん：どうぞ、 ゆっくり みて ください。わからない こと が あれば、 きいて ください。",
+        "romaji": "Kyaku: Arigatō gozaimasu. Dewa, sochira e ikimasu. Tenin: Dōzo, yukkuri mite kudasai. Wakaranai koto ga areba, kiite kudasai.",
+        "translationId": "Pembeli: Terima kasih. Kalau begitu, saya pergi ke sana. Pelayan: Silakan, lihatlah dengan tenang. Jika ada yang tidak dimengerti, silakan bertanya."
       }
     ],
     "vocabulary": [
@@ -231,73 +278,126 @@
         "word": "辞書",
         "reading": "じしょ",
         "meaningId": "kamus"
+      },
+      {
+        "word": "店員",
+        "reading": "てんいん",
+        "meaningId": "pramuniaga / karyawan toko"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "be852db9c39be75b54f68c74adda141f7192078ac9f9df60efd1bdaa5e9b9e9f"
+    "contentHash": "08792ba995bf8e10f9c688079aa3fc7287889cd51b7a318f97ac4b6bb9afd10e"
   },
   {
     "contentKey": "RDG-008",
     "lessonId": "LES-RDG-003",
     "kind": "reading",
     "passageType": "dialogue",
-    "title": "Percakapan di toko buku (2)",
+    "title": "Percakapan di restoran",
     "levelCode": "L2",
     "position": 2,
     "lines": [
       {
         "speaker": null,
-        "japanese": "店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。",
-        "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 にほんご の じしょ は あります か。てんいん：はい、 あちら です。",
-        "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, nihongo no jisho wa arimasu ka. Tenin: Hai, achira desu.",
-        "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana."
+        "japanese": "店員：いらっしゃいませ。客：すみません、メニューをください。",
+        "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 メニュー を ください。",
+        "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, menyū o kudasai.",
+        "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, tolong berikan menunya."
+      },
+      {
+        "speaker": null,
+        "japanese": "店員：はい、今日のおすすめは魚の定食です。客：では、魚の定食を一つください。",
+        "reading": "てんいん：はい、 きょう の おすすめ は さかな の ていしょく です。きゃく：では、 さかな の ていしょく を ひとつ ください。",
+        "romaji": "Tenin: Hai, kyō no osusume wa sakana no teishoku desu. Kyaku: Dewa, sakana no teishoku o hitotsu kudasai.",
+        "translationId": "Pelayan: Ya, rekomendasi hari ini adalah set hidangan ikan. Pembeli: Kalau begitu, tolong satu set hidangan ikan."
+      },
+      {
+        "speaker": null,
+        "japanese": "店員：ありがとうございます。お水はどうですか。客：はい、お水をください。",
+        "reading": "てんいん：ありがとう ございます。おみず は どう です か。きゃく：はい、 おみず を ください。",
+        "romaji": "Tenin: Arigatō gozaimasu. Omizu wa dō desu ka. Kyaku: Hai, omizu o kudasai.",
+        "translationId": "Pelayan: Terima kasih. Bagaimana dengan air putih? Pembeli: Ya, tolong air putih."
       }
     ],
     "vocabulary": [
       {
-        "word": "辞書",
-        "reading": "じしょ",
-        "meaningId": "kamus"
+        "word": "メニュー",
+        "reading": "メニュー",
+        "meaningId": "menu"
+      },
+      {
+        "word": "おすすめ",
+        "reading": "おすすめ",
+        "meaningId": "rekomendasi hidangan"
+      },
+      {
+        "word": "定食",
+        "reading": "ていしょく",
+        "meaningId": "set hidangan"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "b06a7ae07e5e298225f7b5fb6f6812d00c4d4dcd206ce2a9e95896cb765c126a"
+    "contentHash": "2f104fddfbdce59d077dac39dd96066f0ec290841f1c79819d2df6b2cae3b7cd"
   },
   {
     "contentKey": "RDG-009",
     "lessonId": "LES-RDG-003",
     "kind": "reading",
     "passageType": "dialogue",
-    "title": "Percakapan di toko buku (3)",
+    "title": "Percakapan di loket tiket",
     "levelCode": "L2",
     "position": 3,
     "lines": [
       {
         "speaker": null,
-        "japanese": "店員：いらっしゃいませ。客：すみません、日本語の辞書はありますか。店員：はい、あちらです。",
-        "reading": "てんいん：いらっしゃいませ。きゃく：すみません、 にほんご の じしょ は あります か。てんいん：はい、 あちら です。",
-        "romaji": "Tenin: Irasshaimase. Kyaku: Sumimasen, nihongo no jisho wa arimasu ka. Tenin: Hai, achira desu.",
-        "translationId": "Pelayan: Selamat datang. Pembeli: Permisi, apakah ada kamus bahasa Jepang? Pelayan: Ya, di sebelah sana."
+        "japanese": "客：すみません、京都行きの切符を一枚ください。店員：大人ですか、子供ですか。",
+        "reading": "きゃく：すみません、 きょうと いき の きっぷ を いちまい ください。てんいん：おとな です か、 こども です か。",
+        "romaji": "Kyaku: Sumimasen, Kyōto-yuki no kippu o ichimai kudasai. Tenin: Otona desu ka, kodomo desu ka.",
+        "translationId": "Pembeli: Permisi, tolong satu tiket tujuan Kyoto. Pelayan: Dewasa atau anak?"
+      },
+      {
+        "speaker": null,
+        "japanese": "客：大人です。帰りの切符もありますか。店員：はい、往復の切符ですね。",
+        "reading": "きゃく：おとな です。かえり の きっぷ も あります か。てんいん：はい、 おうふく の きっぷ ですね。",
+        "romaji": "Kyaku: Otona desu. Kaeri no kippu mo arimasu ka. Tenin: Hai, ōfuku no kippu desu ne.",
+        "translationId": "Pembeli: Dewasa. Apakah ada juga tiket untuk pulangnya? Pelayan: Ya, tiket pulang-pergi, ya."
+      },
+      {
+        "speaker": null,
+        "japanese": "客：はい、お願いします。いくらですか。店員：往復で三千円です。カードで払えます。",
+        "reading": "きゃく：はい、 おねがい します。いくら です か。てんいん：おうふく で さんぜんえん です。カード で はらえます。",
+        "romaji": "Kyaku: Hai, onegaishimasu. Ikura desu ka. Tenin: Ōfuku de sanzenen desu. Kādo de haraemasu.",
+        "translationId": "Pembeli: Ya, tolong. Berapa harganya? Pelayan: Pulang-pergi tiga ribu yen. Bisa dibayar dengan kartu."
       }
     ],
     "vocabulary": [
       {
-        "word": "辞書",
-        "reading": "じしょ",
-        "meaningId": "kamus"
+        "word": "切符",
+        "reading": "きっぷ",
+        "meaningId": "tiket"
+      },
+      {
+        "word": "往復",
+        "reading": "おうふく",
+        "meaningId": "pulang-pergi"
+      },
+      {
+        "word": "京都",
+        "reading": "きょうと",
+        "meaningId": "Kyoto"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "a16c772d9e4e93faaef760f6ecde77a823bc58b87931f6cc7a379e12136754cc"
+    "contentHash": "0cf9e700c6ed888566818862671c3bee1bd19cda72c473490e3adc88b4be130f"
   },
   {
     "contentKey": "RDG-010",
@@ -314,6 +414,20 @@
         "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
         "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
         "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+      },
+      {
+        "speaker": null,
+        "japanese": "公園で花を見て、友達と一緒に歩きました。湖の近くで昼ごはんを食べて、水鳥を見ました。",
+        "reading": "こうえん で はな を みて、 ともだち と いっしょ に あるきました。みずうみ の ちかく で ひるごはん を たべて、 みずどり を みました。",
+        "romaji": "Kōen de hana o mite, tomodachi to issho ni arukimashita. Mizūmi no chikaku de hirugohan o tabete, mizudori o mimashita.",
+        "translationId": "Di taman saya melihat bunga dan berjalan bersama teman. Di dekat danau saya makan siang dan melihat burung air."
+      },
+      {
+        "speaker": null,
+        "japanese": "午後は木の下で休んで、写真をたくさん撮りました。夕方、友達と駅まで歩いて家へ帰りました。",
+        "reading": "ごご は き の した で やすんで、 しゃしん を たくさん とりました。ゆうがた、 ともだち と えき まで あるいて いえ へ かえりました。",
+        "romaji": "Gogo wa ki no shita de yasunde, shashin o takusan torimashita. Yūgata, tomodachi to eki made aruite ie e kaerimashita.",
+        "translationId": "Pada siang hari saya beristirahat di bawah pohon dan mengambil banyak foto. Pada sore hari, saya berjalan bersama teman sampai stasiun lalu pulang ke rumah."
       }
     ],
     "vocabulary": [
@@ -321,73 +435,112 @@
         "word": "公園",
         "reading": "こうえん",
         "meaningId": "taman"
+      },
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "meaningId": "foto"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "4557d0d09bc20760ce6a657937b76a93b3d1f3ea79e4ebafadd021f8fd3a2de9"
+    "contentHash": "9aef9a00d13e11b1238cffdc09a3be2f9fbd1ea6e2faaa3b4d452cfa0ed677b6"
   },
   {
     "contentKey": "RDG-011",
     "lessonId": "LES-RDG-004",
     "kind": "reading",
     "passageType": "paragraph",
-    "title": "Akhir pekan di taman (2)",
+    "title": "Sabtu yang mendung di museum",
     "levelCode": "L2",
     "position": 2,
     "lines": [
       {
         "speaker": null,
-        "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
-        "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
-        "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
-        "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+        "japanese": "先週の土曜日は曇りでしたが、姉と市の博物館へ行きました。電車の窓から高い山と白い雲を見ました。",
+        "reading": "せんしゅう の どようび は くもり でした が、 あね と し の はくぶつかん へ いきました。でんしゃ の まど から たかい やま と しろい くも を みました。",
+        "romaji": "Senshū no doyōbi wa kumori deshita ga, ane to shi no hakubutsukan e ikimashita. Densha no mado kara takai yama to shiroi kumo o mimashita.",
+        "translationId": "Hari Sabtu minggu lalu mendung, tetapi saya pergi ke museum kota bersama kakak perempuan. Saya melihat gunung yang tinggi dan awan putih dari jendela kereta."
+      },
+      {
+        "speaker": null,
+        "japanese": "博物館で古い写真と小さい船を見て、午後は近くの小さな店で温かいうどんを食べました。雨が降らなかったので、歩いて駅へ帰りました。",
+        "reading": "はくぶつかん で ふるい しゃしん と ちいさい ふね を みて、 ごご は ちかく の ちいさい みせ で あたたかい うどん を たべました。あめ が ふらなかった ので、 あるいて えき へ かえりました。",
+        "romaji": "Hakubutsukan de furui shashin to chīsai fune o mite, gogo wa chikaku no chīsai mise de atatakai udon o tabemashita. Ame ga furanakatta node, aruite eki e kaerimashita.",
+        "translationId": "Di museum saya melihat foto lama dan perahu kecil, sore hari saya makan udon hangat di toko kecil dekat sana. Karena hujan tidak turun, saya berjalan pulang ke stasiun."
       }
     ],
     "vocabulary": [
       {
-        "word": "公園",
-        "reading": "こうえん",
-        "meaningId": "taman"
+        "word": "博物館",
+        "reading": "はくぶつかん",
+        "meaningId": "museum"
+      },
+      {
+        "word": "曇り",
+        "reading": "くもり",
+        "meaningId": "mendung"
+      },
+      {
+        "word": "姉",
+        "reading": "あね",
+        "meaningId": "kakak perempuan"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "b769b8f293072ec45be43fdba6cafbfb2e8d3d6e47903e13b139e3af755c7217"
+    "contentHash": "2cd473abb8ea94f72bb4ee965a4d830ebcc9be2da559f4a8dda88e69fd9a6c35"
   },
   {
     "contentKey": "RDG-012",
     "lessonId": "LES-RDG-004",
     "kind": "reading",
     "passageType": "paragraph",
-    "title": "Akhir pekan di taman (3)",
+    "title": "Minggu di kebun kakek",
     "levelCode": "L2",
     "position": 3,
     "lines": [
       {
         "speaker": null,
-        "japanese": "先週の日曜日、友達と大きい公園へ行きました。天気はとてもよかったです。",
-        "reading": "せんしゅう の にちようび、 ともだち と おおきい こうえん へ いきました。てんき は とても よかった です。",
-        "romaji": "Senshū no nichiyōbi, tomodachi to ōkii kōen e ikimashita. Tenki wa totemo yokatta desu.",
-        "translationId": "Minggu lalu, saya pergi ke taman besar bersama teman. Cuacanya sangat bagus."
+        "japanese": "日曜日、家族と祖父の家へ車で行きました。庭でトマトと花を見て、祖父と一緒に水をあげました。",
+        "reading": "にちようび、 かぞく と そふ の いえ へ くるま で いきました。にわ で トマト と はな を みて、 そふ と いっしょ に みず を あげました。",
+        "romaji": "Nichiyōbi, kazoku to sofu no ie e kuruma de ikimashita. Niwa de tomato to hana o mite, sofu to issho ni mizu o agemashita.",
+        "translationId": "Hari Minggu, saya pergi ke rumah kakek bersama keluarga dengan mobil. Di kebun saya melihat tomat dan bunga, lalu menyiramnya bersama kakek."
+      },
+      {
+        "speaker": null,
+        "japanese": "昼は祖父が作ったそばを食べました。そばはとてもおいしくて、午後は庭で家族と写真を撮りました。夕方、家へ帰る前に、トマトを五つもらいました。",
+        "reading": "ひる は そふ が つくった そば を たべました。そば は とても おいしくて、 ごご は にわ で かぞく と しゃしん を とりました。ゆうがた、 いえ へ かえる まえ に、 トマト を いつつ もらいました。",
+        "romaji": "Hiru wa sofu ga tsukutta soba o tabemashita. Soba wa totemo oishikute, gogo wa niwa de kazoku to shashin o torimashita. Yūgata, ie e kaeru mae ni, tomato o itsutsu moraimashita.",
+        "translationId": "Siang hari saya makan soba buatan kakek. Sobanya sangat enak, sore hari saya berfoto bersama keluarga di kebun. Sore hari, sebelum pulang ke rumah, saya menerima lima tomat."
       }
     ],
     "vocabulary": [
       {
-        "word": "公園",
-        "reading": "こうえん",
-        "meaningId": "taman"
+        "word": "祖父",
+        "reading": "そふ",
+        "meaningId": "kakek"
+      },
+      {
+        "word": "庭",
+        "reading": "にわ",
+        "meaningId": "halaman kebun"
+      },
+      {
+        "word": "トマト",
+        "reading": "トマト",
+        "meaningId": "tomat"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "0ff0f94f7273cedac22b341ed22c2fec4d7c1ed6f06f23ed94a0e1132a25d3ce"
+    "contentHash": "f9f17588597ee457dcaab2fb917797ecae5cf4f24f12fea7299263cb20801d0a"
   },
   {
     "contentKey": "RDG-013",
@@ -404,6 +557,20 @@
         "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
         "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
         "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+      },
+      {
+        "speaker": null,
+        "japanese": "その後、漢字のカードを五枚作って、新しい言葉を覚えました。",
+        "reading": "その あと、 かんじ の カード を ごまい つくって、 あたらしい ことば を おぼえました。",
+        "romaji": "Sono ato, kanji no kādo o gomai tsukutte, atarashii kotoba o oboemashita.",
+        "translationId": "Setelah itu, saya membuat lima kartu kanji dan menghafal kata-kata baru."
+      },
+      {
+        "speaker": null,
+        "japanese": "明日も図書館で友達と勉強する約束をしました。今日はとてもうれしかったです。",
+        "reading": "あした も としょかん で ともだち と べんきょう する やくそく を しました。きょう は とても うれしかった です。",
+        "romaji": "Ashita mo toshokan de tomodachi to benkyō suru yakusoku o shimashita. Kyō wa totemo ureshikatta desu.",
+        "translationId": "Saya juga berjanji besok belajar bersama teman di perpustakaan. Hari ini saya sangat senang."
       }
     ],
     "vocabulary": [
@@ -411,73 +578,112 @@
         "word": "図書館",
         "reading": "としょかん",
         "meaningId": "perpustakaan"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaningId": "janji"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "4ebe973a75e0f4625d71b5557bfe615554b36f54db0e1ad8c86b6aa3322f5dc8"
+    "contentHash": "4ab3d165d7276fee93ecd764f2be57d1e99fd40e0edff146b1b11c1d8a482ab4"
   },
   {
     "contentKey": "RDG-014",
     "lessonId": "LES-RDG-005",
     "kind": "reading",
     "passageType": "diary",
-    "title": "Catatan harian mahasiswa (2)",
+    "title": "Catatan harian: belajar di rumah teman",
     "levelCode": "L3",
     "position": 2,
     "lines": [
       {
         "speaker": null,
-        "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
-        "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
-        "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
-        "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+        "japanese": "今日は友達のアニさんの家で日本語を勉強しました。アニさんは発音を聞いてくれて、間違いを直してくれました。",
+        "reading": "きょう は ともだち の アニさん の いえ で にほんご を べんきょう しました。アニさん は はつおん を きいて くれて、 まちがい を なおして くれました。",
+        "romaji": "Kyō wa tomodachi no Ani-san no ie de nihongo o benkyō shimashita. Ani-san wa hatsuon o kiite kurete, machigai o naoshite kuremashita.",
+        "translationId": "Hari ini saya belajar bahasa Jepang di rumah teman saya, Ani. Ani mendengarkan pelafalan saya dan memperbaiki kesalahan saya."
+      },
+      {
+        "speaker": null,
+        "japanese": "静かな部屋で漢字のカードを使いました。新しい言葉を二十個覚えて、明日も一緒に勉強する約束をしました。とても嬉しかったです。",
+        "reading": "しずか な へや で かんじ の カード を つかいました。あたらしい ことば を にじっこ おぼえて、 あした も いっしょ に べんきょう する やくそく を しました。とても うれしかった です。",
+        "romaji": "Shizuka na heya de kanji no kādo o tsukaimashita. Atarashii kotoba o nijikkō oboete, ashita mo issho ni benkyō suru yakusoku o shimashita. Totemo ureshikatta desu.",
+        "translationId": "Di ruangan yang tenang saya menggunakan kartu kanji. Saya menghafal dua puluh kata baru dan berjanji besok belajar bersama lagi. Saya sangat senang."
       }
     ],
     "vocabulary": [
       {
-        "word": "図書館",
-        "reading": "としょかん",
-        "meaningId": "perpustakaan"
+        "word": "発音",
+        "reading": "はつおん",
+        "meaningId": "pelafalan"
+      },
+      {
+        "word": "間違い",
+        "reading": "まちがい",
+        "meaningId": "kesalahan"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "meaningId": "janji"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "f491740241e0655e185bf08e346e66cc7e549172b924e38f899bf76851c0b13b"
+    "contentHash": "8492607e7ae524e9f1b00b0264dca15eaed234e4bd2b8a3fc77afba15ce7b60a"
   },
   {
     "contentKey": "RDG-015",
     "lessonId": "LES-RDG-005",
     "kind": "reading",
     "passageType": "diary",
-    "title": "Catatan harian mahasiswa (3)",
+    "title": "Catatan harian: belajar di kafe dekat stasiun",
     "levelCode": "L3",
     "position": 3,
     "lines": [
       {
         "speaker": null,
-        "japanese": "今日は図書館で二時間日本語を勉強しました。図書館は静かだから、とても勉強しやすいです。",
-        "reading": "きょう は としょかん で にじかん にほんご を べんきょう しました。としょかん は しずか だ から、 とても べんきょう しやすい です。",
-        "romaji": "Kyō wa toshokan de nijikan nihongo o benkyō shimashita. Toshokan wa shizuka da kara, totemo benkyō shiyasui desu.",
-        "translationId": "Hari ini saya belajar bahasa Jepang dua jam di perpustakaan. Karena perpustakaan tenang, sangat mudah untuk belajar."
+        "japanese": "今日の夕方、駅前の小さいカフェで文法を勉強しました。カフェは家から近くて、温かいココアを飲みながら勉強できました。",
+        "reading": "きょう の ゆうがた、 えきまえ の ちいさい カフェ で ぶんぽう を べんきょう しました。カフェ は いえ から ちかくて、 あたたかい ココア を のみながら べんきょう できました。",
+        "romaji": "Kyō no yūgata, ekimae no chīsai kafe de bunpō o benkyō shimashita. Kafe wa ie kara chikakute, atatakai kokoa o nominagara benkyō dekimashita.",
+        "translationId": "Sore hari ini, saya belajar tata bahasa di kafe kecil di depan stasiun. Kafe itu dekat dari rumah, dan saya bisa belajar sambil minum kokoa hangat."
+      },
+      {
+        "speaker": null,
+        "japanese": "動詞のカードを五枚作って、「〜たい」の文を声に出して読みました。店員さんは静かにしてくれて、とても勉強しやすかったです。",
+        "reading": "どうし の カード を ごまい つくって、 「たい」 の ぶん を こえ に だして よみました。てんいんさん は しずか に して くれて、 とても べんきょう しやすかった です。",
+        "romaji": "Dōshi no kādo o gomai tsukutte, \"tai\" no bun o koe ni dashite yomimashita. Tenin-san wa shizuka ni shite kurete, totemo benkyō shiyasukatta desu.",
+        "translationId": "Saya membuat lima kartu kata kerja dan membaca kalimat \"tai\" dengan suara keras. Pelayan membuat tempat itu tenang, jadi sangat mudah untuk belajar."
       }
     ],
     "vocabulary": [
       {
-        "word": "図書館",
-        "reading": "としょかん",
-        "meaningId": "perpustakaan"
+        "word": "文法",
+        "reading": "ぶんぽう",
+        "meaningId": "tata bahasa"
+      },
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "meaningId": "sore hari"
+      },
+      {
+        "word": "動詞",
+        "reading": "どうし",
+        "meaningId": "kata kerja"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "02ae7932f8507ff4e1bbb61f31e5585e23460f30eb04ac87e7a1ddf044cce06f"
+    "contentHash": "d5ce9967d1a86978bf2f167cb967983e0d6a76fc3aac62f28b1cd697e0b425f5"
   },
   {
     "contentKey": "RDG-016",
@@ -494,6 +700,20 @@
         "reading": "らいしゅう の もくようび は テスト が あります。じかん は ごぜん くじ から じゅうじ まで です。ペン を もってきて ください。",
         "romaji": "Raishū no mokuyōbi wa tesuto ga arimasu. Jikan wa gozen kuji kara jūji made desu. Pen o motte kite kudasai.",
         "translationId": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+      },
+      {
+        "speaker": null,
+        "japanese": "テストは三階の教室であります。九時より少し前に教室へ来てください。",
+        "reading": "テスト は さんかい の きょうしつ で あります。くじ より すこし まえ に きょうしつ へ きて ください。",
+        "romaji": "Tesuto wa sankai no kyōshitsu de arimasu. Kuji yori sukoshi mae ni kyōshitsu e kite kudasai.",
+        "translationId": "Ujian diadakan di ruang kelas lantai tiga. Tolong datang ke ruang kelas sedikit sebelum pukul sembilan."
+      },
+      {
+        "speaker": null,
+        "japanese": "先生の話をよく聞いて、名前を書いてから問題を解いてください。",
+        "reading": "せんせい の はなし を よく きいて、 なまえ を かいてから もんだい を といて ください。",
+        "romaji": "Sensei no hanashi o yoku kiite, namae o kaite kara mondai o toite kudasai.",
+        "translationId": "Dengarkan penjelasan guru dengan baik, lalu tuliskan nama sebelum menjawab soal-soal."
       }
     ],
     "vocabulary": [
@@ -501,73 +721,112 @@
         "word": "来週",
         "reading": "らいしゅう",
         "meaningId": "minggu depan"
+      },
+      {
+        "word": "テスト",
+        "reading": "テスト",
+        "meaningId": "ujian"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "739fd60e458fe41d26143988017a7cf03843a9a88024440f6469fcf2bbeea1ba"
+    "contentHash": "3eca6f8926b762006d233c5ad2eff6f66189622c8c327821d90a00fa589e6ff0"
   },
   {
     "contentKey": "RDG-017",
     "lessonId": "LES-RDG-006",
     "kind": "reading",
     "passageType": "notice",
-    "title": "Pengumuman kelas bahasa Jepang (2)",
+    "title": "Pengumuman kunjungan ke kebun binatang",
     "levelCode": "L3",
     "position": 2,
     "lines": [
       {
         "speaker": null,
-        "japanese": "来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。",
-        "reading": "らいしゅう の もくようび は テスト が あります。じかん は ごぜん くじ から じゅうじ まで です。ペン を もってきて ください。",
-        "romaji": "Raishū no mokuyōbi wa tesuto ga arimasu. Jikan wa gozen kuji kara jūji made desu. Pen o motte kite kudasai.",
-        "translationId": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+        "japanese": "学校からのお知らせです。来週の火曜日、一年生は動物園へ見学に行きます。午前八時半に学校の前に集合してください。",
+        "reading": "がっこう から の おしらせ です。らいしゅう の かようび、 いちねんせい は どうぶつえん へ けんがく に いきます。ごぜん はちじはん に がっこう の まえ に しゅうごう して ください。",
+        "romaji": "Gakkō kara no oshirase desu. Raishū no kayōbi, ichinensei wa dōbutsuen e kengaku ni ikimasu. Gozen hachijihan ni gakkō no mae ni shūgō shite kudasai.",
+        "translationId": "Pengumuman dari sekolah. Hari Selasa minggu depan, siswa kelas satu pergi tamasya belajar ke kebun binatang. Tolong berkumpul di depan sekolah pukul setengah sembilan pagi."
+      },
+      {
+        "speaker": null,
+        "japanese": "動物園では、先生と一緒に象と鳥を見ます。昼ごはんは公園で食べます。帽子と水筒を持ってきてください。雨の日は、学校で動物の本を読みます。",
+        "reading": "どうぶつえん では、 せんせい と いっしょ に ぞう と とり を みます。ひるごはん は こうえん で たべます。ぼうし と すいとう を もってきて ください。あめ の ひ は、 がっこう で どうぶつ の ほん を よみます。",
+        "romaji": "Dōbutsuen dewa, sensei to issho ni zō to tori o mimasu. Hirugohan wa kōen de tabemasu. Bōshi to suitō o motte kite kudasai. Ame no hi wa, gakkō de dōbutsu no hon o yomimasu.",
+        "translationId": "Di kebun binatang, kami melihat gajah dan burung bersama guru. Makan siang dimakan di taman. Tolong bawa topi dan botol air. Pada hari hujan, kami membaca buku hewan di sekolah."
       }
     ],
     "vocabulary": [
       {
-        "word": "来週",
-        "reading": "らいしゅう",
-        "meaningId": "minggu depan"
+        "word": "動物園",
+        "reading": "どうぶつえん",
+        "meaningId": "kebun binatang"
+      },
+      {
+        "word": "見学",
+        "reading": "けんがく",
+        "meaningId": "kunjungan belajar"
+      },
+      {
+        "word": "集合",
+        "reading": "しゅうごう",
+        "meaningId": "berkumpul"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "834eba690bbfea6a21794be76b077d1ea3c82285788e5996278b3308c4dea951"
+    "contentHash": "9d7d2e27e0bc921c7337bf3bdf747447ee1e323daf52a0f7e2f00c4b66b2bc88"
   },
   {
     "contentKey": "RDG-018",
     "lessonId": "LES-RDG-006",
     "kind": "reading",
     "passageType": "notice",
-    "title": "Pengumuman kelas bahasa Jepang (3)",
+    "title": "Pengumuman bazar sekolah hari Sabtu",
     "levelCode": "L3",
     "position": 3,
     "lines": [
       {
         "speaker": null,
-        "japanese": "来週の木曜日はテストがあります。時間は午前九時から十時までです。ペンを持ってきてください。",
-        "reading": "らいしゅう の もくようび は テスト が あります。じかん は ごぜん くじ から じゅうじ まで です。ペン を もってきて ください。",
-        "romaji": "Raishū no mokuyōbi wa tesuto ga arimasu. Jikan wa gozen kuji kara jūji made desu. Pen o motte kite kudasai.",
-        "translationId": "Hari Kamis minggu depan ada ujian. Waktunya dari pukul 9 sampai pukul 10 pagi. Tolong bawa pena."
+        "japanese": "学校からのお知らせです。今週の土曜日、体育館で学校のバザーがあります。時間は午前十時から午後一時までです。",
+        "reading": "がっこう から の おしらせ です。こんしゅう の どようび、 たいいくかん で がっこう の バザー が あります。じかん は ごぜん じゅうじ から ごご いちじ まで です。",
+        "romaji": "Gakkō kara no oshirase desu. Konshū no doyōbi, taiikukan de gakkō no bazā ga arimasu. Jikan wa gozen jūji kara gogo ichiji made desu.",
+        "translationId": "Pengumuman dari sekolah. Hari Sabtu minggu ini, ada bazar sekolah di gimnasium. Waktunya dari pukul sepuluh pagi sampai pukul satu siang."
+      },
+      {
+        "speaker": null,
+        "japanese": "バザーでは、学生が作ったカードと花を買うことができます。家族も来てください。買った物は袋に入れて持って帰ってください。雨の日も、バザーは体育館であります。",
+        "reading": "バザー では、 がくせい が つくった カード と はな を かう こと が できます。かぞく も きて ください。かった もの は ふくろ に いれて もって かえって ください。あめ の ひ も、 バザー は たいいくかん で あります。",
+        "romaji": "Bazā dewa, gakusei ga tsukutta kādo to hana o kau koto ga dekimasu. Kazoku mo kite kudasai. Katta mono wa fukuro ni irete motte kaette kudasai. Ame no hi mo, bazā wa taiikukan de arimasu.",
+        "translationId": "Di bazar, kartu dan bunga buatan siswa dapat dibeli. Keluarga juga silakan datang. Tolong masukkan barang yang dibeli ke dalam kantong dan bawa pulang. Pada hari hujan pun, bazar diadakan di gimnasium."
       }
     ],
     "vocabulary": [
       {
-        "word": "来週",
-        "reading": "らいしゅう",
-        "meaningId": "minggu depan"
+        "word": "バザー",
+        "reading": "バザー",
+        "meaningId": "bazar"
+      },
+      {
+        "word": "体育館",
+        "reading": "たいいくかん",
+        "meaningId": "gimnasium"
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "meaningId": "keluarga"
       }
     ],
     "audioStatus": "none",
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "589c9ef82b669e1238699b23c1e6a4e2ccfc14dfc0a83296a83213c47da22520"
+    "contentHash": "f8bab81ec973d86c3aeefed38d86bbcf81c8ab91fba2b2c14ebfd12fb241f20c"
   },
   {
     "contentKey": "RDG-019",
@@ -717,6 +976,13 @@
         "reading": "こうえん で サッカー を します。ろくじはん に いえ へ かえります。",
         "romaji": "Kōen de sakkā o shimasu. Rokujihan ni ie e kaerimasu.",
         "translationId": "Di taman saya bermain sepak bola. Pukul setengah tujuh saya pulang ke rumah."
+      },
+      {
+        "speaker": null,
+        "japanese": "家でシャワーをして、晩ごはんを食べます。",
+        "reading": "いえ で シャワー を して、 ばんごはん を たべます。",
+        "romaji": "Ie de shawā o shite, bangohan o tabemasu.",
+        "translationId": "Di rumah saya mandi dan makan malam."
       }
     ],
     "vocabulary": [
@@ -735,7 +1001,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "86c3df63781fefd60955f329c366f57671496e134eb77ad1b0e6b7c3905b75e5"
+    "contentHash": "3eaaa1ddff948afa814406f47890041f6b1efed6fecc4dab4e1e3f1350d9130d"
   },
   {
     "contentKey": "RDG-023",
@@ -759,6 +1025,13 @@
         "reading": "てんいん：はい、 あちら に あたらしい シャツ が あります。きゃく：ありがとう ございます。",
         "romaji": "Tenin: Hai, achira ni atarashii shatsu ga arimasu. Kyaku: Arigatō gozaimasu.",
         "translationId": "Pelayan: Ya, di sana ada kemeja baru. Pembeli: Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "店員：どうぞ、あちらでご覧ください。客：はい、ありがとうございます。",
+        "reading": "てんいん：どうぞ、 あちら で ごらん ください。きゃく：はい、 ありがとう ございます。",
+        "romaji": "Tenin: Dōzo, achira de goran kudasai. Kyaku: Hai, arigatō gozaimasu.",
+        "translationId": "Pelayan: Silakan, lihatlah di sebelah sana. Pembeli: Baik, terima kasih."
       }
     ],
     "vocabulary": [
@@ -777,7 +1050,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "8b074b087991af1c57b415aae7ded5ff8dc5ff794877f6fe2149bfbcf9df1146"
+    "contentHash": "cac9923b9988129ca32d58a2c0058c758612e675aea786f0055f37f8530eaa68"
   },
   {
     "contentKey": "RDG-024",
@@ -801,6 +1074,13 @@
         "reading": "きゃく：では、 りんご を みっつ ください。てんいん：はい、 せんえんさつ で いい です か。",
         "romaji": "Kyaku: Dewa, ringo o mittsu kudasai. Tenin: Hai, senensatsu de ii desu ka.",
         "translationId": "Pembeli: Kalau begitu, tolong tiga apel. Pelayan: Baik, tidak apa-apa dengan uang kertas seribu yen?"
+      },
+      {
+        "speaker": null,
+        "japanese": "客：はい、お願いします。店員：ありがとうございます。どうぞ、りんごです。",
+        "reading": "きゃく：はい、 おねがい します。てんいん：ありがとう ございます。どうぞ、 りんご です。",
+        "romaji": "Kyaku: Hai, onegaishimasu. Tenin: Arigatō gozaimasu. Dōzo, ringo desu.",
+        "translationId": "Pembeli: Baik, tolong ya. Pelayan: Terima kasih. Ini apelnya, silakan."
       }
     ],
     "vocabulary": [
@@ -819,7 +1099,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "967f8a33c6975d45dd0ac04ffc3a4cd2eadb6f9b3ee89070546dc19a24af955f"
+    "contentHash": "6ec2d2b2f88ef181bcfd8370319ebfe70d4e99f06e82f69e2b03b0d76424afed"
   },
   {
     "contentKey": "RDG-025",
@@ -843,6 +1123,27 @@
         "reading": "あした は あめ の よほう です。あした の あさ、 かさ を もって がっこう へ いきます。",
         "romaji": "Ashita wa ame no yohō desu. Ashita no asa, kasa o motte gakkō e ikimasu.",
         "translationId": "Besok diperkirakan hujan. Besok pagi, saya membawa payung pergi ke sekolah."
+      },
+      {
+        "speaker": null,
+        "japanese": "明日の朝は雨です。寝る前に、傘を玄関に置きます。",
+        "reading": "あした の あさ は あめ です。ねる まえ に、 かさ を げんかん に おきます。",
+        "romaji": "Ashita no asa wa ame desu. Neru mae ni, kasa o genkan ni okimasu.",
+        "translationId": "Besok pagi hujan. Sebelum tidur, saya meletakkan payung di pintu masuk."
+      },
+      {
+        "speaker": null,
+        "japanese": "学校から帰ったら、濡れた靴下を替えます。",
+        "reading": "がっこう から かえったら、 ぬれた くつした を かえます。",
+        "romaji": "Gakkō kara kaettara, nureta kutsushita o kaemasu.",
+        "translationId": "Setelah pulang dari sekolah, saya mengganti kaus kaki yang basah."
+      },
+      {
+        "speaker": null,
+        "japanese": "家で温かいお茶を飲んで、宿題をします。",
+        "reading": "いえ で あたたかい おちゃ を のんで、 しゅくだい を します。",
+        "romaji": "Ie de atatakai ocha o nonde, shukudai o shimasu.",
+        "translationId": "Di rumah saya minum teh hangat dan mengerjakan PR."
       }
     ],
     "vocabulary": [
@@ -861,7 +1162,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "55e66142062012b79080784874523faeb8c9fa7ff90751546ee67d981ab2d3f6"
+    "contentHash": "ebc6e8bda50480dd569b0212ebcebd9b5dfa4ab6d9c1ed0135d3c34fa7ebb11c"
   },
   {
     "contentKey": "RDG-026",
@@ -885,6 +1186,27 @@
         "reading": "うみ で さかな を みて、 ごご は あたらしい カメラ で しゃしん を とります。",
         "romaji": "Umi de sakana o mite, gogo wa atarashii kamera de shashin o torimasu.",
         "translationId": "Di laut saya melihat ikan, sore hari saya memotret dengan kamera baru."
+      },
+      {
+        "speaker": null,
+        "japanese": "前の日は、新しいカメラをかばんに入れます。",
+        "reading": "まえ の ひ は、 あたらしい カメラ を かばん に いれます。",
+        "romaji": "Mae no hi wa, atarashii kamera o kaban ni iremasu.",
+        "translationId": "Hari sebelumnya, saya memasukkan kamera baru ke dalam tas."
+      },
+      {
+        "speaker": null,
+        "japanese": "電車の中で、海の写真の本を読みます。",
+        "reading": "でんしゃ の なか で、 うみ の しゃしん の ほん を よみます。",
+        "romaji": "Densha no naka de, umi no shashin no hon o yomimasu.",
+        "translationId": "Di dalam kereta, saya membaca buku foto laut."
+      },
+      {
+        "speaker": null,
+        "japanese": "家族みんなで、楽しい一日を過ごしたいです。",
+        "reading": "かぞく みんな で、 たのしい いちにち を すごしたい です。",
+        "romaji": "Kazoku minna de, tanoshii ichinichi o sugoshitai desu.",
+        "translationId": "Saya ingin menghabiskan satu hari yang menyenangkan bersama seluruh keluarga."
       }
     ],
     "vocabulary": [
@@ -903,7 +1225,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "ceda136290d03155a6a34e164954f34b4808dfcc682c4b0a724f107fd4acbe7b"
+    "contentHash": "40ac6bea0f49efd76b291070ee59653088ff9f05b2defa588bb2b187a2e4741e"
   },
   {
     "contentKey": "RDG-027",
@@ -927,6 +1249,27 @@
         "reading": "りょうり は かんたん じゃなかった です が、 とても おいしかった です。",
         "romaji": "Ryōri wa kantan janakatta desu ga, totemo oishikatta desu.",
         "translationId": "Memasaknya tidak mudah, tetapi sangat enak."
+      },
+      {
+        "speaker": null,
+        "japanese": "できあがった料理を食べて、とても嬉しかったです。",
+        "reading": "できあがった りょうり を たべて、 とても うれしかった です。",
+        "romaji": "Dekiagatta ryōri o tabete, totemo ureshikatta desu.",
+        "translationId": "Saya makan masakan yang sudah jadi dan sangat senang."
+      },
+      {
+        "speaker": null,
+        "japanese": "台所を片付けて、部屋で少し休みました。",
+        "reading": "だいどころ を かたづけて、 へや で すこし やすみました。",
+        "romaji": "Daidokoro o katazukete, heya de sukoshi yasumimashita.",
+        "translationId": "Saya membereskan dapur dan beristirahat sebentar di kamar."
+      },
+      {
+        "speaker": null,
+        "japanese": "明日もまた、晩ごはんを作りたいです。",
+        "reading": "あした も また、 ばんごはん を つくりたい です。",
+        "romaji": "Ashita mo mata, bangohan o tsukuritai desu.",
+        "translationId": "Besok saya juga ingin membuat makan malam lagi."
       }
     ],
     "vocabulary": [
@@ -945,7 +1288,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "6322946a8424046a96e8447e2986884001be4da09df4d7c20bf630967dbde5ee"
+    "contentHash": "40ebbcf9a12ab507bb7ca3d9169323d7e14a66d846c66e40dd22f0449255bb50"
   },
   {
     "contentKey": "RDG-028",
@@ -969,6 +1312,27 @@
         "reading": "らいしゅう の しけん の まえ に、 かんじ を すこし ふくしゅう しました。",
         "romaji": "Raishū no shiken no mae ni, kanji o sukoshi fukushū shimashita.",
         "translationId": "Sebelum ujian minggu depan, saya sedikit mengulang kanji."
+      },
+      {
+        "speaker": null,
+        "japanese": "音楽を聞きながら、漢字の本をゆっくり読みました。",
+        "reading": "おんがく を ききながら、 かんじ の ほん を ゆっくり よみました。",
+        "romaji": "Ongaku o kikinagara, kanji no hon o yukkuri yomimashita.",
+        "translationId": "Sambil mendengarkan musik, saya membaca buku kanji dengan perlahan."
+      },
+      {
+        "speaker": null,
+        "japanese": "猫は庭で静かに眠っていました。",
+        "reading": "ねこ は にわ で しずか に ねむって いました。",
+        "romaji": "Neko wa niwa de shizuka ni nemutte imashita.",
+        "translationId": "Kucing itu tidur dengan tenang di kebun."
+      },
+      {
+        "speaker": null,
+        "japanese": "来週の試験に向けて、毎日少し漢字を勉強したいです。",
+        "reading": "らいしゅう の しけん に むけて、 まいにち すこし かんじ を べんきょう したい です。",
+        "romaji": "Raishū no shiken ni mukete, mainichi sukoshi kanji o benkyō shitai desu.",
+        "translationId": "Untuk menghadapi ujian minggu depan, saya ingin belajar sedikit kanji setiap hari."
       }
     ],
     "vocabulary": [
@@ -987,7 +1351,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "427a15685e7c20d1a57f99d64618f2b1f8fe607b7274b5698fa18ee042d9e89c"
+    "contentHash": "004a8e8bc8812c178306c87161411a264070787667a202f388f0bd83fcb34f52"
   },
   {
     "contentKey": "RDG-029",
@@ -1011,6 +1375,20 @@
         "reading": "あたらしい ほん を さんさつ かいました。テスト の まえ に、 しずか な へや で べんきょう して ください。",
         "romaji": "Atarashii hon o sansatsu kaimashita. Tesuto no mae ni, shizuka na heya de benkyō shite kudasai.",
         "translationId": "Kami membeli tiga buku baru. Sebelum ujian, tolong belajar di ruangan yang tenang."
+      },
+      {
+        "speaker": null,
+        "japanese": "本を借りるときは、カウンターで名前を書いてください。",
+        "reading": "ほん を かりる とき は、 カウンター で なまえ を かいて ください。",
+        "romaji": "Hon o kariru toki wa, kauntā de namae o kaite kudasai.",
+        "translationId": "Saat meminjam buku, tolong tulis nama di konter."
+      },
+      {
+        "speaker": null,
+        "japanese": "静かな部屋で、ゆっくり本を読んでください。",
+        "reading": "しずか な へや で、 ゆっくり ほん を よんで ください。",
+        "romaji": "Shizuka na heya de, yukkuri hon o yonde kudasai.",
+        "translationId": "Tolong bacalah buku dengan perlahan di ruangan yang tenang."
       }
     ],
     "vocabulary": [
@@ -1029,7 +1407,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "cfc44f69651f7014977513504e2e61dad930751c0addb30216ad227b5521f96f"
+    "contentHash": "0e00c9b4e5b66fc956c4ab945a49599b00b1ccc1b30463f68cf7d85bb8deb68d"
   },
   {
     "contentKey": "RDG-030",
@@ -1053,6 +1431,27 @@
         "reading": "えいが の あと、 きょうしつ で おべんとう を たべます。おにぎり と おちゃ を もってきて ください。",
         "romaji": "Eiga no ato, kyōshitsu de obentō o tabemasu. Onigiri to ocha o motte kite kudasai.",
         "translationId": "Setelah film, kami makan bento di ruang kelas. Tolong bawa onigiri dan teh."
+      },
+      {
+        "speaker": null,
+        "japanese": "皆さんで、楽しい映画を見ましょう。",
+        "reading": "みなさん で、 たのしい えいが を みましょう。",
+        "romaji": "Minasan de, tanoshii eiga o mimashō.",
+        "translationId": "Mari kita menonton film yang menyenangkan bersama-sama."
+      },
+      {
+        "speaker": null,
+        "japanese": "友達と話しながら、お弁当を食べましょう。",
+        "reading": "ともだち と はなしながら、 おべんとう を たべましょう。",
+        "romaji": "Tomodachi to hanashinagara, obentō o tabemashō.",
+        "translationId": "Mari makan bento sambil berbincang dengan teman."
+      },
+      {
+        "speaker": null,
+        "japanese": "当日を楽しみにしています。",
+        "reading": "とうじつ を たのしみ に しています。",
+        "romaji": "Tōjitsu o tanoshimi ni shite imasu.",
+        "translationId": "Saya menantikannya."
       }
     ],
     "vocabulary": [
@@ -1071,7 +1470,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "8a4639086ed2899e47c531427c01640290f12e26f222791d87419a77cf2d2f21"
+    "contentHash": "6b270a5058b79e4574cf8d0462b24eea460e27740e03606b4109b1c898e94524"
   },
   {
     "contentKey": "RDG-031",
@@ -1109,6 +1508,20 @@
         "reading": "じしょ と ノート を もってきて ください。たのしみ に しています。",
         "romaji": "Jisho to nōto o motte kite kudasai. Tanoshimi ni shite imasu.",
         "translationId": "Tolong bawa kamus dan buku catatan. Saya menantikannya."
+      },
+      {
+        "speaker": null,
+        "japanese": "返事を楽しみに待っています。",
+        "reading": "へんじ を たのしみ に まって います。",
+        "romaji": "Henji o tanoshimi ni matte imasu.",
+        "translationId": "Saya menantikan balasanmu."
+      },
+      {
+        "speaker": null,
+        "japanese": "どうぞよろしくお願いします。",
+        "reading": "どうぞ よろしく おねがい します。",
+        "romaji": "Dōzo yoroshiku onegaishimasu.",
+        "translationId": "Tolong dibantu ya."
       }
     ],
     "vocabulary": [
@@ -1127,7 +1540,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "6317503a1dabd419118b4aa38ae689b3823df3daf98f67c77470737a6eb0c34f"
+    "contentHash": "70521a4e86cc2124960f039f2ecca9e5a71da7355301522734c450728ec7dce8"
   },
   {
     "contentKey": "RDG-032",
@@ -1165,6 +1578,20 @@
         "reading": "よかったら、 らいしゅう の にちようび に ねこ を みに きて ください。",
         "romaji": "Yokattara, raishū no nichiyōbi ni neko o mi ni kite kudasai.",
         "translationId": "Kalau bisa, tolong datanglah melihat kucing itu hari Minggu minggu depan."
+      },
+      {
+        "speaker": null,
+        "japanese": "モモはとても元気で、庭で毎日遊んでいます。",
+        "reading": "モモ は とても げんき で、 にわ で まいにち あそんで います。",
+        "romaji": "Momo wa totemo genki de, niwa de mainichi asonde imasu.",
+        "translationId": "Momo sangat sehat dan setiap hari bermain di kebun."
+      },
+      {
+        "speaker": null,
+        "japanese": "モモに会える日を楽しみにしています。",
+        "reading": "モモ に あえる ひ を たのしみ に しています。",
+        "romaji": "Momo ni aeru hi o tanoshimi ni shite imasu.",
+        "translationId": "Saya menantikan hari bisa bertemu Momo."
       }
     ],
     "vocabulary": [
@@ -1183,7 +1610,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "82e51fd26146e7cc5bf18c6a49c2de90e22988e0d18a7d326ec378df4dba19ac"
+    "contentHash": "3b062a357c36c237e641d72ac736b2fb91325d3c102e35b79161caffd3360a05"
   },
   {
     "contentKey": "RDG-033",
@@ -1333,6 +1760,13 @@
         "reading": "にゅうじょう は むりょう です。しゃしん を とらないで ください。",
         "romaji": "Nyūjō wa muryō desu. Shashin o toranaide kudasai.",
         "translationId": "Masuknya gratis. Tolong jangan mengambil foto."
+      },
+      {
+        "speaker": null,
+        "japanese": "皆さん、ぜひ写真展を見に来てください。",
+        "reading": "みなさん、 ぜひ しゃしんてん を みに きて ください。",
+        "romaji": "Minasan, zehi shashinten o mini kite kudasai.",
+        "translationId": "Semuanya, tolong datanglah melihat pameran foto."
       }
     ],
     "vocabulary": [
@@ -1351,7 +1785,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "2ba6a84910091fba4f62dfa02a0e577198b2d61b72d44d8442678e1bdb86c34e"
+    "contentHash": "0130ca7cdec2b597324aa8675758d01d00c2aa61157cfebfd815bcafee30dd96"
   },
   {
     "contentKey": "RDG-036",
@@ -1396,6 +1830,34 @@
         "reading": "さいご に、 おちゃ を のみます。",
         "romaji": "Saigo ni, ocha o nomimasu.",
         "translationId": "Terakhir, minumlah teh."
+      },
+      {
+        "speaker": null,
+        "japanese": "温かいお茶は、とてもおいしいです。",
+        "reading": "あたたかい おちゃ は、 とても おいしい です。",
+        "romaji": "Atatakai ocha wa, totemo oishii desu.",
+        "translationId": "Teh yang hangat sangat enak."
+      },
+      {
+        "speaker": null,
+        "japanese": "ゆっくり飲んで、体を休めてください。",
+        "reading": "ゆっくり のんで、 からだ を やすめて ください。",
+        "romaji": "Yukkuri nonde, karada o yasumete kudasai.",
+        "translationId": "Minumlah dengan perlahan dan istirahatkan badan."
+      },
+      {
+        "speaker": null,
+        "japanese": "緑茶の香りが、部屋に広がります。",
+        "reading": "みどりちゃ の かおり が、 へや に ひろがります。",
+        "romaji": "Midori-cha no kaori ga, heya ni hirogarimasu.",
+        "translationId": "Aroma teh hijau menyebar di ruangan."
+      },
+      {
+        "speaker": null,
+        "japanese": "皆さんも、緑茶を作ってみてください。",
+        "reading": "みなさん も、 みどりちゃ を つくって みて ください。",
+        "romaji": "Minasan mo, midori-cha o tsukutte mite kudasai.",
+        "translationId": "Kalian juga, silakan coba membuat teh hijau."
       }
     ],
     "vocabulary": [
@@ -1414,7 +1876,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "208e96dc5482e0a72eadb7d62cd174dbbd9fa1a0879ff54bb49562a6cc029b4a"
+    "contentHash": "10738d44c636677e096e0e36335f5db447a68486d89244679198d89f375d3af6"
   },
   {
     "contentKey": "RDG-037",
@@ -1459,6 +1921,27 @@
         "reading": "いっしゅうかんご、 はな が さきます。",
         "romaji": "Isshūkan-go, hana ga sakimasu.",
         "translationId": "Setelah satu minggu, bunga akan mekar."
+      },
+      {
+        "speaker": null,
+        "japanese": "花が咲くと、庭が明るくなります。",
+        "reading": "はな が さくと、 にわ が あかるく なります。",
+        "romaji": "Hana ga saku to, niwa ga akaruku narimasu.",
+        "translationId": "Saat bunga mekar, kebun menjadi cerah."
+      },
+      {
+        "speaker": null,
+        "japanese": "毎朝、花に水をあげて、様子を見ます。",
+        "reading": "まいあさ、 はな に みず を あげて、 ようす を みます。",
+        "romaji": "Maiasa, hana ni mizu o agete, yōsu o mimasu.",
+        "translationId": "Setiap pagi, saya menyiram bunga dan melihat keadaannya."
+      },
+      {
+        "speaker": null,
+        "japanese": "きれいな花を見て、気持ちが明るくなります。",
+        "reading": "きれい な はな を みて、 きもち が あかるく なります。",
+        "romaji": "Kirei na hana o mite, kimochi ga akaruku narimasu.",
+        "translationId": "Melihat bunga yang indah membuat perasaan cerah."
       }
     ],
     "vocabulary": [
@@ -1477,7 +1960,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "361c4230dc133d79f36c3758ee455e7930a63f5bccb7054ef46051f92e92d4c6"
+    "contentHash": "342f0cdfbd3c256cbcf0e59f359e9150af05e58e57f4f99a6ff8907ec0baaf41"
   },
   {
     "contentKey": "RDG-038",
@@ -1522,6 +2005,20 @@
         "reading": "げつようび は やすみ です。",
         "romaji": "Getsuyōbi wa yasumi desu.",
         "translationId": "Hari Senin tutup."
+      },
+      {
+        "speaker": null,
+        "japanese": "店には新しい本がたくさんあります。",
+        "reading": "みせ に は あたらしい ほん が たくさん あります。",
+        "romaji": "Mise ni wa atarashii hon ga takusan arimasu.",
+        "translationId": "Di toko ada banyak buku baru."
+      },
+      {
+        "speaker": null,
+        "japanese": "ぜひ、友達と一緒に来てください。",
+        "reading": "ぜひ、 ともだち と いっしょ に きて ください。",
+        "romaji": "Zehi, tomodachi to issho ni kite kudasai.",
+        "translationId": "Silakan datang bersama teman."
       }
     ],
     "vocabulary": [
@@ -1540,7 +2037,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "f21513518f10f3c38aa3aa8832e217391a6e2312310fc9a533e91b303e069ad7"
+    "contentHash": "0e8f3cfc9516f838b1e867cc235acb1efb427337456d36560a1af69c41a20639"
   },
   {
     "contentKey": "RDG-039",
@@ -1585,6 +2082,27 @@
         "reading": "エプロン と タオル を もってきて ください。",
         "romaji": "Epuron to taoru o motte kite kudasai.",
         "translationId": "Tolong bawa celemek dan handuk."
+      },
+      {
+        "speaker": null,
+        "japanese": "一緒に楽しく料理を作りましょう。",
+        "reading": "いっしょ に たのしく りょうり を つくりましょう。",
+        "romaji": "Issho ni tanoshiku ryōri o tsukurimashō.",
+        "translationId": "Mari membuat masakan dengan menyenangkan bersama-sama."
+      },
+      {
+        "speaker": null,
+        "japanese": "作った料理を、皆でおいしく食べましょう。",
+        "reading": "つくった りょうり を、 みんな で おいしく たべましょう。",
+        "romaji": "Tsukutta ryōri o, minna de oishiku tabemashō.",
+        "translationId": "Mari makan masakan yang dibuat dengan nikmat bersama-sama."
+      },
+      {
+        "speaker": null,
+        "japanese": "皆さん、ぜひ参加してください。",
+        "reading": "みなさん、 ぜひ さんか して ください。",
+        "romaji": "Minasan, zehi sanka shite kudasai.",
+        "translationId": "Semuanya, tolong ikut berpartisipasi."
       }
     ],
     "vocabulary": [
@@ -1603,7 +2121,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "66b9a080dc2ad458098c4f3f4760affba6ef3ad757f9598a90ea6cac998393f0"
+    "contentHash": "6ed321318cd3694a73163c6d1458fe9be880aa66ff39ee1e9ac1c9b3850b83c5"
   },
   {
     "contentKey": "RDG-040",
@@ -1984,6 +2502,13 @@
         "reading": "にちようび、 わたし の いえ で ケーキ を たべましょう。たのしみ に まって います。",
         "romaji": "Nichiyōbi, watashi no ie de kēki o tabemashō. Tanoshimi ni matte imasu.",
         "translationId": "Pada hari Minggu, mari makan kue di rumah saya. Saya menantikannya."
+      },
+      {
+        "speaker": null,
+        "japanese": "わたしは毎日自転車で学校へ行きます。自転車は便利で楽しいです。日曜日は友達と公園へ自転車で行きたいです。",
+        "reading": "わたし は まいにち じてんしゃ で がっこう へ いきます。じてんしゃ は べんり で たのしい です。にちようび は ともだち と こうえん へ じてんしゃ で いきたい です。",
+        "romaji": "Watashi wa mainichi jitensha de gakkō e ikimasu. Jitensha wa benri de tanoshii desu. Nichiyōbi wa tomodachi to kōen e jitensha de ikitai desu.",
+        "translationId": "Saya setiap hari pergi ke sekolah dengan sepeda. Sepeda itu praktis dan menyenangkan. Hari Minggu saya ingin pergi ke taman dengan sepeda bersama teman."
       }
     ],
     "vocabulary": [
@@ -2007,7 +2532,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "4a116278727364e6f85acebf05ef33a915c2965cba6a02f6c30f81c84c047ac5"
+    "contentHash": "d05ffda053672d5e5ec5b439f493fff719dc866291b3560726a7296d1f7a8112"
   },
   {
     "contentKey": "RDG-047",
@@ -2045,6 +2570,13 @@
         "reading": "よかったら きて ください。わたし は たのしみ に まって います。",
         "romaji": "Yokattara kite kudasai. Watashi wa tanoshimi ni matte imasu.",
         "translationId": "Kalau bisa, tolong datanglah. Saya menantikannya."
+      },
+      {
+        "speaker": null,
+        "japanese": "パーティーではケーキと果物を食べます。音楽を聞きながら、友達と楽しく話したいです。誕生日が楽しみです。",
+        "reading": "パーティー では ケーキ と くだもの を たべます。おんがく を ききながら、ともだち と たのしく はなしたい です。たんじょうび が たのしみ です。",
+        "romaji": "Pātī de wa kēki to kudamono o tabemasu. Ongaku o kikinagara, tomodachi to tanoshiku hanashitai desu. Tanjōbi ga tanoshimi desu.",
+        "translationId": "Di pesta kami makan kue dan buah. Sambil mendengarkan musik, saya ingin berbicara dengan gembira bersama teman. Ulang tahunnya menantikan sekali."
       }
     ],
     "vocabulary": [
@@ -2068,7 +2600,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "ba0198f24d77651aa7f5ea792711a503c12219bede85ac4c0ddb0fb0048e445f"
+    "contentHash": "287f39bdc38fdb70b545529112ef546a0f9c51c1749272c46c98aee01659ab71"
   },
   {
     "contentKey": "RDG-048",
@@ -2106,6 +2638,13 @@
         "reading": "また にほんご を べんきょう したい です。よろしく おねがいします。",
         "romaji": "Mata nihongo o benkyō shitai desu. Yoroshiku onegaishimasu.",
         "translationId": "Saya ingin belajar bahasa Jepang bersama lagi. Mohon kerjasamanya."
+      },
+      {
+        "speaker": null,
+        "japanese": "わたしは漢字を毎日少し勉強します。図書館で本を読んで、日本語も勉強したいです。コーヒーも楽しみです。",
+        "reading": "わたし は かんじ を まいにち すこし べんきょう します。としょかん で ほん を よんで、にほんご も べんきょうしたい です。コーヒー も たのしみ です。",
+        "romaji": "Watashi wa kanji o mainichi sukoshi benkyō shimasu. Toshokan de hon o yonde, nihongo mo benkyōshitai desu. Kōhī mo tanoshimi desu.",
+        "translationId": "Saya setiap hari sedikit belajar kanji. Saya ingin membaca buku di perpustakaan dan juga belajar bahasa Jepang. Kopi juga menantikan sekali."
       }
     ],
     "vocabulary": [
@@ -2129,7 +2668,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "e1231f1c1300e4c43761f605e04f05d3a14e1617a3efb47938184222bac6aebb"
+    "contentHash": "a3fef7590a2e353f70bfca2b7c3b3ae0e740e903f1b483203d08eb694260ed33"
   },
   {
     "contentKey": "RDG-049",
@@ -2167,6 +2706,13 @@
         "reading": "えいが の あと、 おちゃ を のみましょう。レストラン で まって います。",
         "romaji": "Eiga no ato, ocha o nomimashō. Resutoran de matte imasu.",
         "translationId": "Setelah film, mari minum teh. Saya menunggu di restoran."
+      },
+      {
+        "speaker": null,
+        "japanese": "明日は雨ですが、映画館で映画を見ます。駅の前のレストランで友達とお茶を飲みたいです。楽しみです。",
+        "reading": "あした は あめ です が、えいがかん で えいが を みます。えき の まえ の レストラン で ともだち と おちゃ を のみたい です。たのしみ です。",
+        "romaji": "Ashita wa ame desu ga, eigakan de eiga o mimasu. Eki no mae no resutoran de tomodachi to ocha o nomitai desu. Tanoshimi desu.",
+        "translationId": "Besok memang hujan, tetapi kami menonton film di bioskop. Saya ingin minum teh bersama teman di restoran depan stasiun. Menantikan sekali."
       }
     ],
     "vocabulary": [
@@ -2190,7 +2736,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "38c381db06865c27286e2c108b10e8b4cf955fc9099d882e142052bf18beb987"
+    "contentHash": "f86c8d77fd1c191f49041e753ae36f31687012412921c648154ccafedfaf62b7"
   },
   {
     "contentKey": "RDG-050",
@@ -2228,6 +2774,13 @@
         "reading": "また うみ へ いきましょう。たのしみ に しています。",
         "romaji": "Mata umi e ikimashō. Tanoshimi ni shite imasu.",
         "translationId": "Lain kali mari pergi ke laut bersama. Saya menantikannya."
+      },
+      {
+        "speaker": null,
+        "japanese": "海で泳いで、魚を見て、写真をたくさん撮りました。青い海はとてもきれいでした。また家族と行きたいです。",
+        "reading": "うみ で およいで、さかな を みて、しゃしん を たくさん とりました。あおい うみ は とても きれい でした。また かぞく と いきたい です。",
+        "romaji": "Umi de oyoide, sakana o mite, shashin o takusan torimashita. Aoi umi wa totemo kirei deshita. Mata kazoku to ikitai desu.",
+        "translationId": "Saya berenang di laut, melihat ikan, dan memotret banyak foto. Laut yang biru sangat jernih. Saya ingin pergi lagi bersama keluarga."
       }
     ],
     "vocabulary": [
@@ -2251,7 +2804,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "3d5bf3d117513fd134893b28b8e111bebd80b05acdfd9d9bf3f7a5a80146a69d"
+    "contentHash": "65e052caddc636c10bd5fe3bd7de4548ade875a5a7fd9296a092fc0b0ac39259"
   },
   {
     "contentKey": "RDG-051",
@@ -2289,6 +2842,13 @@
         "reading": "がっこう で あったら、 ひるごはん を たべましょう。",
         "romaji": "Gakkō de attara, hirugohan o tabemashō.",
         "translationId": "Jika bertemu di sekolah, mari makan siang bersama."
+      },
+      {
+        "speaker": null,
+        "japanese": "新しい学校は大きくて、友達もたくさんいます。授業は午前九時からです。漢字を勉強して、友達と遊びたいです。",
+        "reading": "あたらしい がっこう は おおきくて、ともだち も たくさん います。じゅぎょう は ごぜん くじ から です。かんじ を べんきょうして、ともだち と あそびたい です。",
+        "romaji": "Atarashii gakkō wa ōkikute, tomodachi mo takusan imasu. Jugyō wa gozen kuji kara desu. Kanji o benkyō shite, tomodachi to asobitai desu.",
+        "translationId": "Sekolah barunya besar dan teman juga banyak. Pelajaran mulai pukul sembilan pagi. Saya ingin belajar kanji dan bermain bersama teman."
       }
     ],
     "vocabulary": [
@@ -2312,7 +2872,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "db109d6a3f0cc08cc8dc46c4f403d13f81499ceff3a5e69992b25b77aa7a86dd"
+    "contentHash": "06d0ca1124a10b65615cfc282199bace92bad3c92885be7a08ae342752caeb65"
   },
   {
     "contentKey": "RDG-052",
@@ -2350,6 +2910,13 @@
         "reading": "ほん を かりる とき は、 なまえ を かいて ください。ありがとう ございます。",
         "romaji": "Hon o kariru toki wa, namae o kaite kudasai. Arigatō gozaimasu.",
         "translationId": "Saat meminjam buku, tolong tulis nama Anda. Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "図書館は静かで、本がたくさんあります。新しい本を読んでください。月曜日は休みですので、気をつけてください。",
+        "reading": "としょかん は しずか で、ほん が たくさん あります。あたらしい ほん を よんで ください。げつようび は やすみ です ので、きを つけて ください。",
+        "romaji": "Toshokan wa shizuka de, hon ga takusan arimasu. Atarashii hon o yonde kudasai. Getsuyōbi wa yasumi desu node, ki o tsukete kudasai.",
+        "translationId": "Perpustakaan tenang dan ada banyak buku. Tolong baca buku barunya. Hari Senin libur, jadi hati-hati ya."
       }
     ],
     "vocabulary": [
@@ -2373,7 +2940,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "d83ca7084f306e63456959d1be472870b688d1d909a5d07d163258bd487b9482"
+    "contentHash": "65cfaabc71f97ffef3946b5fd3c8f93602b55b00bd9628f97158d2122da6e434"
   },
   {
     "contentKey": "RDG-053",
@@ -2411,6 +2978,13 @@
         "reading": "あめ の ひ は スポーツきょうしつ が ありません。わからない こと は せんせい に きいて ください。",
         "romaji": "Ame no hi wa supōtsu kyōshitsu ga arimasen. Wakaranai koto wa sensei ni kiite kudasai.",
         "translationId": "Pada hari hujan tidak ada kelas olahraga. Jika ada yang kurang jelas, tolong tanyakan kepada guru."
+      },
+      {
+        "speaker": null,
+        "japanese": "体育館でスポーツをします。タオルと靴と水を持ってきてください。分からないことは先生に聞いてください。",
+        "reading": "たいいくかん で スポーツ を します。タオル と くつ と みず を もってきて ください。わからない こと は せんせい に きいて ください。",
+        "romaji": "Taiikukan de supōtsu o shimasu. Taoru to kutsu o motte kite kudasai. Wakaranai koto wa sensei ni kiite kudasai.",
+        "translationId": "Kami berolahraga di gimnasium. Tolong bawa handuk, sepatu, dan air. Jika tidak paham, tolong tanyakan kepada guru."
       }
     ],
     "vocabulary": [
@@ -2434,7 +3008,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "d87e3e45b307129ff205e66e486737d45fd45385c8bb8f5191cb1346b171ed5c"
+    "contentHash": "5db4fc7ca4f32bd208f771dc40ac21fe59c9b27f5ba353c7cd9146b52b392620"
   },
   {
     "contentKey": "RDG-054",
@@ -2472,6 +3046,13 @@
         "reading": "たいせつ な さいふ を えき で わすれないで ください。",
         "romaji": "Taisetsu na saifu o eki de wasurenaide kudasai.",
         "translationId": "Tolong jangan lupa membawa dompet penting di stasiun."
+      },
+      {
+        "speaker": null,
+        "japanese": "窓口は午前八時から午後八時まで開きます。傘と財布の持ち主は、名前を教えてください。駅で大切な財布を忘れないでください。",
+        "reading": "まどぐち は ごぜん はちじ から ごご はちじ まで あきます。かさ と さいふ の もちぬし は、なまえ を おしえて ください。えき で たいせつ な さいふ を わすれないで ください。",
+        "romaji": "Madoguchi wa gozen hachiji kara gogo hachiji made akimasu. Kasa to saifu no mochinushi wa, namae o oshiete kudasai. Eki de taisetsu na saifu o wasurenaide kudasai.",
+        "translationId": "Loket buka dari pukul delapan pagi sampai pukul delapan malam. Pemilik payung dan dompet, tolong beri tahu namanya. Jangan lupakan dompet penting di stasiun ya."
       }
     ],
     "vocabulary": [
@@ -2495,7 +3076,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "0db201d401ccba12608eea9bfaabc3a1b37d23c028015023cf888ac7c9c10459"
+    "contentHash": "c96992647d2662dc27bcecd48e7b659389bbfaefeb24c7b2b626d9a90cbb2e1b"
   },
   {
     "contentKey": "RDG-055",
@@ -2533,6 +3114,13 @@
         "reading": "あめ でも ぶんかさい が あります。たのしく はなしましょう。",
         "romaji": "Ame demo bunkasai ga arimasu. Tanoshiku hanashimashō.",
         "translationId": "Meskipun hujan, festival budaya tetap ada. Mari berbicara dengan gembira."
+      },
+      {
+        "speaker": null,
+        "japanese": "文化祭では音楽があります。家族や友達も学校へ来てください。雨でも楽しく話しましょう。",
+        "reading": "ぶんかさい では おんがく が あります。かぞく や ともだち も がっこう へ きて ください。あめ でも たのしく はなしましょう。",
+        "romaji": "Bunkasai de wa ongaku ga arimasu. Kazoku ya tomodachi mo gakkō e kite kudasai. Ame demo tanoshiku hanashimashō.",
+        "translationId": "Di festival budaya ada musik. Keluarga dan teman juga tolong datang ke sekolah. Meskipun hujan, mari berbicara dengan gembira."
       }
     ],
     "vocabulary": [
@@ -2556,7 +3144,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "08cfcc2017b00f0d1dcf78acf923ebbb991118350b186c95c84c479ed8e7fc59"
+    "contentHash": "c0a2f3e694dbc2a21ad48ebacbc0bc898c953e7965a43d73be089e43c5d4baf0"
   },
   {
     "contentKey": "RDG-056",
@@ -2594,6 +3182,13 @@
         "reading": "プール で は しずか に して ください。ありがとう ございます。",
         "romaji": "Pūru de wa shizuka ni shite kudasai. Arigatō gozaimasu.",
         "translationId": "Di kolam renang tolong tetap tenang. Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "プールは午前十時から午後四時まで開きます。水泳の時間は午前十一時からです。帽子を持ってきてください。",
+        "reading": "プール は ごぜん じゅうじ から ごご よじ まで あきます。すいえい の じかん は ごぜん じゅういちじ から です。ぼうし を もってきて ください。",
+        "romaji": "Pūru wa gozen jūji kara gogo yoji made akimasu. Suiei no jikan wa gozen jūichiji kara desu. Bōshi o motte kite kudasai.",
+        "translationId": "Kolam renang buka dari pukul sepuluh pagi sampai pukul empat sore. Waktu berenang mulai pukul sebelas pagi. Tolong bawa topi."
       }
     ],
     "vocabulary": [
@@ -2617,7 +3212,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "0800795800cb247cce899844113d409285ebd7bbf68db5e7f4f73188d6654283"
+    "contentHash": "314432a9557e32e3fb8baca2daf20c7204dfa7abb7f710f9dc65105ee5d51215"
   },
   {
     "contentKey": "RDG-057",
@@ -2655,6 +3250,13 @@
         "reading": "あした も はは と りょうり を したい です。りょうり は たのしい です。",
         "romaji": "Ashita mo haha to ryōri o shitai desu. Ryōri wa tanoshii desu.",
         "translationId": "Besok saya juga ingin memasak bersama ibu. Memasak itu menyenangkan."
+      },
+      {
+        "speaker": null,
+        "japanese": "母とカレーを作って、家族で食べました。カレーは少し辛かったですが、とてもおいしかったです。明日も料理をしたいです。",
+        "reading": "はは と カレー を つくって、かぞく で たべました。カレー は すこし からかった です が、とても おいしかった です。あした も りょうり を したい です。",
+        "romaji": "Haha to karē o tsukutte, kazoku de tabemashita. Karē wa sukoshi karakatta desu ga, totemo oishikatta desu. Ashita mo ryōri o shitai desu.",
+        "translationId": "Saya membuat kari bersama ibu dan makan bersama keluarga. Karinya agak pedas, tetapi sangat enak. Besok saya juga ingin memasak."
       }
     ],
     "vocabulary": [
@@ -2678,7 +3280,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "66f553315936b917b34eedaf7f896675e9d24862b5b619a359395db5ac9f36c1"
+    "contentHash": "61c3c161000527d6b295ebdc5a6d32932f0f9b6d8956bafad6d9d1778760e1f5"
   },
   {
     "contentKey": "RDG-058",
@@ -2716,6 +3318,13 @@
         "reading": "あした は てんき が いい と いい です。こうえん で いぬ と あそびたい です。",
         "romaji": "Ashita wa tenki ga ii to ii desu. Kōen de inu to asobitai desu.",
         "translationId": "Semoga besok cuacanya bagus. Saya ingin bermain dengan anjing di taman."
+      },
+      {
+        "speaker": null,
+        "japanese": "家で本を読んで、音楽を聞きました。猫と一緒にベッドで休みました。明日は天気がいいといいです。",
+        "reading": "いえ で ほん を よんで、おんがく を ききました。ねこ と いっしょ に ベッド で やすみました。あした は てんき が いい と いい です。",
+        "romaji": "Ie de hon o yonde, ongaku o kikimashita. Neko to issho ni beddo de yasumimashita. Ashita wa tenki ga ii to ii desu.",
+        "translationId": "Di rumah saya membaca buku dan mendengarkan musik. Saya beristirahat di tempat tidur bersama kucing. Semoga besok cuacanya bagus."
       }
     ],
     "vocabulary": [
@@ -2739,7 +3348,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "28e04a4b6bc133466d723cbf1f4dc303ed2541247b1f003beed3a11a38323b70"
+    "contentHash": "2c1862620d32baa464614d30245e239345203ce769486259633d1e88f9d1874d"
   },
   {
     "contentKey": "RDG-059",
@@ -2777,6 +3386,13 @@
         "reading": "ゆうがた、 いえ へ かえりました。きょう は とても たのしい ひ でした。",
         "romaji": "Yūgata, ie e kaerimashita. Kyō wa totemo tanoshii hi deshita.",
         "translationId": "Sore hari, saya pulang ke rumah. Hari ini hari yang sangat menyenangkan."
+      },
+      {
+        "speaker": null,
+        "japanese": "公園で犬と遊んで、お茶を飲みました。天気はとてもよかったです。夕方、家へ帰りました。今日は楽しい日でした。",
+        "reading": "こうえん で いぬ と あそんで、おちゃ を のみました。てんき は とても よかった です。ゆうがた、いえ へ かえりました。きょう は たのしい ひ でした。",
+        "romaji": "Kōen de inu to asonde, ocha o nomimashita. Tenki wa totemo yokatta desu. Yūgata, ie e kaerimashita. Kyō wa tanoshii hi deshita.",
+        "translationId": "Di taman saya bermain dengan anjing dan minum teh. Cuacanya sangat bagus. Sore hari saya pulang ke rumah. Hari ini hari yang menyenangkan."
       }
     ],
     "vocabulary": [
@@ -2800,7 +3416,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "5d3cab5c0c4917078d4dd47b6202ad27fb7dfb05e8d63abaf566969f05b94ca0"
+    "contentHash": "d0c942d13672138e291ef359c638a6189d16c06a545d3ceba3dd5c32f68122f9"
   },
   {
     "contentKey": "RDG-060",
@@ -2838,6 +3454,13 @@
         "reading": "ゆうがた、 かんじ を すこし べんきょう しました。あした も べんきょう したい です。",
         "romaji": "Yūgata, kanji o sukoshi benkyō shimashita. Ashita mo benkyō shitai desu.",
         "translationId": "Sore hari, saya sedikit belajar kanji. Besok saya juga ingin belajar."
+      },
+      {
+        "speaker": null,
+        "japanese": "部屋をきれいにして、窓を開けました。机に本とノートを置きました。部屋は明るくて、気持ちがいいです。",
+        "reading": "へや を きれい に して、まど を あけました。つくえ に ほん と ノート を おきました。へや は あかるくて、きもち が いい です。",
+        "romaji": "Heya o kirei ni shite, mado o akemashita. Tsukue ni hon to nōto o okimashita. Heya wa akarukute, kimochi ga ii desu.",
+        "translationId": "Saya membersihkan kamar dan membuka jendela. Saya meletakkan buku dan buku catatan di meja. Kamar terang dan saya merasa nyaman."
       }
     ],
     "vocabulary": [
@@ -2861,7 +3484,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "a74c9c8cc052b6f44d88944e58e471616bb20a6baebe18f23442d50626ca62be"
+    "contentHash": "cf5b64d984661000aec364599c9a46b29c96650559b99276b82a2c7aa3e1d966"
   },
   {
     "contentKey": "RDG-061",
@@ -2913,6 +3536,13 @@
         "reading": "あちら の へや です。どうぞ。",
         "romaji": "Achira no heya desu. Dōzo.",
         "translationId": "Petugas: Ruangan di sebelah sana. Silakan."
+      },
+      {
+        "speaker": "学生",
+        "japanese": "ありがとうございます。本を二週間借りられますね。静かな部屋で本を読みます。図書館で静かに勉強もします。本を読む部屋も楽しみです。",
+        "reading": "ありがとう ございます。ほん を にしゅうかん かりられます ね。しずか な へや で ほん を よみます。としょかん で しずか に べんきょう も します。ほん を よむ へや も たのしみ です。",
+        "romaji": "Arigatō gozaimasu. Hon o nishūkan kariraremasu ne. Shizuka na heya de hon o yomimasu. Toshokan de shizuka ni benkyō mo shimasu. Hon o yomu heya mo tanoshimi desu.",
+        "translationId": "Pelajar: Terima kasih. Buku dapat dipinjam selama dua minggu ya. Saya membaca buku di ruangan yang tenang. Saya juga belajar dengan tenang di perpustakaan. Ruangan membaca buku juga menantikan."
       }
     ],
     "vocabulary": [
@@ -2936,7 +3566,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "611957656cae065168a98aba17c3403e42b3e3a0fbc95a531f178cf91811f4f9"
+    "contentHash": "d4baff58bbd3e639f69a1b3af7b34a80a387bbbf090ddfe313c00870e247f8f8"
   },
   {
     "contentKey": "RDG-062",
@@ -2988,6 +3618,13 @@
         "reading": "はい、 あした きょうしつ で みせて ください。",
         "romaji": "Hai, ashita kyōshitsu de misete kudasai.",
         "translationId": "Guru: Ya, tolong tunjukkan besok di ruang kelas."
+      },
+      {
+        "speaker": "学生",
+        "japanese": "はい、明日教室で宿題を見せます。漢字も言葉も書きます。ありがとうございます。明日も頑張ります。先生、明日もよろしくお願いします。",
+        "reading": "はい、あした きょうしつ で しゅくだい を みせます。かんじ も ことば も かきます。ありがとう ございます。あした も がんばります。せんせい、あした も よろしく おねがい します。",
+        "romaji": "Hai, ashita kyōshitsu de shukudai o misemasu. Kanji mo kotoba mo kakimasu. Arigatō gozaimasu. Ashita mo ganbarimasu. Sensei, ashita mo yoroshiku onegaishimasu.",
+        "translationId": "Pelajar: Ya, besok saya tunjukkan PR di ruang kelas. Saya juga menulis kanji dan kata-kata. Terima kasih. Besok saya juga akan berusaha. Guru, mohon kerjasamanya besok juga."
       }
     ],
     "vocabulary": [
@@ -3011,7 +3648,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "5d3f298077511241857412721b87fbf99641120c51e33c2f33efe8fc7eb18c1a"
+    "contentHash": "bfdd9c584b94866a20710fddacad2062c7be1b576fd0bcb72e238bdc1b7fc000"
   },
   {
     "contentKey": "RDG-063",
@@ -3070,6 +3707,13 @@
         "reading": "ありがとう ございます。また きて ください。",
         "romaji": "Arigatō gozaimasu. Mata kite kudasai.",
         "translationId": "Pelayan: Terima kasih. Silakan datang lagi."
+      },
+      {
+        "speaker": "客",
+        "japanese": "青い靴を買います。わたしは青い靴が好きです。三千円ですね。今週は割引がありますね。ありがとうございます。",
+        "reading": "あおい くつ を かいます。わたし は あおい くつ が すき です。さんぜんえん です ね。こんしゅう は わりびき が あります ね。ありがとう ございます。",
+        "romaji": "Aoi kutsu o kaimasu. Watashi wa aoi kutsu ga suki desu. Sanzen'en desu ne. Konshū wa waribiki ga arimasu ne. Arigatō gozaimasu.",
+        "translationId": "Pembeli: Saya beli sepatu birunya. Saya menyukai sepatu biru. Tiga ribu yen ya. Minggu ini ada diskon ya. Terima kasih."
       }
     ],
     "vocabulary": [
@@ -3093,7 +3737,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "cfc8d59f692cd7e21c40f6a232daba584f7277051907e6192ba62f86b7065114"
+    "contentHash": "f67c41cd80e84f36322e5a21b09f9b60549920033ef2f82d34d709d5443fbc6f"
   },
   {
     "contentKey": "RDG-064",
@@ -3145,6 +3789,13 @@
         "reading": "ほうちょう は だいどころ に あります。どうぞ。",
         "romaji": "Hōchō wa daidokoro ni arimasu. Dōzo.",
         "translationId": "Ibu: Pisaunya ada di dapur. Silakan."
+      },
+      {
+        "speaker": "子供",
+        "japanese": "はい、魚を洗って、野菜を切ります。包丁は台所にありますね。母と一緒に作りましょう。料理は楽しいです。魚と野菜を食べましょう。",
+        "reading": "はい、さかな を あらって、やさい を きります。ほうちょう は だいどころ に あります ね。はは と いっしょ に つくりましょう。りょうり は たのしい です。さかな と やさい を たべましょう。",
+        "romaji": "Hai, sakana o aratte, yasai o kirimasu. Hōchō wa daidokoro ni arimasu ne. Haha to issho ni tsukurimashō. Ryōri wa tanoshii desu. Sakana to yasai o tabemashō.",
+        "translationId": "Anak: Baik, saya cuci ikan dan potong sayurnya. Pisau ada di dapur ya. Mari memasak bersama ibu. Memasak itu menyenangkan. Mari makan ikan dan sayur."
       }
     ],
     "vocabulary": [
@@ -3168,7 +3819,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "f63d4e9542a23445415fb7679db3e1b3a51381b9c9acdd546903938d40f15b2b"
+    "contentHash": "8d315e0ba5dc5356dc2afee54b5ca00ca7d076497d1d1b023e95ac07ac6364bc"
   },
   {
     "contentKey": "RDG-065",
@@ -3220,6 +3871,13 @@
         "reading": "はれ です。とても あたたかい です。あさ はやく でましょう。",
         "romaji": "Hare desu. Totemo atatakai desu. Asa hayaku demashō.",
         "translationId": "Kakak: Cerah. Sangat hangat. Mari berangkat pagi-pagi."
+      },
+      {
+        "speaker": "弟",
+        "japanese": "晴れで暖かいですね。果物とお茶を持って、朝早く出ましょう。公園で音楽も聞きます。犬と一緒に行きましょう。",
+        "reading": "はれ で あたたかい です ね。くだもの と おちゃ を もって、あさ はやく でましょう。こうえん で おんがく も ききます。いぬ と いっしょ に いきましょう。",
+        "romaji": "Hare de atatakai desu ne. Kudamono to ocha o motte, asa hayaku demashō. Kōen de ongaku mo kikimasu. Inu to issho ni ikimashō.",
+        "translationId": "Adik: Cerah dan hangat ya. Bawa buah dan teh, mari berangkat pagi-pagi. Di taman juga dengarkan musik. Mari pergi bersama anjing."
       }
     ],
     "vocabulary": [
@@ -3243,7 +3901,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "36bcb57cbebf163f1afa55308e2122b3cb0a885e13c0dc15d154723c147be454"
+    "contentHash": "27108df76c709f6c0115356ca105155a40ebb95d92b4c96453f84d9e807a5d2b"
   },
   {
     "contentKey": "RDG-066",
@@ -3295,6 +3953,13 @@
         "reading": "いい です ね。あさ はやく でましょう。",
         "romaji": "Ii desu ne. Asa hayaku demashō.",
         "translationId": "Ayah: Bagus. Mari berangkat pagi-pagi."
+      },
+      {
+        "speaker": "子供",
+        "japanese": "はい、日曜日に電車で山へ行きたいです。朝早く出ましょう。山は少し遠いですね。父と一緒に行きたいです。",
+        "reading": "はい、にちようび に でんしゃ で やま へ いきたい です。あさ はやく でましょう。やま は すこし とおい です ね。ちち と いっしょ に いきたい です。",
+        "romaji": "Hai, nichiyōbi ni densha de yama e ikitai desu. Asa hayaku demashō. Yama wa sukoshi tōi desu ne. Chichi to issho ni ikitai desu.",
+        "translationId": "Anak: Ya, hari Minggu saya ingin pergi ke gunung dengan kereta. Mari berangkat pagi-pagi. Gunungnya agak jauh ya. Saya ingin pergi bersama ayah."
       }
     ],
     "vocabulary": [
@@ -3318,7 +3983,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "e99677b3d89e9ec635b6745407c7fb7279dcad2a493f6803268f31cc9b698fc7"
+    "contentHash": "7fdcf86f0f7ebde7832cb659661a7b2c6b3fbe56928ad23ec579bba1288cdb94"
   },
   {
     "contentKey": "RDG-067",
@@ -3356,6 +4021,13 @@
         "reading": "らいねん も ここ で べんきょうしたい です。わたし は がっこう が すき です。",
         "romaji": "Rainen mo koko de benkyōshitai desu. Watashi wa gakkō ga suki desu.",
         "translationId": "Tahun depan saya juga ingin belajar di sini. Saya menyukai sekolah."
+      },
+      {
+        "speaker": null,
+        "japanese": "毎朝、学校へ行きます。教室で友達と勉強します。夕方は図書館で本を読みます。日本語の本も読みます。わたしは学校が好きです。",
+        "reading": "まいあさ、がっこう へ いきます。きょうしつ で ともだち と べんきょうします。ゆうがた は としょかん で ほん を よみます。にほんご の ほん も よみます。わたし は がっこう が すき です。",
+        "romaji": "Maiasa, gakkō e ikimasu. Kyōshitsu de tomodachi to benkyō shimasu. Yūgata wa toshokan de hon o yomimasu. Nihongo no hon mo yomimasu. Watashi wa gakkō ga suki desu.",
+        "translationId": "Setiap pagi saya pergi ke sekolah. Saya belajar bersama teman di ruang kelas. Sore hari saya membaca buku di perpustakaan. Saya juga membaca buku bahasa Jepang. Saya menyukai sekolah."
       }
     ],
     "vocabulary": [
@@ -3379,7 +4051,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "f0f2edc1ba32e9f98cf1ca98a4d18dbabc112bb2e9f85001e2025be0e86e208a"
+    "contentHash": "d124151689a2254d6c5c8ee7838ffa3480d9f859ad420630afad090b19444775"
   },
   {
     "contentKey": "RDG-068",
@@ -3417,6 +4089,13 @@
         "reading": "ともだち と わらって、 たのしい にちようび でした。",
         "romaji": "Tomodachi to waratte, tanoshii nichiyōbi deshita.",
         "translationId": "Saya tertawa bersama teman; hari Minggu yang menyenangkan."
+      },
+      {
+        "speaker": null,
+        "japanese": "先週、友達と川へ行きました。川の水は冷たかったです。川で魚と鳥を見ました。写真をたくさん撮って、笑って、楽しい日曜日でした。",
+        "reading": "せんしゅう、ともだち と かわ へ いきました。かわ の みず は つめたかった です。かわ で さかな と とり を みました。しゃしん を たくさん とって、わらって、たのしい にちようび でした。",
+        "romaji": "Senshū, tomodachi to kawa e ikimashita. Kawa no mizu wa tsumetakatta desu. Kawa de sakana to tori o mimashita. Shashin o takusan totte, waratte, tanoshii nichiyōbi deshita.",
+        "translationId": "Minggu lalu saya pergi ke sungai bersama teman. Air sungainya dingin. Saya melihat ikan dan burung di sungai. Saya memotret banyak foto, tertawa, dan itu hari Minggu yang menyenangkan."
       }
     ],
     "vocabulary": [
@@ -3440,7 +4119,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "c3e0cad998046f427541b14b542279dc2b8deeb54aedd169ac34e83e7875cbdf"
+    "contentHash": "cc28fef1c9755aa1b21964752adf454e0b0b0a48f8f8ff9c87b08d3c42427228"
   },
   {
     "contentKey": "RDG-069",
@@ -3478,6 +4157,13 @@
         "reading": "わたし は はる と あき が すき です。こうえん で ともだち と あそびます。",
         "romaji": "Watashi wa haru to aki ga suki desu. Kōen de tomodachi to asobimasu.",
         "translationId": "Saya menyukai musim semi dan musim gugur. Saya bermain di taman bersama teman."
+      },
+      {
+        "speaker": null,
+        "japanese": "日本には春、夏、秋、冬があります。わたしは春と秋が好きです。公園で友達と遊びたいです。季節は楽しいです。",
+        "reading": "にほん に は はる、なつ、あき、ふゆ が あります。わたし は はる と あき が すき です。こうえん で ともだち と あそびたい です。きせつ は たのしい です。",
+        "romaji": "Nihon ni wa haru, natsu, aki, fuyu ga arimasu. Watashi wa haru to aki ga suki desu. Kōen de tomodachi to asobitai desu. Kisetsu wa tanoshii desu.",
+        "translationId": "Di Jepang ada musim semi, musim panas, musim gugur, dan musim dingin. Saya menyukai musim semi dan musim gugur. Saya ingin bermain di taman bersama teman. Musim itu menyenangkan."
       }
     ],
     "vocabulary": [
@@ -3501,7 +4187,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "707fa6be29478781ca1d965620a781dcfd4561036d88e0a035876ecad81329f1"
+    "contentHash": "20c29f4bf5f0d841b7e5e8a716fb1c0d5f2b61a44f51b1887d5fc5a1129775be"
   },
   {
     "contentKey": "RDG-070",
@@ -3539,6 +4225,13 @@
         "reading": "まいしゅう ほん を かります。わたし は としょかん が すき です。",
         "romaji": "Maishū hon o karimasu. Watashi wa toshokan ga suki desu.",
         "translationId": "Saya meminjam buku setiap minggu. Saya menyukai perpustakaan."
+      },
+      {
+        "speaker": null,
+        "japanese": "学校の図書館は静かで明るいです。本がたくさんあります。毎週本を借りて、友達と日本語を勉強します。わたしは図書館が好きです。",
+        "reading": "がっこう の としょかん は しずか で あかるい です。ほん が たくさん あります。まいしゅう ほん を かりて、ともだち と にほんご を べんきょうします。わたし は としょかん が すき です。",
+        "romaji": "Gakkō no toshokan wa shizuka de akarui desu. Hon ga takusan arimasu. Maishū hon o karite, tomodachi to nihongo o benkyō shimasu. Watashi wa toshokan ga suki desu.",
+        "translationId": "Perpustakaan sekolah tenang dan terang. Ada banyak buku. Saya meminjam buku setiap minggu dan belajar bahasa Jepang bersama teman. Saya menyukai perpustakaan."
       }
     ],
     "vocabulary": [
@@ -3562,7 +4255,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "6c2fd26d813b59f7a806b834144f9ab23f4f1105328ed9478ef279b1c4b59138"
+    "contentHash": "8762ec8c71f4e7faee940dc1ac31f19075c6d3a73c38c8b0512486bfb46be181"
   },
   {
     "contentKey": "RDG-071",
@@ -3600,6 +4293,13 @@
         "reading": "わたし は うれしかった です。はは も うれしかった です。",
         "romaji": "Watashi wa ureshikatta desu. Haha mo ureshikatta desu.",
         "translationId": "Saya senang. Ibu juga senang."
+      },
+      {
+        "speaker": null,
+        "japanese": "今日は母の誕生日です。ケーキを作って、家族で食べました。母はケーキを食べて、笑いました。わたしは嬉しかったです。",
+        "reading": "きょう は はは の たんじょうび です。ケーキ を つくって、かぞく で たべました。はは は ケーキ を たべて、わらいました。わたし は うれしかった です。",
+        "romaji": "Kyō wa haha no tanjōbi desu. Kēki o tsukutte, kazoku de tabemashita. Haha wa kēki o tabete, waraimashita. Watashi wa ureshikatta desu.",
+        "translationId": "Hari ini ulang tahun ibu. Saya membuat kue dan makan bersama keluarga. Ibu memakan kue itu dan tertawa. Saya senang."
       }
     ],
     "vocabulary": [
@@ -3623,7 +4323,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "5dde127b12dd695af3c2b1b197f6e8c6fd49c83ad44cb3f205323f7e50953584"
+    "contentHash": "49b9aecd6c2a28bec5d804bdbad9699e805bd5960f05ffee82ed8c30cbbe5e50"
   },
   {
     "contentKey": "RDG-072",
@@ -3661,6 +4361,13 @@
         "reading": "しずか に よんで ください。ありがとう ございます。",
         "romaji": "Shizuka ni yonde kudasai. Arigatō gozaimasu.",
         "translationId": "Tolong bacalah dengan tenang. Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "図書館の新しい本は受付で借りられます。二週間借りられます。静かに読んでください。ありがとうございます。",
+        "reading": "としょかん の あたらしい ほん は うけつけ で かりられます。にしゅうかん かりられます。しずか に よんで ください。ありがとう ございます。",
+        "romaji": "Toshokan no atarashii hon wa uketsuke de kariraremasu. Nishūkan kariraremasu. Shizuka ni yonde kudasai. Arigatō gozaimasu.",
+        "translationId": "Buku baru perpustakaan dapat dipinjam di meja penerimaan. Dapat dipinjam selama dua minggu. Tolong bacalah dengan tenang. Terima kasih."
       }
     ],
     "vocabulary": [
@@ -3684,7 +4391,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "de135c87c2d4dc673fb2852992a0585b6601ce085f9d08070e7f20b706624570"
+    "contentHash": "0d0b367a54b612dd7d654d31f3b6c14442f5b89e66a6999fdfe8c1d60ae126f4"
   },
   {
     "contentKey": "RDG-073",
@@ -3722,6 +4429,13 @@
         "reading": "わからない こと は せんせい に きいて ください。ありがとう ございます。",
         "romaji": "Wakaranai koto wa sensei ni kiite kudasai. Arigatō gozaimasu.",
         "translationId": "Jika ada yang tidak dipahami, tolong tanyakan kepada guru. Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "明日は音楽の試験があります。時間は午前九時から十時までです。音楽の本とノートと鉛筆を持ってきてください。",
+        "reading": "あした は おんがく の しけん が あります。じかん は ごぜん くじ から じゅうじ まで です。おんがく の ほん と ノート と えんぴつ を もってきて ください。",
+        "romaji": "Ashita wa ongaku no shiken ga arimasu. Jikan wa gozen kuji kara jūji made desu. Ongaku no hon to nōto to enpitsu o motte kite kudasai.",
+        "translationId": "Besok ada ujian musik. Waktunya dari pukul sembilan pagi sampai pukul sepuluh pagi. Tolong bawa buku musik, buku tulis, dan pensil."
       }
     ],
     "vocabulary": [
@@ -3745,7 +4459,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "6db175785b190153d66ff5d6d6a84d5b32cecf6694d9fa5e4545104894d9a0b6"
+    "contentHash": "65fbf03d06cc5a6764f2252ac0192ddd64cf451b14108c00e7bcbdb632c5717b"
   },
   {
     "contentKey": "RDG-074",
@@ -3783,6 +4497,13 @@
         "reading": "わからない こと は、 えき の まどぐち で きいて ください。ありがとう ございます。",
         "romaji": "Wakaranai koto wa, eki no madoguchi de kiite kudasai. Arigatō gozaimasu.",
         "translationId": "Jika ada yang tidak dipahami, tolong tanyakan di loket stasiun. Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "駅の窓口は朝六時から夜十時まで開きます。切符は窓口で買ってください。電車の時間は時刻表で見てください。",
+        "reading": "えき の まどぐち は あさ ろくじ から よる じゅうじ まで あきます。きっぷ は まどぐち で かって ください。でんしゃ の じかん は じこくひょう で みて ください。",
+        "romaji": "Eki no madoguchi wa asa rokuji kara yoru jūji made akimasu. Kippu wa madoguchi de katte kudasai. Densha no jikan wa jikokuhyō de mite kudasai.",
+        "translationId": "Loket stasiun buka dari pukul enam pagi sampai pukul sepuluh malam. Tolong beli tiket di loket. Tolong lihat waktu kereta pada jadwal transportasi."
       }
     ],
     "vocabulary": [
@@ -3806,7 +4527,7 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "5df24dbd12c22cd62c747c04939c3a3b712f31a7c272e882a3d8309939b26a9e"
+    "contentHash": "89a2bb0e21a831d77ac0e5b80725b286bf9f3d401dc520d8cad11629a1d684e3"
   },
   {
     "contentKey": "RDG-075",
@@ -3844,6 +4565,13 @@
         "reading": "なまえ を せんせい に おしえて ください。ありがとう ございます。",
         "romaji": "Namae o sensei ni oshiete kudasai. Arigatō gozaimasu.",
         "translationId": "Tolong beri tahu nama kepada guru. Terima kasih."
+      },
+      {
+        "speaker": null,
+        "japanese": "教室に黒い傘と青いノートがあります。金曜日まで受付にあります。持ち主は教室へ来てください。名前を先生に教えてください。",
+        "reading": "きょうしつ に くろい かさ と あおい ノート が あります。きんようび まで うけつけ に あります。もちぬし は きょうしつ へ きて ください。なまえ を せんせい に おしえて ください。",
+        "romaji": "Kyōshitsu ni kuroi kasa to aoi nōto ga arimasu. Kin'yōbi made uketsuke ni arimasu. Mochinushi wa kyōshitsu e kite kudasai. Namae o sensei ni oshiete kudasai.",
+        "translationId": "Di ruang kelas ada payung hitam dan buku tulis biru. Sampai hari Jumat ada di meja penerimaan. Pemiliknya tolong datang ke ruang kelas. Tolong beri tahu nama kepada guru."
       }
     ],
     "vocabulary": [
@@ -3867,6 +4595,6 @@
     "audioPath": null,
     "ttsScript": null,
     "status": "published",
-    "contentHash": "080926440254fe238699b490d6a36635ffddd0a1926b892728ef418450e825b1"
+    "contentHash": "3f5e58b1c84f3146460241f097a647d4da54bca42fe23a3c1149ba0f8193a564"
   }
 ]

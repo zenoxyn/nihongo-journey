@@ -6,8 +6,8 @@
   "description": "Mempelajari 12 kosakata bertema waktu dan tanggal.",
   "sequence": 8,
   "levelCode": "L2",
-  "pathPosition": 120,
-  "hasEvaluation": false,
+  "pathPosition": 33,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -802,5 +802,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "45feec08c4cd1bd3a8da66ff54449a869fae26e2b4d6e544e79118e47663339e"
+  "contentHash": "013f66a2f3d40f668a618635ea2fd475ca6a2f630e0faa5245c9f0fc6944a054"
 }

@@ -6,7 +6,7 @@
   "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
   "sequence": 4,
   "levelCode": "L1",
-  "pathPosition": 69,
+  "pathPosition": 72,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -149,5 +149,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "362c1352404ea7a13ae450a2b29457c029fb0094c4976b1ad7ebe5612c51a23e"
+  "contentHash": "4fc93912801d3faa078d2fde369c1d2717463411cc292c83c1996a58affee0da"
 }

@@ -6,7 +6,7 @@
   "description": "Mempelajari 9 kosakata bertema warna.",
   "sequence": 23,
   "levelCode": "L2",
-  "pathPosition": 61,
+  "pathPosition": 64,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -178,5 +178,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "9ad94cb6e4a0c6cacff57f2f5a14861a5be9dc984bb94a2e66d069c01994d5fe"
+  "contentHash": "092c4205213de4bd175e884842a93e89668923c3dc580ca0eda8efe1417033f3"
 }

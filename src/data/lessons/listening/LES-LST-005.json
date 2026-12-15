@@ -6,7 +6,7 @@
   "description": "Latihan listening bertema teks informasi sederhana dengan 3 materi.",
   "sequence": 5,
   "levelCode": "L2",
-  "pathPosition": 108,
+  "pathPosition": 117,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -683,5 +683,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "a923f5720bfb2f8b7fd559f4ddadd93cbfb982c10887fe2bff1d32c85469d96d"
+  "contentHash": "492607d995d0103c4c6b7f77d8e436daba5d98399898076bf91d89d83edc11dc"
 }

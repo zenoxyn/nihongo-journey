@@ -6,7 +6,7 @@
   "description": "Mempelajari 13 kosakata bertema tubuh.",
   "sequence": 25,
   "levelCode": "L2",
-  "pathPosition": 66,
+  "pathPosition": 69,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -118,5 +118,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "0682c3b08bbb8da9d2277f0c385bb8840d4881f448f424a5780e24a540228dd1"
+  "contentHash": "fdede78c805022d58238cc21e05e34e48e9809a485060f41b0af495502e7f396"
 }

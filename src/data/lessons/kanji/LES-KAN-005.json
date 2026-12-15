@@ -6,7 +6,7 @@
   "description": "Mempelajari 7 kanji kelompok manusia dan keluarga.",
   "sequence": 5,
   "levelCode": "L1",
-  "pathPosition": 73,
+  "pathPosition": 76,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -102,5 +102,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "cf2d186d40204bd68d4edb53e01d59665db201e9ca9bb35401c72c66430f0520"
+  "contentHash": "6521a41ee9d2fca0e8226e113b41d7a80e61bdb33acd0e63d3bb01b310e2e307"
 }

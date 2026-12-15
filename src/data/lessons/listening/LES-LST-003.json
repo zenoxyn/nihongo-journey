@@ -6,7 +6,7 @@
   "description": "Latihan listening bertema percakapan pendek dengan 3 materi.",
   "sequence": 3,
   "levelCode": "L1",
-  "pathPosition": 74,
+  "pathPosition": 77,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -604,5 +604,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "65fa8db00bdffb80210144f94b03d1a4e8ec8ac38985c4042d4ce4662912450d"
+  "contentHash": "3c056bc149935b19bf297f7669cc164578b6e5c5dda582a933f89ce45ff33b8f"
 }

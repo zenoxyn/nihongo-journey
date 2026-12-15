@@ -6,8 +6,8 @@
   "description": "Mempelajari pola: Izin 〜てもいいです; Larangan sopan 〜ないでください; Larangan 〜てはいけません; Kewajiban pengantar 〜なければなりません; Urutan 〜てから; Keinginan benda 〜ほしい; Saran pengantar 〜ほうがいい.",
   "sequence": 22,
   "levelCode": "L3",
-  "pathPosition": 127,
-  "hasEvaluation": false,
+  "pathPosition": 100,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -195,5 +195,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "9fed69a95650b3145dea49a1b35f26a40df362ec32913d44de157c2861f2face"
+  "contentHash": "9c68172b432f5d734284b8c1f1edf2bdf213bcac880e5995eb1a9667387da479"
 }

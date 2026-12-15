@@ -6,7 +6,7 @@
   "description": "Mempelajari 11 kosakata bertema cuaca dan musim.",
   "sequence": 22,
   "levelCode": "L2",
-  "pathPosition": 58,
+  "pathPosition": 60,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -82,5 +82,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "7af84b061b75c77f4c9721622914a879fde612b22e894e8b94d3e0b24af16539"
+  "contentHash": "d8cc8038791966c55d8220bd0c031f32f30642576b967b11c3b27184a0863cb3"
 }

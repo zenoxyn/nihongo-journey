@@ -6,7 +6,7 @@
   "description": "Mempelajari 13 kosakata bertema kata sifat-i.",
   "sequence": 31,
   "levelCode": "L2",
-  "pathPosition": 79,
+  "pathPosition": 83,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -418,5 +418,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "303099994c1da466e14ba7a0d1d3120b5ac58eebaefd4ad7caf11c558b174479"
+  "contentHash": "7fef6e71cc8f8d90f0188b94c025de60d09037abd0d4e7f7a788beee121a4501"
 }

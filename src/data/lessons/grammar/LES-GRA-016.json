@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: が 好きです・嫌いです・上手です・下手です; が わかります・できます・あります (kemampuan dan kepemilikan).",
   "sequence": 16,
   "levelCode": "L3",
-  "pathPosition": 81,
+  "pathPosition": 85,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -109,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "4fd60be8be774098b53c82f4db8e87af7c6df536243b62528e182c5091d7143e"
+  "contentHash": "bfdfe5cf9d983f80c9095aa7cdd2a9126154f34d0c027220353409371785bf84"
 }

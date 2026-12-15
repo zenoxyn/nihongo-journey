@@ -6,7 +6,7 @@
   "description": "Latihan reading bertema kalimat dasar dengan 5 materi.",
   "sequence": 2,
   "levelCode": "L1",
-  "pathPosition": 65,
+  "pathPosition": 68,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -362,5 +362,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "110c478f29a542ea9f6fe981412984f9a07b2b02caafdfdc5b1c885cdce7cf4c"
+  "contentHash": "982070d19a4987002b132932b6d3d65d4c837e29d51bc93ef9276e0105f5e308"
 }

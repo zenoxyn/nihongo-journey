@@ -6,8 +6,8 @@
   "description": "Mempelajari 10 kanji kelompok angka dan waktu lanjutan.",
   "sequence": 11,
   "levelCode": "L2",
-  "pathPosition": 123,
-  "hasEvaluation": false,
+  "pathPosition": 102,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -363,5 +363,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "1740942da08044e40c7e83cd3f8bf8f71b89de885721aff3930d379dc012f4e8"
+  "contentHash": "68413736a8b8be3328001fb2673f004fa10e674921c9e0b35f6ca39e4daa1a91"
 }

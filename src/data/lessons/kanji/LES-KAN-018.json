@@ -6,8 +6,8 @@
   "description": "Mempelajari 8 kanji kelompok tempat dan arah.",
   "sequence": 13,
   "levelCode": "L2",
-  "pathPosition": 124,
-  "hasEvaluation": false,
+  "pathPosition": 113,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -246,5 +246,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "a294138fde14ffc96ab248998fe8e3204a4adf6ed4b8408ed17cef488741ebb4"
+  "contentHash": "cedf31836a5ea8c7e37fee8c3f46e1f9b08241a5862776cb6e7ae08fe94388ce"
 }

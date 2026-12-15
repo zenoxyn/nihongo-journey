@@ -6,7 +6,7 @@
   "description": "Mempelajari 14 kosakata bertema kata kerja dasar.",
   "sequence": 27,
   "levelCode": "L2",
-  "pathPosition": 70,
+  "pathPosition": 73,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -442,5 +442,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "2c6c8fe85cc6716ddc6cc787b7e3afed153ea00ef07c64c054bd1e088ca5673a"
+  "contentHash": "a1b4540f414ad3d8318a1421f4e5df17a6f0d7bb7d1c68c29cb2953971c1b8d1"
 }

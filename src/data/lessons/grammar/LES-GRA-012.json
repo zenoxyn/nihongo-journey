@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Kata sifat-na (positif/negatif/lampau); Menerangkan kata benda dengan kata sifat.",
   "sequence": 12,
   "levelCode": "L2",
-  "pathPosition": 63,
+  "pathPosition": 66,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -77,5 +77,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "92be380a3d3e2750a3db022241e077a84dc7491f668dacdfae3a77353582c15e"
+  "contentHash": "4fb33a50693b3c43028a6749d9d81568edcee4e38cbfc67379e7b7e6cb64d65a"
 }

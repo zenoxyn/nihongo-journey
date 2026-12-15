@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Partikel に (waktu, tujuan, penerima, tempat); Partikel で (tempat aksi dan alat); Partikel へ (arah).",
   "sequence": 8,
   "levelCode": "L2",
-  "pathPosition": 47,
+  "pathPosition": 49,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -87,5 +87,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "db88aa70293dc3221d02da4a158bd832184bd243197ee2d90cd9d6f7e2ce8e1f"
+  "contentHash": "1ccce905f1c417e507997b4153605988ad70ef468fa7153d433dd7075f8ab9c8"
 }

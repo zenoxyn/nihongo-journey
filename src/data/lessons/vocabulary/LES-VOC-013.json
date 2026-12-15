@@ -6,7 +6,7 @@
   "description": "Mempelajari 11 kosakata bertema rumah dan ruangan.",
   "sequence": 13,
   "levelCode": "L2",
-  "pathPosition": 42,
+  "pathPosition": 44,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -322,5 +322,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "3407303e9b64727393ba055dd41b0f34cfe8ad489fe27d3027cb5e9ab5459f31"
+  "contentHash": "8a1ae77c84534777c51808753dda1a3a068df369139cb60dec270a9edb9d3491"
 }

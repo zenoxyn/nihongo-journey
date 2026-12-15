@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Partikel から dan まで (dari ... sampai).",
   "sequence": 9,
   "levelCode": "L2",
-  "pathPosition": 51,
+  "pathPosition": 53,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -109,5 +109,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "deec3fb0eb8f08bdc9bcc52dba1017a3083d409b54f8b47733ae9fecbe118c0d"
+  "contentHash": "112fa2c3b1fce1d6afac7793548cbebdf84bb83eb40faad7bcd5e696ba167ec6"
 }

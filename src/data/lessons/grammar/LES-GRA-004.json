@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Kata tanya (なに, だれ, いつ, どこ, いくら, どう, どうして).",
   "sequence": 4,
   "levelCode": "L1",
-  "pathPosition": 34,
+  "pathPosition": 35,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -87,5 +87,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "cae9c7f64e2eda456076b84875480dbaec464f44e55096673b590b0fbb305ba1"
+  "contentHash": "bff2759ec1e49aabb9cc5e7c68beed594a8e6c2db9fa011109fc0f1f0ff73315"
 }

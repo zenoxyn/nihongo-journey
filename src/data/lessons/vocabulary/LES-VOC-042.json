@@ -6,7 +6,7 @@
   "description": "Mempelajari 5 kosakata bertema kata penghubung dan kata lain.",
   "sequence": 42,
   "levelCode": "L3",
-  "pathPosition": 103,
+  "pathPosition": 109,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -286,5 +286,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "7a64aec312b880f04e11f1a77d6144b37ff1322f1f5d094000385371bb8e0b76"
+  "contentHash": "542ccf19ce708f0f0f0d404623225ac1ff93acbe68df4414aeb2c43bbd79b008"
 }

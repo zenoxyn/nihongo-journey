@@ -714,10 +714,10 @@
     "exampleWord": null,
     "exampleRomaji": null,
     "exampleMeaningId": null,
-    "notes": null,
+    "notes": "を adalah partikel penanda objek dan tidak membentuk kata mandiri, sehingga tidak ada kata contoh yang diawali を.",
     "reviewNote": null,
     "status": "published",
-    "contentHash": "9e513b3d3b73d76664e5cdec6fb8c248a65369bb2594ad47966375d33258f173"
+    "contentHash": "a32c550017fda45448b497051d81a8dba55e3584f1d69284abe1e9e20974d6ce"
   },
   {
     "contentKey": "CHR-HIR-046",
@@ -1399,13 +1399,13 @@
     "groupType": "yoon",
     "rowKey": "m",
     "strokeCount": 4,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "みゅうみゅう",
+    "exampleRomaji": "myūmyū",
+    "exampleMeaningId": "(anak kucing) mengeong (tiruan bunyi)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "1871a4433cef1900c3d9ad5bd57e7ee99f0aabe3373074a2ebcbdf4e6408845f"
+    "contentHash": "25c45192383cb44d588545d0a28b0e2c7dfc381f7024a4a72d0fbd017e190864"
   },
   {
     "contentKey": "CHR-HIR-089",
@@ -1591,13 +1591,13 @@
     "groupType": "yoon",
     "rowKey": "b",
     "strokeCount": 5,
-    "exampleWord": null,
-    "exampleRomaji": null,
-    "exampleMeaningId": null,
+    "exampleWord": "びゅうびゅう",
+    "exampleRomaji": "byūbyū",
+    "exampleMeaningId": "bertiup kencang (tiruan bunyi angin)",
     "notes": null,
     "reviewNote": null,
     "status": "published",
-    "contentHash": "33fc24abcc1037e10dd11ce6a80290cb13e758509a034ccd1df60a3d1eb1a6ec"
+    "contentHash": "f0693ee275360122b2b6d37ddc1819b932536823852d335df4f49631554be493"
   },
   {
     "contentKey": "CHR-HIR-101",

@@ -6,7 +6,7 @@
   "description": "Latihan listening bertema kata dan frasa dengan 6 materi.",
   "sequence": 2,
   "levelCode": "L1",
-  "pathPosition": 56,
+  "pathPosition": 58,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -176,5 +176,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "1c6a3586ef39f6799b6354396fffc2ac3fb114098ff2c78af5d981c1075534d6"
+  "contentHash": "6b3fab89d8a3e678614e389e6f412d07686112e8dd71e973afd88d41bc12feb0"
 }

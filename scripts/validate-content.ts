@@ -50,6 +50,24 @@ function assertUniqueKeys(items: Array<{ contentKey: string }>, label: string): 
   return set;
 }
 
+// Passage texts are normalized by trimming each line's Japanese text and
+// joining lines without separators. Reading passages and listening scripts
+// are each checked separately for pairwise-unique normalized text.
+function assertUniquePassageTexts(
+  passages: Array<{ contentKey: string; lines: Array<{ japanese: string }> }>,
+  label: string,
+): void {
+  const seen = new Map<string, string>();
+  for (const p of passages) {
+    const text = p.lines.map((l) => l.japanese.trim()).join('');
+    const existing = seen.get(text);
+    if (existing !== undefined) {
+      throw new Error(`Duplicate passage text in ${label}: ${existing} and ${p.contentKey}`);
+    }
+    seen.set(text, p.contentKey);
+  }
+}
+
 // contentHash is the sha256 of the JSON-serialized entry without the hash
 // field itself. Recompute it so editing an entry without refreshing its
 // hash fails validation instead of passing silently.
@@ -230,6 +248,16 @@ function main() {
       throw new Error(`Global path position mismatch for ${globalPath[i]}`);
     }
   }
+  const tailLessonKeys = globalPath.slice(-4);
+  const nonJlptTailKeys = tailLessonKeys.filter((key) => {
+    const tailLes = lessons.find((l) => l.contentKey === key);
+    return !tailLes || tailLes.area !== 'jlpt_preparation';
+  });
+  if (nonJlptTailKeys.length > 0) {
+    throw new Error(
+      `Last 4 global path entries must be jlpt_preparation lessons (tail: ${tailLessonKeys.join(', ')}), found non-matching: ${nonJlptTailKeys.join(', ')}`,
+    );
+  }
 
   // DATA-005: kanjiForm null if no CJK
   for (const v of vocabulary) {
@@ -248,6 +276,8 @@ function main() {
   // Passages & DATA-012: reading passages carry no audio; listening
   // scripts must ship a generated MP3 (scripts/generate-audio.py) whose
   // bytes match public/audio/manifest.json.
+  assertUniquePassageTexts(readingPassages, 'readingPassages');
+  assertUniquePassageTexts(listeningScripts, 'listeningScripts');
   for (const p of readingPassages) {
     if (!lessonKeys.has(p.lessonId)) {
       throw new Error(`Reading passage ${p.contentKey} missing lesson ${p.lessonId}`);
@@ -301,6 +331,14 @@ function main() {
     if (q.isScorable !== (q.questionType !== 'flashcard')) {
       throw new Error(`Question ${q.contentKey} violates DATA-010 isScorable rule`);
     }
+    if (q.prompt.includes('Audio belum tersedia')) {
+      throw new Error(
+        `Question ${q.contentKey} has broken listening prompt artifact (unavailable-audio placeholder)`,
+      );
+    }
+    if (/Apa arti atau maksud utama dari\s*["“「]/.test(q.prompt)) {
+      throw new Error(`Question ${q.contentKey} has title-template prompt artifact`);
+    }
     if (q.lessonId !== null && !lessonKeys.has(q.lessonId)) {
       throw new Error(`Question ${q.contentKey} references missing lessonId ${q.lessonId}`);
     }
@@ -324,6 +362,30 @@ function main() {
   }
   if (seenTypes.size !== 12) {
     throw new Error(`Expected all 12 question types, found ${seenTypes.size}`);
+  }
+
+  // Duplicate scorable content: identical type + prompt + options + answer
+  const scorableSeen = new Map<string, string>();
+  const scorableDuplicates: string[] = [];
+  for (const q of questions) {
+    if (!q.isScorable) continue;
+    const key =
+      q.questionType +
+      '|' +
+      q.prompt.trim() +
+      '|' +
+      JSON.stringify(q.options) +
+      '|' +
+      JSON.stringify(q.correctAnswer);
+    const existing = scorableSeen.get(key);
+    if (existing !== undefined) {
+      scorableDuplicates.push(`${existing} and ${q.contentKey}`);
+    } else {
+      scorableSeen.set(key, q.contentKey);
+    }
+  }
+  if (scorableDuplicates.length > 0) {
+    throw new Error(`Duplicate scorable question content: ${scorableDuplicates.join('; ')}`);
   }
 
   // Assessments integrity + 114 evaluable lessons have PRAC + EVAL (>=5 scorable questions)
@@ -364,6 +426,13 @@ function main() {
     const ev = assessMap.get(`EVAL-${les.contentKey}`);
     if (!prac || !ev) {
       throw new Error(`Lesson ${les.contentKey} missing PRAC or EVAL assessment`);
+    }
+    const evalQuestionIdSet = new Set(ev.questionIds);
+    const sharedQuestionIds = prac.questionIds.filter((id) => evalQuestionIdSet.has(id));
+    if (sharedQuestionIds.length > 0) {
+      throw new Error(
+        `Lesson ${les.contentKey} PRAC and EVAL assessments share questions: ${sharedQuestionIds.join(', ')}`,
+      );
     }
     const evalScorable = ev.questionIds.filter((id) => questionMap.get(id)?.isScorable).length;
     if (evalScorable < 5) {

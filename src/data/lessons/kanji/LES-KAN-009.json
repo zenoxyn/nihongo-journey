@@ -6,7 +6,7 @@
   "description": "Mempelajari 5 kanji kelompok waktu.",
   "sequence": 9,
   "levelCode": "L1",
-  "pathPosition": 91,
+  "pathPosition": 95,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -101,5 +101,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "b59b63066737c2d607b9c186da28568d84ea0fe196f8be9130bfd55a7efb2b66"
+  "contentHash": "9cbaa77c1f2b35343eda4bcd57ea9a6eb355fc2f8768e058555b324fb5d635e7"
 }

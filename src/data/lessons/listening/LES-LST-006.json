@@ -6,7 +6,7 @@
   "description": "Latihan listening bertema menentukan maksud pembicara dengan 6 materi.",
   "sequence": 6,
   "levelCode": "L3",
-  "pathPosition": 113,
+  "pathPosition": 123,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -673,5 +673,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "b36cd478a3749ff3ae26b4c86fb9690ebf140c379c94561b74973c03b2487b4c"
+  "contentHash": "102e56c4cac949066ac31d51454d6f8668717e0c91361ab98b83f92382fdc503"
 }

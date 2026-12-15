@@ -6,7 +6,7 @@
   "description": "Mengenal format ujian JLPT N5",
   "sequence": 1,
   "levelCode": "L3",
-  "pathPosition": 115,
+  "pathPosition": 125,
   "hasEvaluation": false,
   "status": "published",
   "blocks": [
@@ -68,5 +68,5 @@
   "sources": [
     "SRC-006"
   ],
-  "contentHash": "f791cd1d47a94f50b7fbeb1d0dc2e09be7465169cbddd2b87eff892932fa1f43"
+  "contentHash": "8c3e1ab8042d932271d0ca1b7c4a7185d9f6e3877962cdd564721156efe41e5a"
 }

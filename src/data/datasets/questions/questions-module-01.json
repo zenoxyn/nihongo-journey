@@ -408,7 +408,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
-    "prompt": "Ketik romaji Hepburn untuk karakter hiragana え:",
+    "prompt": "Ketik romaji Hepburn untuk karakter hiragana お:",
     "options": null,
     "context": null,
     "difficulty": "medium",
@@ -416,13 +416,13 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "e",
+    "correctAnswer": "o",
     "acceptedAnswers": [
-      "e"
+      "o"
     ],
     "acceptedOrders": null,
-    "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "7b21ac3c56060742850caaa28e6a2d332d9fb4de5015d86c96e4978badd28ca6"
+    "explanation": "お dalam romaji Hepburn adalah \"o\".",
+    "contentHash": "11870fb0a62877b1f7dbacc98edba5f7d107aa68f20609e98de1273ea1a2c88e"
   },
   {
     "contentKey": "QST-WS-0020",
@@ -2825,12 +2825,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
-    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: あ",
+    "prompt": "Pilih bacaan romaji yang tepat untuk kata おばあさん (nenek):",
     "options": [
-      "a",
-      "i",
-      "u",
-      "e"
+      "obasan",
+      "obāsan",
+      "ōbasan",
+      "obassan"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2838,11 +2838,11 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "a",
+    "correctAnswer": "obāsan",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Karakter あ (hiragana) dibaca \"a\".",
-    "contentHash": "eeb4ad89df0442fd5792fe2d2086ec41df4049fd432029329a2187f2bad8d0df"
+    "explanation": "Kata おばあさん dibaca \"obāsan\" dengan vokal panjang ā, berbeda dari おばさん (bibi).",
+    "contentHash": "ddc44110b6369dc8704e09f0e1148732cde244866067735d4eed83ac529b69b9"
   },
   {
     "contentKey": "QST-WS-0125",
@@ -2850,12 +2850,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
+    "prompt": "Manakah kata yang mengandung sokuon (っ) sehingga bunyinya terputus sesaat sebelum konsonan berikutnya?",
     "options": [
-      "え",
-      "い",
-      "お",
-      "か"
+      "きて",
+      "がっこう",
+      "おばあさん",
+      "せんせい"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2863,11 +2863,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "い",
+    "correctAnswer": "がっこう",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "f3e676eaf32605893a7b45318255c7c10e41b8c46fec274718a22c341e2ddc79"
+    "explanation": "がっこう (gakkō, sekolah) mengandung sokuon っ yang menggandakan bunyi k berikutnya.",
+    "contentHash": "6015338ff7fbc43e86ceac3e01b3a1083c86968f52850612dc18a0a7f0e5d653"
   },
   {
     "contentKey": "QST-WS-0126",
@@ -2875,7 +2875,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Karakter hiragana う dibaca \"a\".",
+    "prompt": "Pernyataan: Kata おばさん (obasan, bibi) dan おばあさん (obāsan, nenek) berbeda karena vokal panjang pada kata おばあさん.",
     "options": [
       "true",
       "false"
@@ -2886,11 +2886,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "false",
+    "correctAnswer": "true",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "う dibaca \"u\".",
-    "contentHash": "85acffe7f1164e1be4c2b6f6aab205e7e8ab47e0c5d612ab20f9ccb0295fec19"
+    "explanation": "Perbedaan vokal panjang mengubah arti: おばさん adalah bibi, sedangkan おばあさん adalah nenek.",
+    "contentHash": "fb34d4de75e2cfe5a4253ba093dc03a934ca07af07f53664c56f454d31f9ee26"
   },
   {
     "contentKey": "QST-WS-0127",
@@ -2898,7 +2898,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
-    "prompt": "Ketik romaji Hepburn untuk karakter hiragana え:",
+    "prompt": "Ketik romaji Hepburn untuk kata きって (perangko):",
     "options": null,
     "context": null,
     "difficulty": "medium",
@@ -2906,13 +2906,13 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "e",
+    "correctAnswer": "kitte",
     "acceptedAnswers": [
-      "e"
+      "kitte"
     ],
     "acceptedOrders": null,
-    "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "09e7ee2777af7afbc4a00388e597ad3d6ffab466127c68c20c9dbf90cf235c17"
+    "explanation": "きって dalam romaji Hepburn adalah \"kitte\".",
+    "contentHash": "d61d43d958eccacdacd5968fc25c2a9a9d2af1937bd2dc114a1b80488e20c7f3"
   },
   {
     "contentKey": "QST-WS-0128",
@@ -2920,17 +2920,17 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "matching",
-    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "prompt": "Pasangkan kata dengan sokuon dan vokal panjang berikut dengan bacaan romajinya:",
     "options": {
       "left": [
-        "あ",
-        "い",
-        "う"
+        "きって",
+        "おとうさん",
+        "ざっし"
       ],
       "right": [
-        "u",
-        "i",
-        "a"
+        "otōsan",
+        "kitte",
+        "zasshi"
       ]
     },
     "context": null,
@@ -2940,14 +2940,14 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": {
-      "あ": "a",
-      "い": "i",
-      "う": "u"
+      "きって": "kitte",
+      "おとうさん": "otōsan",
+      "ざっし": "zasshi"
     },
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "あ = a, い = i, う = u",
-    "contentHash": "78a21fbb8740ed7edefed41e7029f1dd4f491902946b61b8f9f2a13af7018382"
+    "explanation": "きって = kitte, おとうさん = otōsan, ざっし = zasshi",
+    "contentHash": "76014fafdf8d8bd62d900a78cbea389aaf5510272d558dfe966c54c6b1cbe8b8"
   },
   {
     "contentKey": "QST-WS-0129",
@@ -3285,12 +3285,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
-    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: あ",
+    "prompt": "Pilih bacaan yang tepat untuk は sebagai partikel topik dalam kalimat わたしは がくせいです。:",
     "options": [
-      "a",
-      "i",
-      "u",
-      "e"
+      "ha",
+      "wa",
+      "ba",
+      "pa"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3298,11 +3298,11 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "a",
+    "correctAnswer": "wa",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Karakter あ (hiragana) dibaca \"a\".",
-    "contentHash": "7e72bc215eecb4dc9fdd6db50e0766f8d2d725bee97e9cc56684e69a3643bcfb"
+    "explanation": "Sebagai partikel topik, は dibaca \"wa\", bukan \"ha\".",
+    "contentHash": "8f7490137900fc0276bc1c47b806f7a12f7b326a7beb8de27996770e721249ea"
   },
   {
     "contentKey": "QST-WS-0145",
@@ -3310,12 +3310,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
+    "prompt": "Karakter hiragana manakah yang sebagai partikel arah dibaca \"e\" dalam kalimat がっこうへ いきます。?",
     "options": [
-      "え",
-      "い",
-      "お",
-      "か"
+      "は",
+      "へ",
+      "を",
+      "え"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3323,11 +3323,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "い",
+    "correctAnswer": "へ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "6f2b3e64436d74535811adfd4971688d5aa7207490c8bac5db1ef3fc8f6d6531"
+    "explanation": "Partikel arah \"ke\" ditulis dengan へ dan dibaca \"e\" dalam kalimat tersebut.",
+    "contentHash": "dd35e9585887f517cf23f55d4875d3aecb9946944ad6a60da13f11557eeab2b3"
   },
   {
     "contentKey": "QST-WS-0146",
@@ -3335,7 +3335,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Karakter hiragana う dibaca \"a\".",
+    "prompt": "Pernyataan: Karakter さ (sa) dan ち (chi) mudah tertukar meskipun bunyinya berbeda.",
     "options": [
       "true",
       "false"
@@ -3346,11 +3346,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "false",
+    "correctAnswer": "true",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "う dibaca \"u\".",
-    "contentHash": "0df3534850239233ac717489170bdfe88e17adf490dabfa6333ea848d7c6d4cc"
+    "explanation": "Pasangan さ (sa) dan ち (chi) dibedakan dari bentuk goresannya.",
+    "contentHash": "62f057509c275dd2d20bdd4d684f72449121ff40f6e930f909c1b86ebcfafbbb"
   },
   {
     "contentKey": "QST-WS-0147",
@@ -3358,7 +3358,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
-    "prompt": "Ketik romaji Hepburn untuk karakter hiragana え:",
+    "prompt": "Ketik romaji Hepburn untuk partikel は ketika dipakai sebagai penanda topik:",
     "options": null,
     "context": null,
     "difficulty": "medium",
@@ -3366,13 +3366,13 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "e",
+    "correctAnswer": "wa",
     "acceptedAnswers": [
-      "e"
+      "wa"
     ],
     "acceptedOrders": null,
-    "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "0a669967760513563c07dbc4f10f64970f3caa4abb0f9e06e3e3ff07c4d30bfe"
+    "explanation": "Partikel は sebagai penanda topik dibaca \"wa\" dalam romaji Hepburn.",
+    "contentHash": "e362b3722a2e953c32354b75c8a1d941b7fd379f88a6520e3b7478b3e37cfb77"
   },
   {
     "contentKey": "QST-WS-0148",
@@ -4895,12 +4895,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "character_recognition",
-    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana berikut: あ",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana シ dalam kata システム (sistem):",
     "options": [
-      "i",
-      "u",
-      "a",
-      "e"
+      "shi",
+      "tsu",
+      "chi",
+      "si"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4908,11 +4908,11 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "a",
+    "correctAnswer": "shi",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Karakter あ (hiragana) dibaca \"a\".",
-    "contentHash": "8ea7b408a227fbc01dd6c230e1101e5d6afe8247d6f05a67b131796a85a44ff5"
+    "explanation": "Karakter シ dalam kata システム dibaca \"shi\".",
+    "contentHash": "6691e156fc4647e74f0222f29e20c47748712003cd4b08f0c10e1ebc89e5a47f"
   },
   {
     "contentKey": "QST-WS-0215",
@@ -4920,12 +4920,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Manakah karakter hiragana untuk bunyi \"i\"?",
+    "prompt": "Karakter katakana manakah yang berbunyi \"tsu\" dan mudah tertukar dengan シ?",
     "options": [
-      "え",
-      "お",
-      "か",
-      "い"
+      "シ",
+      "ツ",
+      "ソ",
+      "ン"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4933,11 +4933,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "い",
+    "correctAnswer": "ツ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Bunyi \"i\" ditulis dengan い.",
-    "contentHash": "43e29e206aa2187876be911a96b6931bf1e6c4f6623f899cb98f26bbe739424e"
+    "explanation": "Karakter ツ dibaca \"tsu\", sedangkan シ dibaca \"shi\".",
+    "contentHash": "3820353241c604053526385dd3a5131fe2e850c177cb7e73fb1d13e9ae08fff9"
   },
   {
     "contentKey": "QST-WS-0216",
@@ -4945,7 +4945,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "true_false",
-    "prompt": "Pernyataan: Karakter hiragana う dibaca \"u\".",
+    "prompt": "Pernyataan: Karakter katakana ソ dibaca \"so\", sedangkan ン dibaca \"n\".",
     "options": [
       "true",
       "false"
@@ -4959,8 +4959,8 @@
     "correctAnswer": "true",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "う dibaca \"u\".",
-    "contentHash": "ca3b0d15e930c8bdca06db22e5ba294d2b1093d8828092a9ac471bd832d9ae40"
+    "explanation": "ソ dan ン mudah tertukar, tetapi ソ dibaca \"so\" dan ン dibaca \"n\".",
+    "contentHash": "dfabe65459c22ad0105952a02de77669f3f1befa8a921e1cb19ea65246763ca0"
   },
   {
     "contentKey": "QST-WS-0217",
@@ -4968,7 +4968,7 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "typing_answer",
-    "prompt": "Ketik romaji Hepburn untuk karakter hiragana え:",
+    "prompt": "Ketik romaji Hepburn untuk karakter katakana ン dalam kata パン (roti):",
     "options": null,
     "context": null,
     "difficulty": "medium",
@@ -4976,13 +4976,13 @@
     "isScorable": true,
     "romajiIsContent": true,
     "status": "published",
-    "correctAnswer": "e",
+    "correctAnswer": "n",
     "acceptedAnswers": [
-      "e"
+      "n"
     ],
     "acceptedOrders": null,
-    "explanation": "え dalam romaji Hepburn adalah \"e\".",
-    "contentHash": "420aa765f4e5c7014fea7dbf70648232ec366dff4c34b120d8219de389fff9b0"
+    "explanation": "Karakter ン dalam kata パン dibaca \"n\".",
+    "contentHash": "e6278ae7d38bf00cbf1ceb31acd76039d28d921b7b81380de2832599c1cdd1e9"
   },
   {
     "contentKey": "QST-WS-0218",
@@ -4990,17 +4990,17 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "matching",
-    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "prompt": "Pasangkan karakter katakana di kiri dengan bacaan romaji yang benar di kanan:",
     "options": {
       "left": [
-        "あ",
-        "い",
-        "う"
+        "シ",
+        "ツ",
+        "ソ"
       ],
       "right": [
-        "u",
-        "i",
-        "a"
+        "tsu",
+        "so",
+        "shi"
       ]
     },
     "context": null,
@@ -5010,13 +5010,2874 @@
     "romajiIsContent": false,
     "status": "published",
     "correctAnswer": {
-      "あ": "a",
-      "い": "i",
-      "う": "u"
+      "シ": "shi",
+      "ツ": "tsu",
+      "ソ": "so"
     },
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "あ = a, い = i, う = u",
-    "contentHash": "b11707c28d6898cc694d73afb207ad8673f0b328a8913fd2ade91342ec06c63e"
+    "explanation": "シ = shi, ツ = tsu, ソ = so",
+    "contentHash": "5f6459374a31351c85d01557a2a142524c6b02a7d26c1856cc202d2d8cf243ee"
+  },
+  {
+    "contentKey": "QST-WS-0219",
+    "lessonId": "LES-WS-001",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana コ dalam kata コーヒー (kopi):",
+    "options": [
+      "ka",
+      "ko",
+      "ki",
+      "ku"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ko",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter コ dalam kata コーヒー dibaca \"ko\".",
+    "contentHash": "b9aeea710f6d4595ecad14ce296a241c6d7f6410bfda48be05fb9b6d1e646d00"
+  },
+  {
+    "contentKey": "QST-WS-0220",
+    "lessonId": "LES-WS-001",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Sistem tulisan mana yang paling sering dipakai untuk kata serapan seperti コーヒー (kopi)?",
+    "options": [
+      "hiragana",
+      "katakana",
+      "kanji",
+      "romaji"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "katakana",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Kata serapan seperti コーヒー ditulis dengan katakana.",
+    "contentHash": "ee327dbcb91f2ee689300d70255e17245bda3fb6a054210c9d19d872672a035d"
+  },
+  {
+    "contentKey": "QST-WS-0221",
+    "lessonId": "LES-WS-001",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Romaji adalah huruf Latin yang dipakai sebagai alat bantu dan bukan sistem tulisan asli Jepang.",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Romaji hanya berfungsi sebagai jembatan bantu; sistem tulisan Jepang adalah hiragana, katakana, dan kanji.",
+    "contentHash": "c42cc2038a73edc3537bb94bcef193827a6ccfb1f8132838c6e59d6fde6b0180"
+  },
+  {
+    "contentKey": "QST-WS-0222",
+    "lessonId": "LES-WS-001",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk kata コーヒー (kopi):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "kōhī",
+    "acceptedAnswers": [
+      "kōhī",
+      "kohi"
+    ],
+    "acceptedOrders": null,
+    "explanation": "コーヒー dalam romaji Hepburn adalah \"kōhī\".",
+    "contentHash": "1e0d491e192197bb2fdbde7edb93422f94362d1d3a8520b948b9d640d2e954b2"
+  },
+  {
+    "contentKey": "QST-WS-0223",
+    "lessonId": "LES-WS-001",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan sistem tulisan Jepang di kiri dengan fungsi utamanya di kanan:",
+    "options": {
+      "left": [
+        "ひらがな",
+        "カタカナ",
+        "漢字"
+      ],
+      "right": [
+        "kata serapan dan nama asing",
+        "karakter bermakna untuk kata inti",
+        "kata asli Jepang, partikel, dan akhiran"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ひらがな": "kata asli Jepang, partikel, dan akhiran",
+      "カタカナ": "kata serapan dan nama asing",
+      "漢字": "karakter bermakna untuk kata inti"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ひらがな = kata asli Jepang, partikel, dan akhiran, カタカナ = kata serapan dan nama asing, 漢字 = karakter bermakna untuk kata inti",
+    "contentHash": "64f1b9cb4aa7a447b5d7dbb44fb92060e89d495544cf00f7539567b0dbc71025"
+  },
+  {
+    "contentKey": "QST-WS-0224",
+    "lessonId": "LES-WS-002",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana お dalam kata おかね (uang):",
+    "options": [
+      "o",
+      "i",
+      "u",
+      "e"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "o",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter お dalam kata おかね dibaca \"o\".",
+    "contentHash": "939dd94961e2c15a5e910b50fdce6bbb5149d3b4665c7d37860b84c287d06444"
+  },
+  {
+    "contentKey": "QST-WS-0225",
+    "lessonId": "LES-WS-002",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"u\" seperti pada awal kata うみ (laut)?",
+    "options": [
+      "え",
+      "う",
+      "お",
+      "あ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "う",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"u\" pada awal kata うみ ditulis dengan う.",
+    "contentHash": "82c2e55d4575fa4b439faac2fc7e4bb5236d62ab4155d75d869ab8327323ce80"
+  },
+  {
+    "contentKey": "QST-WS-0226",
+    "lessonId": "LES-WS-002",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana い dalam kata いぬ (anjing) dibaca \"i\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter い memang dibaca \"i\".",
+    "contentHash": "ba98f629ddd9753afdb16e67bfd4e2d87f882ebaffde2ab66409ec6485776b3a"
+  },
+  {
+    "contentKey": "QST-WS-0227",
+    "lessonId": "LES-WS-002",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi あ pada awal kata あめ (hujan):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "a",
+    "acceptedAnswers": [
+      "a"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata あめ adalah あ yang dalam romaji Hepburn ditulis \"a\".",
+    "contentHash": "788a864c2db007266d30d49773220bfb95d6f2b5b408e6c3bc820d1619876191"
+  },
+  {
+    "contentKey": "QST-WS-0228",
+    "lessonId": "LES-WS-002",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "う",
+        "え",
+        "お"
+      ],
+      "right": [
+        "e",
+        "o",
+        "u"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "う": "u",
+      "え": "e",
+      "お": "o"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "う = u, え = e, お = o",
+    "contentHash": "43a3262d8307fbf921b4256a05df4f40fd69faa9fbc5e46a2354b434500d4dec"
+  },
+  {
+    "contentKey": "QST-WS-0229",
+    "lessonId": "LES-WS-003",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana こ dalam kata こえ (suara):",
+    "options": [
+      "ko",
+      "ki",
+      "ku",
+      "ke"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ko",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter こ dalam kata こえ dibaca \"ko\".",
+    "contentHash": "82f4e3aa216f6de3ee4ab318128f3ea4f6a5ea4ff047aa6e58d52b32a760cb50"
+  },
+  {
+    "contentKey": "QST-WS-0230",
+    "lessonId": "LES-WS-003",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"ku\" seperti pada awal kata くるま (mobil)?",
+    "options": [
+      "け",
+      "く",
+      "こ",
+      "か"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "く",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"ku\" pada awal kata くるま ditulis dengan く.",
+    "contentHash": "e7a8983983f4b55a3d394f93a731ad113fdb89e65fae585ef081642709e7826b"
+  },
+  {
+    "contentKey": "QST-WS-0231",
+    "lessonId": "LES-WS-003",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana き dalam kata き (pohon) dibaca \"ku\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter き dibaca \"ki\", bukan \"ku\".",
+    "contentHash": "ddfa3851de1f40a487596a8262657f521c35de60cf6683d872dc103a9caba100"
+  },
+  {
+    "contentKey": "QST-WS-0232",
+    "lessonId": "LES-WS-003",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi か pada awal kata かさ (payung):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ka",
+    "acceptedAnswers": [
+      "ka"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata かさ adalah か yang dalam romaji Hepburn ditulis \"ka\".",
+    "contentHash": "dd896956123d410f1dc27c71adb1f7b5f8e3121326d2fcc2712720e67e9ae688"
+  },
+  {
+    "contentKey": "QST-WS-0233",
+    "lessonId": "LES-WS-003",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "く",
+        "け",
+        "こ"
+      ],
+      "right": [
+        "ke",
+        "ko",
+        "ku"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "く": "ku",
+      "け": "ke",
+      "こ": "ko"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "く = ku, け = ke, こ = ko",
+    "contentHash": "81511e1f795f617818228693cc845c978ec736132f93c27b9e73e7040a98861f"
+  },
+  {
+    "contentKey": "QST-WS-0234",
+    "lessonId": "LES-WS-004",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana そ dalam kata そら (langit):",
+    "options": [
+      "so",
+      "shi",
+      "su",
+      "se"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "so",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter そ dalam kata そら dibaca \"so\".",
+    "contentHash": "e184e82b2cd95b5d937d8f6ee8cb264536fe34eeb84da0a9a391f021e9878690"
+  },
+  {
+    "contentKey": "QST-WS-0235",
+    "lessonId": "LES-WS-004",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"su\" seperti pada awal kata すし (sushi)?",
+    "options": [
+      "せ",
+      "す",
+      "そ",
+      "さ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "す",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"su\" pada awal kata すし ditulis dengan す.",
+    "contentHash": "8f6781c576a9a3c6f6c8779810d7fc4bb242e3191a6bbdc7f7fd53bd86d5541e"
+  },
+  {
+    "contentKey": "QST-WS-0236",
+    "lessonId": "LES-WS-004",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana し dalam kata しお (garam) dibaca \"shi\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter し memang dibaca \"shi\".",
+    "contentHash": "d08438e9a72c71bce61a9dfbb59cbb60ba0999245d7ca932f78f739e2139e660"
+  },
+  {
+    "contentKey": "QST-WS-0237",
+    "lessonId": "LES-WS-004",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi さ pada awal kata さかな (ikan):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "sa",
+    "acceptedAnswers": [
+      "sa"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata さかな adalah さ yang dalam romaji Hepburn ditulis \"sa\".",
+    "contentHash": "e64a6460e44412f409e7bc814221a80f0fc273caf723f889675746c9f969e42c"
+  },
+  {
+    "contentKey": "QST-WS-0238",
+    "lessonId": "LES-WS-004",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "す",
+        "せ",
+        "そ"
+      ],
+      "right": [
+        "se",
+        "so",
+        "su"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "す": "su",
+      "せ": "se",
+      "そ": "so"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "す = su, せ = se, そ = so",
+    "contentHash": "46373c10c6b5a8e481beadae96f0166d1369b26b8c641cff760e0021d28797bd"
+  },
+  {
+    "contentKey": "QST-WS-0239",
+    "lessonId": "LES-WS-005",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana と dalam kata とり (burung):",
+    "options": [
+      "to",
+      "chi",
+      "tsu",
+      "te"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "to",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter と dalam kata とり dibaca \"to\".",
+    "contentHash": "c243d31eaf2492da79abe6a02edadd67c8596ec886a5a49740befb9964748fe1"
+  },
+  {
+    "contentKey": "QST-WS-0240",
+    "lessonId": "LES-WS-005",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"tsu\" seperti pada awal kata つくえ (meja)?",
+    "options": [
+      "て",
+      "つ",
+      "と",
+      "た"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "つ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"tsu\" pada awal kata つくえ ditulis dengan つ.",
+    "contentHash": "b5d04c018e2cf2d181066ccb914943102a5452266983538b44eae8202c33ca09"
+  },
+  {
+    "contentKey": "QST-WS-0241",
+    "lessonId": "LES-WS-005",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana ち dalam kata ちかい (dekat) dibaca \"tsu\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter ち dibaca \"chi\", bukan \"tsu\".",
+    "contentHash": "62338dab13d21820ea411b91fc436b8c5fc407ad2248203b2d718b75bf70adfb"
+  },
+  {
+    "contentKey": "QST-WS-0242",
+    "lessonId": "LES-WS-005",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi た pada awal kata たまご (telur):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ta",
+    "acceptedAnswers": [
+      "ta"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata たまご adalah た yang dalam romaji Hepburn ditulis \"ta\".",
+    "contentHash": "55f01cd486276f1bd8a96f1dc307bdb215b19c58af88f1fcc31677b22b9c6b1d"
+  },
+  {
+    "contentKey": "QST-WS-0243",
+    "lessonId": "LES-WS-005",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "つ",
+        "て",
+        "と"
+      ],
+      "right": [
+        "te",
+        "to",
+        "tsu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "つ": "tsu",
+      "て": "te",
+      "と": "to"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "つ = tsu, て = te, と = to",
+    "contentHash": "efb6a662d2b69a6e1ae72fd827a0f8ffc5da25fb780786de90c154986d7bc69c"
+  },
+  {
+    "contentKey": "QST-WS-0244",
+    "lessonId": "LES-WS-006",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana の dalam kata のり (rumput laut):",
+    "options": [
+      "no",
+      "ni",
+      "nu",
+      "ne"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "no",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter の dalam kata のり dibaca \"no\".",
+    "contentHash": "f052da1d68ae3d2567f6c9165637e82a5fe5945719f13c2cda4fe644bfcc92f1"
+  },
+  {
+    "contentKey": "QST-WS-0245",
+    "lessonId": "LES-WS-006",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"nu\" seperti pada awal kata ぬの (kain)?",
+    "options": [
+      "ね",
+      "ぬ",
+      "の",
+      "な"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ぬ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"nu\" pada awal kata ぬの ditulis dengan ぬ.",
+    "contentHash": "14edba17aefcb62f08b96c24a2e0b9b1772feaba5dcdf39682c5c2c4a6fe60f3"
+  },
+  {
+    "contentKey": "QST-WS-0246",
+    "lessonId": "LES-WS-006",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana に dalam kata にく (daging) dibaca \"ni\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter に memang dibaca \"ni\".",
+    "contentHash": "536d625e63084c123546cb134ea4fabea22c880e8ceb5ef1facdff739ebe7477"
+  },
+  {
+    "contentKey": "QST-WS-0247",
+    "lessonId": "LES-WS-006",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi な pada awal kata なつ (musim panas):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "na",
+    "acceptedAnswers": [
+      "na"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata なつ adalah な yang dalam romaji Hepburn ditulis \"na\".",
+    "contentHash": "f4d9e24695f80c6831e33d2500d9debdc15eb50a5cc9e069faeb87933c4ec70e"
+  },
+  {
+    "contentKey": "QST-WS-0248",
+    "lessonId": "LES-WS-006",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ぬ",
+        "ね",
+        "の"
+      ],
+      "right": [
+        "ne",
+        "no",
+        "nu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ぬ": "nu",
+      "ね": "ne",
+      "の": "no"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ぬ = nu, ね = ne, の = no",
+    "contentHash": "6587913c6732409716611db4f942d874f3a9587b8a1cd4377b19f5066fbe084f"
+  },
+  {
+    "contentKey": "QST-WS-0249",
+    "lessonId": "LES-WS-007",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana ほ dalam kata ほし (bintang):",
+    "options": [
+      "ho",
+      "hi",
+      "fu",
+      "he"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ho",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ほ dalam kata ほし dibaca \"ho\".",
+    "contentHash": "20f349b857fd428ea7ef6fd5b29593687566d5f133bfd792d9a5cbb41f08be61"
+  },
+  {
+    "contentKey": "QST-WS-0250",
+    "lessonId": "LES-WS-007",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"fu\" seperti pada awal kata ふね (kapal)?",
+    "options": [
+      "へ",
+      "ふ",
+      "ほ",
+      "は"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ふ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"fu\" pada awal kata ふね ditulis dengan ふ.",
+    "contentHash": "e87cd7c49c5a21b473c3b5f98150fbe121a01d97ae78d4ba942911804581fbf4"
+  },
+  {
+    "contentKey": "QST-WS-0251",
+    "lessonId": "LES-WS-007",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana ひ dalam kata ひと (orang) dibaca \"fu\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter ひ dibaca \"hi\", bukan \"fu\".",
+    "contentHash": "d9883f190cb595dee8857a37b42e24e29265314a8a85fbfaf8b2186a8ed7fc0f"
+  },
+  {
+    "contentKey": "QST-WS-0252",
+    "lessonId": "LES-WS-007",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi は pada awal kata はな (bunga):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ha",
+    "acceptedAnswers": [
+      "ha"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata はな adalah は yang dalam romaji Hepburn ditulis \"ha\".",
+    "contentHash": "b8e04aac4063e9f080a7b7d4f094475a8ed36b13dde1cb90e1ce35af68c20ed8"
+  },
+  {
+    "contentKey": "QST-WS-0253",
+    "lessonId": "LES-WS-007",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ふ",
+        "へ",
+        "ほ"
+      ],
+      "right": [
+        "he",
+        "ho",
+        "fu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ふ": "fu",
+      "へ": "he",
+      "ほ": "ho"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ふ = fu, へ = he, ほ = ho",
+    "contentHash": "b3ad8fa24fbab46131b7a63c897b309396ccc2af6d63445034f5b298c722b23c"
+  },
+  {
+    "contentKey": "QST-WS-0254",
+    "lessonId": "LES-WS-008",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana も dalam kata もり (hutan):",
+    "options": [
+      "mo",
+      "mi",
+      "mu",
+      "me"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "mo",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter も dalam kata もり dibaca \"mo\".",
+    "contentHash": "2f32f8997829396571a98d34645afb074a75d46fa18a77c631c1a07296deb78c"
+  },
+  {
+    "contentKey": "QST-WS-0255",
+    "lessonId": "LES-WS-008",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"mu\" seperti pada awal kata むし (serangga)?",
+    "options": [
+      "め",
+      "む",
+      "も",
+      "ま"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "む",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"mu\" pada awal kata むし ditulis dengan む.",
+    "contentHash": "9aa4304f8a642646f8af7b26ae93a7079cbc36324efc9971859540af3151304b"
+  },
+  {
+    "contentKey": "QST-WS-0256",
+    "lessonId": "LES-WS-008",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana み dalam kata みず (air) dibaca \"mi\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter み memang dibaca \"mi\".",
+    "contentHash": "f7d71d8281442c23cada128f05a37e299024f0d51f6762c371b9bb25dccecb53"
+  },
+  {
+    "contentKey": "QST-WS-0257",
+    "lessonId": "LES-WS-008",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi ま pada awal kata まど (jendela):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ma",
+    "acceptedAnswers": [
+      "ma"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata まど adalah ま yang dalam romaji Hepburn ditulis \"ma\".",
+    "contentHash": "8c7644cae2235b89971d830559d1e58c2e82ac2bf5023c12b77f3f750ef50d78"
+  },
+  {
+    "contentKey": "QST-WS-0258",
+    "lessonId": "LES-WS-008",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "む",
+        "め",
+        "も"
+      ],
+      "right": [
+        "me",
+        "mo",
+        "mu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "む": "mu",
+      "め": "me",
+      "も": "mo"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "む = mu, め = me, も = mo",
+    "contentHash": "cb3aad83a2fac48a1ee972e17fabab1450f04f9eb6f4b7d8eea38c9afa50cdc9"
+  },
+  {
+    "contentKey": "QST-WS-0259",
+    "lessonId": "LES-WS-009",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana り dalam kata りんご (apel):",
+    "options": [
+      "ri",
+      "yu",
+      "yo",
+      "ra"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ri",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter り dalam kata りんご dibaca \"ri\".",
+    "contentHash": "ee1f805e36441209a3fde9c637682178962a4e5aef3c9e74b53ef24d6f4ff8fb"
+  },
+  {
+    "contentKey": "QST-WS-0260",
+    "lessonId": "LES-WS-009",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"yo\" seperti pada awal kata よる (malam)?",
+    "options": [
+      "ら",
+      "よ",
+      "り",
+      "る"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "よ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"yo\" pada awal kata よる ditulis dengan よ.",
+    "contentHash": "11ad450b64d8c2fd0d51fff356434b140d147679080e92767c524dea5d2ad11f"
+  },
+  {
+    "contentKey": "QST-WS-0261",
+    "lessonId": "LES-WS-009",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana ゆ dalam kata ゆき (salju) dibaca \"yo\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter ゆ dibaca \"yu\", bukan \"yo\".",
+    "contentHash": "4fd20734b7e7e2f6bca52d096774fd04b6303b67527d595c92b40d8f729ced8b"
+  },
+  {
+    "contentKey": "QST-WS-0262",
+    "lessonId": "LES-WS-009",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi や pada awal kata やま (gunung):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ya",
+    "acceptedAnswers": [
+      "ya"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata やま adalah や yang dalam romaji Hepburn ditulis \"ya\".",
+    "contentHash": "ebb708070661b582a95ff26fab6ae50f17f8020dbe4654184bd31767e6d464d9"
+  },
+  {
+    "contentKey": "QST-WS-0263",
+    "lessonId": "LES-WS-009",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "よ",
+        "ら",
+        "り"
+      ],
+      "right": [
+        "ra",
+        "ri",
+        "yo"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "よ": "yo",
+      "ら": "ra",
+      "り": "ri"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "よ = yo, ら = ra, り = ri",
+    "contentHash": "404d4f4825be466bd2b4d4ec1e24792e366d3811a9a3a16fbd1cf966f2c97ce1"
+  },
+  {
+    "contentKey": "QST-WS-0264",
+    "lessonId": "LES-WS-010",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana ん pada akhir kata ほん (buku):",
+    "options": [
+      "n",
+      "wa",
+      "o",
+      "mu"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "n",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ん pada akhir kata ほん dibaca \"n\".",
+    "contentHash": "e113baf3175d359da3dcc6004c63021c5633d68c1e28a97b8c12e5c6a0973a7f"
+  },
+  {
+    "contentKey": "QST-WS-0265",
+    "lessonId": "LES-WS-010",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"wa\" seperti pada awal kata わたし (saya)?",
+    "options": [
+      "を",
+      "ん",
+      "わ",
+      "は"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "わ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"wa\" pada awal kata わたし ditulis dengan わ.",
+    "contentHash": "9f428802ee0be9ec8223b652faa1de698522890383261f2888f0503de2265513"
+  },
+  {
+    "contentKey": "QST-WS-0266",
+    "lessonId": "LES-WS-010",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Sebagai partikel objek, karakter を dibaca \"o\" dalam kalimat みずを のみます。",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Partikel を dibaca \"o\", bukan \"wo\", dalam pelafalan standar.",
+    "contentHash": "9b6c37a66185c10e1e1e99af637614f002e39c739046fd00840e3810c141d9f5"
+  },
+  {
+    "contentKey": "QST-WS-0267",
+    "lessonId": "LES-WS-010",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk partikel を dalam kalimat みずを のみます。:",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "o",
+    "acceptedAnswers": [
+      "o"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Partikel を dalam kalimat tersebut dibaca \"o\".",
+    "contentHash": "e7d69570b4ce28bbe92eaec1b326877b595ddf0724af3a3045461e310d584735"
+  },
+  {
+    "contentKey": "QST-WS-0268",
+    "lessonId": "LES-WS-010",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana berikut dengan bacaan romajinya:",
+    "options": {
+      "left": [
+        "わ",
+        "を",
+        "ん"
+      ],
+      "right": [
+        "o",
+        "n",
+        "wa"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "わ": "wa",
+      "を": "o",
+      "ん": "n"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "わ = wa, を = o, ん = n",
+    "contentHash": "d3cc98802526783674714019cf50cd3220f1748644a3d54e829d00e046bd596d"
+  },
+  {
+    "contentKey": "QST-WS-0269",
+    "lessonId": "LES-WS-011",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana ど dalam kata どこ (di mana):",
+    "options": [
+      "do",
+      "da",
+      "de",
+      "to"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "do",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ど dalam kata どこ dibaca \"do\".",
+    "contentHash": "3870b76bfc28b09b94e754c414f3c6a798695c500e10d17cf293e79cfd9cce02"
+  },
+  {
+    "contentKey": "QST-WS-0270",
+    "lessonId": "LES-WS-011",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"bu\" seperti pada kata ぶた (babi)?",
+    "options": [
+      "ぼ",
+      "ぶ",
+      "ぷ",
+      "む"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ぶ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"bu\" ditulis dengan ぶ, yaitu ふ dengan dakuten.",
+    "contentHash": "f04b95ebbecaba9e98d673d14011af224b72c24787ed6c0a4edc69d7bd0cf187"
+  },
+  {
+    "contentKey": "QST-WS-0271",
+    "lessonId": "LES-WS-011",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana ば dalam kata かばん (tas) dibaca \"ba\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ば adalah は dengan dakuten dan dibaca \"ba\".",
+    "contentHash": "1e5e28c75d63c8c0a9d0c700f22226a3703bb9ca573feb7d4f23733284f50042"
+  },
+  {
+    "contentKey": "QST-WS-0272",
+    "lessonId": "LES-WS-011",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk karakter hiragana ぜ dalam kata かぜ (angin):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ze",
+    "acceptedAnswers": [
+      "ze"
+    ],
+    "acceptedOrders": null,
+    "explanation": "ぜ dalam romaji Hepburn adalah \"ze\".",
+    "contentHash": "b2e2ec2c7b56ba09a5f6f41302fabb26d4bb0d81b64c7bf5a260916b5ebb3e16"
+  },
+  {
+    "contentKey": "QST-WS-0273",
+    "lessonId": "LES-WS-011",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana dakuten di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "だ",
+        "で",
+        "ど"
+      ],
+      "right": [
+        "de",
+        "do",
+        "da"
+      ]
+    },
+    "context": null,
+    "difficulty": "hard",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "だ": "da",
+      "で": "de",
+      "ど": "do"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "だ = da, で = de, ど = do",
+    "contentHash": "030078816f78b078ccb187fc66ceb103a11978c9562dc36f1e6c3abbd8757d92"
+  },
+  {
+    "contentKey": "QST-WS-0274",
+    "lessonId": "LES-WS-012",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana ぽ dalam kata ぽかぽか (hangat nyaman):",
+    "options": [
+      "po",
+      "pi",
+      "pu",
+      "pe"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "po",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ぽ dalam kata ぽかぽか dibaca \"po\".",
+    "contentHash": "8c9c548e5d7fbb15095c5e41fcad25d8bb297c2065c751a28cc283e2ae3d1f1f"
+  },
+  {
+    "contentKey": "QST-WS-0275",
+    "lessonId": "LES-WS-012",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"pu\" seperti pada awal kata ぷりん (puding)?",
+    "options": [
+      "ぺ",
+      "ぷ",
+      "ぽ",
+      "ぱ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ぷ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"pu\" pada awal kata ぷりん ditulis dengan ぷ.",
+    "contentHash": "4141ffa65857bc0dddd519cfad6a9723a36413aa3553964a9e3e81f1f0e782b4"
+  },
+  {
+    "contentKey": "QST-WS-0276",
+    "lessonId": "LES-WS-012",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana ぴ dalam kata ぴかぴか (berkilau) dibaca \"pi\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ぴ memang dibaca \"pi\".",
+    "contentHash": "c2c9f8db1001de0d510022e07d821df234b92b500a4d11f9a9a941ab0d787fbd"
+  },
+  {
+    "contentKey": "QST-WS-0277",
+    "lessonId": "LES-WS-012",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi ぱ pada awal kata ぱくぱく (mengunyah (tiruan bunyi)):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "pa",
+    "acceptedAnswers": [
+      "pa"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata ぱくぱく adalah ぱ yang dalam romaji Hepburn ditulis \"pa\".",
+    "contentHash": "a555b1f383c4749cf228ab37b8231c892f90ade4a47157bc4938f9d7f73e2073"
+  },
+  {
+    "contentKey": "QST-WS-0278",
+    "lessonId": "LES-WS-012",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ぷ",
+        "ぺ",
+        "ぽ"
+      ],
+      "right": [
+        "pe",
+        "po",
+        "pu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ぷ": "pu",
+      "ぺ": "pe",
+      "ぽ": "po"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ぷ = pu, ぺ = pe, ぽ = po",
+    "contentHash": "6b8d685a530a9a30ee2dccbcfe921d14aaa8c9907220614720ebd2aa2ff2842d"
+  },
+  {
+    "contentKey": "QST-WS-0279",
+    "lessonId": "LES-WS-013",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Kata manakah yang mengandung vokal panjang dan dibaca \"yūki\" (keberanian)?",
+    "options": [
+      "ゆき",
+      "ゆうき",
+      "ゆっき",
+      "ゆーき"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ゆうき",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Kata ゆうき (yūki, keberanian) mengandung vokal panjang ū yang ditulis dengan う.",
+    "contentHash": "0489ff64b7bb1b4a0dd880ed2cfe1569925e3a4769cbd83cdf5009a689728c41"
+  },
+  {
+    "contentKey": "QST-WS-0280",
+    "lessonId": "LES-WS-013",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Kata manakah yang dibaca \"zasshi\" (majalah)?",
+    "options": [
+      "ざし",
+      "ざーし",
+      "ざっし",
+      "ざっち"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ざっし",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Kata ざっし (zasshi, majalah) mengandung sokuon っ yang menggandakan bunyi s berikutnya.",
+    "contentHash": "d131f824cb602459c4ee6a92c57d97226ee985590fbcaa5c9e32292d3efd549c"
+  },
+  {
+    "contentKey": "QST-WS-0281",
+    "lessonId": "LES-WS-013",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Vokal panjang pada kata おかあさん (ibu) membuat bunyi \"a\" menjadi dua ketukan.",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Pada おかあさん, bunyi a pada かあ dilafalkan panjang selama dua ketukan.",
+    "contentHash": "20e47d2e8c0dd36277179acefd99464be066ee521a76e1e385eeedecd74f64dd"
+  },
+  {
+    "contentKey": "QST-WS-0282",
+    "lessonId": "LES-WS-013",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk kata ちょっと (sebentar / sedikit):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "chotto",
+    "acceptedAnswers": [
+      "chotto"
+    ],
+    "acceptedOrders": null,
+    "explanation": "ちょっと dalam romaji Hepburn adalah \"chotto\".",
+    "contentHash": "b228dfd3c7e6a88c1e46cf220f4d43c47511a4d6e88723748b39b10c4610a4a0"
+  },
+  {
+    "contentKey": "QST-WS-0283",
+    "lessonId": "LES-WS-013",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan kata hiragana berikut dengan bacaan romajinya:",
+    "options": {
+      "left": [
+        "おかあさん",
+        "せんせい",
+        "ゆうき"
+      ],
+      "right": [
+        "sensei",
+        "yūki",
+        "okāsan"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "おかあさん": "okāsan",
+      "せんせい": "sensei",
+      "ゆうき": "yūki"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "おかあさん = okāsan, せんせい = sensei, ゆうき = yūki",
+    "contentHash": "ad5f99b2f369064b2ed93696811063bcedffb62ed450ccf263f9f54d1dcf7752"
+  },
+  {
+    "contentKey": "QST-WS-0284",
+    "lessonId": "LES-WS-014",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana ひょ dalam kata ひょう (tabel/daftar):",
+    "options": [
+      "hyo",
+      "kyu",
+      "kyo",
+      "sha"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "hyo",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ひょ dalam kata ひょう dibaca \"hyo\".",
+    "contentHash": "8fd51c30f766627ef759f9d99502a600cca71f2ba37c5ee50c92fbaea2e56c56"
+  },
+  {
+    "contentKey": "QST-WS-0285",
+    "lessonId": "LES-WS-014",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang berbunyi \"hya\" seperti pada awal kata ひゃく (seratus)?",
+    "options": [
+      "きょ",
+      "ひゃ",
+      "しゃ",
+      "しゅ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ひゃ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"hya\" pada awal kata ひゃく ditulis dengan ひゃ.",
+    "contentHash": "b9726626e348f29d2251841d5123dfd22c9c4ddff3e2d312c87296ef0723f072"
+  },
+  {
+    "contentKey": "QST-WS-0286",
+    "lessonId": "LES-WS-014",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter hiragana にょ dalam kata にょうぼう (istri (kata akrab/kuno)) dibaca \"nyo\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter にょ memang dibaca \"nyo\".",
+    "contentHash": "7380dc3f58ea55ef978716bb76e9a30c93070ad4f636bf078a198aa3bedb9852"
+  },
+  {
+    "contentKey": "QST-WS-0287",
+    "lessonId": "LES-WS-014",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi にゅ pada awal kata にゅういん (rawat inap):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "nyu",
+    "acceptedAnswers": [
+      "nyu"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata にゅういん adalah にゅ yang dalam romaji Hepburn ditulis \"nyu\".",
+    "contentHash": "bcb8b98850ad92f8766c4b1948ad8a8f911adf05310e2f4732b902c2e89d062c"
+  },
+  {
+    "contentKey": "QST-WS-0288",
+    "lessonId": "LES-WS-014",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter hiragana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ひゃ",
+        "ひゅ",
+        "ひょ"
+      ],
+      "right": [
+        "hyu",
+        "hyo",
+        "hya"
+      ]
+    },
+    "context": null,
+    "difficulty": "hard",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ひゃ": "hya",
+      "ひゅ": "hyu",
+      "ひょ": "hyo"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ひゃ = hya, ひゅ = hyu, ひょ = hyo",
+    "contentHash": "841d574ef8b9e5c91d8febbc15b196b9f1edcb79099ced61fa12886df28438f5"
+  },
+  {
+    "contentKey": "QST-WS-0289",
+    "lessonId": "LES-WS-015",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter hiragana ぬ dalam kata ぬの (kain):",
+    "options": [
+      "nu",
+      "me",
+      "ne",
+      "mu"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "nu",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ぬ dalam kata ぬの dibaca \"nu\" dan mudah tertukar dengan め (me).",
+    "contentHash": "4b1c53665830876eb28ab6d93efdad449f14da74dba431ce8e985ffb5bb78707"
+  },
+  {
+    "contentKey": "QST-WS-0290",
+    "lessonId": "LES-WS-015",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter hiragana manakah yang sebagai partikel objek dibaca \"o\" dalam kalimat みずを のみます。?",
+    "options": [
+      "は",
+      "へ",
+      "を",
+      "お"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "を",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Partikel objek を dibaca \"o\" dalam kalimat tersebut.",
+    "contentHash": "591fcad15847bb6ed527fabc2f6ed8c91a2f01c67163756e53b6ffff4ca6261a"
+  },
+  {
+    "contentKey": "QST-WS-0291",
+    "lessonId": "LES-WS-015",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter ね dibaca \"ne\", sedangkan karakter れ dibaca \"re\", meskipun keduanya mudah tertukar.",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Pasangan ね (ne) dan れ (re) dibedakan dari bentuk lengkung dan simpulnya.",
+    "contentHash": "20a1b393e279314db4d59b7f8556764a0c41f2025f4a004f7cd7878d5b6b8763"
+  },
+  {
+    "contentKey": "QST-WS-0292",
+    "lessonId": "LES-WS-015",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk karakter hiragana ろ yang mirip dengan る:",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ro",
+    "acceptedAnswers": [
+      "ro"
+    ],
+    "acceptedOrders": null,
+    "explanation": "ろ dalam romaji Hepburn adalah \"ro\", sedangkan る dibaca \"ru\".",
+    "contentHash": "97ebfc4a9067f543c94b7c63edcf8db914fe6c6d0ab3cc84095d772b40876a79"
+  },
+  {
+    "contentKey": "QST-WS-0293",
+    "lessonId": "LES-WS-015",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan pasangan hiragana yang mudah tertukar berikut dengan bacaan romajinya:",
+    "options": {
+      "left": [
+        "ぬ",
+        "め",
+        "ね"
+      ],
+      "right": [
+        "ne",
+        "nu",
+        "me"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ぬ": "nu",
+      "め": "me",
+      "ね": "ne"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ぬ = nu, め = me, ね = ne",
+    "contentHash": "9a21730331399c6ae2fc20e133f4d0cf09531696d5f741bd684b859d7369e882"
+  },
+  {
+    "contentKey": "QST-WS-0294",
+    "lessonId": "LES-WS-016",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana ケ dalam kata ケーキ (kue):",
+    "options": [
+      "ke",
+      "ko",
+      "ki",
+      "ka"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ke",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ケ dalam kata ケーキ dibaca \"ke\".",
+    "contentHash": "ad1f506acd534c523ac00e417997f00d4d2e145a336389f4f40f55bf14a3fc1a"
+  },
+  {
+    "contentKey": "QST-WS-0295",
+    "lessonId": "LES-WS-016",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"ku\" seperti pada awal kata クラス (kelas)?",
+    "options": [
+      "ウ",
+      "ク",
+      "エ",
+      "オ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ク",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"ku\" pada awal kata クラス ditulis dengan ク.",
+    "contentHash": "a06f40f01db7256aaef574bcc51cc706a17f073c08d8605c490fcf5262d53ee9"
+  },
+  {
+    "contentKey": "QST-WS-0296",
+    "lessonId": "LES-WS-016",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana キ dalam kata キロ (kilo) dibaca \"ki\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter キ memang dibaca \"ki\".",
+    "contentHash": "fa818d90f2a446dd8773d7adba101c50920ffc624793c4140f05e5d16181787e"
+  },
+  {
+    "contentKey": "QST-WS-0297",
+    "lessonId": "LES-WS-016",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi カ pada awal kata カメラ (kamera):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ka",
+    "acceptedAnswers": [
+      "ka"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata カメラ adalah カ yang dalam romaji Hepburn ditulis \"ka\".",
+    "contentHash": "7f89df2f078ada219e18859825f837e2579749eb8fc20099f71ae71b2f1fdaf0"
+  },
+  {
+    "contentKey": "QST-WS-0298",
+    "lessonId": "LES-WS-016",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ク",
+        "ケ",
+        "コ"
+      ],
+      "right": [
+        "ke",
+        "ko",
+        "ku"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ク": "ku",
+      "ケ": "ke",
+      "コ": "ko"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ク = ku, ケ = ke, コ = ko",
+    "contentHash": "873f013165271c15854681e1b9fee3f03b94eb9907655b573158469f06a6df1c"
+  },
+  {
+    "contentKey": "QST-WS-0299",
+    "lessonId": "LES-WS-017",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana ト dalam kata トイレ (toilet):",
+    "options": [
+      "to",
+      "shi",
+      "su",
+      "se"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "to",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ト dalam kata トイレ dibaca \"to\".",
+    "contentHash": "2f39490e5d1dc0a5fcb0400dc2c40e94a5c5e29a9e0fd2fa386a597397fc97d3"
+  },
+  {
+    "contentKey": "QST-WS-0300",
+    "lessonId": "LES-WS-017",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"tsu\" seperti pada awal kata ツアー (tur wisata)?",
+    "options": [
+      "ス",
+      "ツ",
+      "セ",
+      "ソ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ツ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"tsu\" pada awal kata ツアー ditulis dengan ツ.",
+    "contentHash": "a26c057b591d802ab4b614a22c4ec9fd3a5ed43d86271a0f11a926b6ab707da1"
+  },
+  {
+    "contentKey": "QST-WS-0301",
+    "lessonId": "LES-WS-017",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana チ dalam kata チーズ (keju) dibaca \"tsu\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter チ dibaca \"chi\", bukan \"tsu\".",
+    "contentHash": "799165c33c099d2ff6948f97be15993cd6faad36c863089271a5ce269205862e"
+  },
+  {
+    "contentKey": "QST-WS-0302",
+    "lessonId": "LES-WS-017",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi タ pada awal kata タクシー (taksi):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ta",
+    "acceptedAnswers": [
+      "ta"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata タクシー adalah タ yang dalam romaji Hepburn ditulis \"ta\".",
+    "contentHash": "922f6a27da4e399f35c4947cfad89f6c662a5b7b9a6d4df0cfb4c02bc2d714e2"
+  },
+  {
+    "contentKey": "QST-WS-0303",
+    "lessonId": "LES-WS-017",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ツ",
+        "テ",
+        "ト"
+      ],
+      "right": [
+        "te",
+        "to",
+        "tsu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ツ": "tsu",
+      "テ": "te",
+      "ト": "to"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ツ = tsu, テ = te, ト = to",
+    "contentHash": "c445edc9d907fe0b15cda1fff194d8c82c5a61bbdbdaef54c6395cd59e77fa2d"
+  },
+  {
+    "contentKey": "QST-WS-0304",
+    "lessonId": "LES-WS-018",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana モ dalam kata モデル (model):",
+    "options": [
+      "mo",
+      "hi",
+      "fu",
+      "he"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "mo",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter モ dalam kata モデル dibaca \"mo\".",
+    "contentHash": "2d9aeb1ace3fd2b0489254611af1df7d9876fa129257a48cf6f61516ef23ddfd"
+  },
+  {
+    "contentKey": "QST-WS-0305",
+    "lessonId": "LES-WS-018",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"mu\"?",
+    "options": [
+      "フ",
+      "ム",
+      "ヘ",
+      "ホ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ム",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"mu\" ditulis dengan ム.",
+    "contentHash": "ba4053fd9bbeb215dd4fd8cda48dd993037ebdc7e0395d55e68bda18f7d135a3"
+  },
+  {
+    "contentKey": "QST-WS-0306",
+    "lessonId": "LES-WS-018",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana ミ dalam kata ミルク (susu) dibaca \"mi\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ミ memang dibaca \"mi\".",
+    "contentHash": "b9ec2a9874af38667c666b96e8e64ea28d891aaf7f72eae0daf4b14316bd1f22"
+  },
+  {
+    "contentKey": "QST-WS-0307",
+    "lessonId": "LES-WS-018",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi マ pada awal kata マスク (masker):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ma",
+    "acceptedAnswers": [
+      "ma"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata マスク adalah マ yang dalam romaji Hepburn ditulis \"ma\".",
+    "contentHash": "cd6e68089b8e97e47b48c9dbce91099d1d69561867baf496d1f85d3c4fc8c97d"
+  },
+  {
+    "contentKey": "QST-WS-0308",
+    "lessonId": "LES-WS-018",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ム",
+        "メ",
+        "モ"
+      ],
+      "right": [
+        "me",
+        "mo",
+        "mu"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ム": "mu",
+      "メ": "me",
+      "モ": "mo"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ム = mu, メ = me, モ = mo",
+    "contentHash": "21d1112456fe5488596f3b08c55d1e10583638755e85c6956249a7bf73c3626f"
+  },
+  {
+    "contentKey": "QST-WS-0309",
+    "lessonId": "LES-WS-019",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana berikut: ヲ",
+    "options": [
+      "o",
+      "yu",
+      "yo",
+      "ra"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "o",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ヲ (katakana) dibaca \"o\".",
+    "contentHash": "c9f1862a94f585c9e3088d6125a38d000c4b2a39fefce1b1f101cf6e327c4cd4"
+  },
+  {
+    "contentKey": "QST-WS-0310",
+    "lessonId": "LES-WS-019",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"ro\" seperti pada awal kata ロボット (robot)?",
+    "options": [
+      "ヨ",
+      "ロ",
+      "ラ",
+      "リ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ロ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"ro\" pada awal kata ロボット ditulis dengan ロ.",
+    "contentHash": "0c43d731ac74fd8927fbe02a5f7342c057d5a2d6a725e813935ebd53a89baa94"
+  },
+  {
+    "contentKey": "QST-WS-0311",
+    "lessonId": "LES-WS-019",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana レ dalam kata レモン (lemon) dibaca \"ro\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter レ dibaca \"re\", bukan \"ro\".",
+    "contentHash": "ba906acdcd432d95e588a1195cc559cd94d6c89e7eeb93286d4d897975f5a200"
+  },
+  {
+    "contentKey": "QST-WS-0312",
+    "lessonId": "LES-WS-019",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi ル pada awal kata ルール (aturan):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ru",
+    "acceptedAnswers": [
+      "ru"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata ルール adalah ル yang dalam romaji Hepburn ditulis \"ru\".",
+    "contentHash": "18cbebca6e93c8207e8c21a6bb4cd1b53d4c68fb776a1c58455dad884c8f61aa"
+  },
+  {
+    "contentKey": "QST-WS-0313",
+    "lessonId": "LES-WS-019",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ロ",
+        "ワ",
+        "ヲ"
+      ],
+      "right": [
+        "wa",
+        "o",
+        "ro"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ロ": "ro",
+      "ワ": "wa",
+      "ヲ": "o"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ロ = ro, ワ = wa, ヲ = o",
+    "contentHash": "caf21e69ca28a77442ba90266957adb8cbf9a035453a8edb24c06de3aad2bf93"
+  },
+  {
+    "contentKey": "QST-WS-0314",
+    "lessonId": "LES-WS-020",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana パ dalam kata パン (roti):",
+    "options": [
+      "pa",
+      "ba",
+      "pu",
+      "po"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "pa",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter パ dalam kata パン dibaca \"pa\".",
+    "contentHash": "7299f9531325e4a5269df985befb5a336332afad9e9305c22142e3151deefbaa"
+  },
+  {
+    "contentKey": "QST-WS-0315",
+    "lessonId": "LES-WS-020",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"bi\" seperti pada kata ビール (bir)?",
+    "options": [
+      "ピ",
+      "ビ",
+      "プ",
+      "ミ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ビ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"bi\" ditulis dengan ビ, yaitu ヒ dengan dakuten.",
+    "contentHash": "5a649c78da97ef015cd48fd3e4fea8fd92c961a704ab0c4b78e80ccd6e5fd74b"
+  },
+  {
+    "contentKey": "QST-WS-0316",
+    "lessonId": "LES-WS-020",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana ポ dalam kata ポスト (kotak pos) dibaca \"po\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ポ adalah ホ dengan handakuten dan dibaca \"po\".",
+    "contentHash": "7df7f462e0ca2b2135a674fe1072ebc1a9cbebd7ebb4ed890b37b781332e48a4"
+  },
+  {
+    "contentKey": "QST-WS-0317",
+    "lessonId": "LES-WS-020",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk karakter katakana ゾ dalam kata ゾーン (zona):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "zo",
+    "acceptedAnswers": [
+      "zo"
+    ],
+    "acceptedOrders": null,
+    "explanation": "ゾ dalam romaji Hepburn adalah \"zo\".",
+    "contentHash": "93d31d58f47d1aef73cc15ff521904de6137b0ea9c1e4df012ea9e16ec4eb27e"
+  },
+  {
+    "contentKey": "QST-WS-0318",
+    "lessonId": "LES-WS-020",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana handakuten di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "パ",
+        "ピ",
+        "プ"
+      ],
+      "right": [
+        "pu",
+        "pa",
+        "pi"
+      ]
+    },
+    "context": null,
+    "difficulty": "hard",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "パ": "pa",
+      "ピ": "pi",
+      "プ": "pu"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "パ = pa, ピ = pi, プ = pu",
+    "contentHash": "24d764554c5fcfdcd5870f78c047b1853978ece123001b64bb7308b11bf82716"
+  },
+  {
+    "contentKey": "QST-WS-0319",
+    "lessonId": "LES-WS-021",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana シェ dalam kata シェフ (koki):",
+    "options": [
+      "she",
+      "fi",
+      "fe",
+      "fo"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "she",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter シェ dalam kata シェフ dibaca \"she\".",
+    "contentHash": "346a781a9fc3e1afeb03be81e7021a39f4e8cd0d1d76e71ec0ed1f0210a7c3c2"
+  },
+  {
+    "contentKey": "QST-WS-0320",
+    "lessonId": "LES-WS-021",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"we\" seperti pada awal kata ウェブ (web)?",
+    "options": [
+      "フェ",
+      "ウェ",
+      "フォ",
+      "ティ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ウェ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Bunyi \"we\" pada awal kata ウェブ ditulis dengan ウェ.",
+    "contentHash": "c196703e49f635358bf84df76991dfcb8e465fd1f07a08d139711a2e95159269"
+  },
+  {
+    "contentKey": "QST-WS-0321",
+    "lessonId": "LES-WS-021",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana ウィ dalam kata ウィンドウ (jendela (tampilan)) dibaca \"we\".",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "false",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Salah, karakter ウィ dibaca \"wi\", bukan \"we\".",
+    "contentHash": "c0f55799f40072feed0c127ccbb342994d95d8617af4cbf9765281cbc9073b8a"
+  },
+  {
+    "contentKey": "QST-WS-0322",
+    "lessonId": "LES-WS-021",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk bunyi ディ pada awal kata ディスク (cakram (disk)):",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "di",
+    "acceptedAnswers": [
+      "di"
+    ],
+    "acceptedOrders": null,
+    "explanation": "Bunyi awal kata ディスク adalah ディ yang dalam romaji Hepburn ditulis \"di\".",
+    "contentHash": "7f320807ac739173c14b73a5f19d045ccbe9f2ab87b956f8eefd09fc7734373f"
+  },
+  {
+    "contentKey": "QST-WS-0323",
+    "lessonId": "LES-WS-021",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana di kiri dengan bacaan romaji yang benar di kanan:",
+    "options": {
+      "left": [
+        "ウェ",
+        "ウォ",
+        "シェ"
+      ],
+      "right": [
+        "wo",
+        "she",
+        "we"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ウェ": "we",
+      "ウォ": "wo",
+      "シェ": "she"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ウェ = we, ウォ = wo, シェ = she",
+    "contentHash": "e4be5ef324cb8647f258c63e75f4155231f2ae08bf0cbed7525bd3b7940136c0"
+  },
+  {
+    "contentKey": "QST-WS-0324",
+    "lessonId": "LES-WS-022",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "character_recognition",
+    "prompt": "Pilih bacaan romaji yang tepat untuk karakter katakana ク dalam kata クラス (kelas):",
+    "options": [
+      "ku",
+      "ta",
+      "ke",
+      "ko"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "ku",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ク dalam kata クラス dibaca \"ku\" dan mudah tertukar dengan タ (ta).",
+    "contentHash": "7bf84e0dc57654f5c261406e0849c91493be67b0f0e302a0b7ef7e1adbebcc92"
+  },
+  {
+    "contentKey": "QST-WS-0325",
+    "lessonId": "LES-WS-022",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "multiple_choice",
+    "prompt": "Karakter katakana manakah yang berbunyi \"wa\" dan mudah tertukar dengan ウ?",
+    "options": [
+      "ヲ",
+      "ワ",
+      "ン",
+      "ウ"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "ワ",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Karakter ワ dibaca \"wa\", sedangkan ウ dibaca \"u\".",
+    "contentHash": "cbb84d7e15aebb78aa642420a97f82a7fd1ad6846e997df5cdd7c58c9273a515"
+  },
+  {
+    "contentKey": "QST-WS-0326",
+    "lessonId": "LES-WS-022",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "true_false",
+    "prompt": "Pernyataan: Karakter katakana ヌ (nu) dan ス (su) adalah pasangan yang mudah tertukar pada lesson ini.",
+    "options": [
+      "true",
+      "false"
+    ],
+    "context": null,
+    "difficulty": "easy",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": "true",
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "Perhatikan arah goresan ヌ dan ス agar tidak tertukar.",
+    "contentHash": "f0e3aa88821451a5fbf9724ebc0d7f0d84da2150335b4a9e6fea726b1ad2efcc"
+  },
+  {
+    "contentKey": "QST-WS-0327",
+    "lessonId": "LES-WS-022",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "typing_answer",
+    "prompt": "Ketik romaji Hepburn untuk karakter katakana メ yang mudah tertukar dengan ナ:",
+    "options": null,
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": true,
+    "status": "published",
+    "correctAnswer": "me",
+    "acceptedAnswers": [
+      "me"
+    ],
+    "acceptedOrders": null,
+    "explanation": "メ dalam romaji Hepburn adalah \"me\", sedangkan ナ dibaca \"na\".",
+    "contentHash": "a5d9edc88941cd4d10d33185585ed1cf4aea2f3288e97f14332db5821c044955"
+  },
+  {
+    "contentKey": "QST-WS-0328",
+    "lessonId": "LES-WS-022",
+    "assessmentSectionId": null,
+    "passageId": null,
+    "questionType": "matching",
+    "prompt": "Pasangkan karakter katakana yang mudah tertukar berikut dengan bacaan romajinya:",
+    "options": {
+      "left": [
+        "ク",
+        "タ",
+        "コ"
+      ],
+      "right": [
+        "ko",
+        "ku",
+        "ta"
+      ]
+    },
+    "context": null,
+    "difficulty": "medium",
+    "category": "Sistem Tulisan",
+    "isScorable": true,
+    "romajiIsContent": false,
+    "status": "published",
+    "correctAnswer": {
+      "ク": "ku",
+      "タ": "ta",
+      "コ": "ko"
+    },
+    "acceptedAnswers": null,
+    "acceptedOrders": null,
+    "explanation": "ク = ku, タ = ta, コ = ko",
+    "contentHash": "153ceb6af449d23438d7bf23800e47004a20f7b6d957cb712c4142cabc886d0a"
   }
 ]

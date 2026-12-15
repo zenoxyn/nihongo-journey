@@ -6,8 +6,8 @@
   "description": "Mempelajari 12 kosakata bertema angka dan kata bantu bilangan lanjutan.",
   "sequence": 42,
   "levelCode": "L2",
-  "pathPosition": 119,
-  "hasEvaluation": false,
+  "pathPosition": 110,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -514,5 +514,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "0fc3f76ea8b66f47dda7937eb5944d3e8290d5eaea2ae4404542305000cbb2cb"
+  "contentHash": "488be7f205492b9553c30ce3930ddf4b3b961e0325c07beb9512f6a6e31912ea"
 }

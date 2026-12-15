@@ -6,7 +6,7 @@
   "description": "Mempelajari 9 kosakata bertema transportasi.",
   "sequence": 21,
   "levelCode": "L2",
-  "pathPosition": 57,
+  "pathPosition": 59,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -94,5 +94,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "2abb406277fe7b73df3e009985981602bc52e6da07b58f5e2cef4cdf37e5f21d"
+  "contentHash": "cbf276fc78e6d7bca0f414f70687155016b48f530b2b4a6f68eb6ebbd631c00b"
 }

@@ -6,7 +6,7 @@
   "description": "Mempelajari 6 kanji kelompok bagian tubuh.",
   "sequence": 6,
   "levelCode": "L1",
-  "pathPosition": 78,
+  "pathPosition": 81,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -85,5 +85,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "cecf0f1d7064e0016f52fe26dd30257bbe61add5c4334e27d1e59f7cc3d3401a"
+  "contentHash": "7cba8864f361778556f8e9cb27e433aa62380ff1c90998ac574f8414e7e13d41"
 }

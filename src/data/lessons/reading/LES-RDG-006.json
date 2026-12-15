@@ -6,7 +6,7 @@
   "description": "Latihan reading bertema teks informasi sederhana dengan 5 materi.",
   "sequence": 6,
   "levelCode": "L3",
-  "pathPosition": 114,
+  "pathPosition": 124,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -1181,5 +1181,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "864ff29e606503c03e321cb08aeccfbd6692398eb85cf247fce2bbb85f3b6bed"
+  "contentHash": "cbb4ce657d4ff04602eadc4a5d979e657c99ba2f6097e83fbaf1d8ac41cc5577"
 }

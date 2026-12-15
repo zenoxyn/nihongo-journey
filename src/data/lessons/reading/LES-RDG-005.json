@@ -6,7 +6,7 @@
   "description": "Latihan reading bertema teks aktivitas sehari-hari dengan 5 materi.",
   "sequence": 5,
   "levelCode": "L2",
-  "pathPosition": 111,
+  "pathPosition": 121,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -408,5 +408,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "234e024f54baad25db07f829492b0bc55aaa5e2fb2b403a383916eeab8181bcd"
+  "contentHash": "bb740d4496b03872ced838c3ace8a1a2100acf8650226acb898180560b3dbfb3"
 }

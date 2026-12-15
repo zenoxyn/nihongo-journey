@@ -1,0 +1,3915 @@
+{
+  "generatedBy": "scripts/check-n5-quality.mjs",
+  "baselineReference": "audit/n5-perbaikan-plan.md §3 (measured values are reported as computed, never forced to expectations)",
+  "entityCounts": {
+    "modules": 6,
+    "units": 50,
+    "lessons": 128,
+    "lessonsOnDisk": 128,
+    "lessonsByArea": {
+      "grammar": 24,
+      "jlpt_preparation": 4,
+      "kanji": 20,
+      "listening": 6,
+      "reading": 6,
+      "vocabulary": 46,
+      "writing_system": 22
+    },
+    "kana": {
+      "hiragana": 104,
+      "katakana": 116,
+      "total": 220
+    },
+    "vocabulary": 1001,
+    "kanji": 135,
+    "grammarPatterns": 74,
+    "grammarExamples": 444,
+    "grammarExamplesByType": {
+      "negative": 58,
+      "past": 66,
+      "past-negative": 12,
+      "positive": 223,
+      "question": 85
+    },
+    "readingPassages": 75,
+    "listeningScripts": 56,
+    "questions": {
+      "total": 4024,
+      "scorable": 2923,
+      "flashcard": 1101,
+      "byType": {
+        "character_recognition": 207,
+        "fill_in_blank": 335,
+        "flashcard": 1101,
+        "listening_comprehension": 307,
+        "matching": 196,
+        "multiple_choice": 654,
+        "reading": 66,
+        "reading_comprehension": 394,
+        "sentence_arrangement": 134,
+        "true_false": 244,
+        "typing_answer": 218,
+        "vocabulary_recall": 168
+      },
+      "scorableByDifficulty": {
+        "easy": 1424,
+        "hard": 243,
+        "medium": 1256
+      }
+    },
+    "assessments": {
+      "total": 292,
+      "byType": {
+        "lesson_evaluation": 124,
+        "lesson_practice": 124,
+        "module_exam": 16,
+        "practice_set": 23,
+        "simulation": 5
+      }
+    }
+  },
+  "duplicatePassages": {
+    "method": "Normalized text = lines' japanese joined (each line trimmed, then joined, then trimmed). Groups list every normalized text occurring more than once with its contentKeys.",
+    "reading": {
+      "total": 75,
+      "uniqueTextCount": 75,
+      "duplicateGroupCount": 0,
+      "passagesInDuplicateGroups": 0,
+      "excessDuplicates": 0,
+      "groups": []
+    },
+    "listening": {
+      "total": 56,
+      "uniqueTextCount": 56,
+      "duplicateGroupCount": 0,
+      "passagesInDuplicateGroups": 0,
+      "excessDuplicates": 0,
+      "groups": []
+    }
+  },
+  "characterLengths": {
+    "method": "JP character length = Unicode code-point count of the normalized passage text (see duplicatePassages.method). Median is the standard statistical median.",
+    "reading": {
+      "count": 75,
+      "totalChars": 9373,
+      "medianChars": 126,
+      "meanChars": 124.97,
+      "minChars": 15,
+      "maxChars": 181,
+      "byType": {
+        "announcement": {
+          "count": 6,
+          "totalChars": 967,
+          "medianChars": 162.5,
+          "meanChars": 161.17,
+          "minChars": 135,
+          "maxChars": 181
+        },
+        "dialogue": {
+          "count": 11,
+          "totalChars": 1430,
+          "medianChars": 138,
+          "meanChars": 130,
+          "minChars": 93,
+          "maxChars": 161
+        },
+        "diary": {
+          "count": 9,
+          "totalChars": 1191,
+          "medianChars": 125,
+          "meanChars": 132.33,
+          "minChars": 109,
+          "maxChars": 156
+        },
+        "email": {
+          "count": 8,
+          "totalChars": 1253,
+          "medianChars": 161,
+          "meanChars": 156.63,
+          "minChars": 133,
+          "maxChars": 173
+        },
+        "notice": {
+          "count": 18,
+          "totalChars": 2324,
+          "medianChars": 124,
+          "meanChars": 129.11,
+          "minChars": 108,
+          "maxChars": 169
+        },
+        "paragraph": {
+          "count": 10,
+          "totalChars": 1366,
+          "medianChars": 131.5,
+          "meanChars": 136.6,
+          "minChars": 110,
+          "maxChars": 170
+        },
+        "sentences": {
+          "count": 8,
+          "totalChars": 718,
+          "medianChars": 77,
+          "meanChars": 89.75,
+          "minChars": 60,
+          "maxChars": 132
+        },
+        "words": {
+          "count": 5,
+          "totalChars": 124,
+          "medianChars": 27,
+          "meanChars": 24.8,
+          "minChars": 15,
+          "maxChars": 29
+        }
+      },
+      "perPassage": [
+        {
+          "contentKey": "RDG-001",
+          "passageType": "words",
+          "jpCharLength": 15
+        },
+        {
+          "contentKey": "RDG-002",
+          "passageType": "words",
+          "jpCharLength": 29
+        },
+        {
+          "contentKey": "RDG-003",
+          "passageType": "words",
+          "jpCharLength": 27
+        },
+        {
+          "contentKey": "RDG-004",
+          "passageType": "sentences",
+          "jpCharLength": 73
+        },
+        {
+          "contentKey": "RDG-005",
+          "passageType": "sentences",
+          "jpCharLength": 68
+        },
+        {
+          "contentKey": "RDG-006",
+          "passageType": "sentences",
+          "jpCharLength": 75
+        },
+        {
+          "contentKey": "RDG-007",
+          "passageType": "dialogue",
+          "jpCharLength": 108
+        },
+        {
+          "contentKey": "RDG-008",
+          "passageType": "dialogue",
+          "jpCharLength": 104
+        },
+        {
+          "contentKey": "RDG-009",
+          "passageType": "dialogue",
+          "jpCharLength": 112
+        },
+        {
+          "contentKey": "RDG-010",
+          "passageType": "paragraph",
+          "jpCharLength": 121
+        },
+        {
+          "contentKey": "RDG-011",
+          "passageType": "paragraph",
+          "jpCharLength": 110
+        },
+        {
+          "contentKey": "RDG-012",
+          "passageType": "paragraph",
+          "jpCharLength": 114
+        },
+        {
+          "contentKey": "RDG-013",
+          "passageType": "diary",
+          "jpCharLength": 109
+        },
+        {
+          "contentKey": "RDG-014",
+          "passageType": "diary",
+          "jpCharLength": 113
+        },
+        {
+          "contentKey": "RDG-015",
+          "passageType": "diary",
+          "jpCharLength": 117
+        },
+        {
+          "contentKey": "RDG-016",
+          "passageType": "notice",
+          "jpCharLength": 108
+        },
+        {
+          "contentKey": "RDG-017",
+          "passageType": "notice",
+          "jpCharLength": 122
+        },
+        {
+          "contentKey": "RDG-018",
+          "passageType": "notice",
+          "jpCharLength": 130
+        },
+        {
+          "contentKey": "RDG-019",
+          "passageType": "words",
+          "jpCharLength": 27
+        },
+        {
+          "contentKey": "RDG-020",
+          "passageType": "words",
+          "jpCharLength": 26
+        },
+        {
+          "contentKey": "RDG-021",
+          "passageType": "sentences",
+          "jpCharLength": 60
+        },
+        {
+          "contentKey": "RDG-022",
+          "passageType": "sentences",
+          "jpCharLength": 79
+        },
+        {
+          "contentKey": "RDG-023",
+          "passageType": "dialogue",
+          "jpCharLength": 101
+        },
+        {
+          "contentKey": "RDG-024",
+          "passageType": "dialogue",
+          "jpCharLength": 93
+        },
+        {
+          "contentKey": "RDG-025",
+          "passageType": "paragraph",
+          "jpCharLength": 118
+        },
+        {
+          "contentKey": "RDG-026",
+          "passageType": "paragraph",
+          "jpCharLength": 114
+        },
+        {
+          "contentKey": "RDG-027",
+          "passageType": "diary",
+          "jpCharLength": 125
+        },
+        {
+          "contentKey": "RDG-028",
+          "passageType": "diary",
+          "jpCharLength": 116
+        },
+        {
+          "contentKey": "RDG-029",
+          "passageType": "notice",
+          "jpCharLength": 125
+        },
+        {
+          "contentKey": "RDG-030",
+          "passageType": "notice",
+          "jpCharLength": 119
+        },
+        {
+          "contentKey": "RDG-031",
+          "passageType": "email",
+          "jpCharLength": 134
+        },
+        {
+          "contentKey": "RDG-032",
+          "passageType": "email",
+          "jpCharLength": 133
+        },
+        {
+          "contentKey": "RDG-033",
+          "passageType": "notice",
+          "jpCharLength": 115
+        },
+        {
+          "contentKey": "RDG-034",
+          "passageType": "notice",
+          "jpCharLength": 109
+        },
+        {
+          "contentKey": "RDG-035",
+          "passageType": "announcement",
+          "jpCharLength": 135
+        },
+        {
+          "contentKey": "RDG-036",
+          "passageType": "notice",
+          "jpCharLength": 127
+        },
+        {
+          "contentKey": "RDG-037",
+          "passageType": "notice",
+          "jpCharLength": 116
+        },
+        {
+          "contentKey": "RDG-038",
+          "passageType": "notice",
+          "jpCharLength": 118
+        },
+        {
+          "contentKey": "RDG-039",
+          "passageType": "notice",
+          "jpCharLength": 123
+        },
+        {
+          "contentKey": "RDG-040",
+          "passageType": "sentences",
+          "jpCharLength": 111
+        },
+        {
+          "contentKey": "RDG-041",
+          "passageType": "sentences",
+          "jpCharLength": 120
+        },
+        {
+          "contentKey": "RDG-042",
+          "passageType": "sentences",
+          "jpCharLength": 132
+        },
+        {
+          "contentKey": "RDG-043",
+          "passageType": "notice",
+          "jpCharLength": 126
+        },
+        {
+          "contentKey": "RDG-044",
+          "passageType": "notice",
+          "jpCharLength": 129
+        },
+        {
+          "contentKey": "RDG-045",
+          "passageType": "notice",
+          "jpCharLength": 120
+        },
+        {
+          "contentKey": "RDG-046",
+          "passageType": "email",
+          "jpCharLength": 171
+        },
+        {
+          "contentKey": "RDG-047",
+          "passageType": "email",
+          "jpCharLength": 167
+        },
+        {
+          "contentKey": "RDG-048",
+          "passageType": "email",
+          "jpCharLength": 173
+        },
+        {
+          "contentKey": "RDG-049",
+          "passageType": "email",
+          "jpCharLength": 167
+        },
+        {
+          "contentKey": "RDG-050",
+          "passageType": "email",
+          "jpCharLength": 155
+        },
+        {
+          "contentKey": "RDG-051",
+          "passageType": "email",
+          "jpCharLength": 153
+        },
+        {
+          "contentKey": "RDG-052",
+          "passageType": "announcement",
+          "jpCharLength": 172
+        },
+        {
+          "contentKey": "RDG-053",
+          "passageType": "announcement",
+          "jpCharLength": 181
+        },
+        {
+          "contentKey": "RDG-054",
+          "passageType": "announcement",
+          "jpCharLength": 156
+        },
+        {
+          "contentKey": "RDG-055",
+          "passageType": "announcement",
+          "jpCharLength": 154
+        },
+        {
+          "contentKey": "RDG-056",
+          "passageType": "announcement",
+          "jpCharLength": 169
+        },
+        {
+          "contentKey": "RDG-057",
+          "passageType": "diary",
+          "jpCharLength": 156
+        },
+        {
+          "contentKey": "RDG-058",
+          "passageType": "diary",
+          "jpCharLength": 148
+        },
+        {
+          "contentKey": "RDG-059",
+          "passageType": "diary",
+          "jpCharLength": 156
+        },
+        {
+          "contentKey": "RDG-060",
+          "passageType": "diary",
+          "jpCharLength": 151
+        },
+        {
+          "contentKey": "RDG-061",
+          "passageType": "dialogue",
+          "jpCharLength": 157
+        },
+        {
+          "contentKey": "RDG-062",
+          "passageType": "dialogue",
+          "jpCharLength": 152
+        },
+        {
+          "contentKey": "RDG-063",
+          "passageType": "dialogue",
+          "jpCharLength": 151
+        },
+        {
+          "contentKey": "RDG-064",
+          "passageType": "dialogue",
+          "jpCharLength": 161
+        },
+        {
+          "contentKey": "RDG-065",
+          "passageType": "dialogue",
+          "jpCharLength": 153
+        },
+        {
+          "contentKey": "RDG-066",
+          "passageType": "dialogue",
+          "jpCharLength": 138
+        },
+        {
+          "contentKey": "RDG-067",
+          "passageType": "paragraph",
+          "jpCharLength": 162
+        },
+        {
+          "contentKey": "RDG-068",
+          "passageType": "paragraph",
+          "jpCharLength": 151
+        },
+        {
+          "contentKey": "RDG-069",
+          "passageType": "paragraph",
+          "jpCharLength": 142
+        },
+        {
+          "contentKey": "RDG-070",
+          "passageType": "paragraph",
+          "jpCharLength": 170
+        },
+        {
+          "contentKey": "RDG-071",
+          "passageType": "paragraph",
+          "jpCharLength": 164
+        },
+        {
+          "contentKey": "RDG-072",
+          "passageType": "notice",
+          "jpCharLength": 139
+        },
+        {
+          "contentKey": "RDG-073",
+          "passageType": "notice",
+          "jpCharLength": 169
+        },
+        {
+          "contentKey": "RDG-074",
+          "passageType": "notice",
+          "jpCharLength": 167
+        },
+        {
+          "contentKey": "RDG-075",
+          "passageType": "notice",
+          "jpCharLength": 162
+        }
+      ]
+    },
+    "listening": {
+      "count": 56,
+      "totalChars": 7583,
+      "medianChars": 73,
+      "meanChars": 135.41,
+      "minChars": 19,
+      "maxChars": 250,
+      "byType": {
+        "announcement": {
+          "count": 14,
+          "totalChars": 2590,
+          "medianChars": 231.5,
+          "meanChars": 185,
+          "minChars": 56,
+          "maxChars": 246
+        },
+        "dialogue": {
+          "count": 24,
+          "totalChars": 4231,
+          "medianChars": 237,
+          "meanChars": 176.29,
+          "minChars": 61,
+          "maxChars": 250
+        },
+        "monologue": {
+          "count": 4,
+          "totalChars": 219,
+          "medianChars": 52,
+          "meanChars": 54.75,
+          "minChars": 51,
+          "maxChars": 64
+        },
+        "sound": {
+          "count": 9,
+          "totalChars": 242,
+          "medianChars": 26,
+          "meanChars": 26.89,
+          "minChars": 19,
+          "maxChars": 38
+        },
+        "words": {
+          "count": 5,
+          "totalChars": 301,
+          "medianChars": 61,
+          "meanChars": 60.2,
+          "minChars": 56,
+          "maxChars": 62
+        }
+      },
+      "perPassage": [
+        {
+          "contentKey": "LST-001",
+          "passageType": "sound",
+          "jpCharLength": 38
+        },
+        {
+          "contentKey": "LST-002",
+          "passageType": "sound",
+          "jpCharLength": 36
+        },
+        {
+          "contentKey": "LST-003",
+          "passageType": "sound",
+          "jpCharLength": 20
+        },
+        {
+          "contentKey": "LST-004",
+          "passageType": "sound",
+          "jpCharLength": 19
+        },
+        {
+          "contentKey": "LST-005",
+          "passageType": "sound",
+          "jpCharLength": 28
+        },
+        {
+          "contentKey": "LST-006",
+          "passageType": "words",
+          "jpCharLength": 56
+        },
+        {
+          "contentKey": "LST-007",
+          "passageType": "words",
+          "jpCharLength": 62
+        },
+        {
+          "contentKey": "LST-008",
+          "passageType": "words",
+          "jpCharLength": 61
+        },
+        {
+          "contentKey": "LST-009",
+          "passageType": "words",
+          "jpCharLength": 62
+        },
+        {
+          "contentKey": "LST-010",
+          "passageType": "words",
+          "jpCharLength": 60
+        },
+        {
+          "contentKey": "LST-011",
+          "passageType": "dialogue",
+          "jpCharLength": 69
+        },
+        {
+          "contentKey": "LST-012",
+          "passageType": "dialogue",
+          "jpCharLength": 74
+        },
+        {
+          "contentKey": "LST-013",
+          "passageType": "dialogue",
+          "jpCharLength": 64
+        },
+        {
+          "contentKey": "LST-014",
+          "passageType": "dialogue",
+          "jpCharLength": 74
+        },
+        {
+          "contentKey": "LST-015",
+          "passageType": "dialogue",
+          "jpCharLength": 63
+        },
+        {
+          "contentKey": "LST-016",
+          "passageType": "monologue",
+          "jpCharLength": 64
+        },
+        {
+          "contentKey": "LST-017",
+          "passageType": "monologue",
+          "jpCharLength": 52
+        },
+        {
+          "contentKey": "LST-018",
+          "passageType": "monologue",
+          "jpCharLength": 52
+        },
+        {
+          "contentKey": "LST-019",
+          "passageType": "monologue",
+          "jpCharLength": 51
+        },
+        {
+          "contentKey": "LST-020",
+          "passageType": "announcement",
+          "jpCharLength": 68
+        },
+        {
+          "contentKey": "LST-021",
+          "passageType": "announcement",
+          "jpCharLength": 66
+        },
+        {
+          "contentKey": "LST-022",
+          "passageType": "announcement",
+          "jpCharLength": 56
+        },
+        {
+          "contentKey": "LST-023",
+          "passageType": "announcement",
+          "jpCharLength": 58
+        },
+        {
+          "contentKey": "LST-024",
+          "passageType": "dialogue",
+          "jpCharLength": 91
+        },
+        {
+          "contentKey": "LST-025",
+          "passageType": "dialogue",
+          "jpCharLength": 72
+        },
+        {
+          "contentKey": "LST-026",
+          "passageType": "dialogue",
+          "jpCharLength": 61
+        },
+        {
+          "contentKey": "LST-027",
+          "passageType": "dialogue",
+          "jpCharLength": 72
+        },
+        {
+          "contentKey": "LST-028",
+          "passageType": "announcement",
+          "jpCharLength": 244
+        },
+        {
+          "contentKey": "LST-029",
+          "passageType": "announcement",
+          "jpCharLength": 233
+        },
+        {
+          "contentKey": "LST-030",
+          "passageType": "announcement",
+          "jpCharLength": 232
+        },
+        {
+          "contentKey": "LST-031",
+          "passageType": "announcement",
+          "jpCharLength": 238
+        },
+        {
+          "contentKey": "LST-032",
+          "passageType": "dialogue",
+          "jpCharLength": 242
+        },
+        {
+          "contentKey": "LST-033",
+          "passageType": "dialogue",
+          "jpCharLength": 238
+        },
+        {
+          "contentKey": "LST-034",
+          "passageType": "dialogue",
+          "jpCharLength": 237
+        },
+        {
+          "contentKey": "LST-035",
+          "passageType": "dialogue",
+          "jpCharLength": 240
+        },
+        {
+          "contentKey": "LST-036",
+          "passageType": "dialogue",
+          "jpCharLength": 237
+        },
+        {
+          "contentKey": "LST-037",
+          "passageType": "dialogue",
+          "jpCharLength": 246
+        },
+        {
+          "contentKey": "LST-038",
+          "passageType": "dialogue",
+          "jpCharLength": 241
+        },
+        {
+          "contentKey": "LST-039",
+          "passageType": "sound",
+          "jpCharLength": 26
+        },
+        {
+          "contentKey": "LST-040",
+          "passageType": "sound",
+          "jpCharLength": 26
+        },
+        {
+          "contentKey": "LST-041",
+          "passageType": "announcement",
+          "jpCharLength": 233
+        },
+        {
+          "contentKey": "LST-042",
+          "passageType": "announcement",
+          "jpCharLength": 231
+        },
+        {
+          "contentKey": "LST-043",
+          "passageType": "announcement",
+          "jpCharLength": 226
+        },
+        {
+          "contentKey": "LST-044",
+          "passageType": "announcement",
+          "jpCharLength": 227
+        },
+        {
+          "contentKey": "LST-045",
+          "passageType": "dialogue",
+          "jpCharLength": 235
+        },
+        {
+          "contentKey": "LST-046",
+          "passageType": "dialogue",
+          "jpCharLength": 238
+        },
+        {
+          "contentKey": "LST-047",
+          "passageType": "dialogue",
+          "jpCharLength": 232
+        },
+        {
+          "contentKey": "LST-048",
+          "passageType": "dialogue",
+          "jpCharLength": 237
+        },
+        {
+          "contentKey": "LST-049",
+          "passageType": "dialogue",
+          "jpCharLength": 239
+        },
+        {
+          "contentKey": "LST-050",
+          "passageType": "dialogue",
+          "jpCharLength": 242
+        },
+        {
+          "contentKey": "LST-051",
+          "passageType": "sound",
+          "jpCharLength": 22
+        },
+        {
+          "contentKey": "LST-052",
+          "passageType": "sound",
+          "jpCharLength": 27
+        },
+        {
+          "contentKey": "LST-053",
+          "passageType": "announcement",
+          "jpCharLength": 232
+        },
+        {
+          "contentKey": "LST-054",
+          "passageType": "announcement",
+          "jpCharLength": 246
+        },
+        {
+          "contentKey": "LST-055",
+          "passageType": "dialogue",
+          "jpCharLength": 237
+        },
+        {
+          "contentKey": "LST-056",
+          "passageType": "dialogue",
+          "jpCharLength": 250
+        }
+      ]
+    }
+  },
+  "audio": {
+    "method": "Parsed MPEG Layer III frame headers directly in Node (no ffprobe): skip ID3v2 if present, validate frame sync/version/layer/bitrate/sample-rate, frameLen = 144*bitrate/sampleRate (MPEG-1) or 72*bitrate/sampleRate (MPEG-2/2.5), duration += samplesPerFrame/sampleRate (1152 or 576). All valid frames counted, including the first (LAME/Xing) frame.",
+    "fileCount": 56,
+    "totalBytes": 10372176,
+    "totalSeconds": 1728.696,
+    "manifestEntryCount": 56,
+    "manifestCheck": {
+      "missingInManifest": [],
+      "missingOnDisk": [],
+      "bytesMismatch": [],
+      "sha256Mismatch": [],
+      "ok": true
+    },
+    "perFile": [
+      {
+        "file": "LST-001.mp3",
+        "contentKey": "LST-001",
+        "bytes": 38880,
+        "frames": 270,
+        "seconds": 6.48,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "0cbc08ff1ae4af544e8f7cf7cf18f07383455f87085c2bbc5adbc40319ca7077"
+      },
+      {
+        "file": "LST-002.mp3",
+        "contentKey": "LST-002",
+        "bytes": 35280,
+        "frames": 245,
+        "seconds": 5.88,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "3bd1d5bc25348f8ba1fe1140f184bfe42f63563e5007eae29d03b64f179f85da"
+      },
+      {
+        "file": "LST-003.mp3",
+        "contentKey": "LST-003",
+        "bytes": 24624,
+        "frames": 171,
+        "seconds": 4.104,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "fc174d410e69bffe4f4e1681352964cb01d6c20a013e14f3568f977fba364558"
+      },
+      {
+        "file": "LST-004.mp3",
+        "contentKey": "LST-004",
+        "bytes": 22896,
+        "frames": 159,
+        "seconds": 3.816,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "a03fed6188317b9325060d73620b23d0515524fd19810cdad5517837c1c2c2c0"
+      },
+      {
+        "file": "LST-005.mp3",
+        "contentKey": "LST-005",
+        "bytes": 29232,
+        "frames": 203,
+        "seconds": 4.872,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "24b9fa2df6caa5e37c0cd7f836ecd1c96c5697130404a56930b228decd9b14ef"
+      },
+      {
+        "file": "LST-006.mp3",
+        "contentKey": "LST-006",
+        "bytes": 78048,
+        "frames": 542,
+        "seconds": 13.008,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "707ac144f09140638db7763a59d9a14eb89fd936c2cd4902d0ee26136c72be67"
+      },
+      {
+        "file": "LST-007.mp3",
+        "contentKey": "LST-007",
+        "bytes": 90576,
+        "frames": 629,
+        "seconds": 15.096,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "4d0eccff9429f97ca6a73ecd9c5d58dcea570bfbaf6183ae2352378df5bd1d48"
+      },
+      {
+        "file": "LST-008.mp3",
+        "contentKey": "LST-008",
+        "bytes": 98352,
+        "frames": 683,
+        "seconds": 16.392,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "2fc0c9263ff1b5d6a3dd1156aa87dc732c39e2640875f617a214ec4daad54b78"
+      },
+      {
+        "file": "LST-009.mp3",
+        "contentKey": "LST-009",
+        "bytes": 87408,
+        "frames": 607,
+        "seconds": 14.568,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "a9ddc52454e718bc15541f061f15419dc2f3b0761ac8b2f7f249555365f9cb4e"
+      },
+      {
+        "file": "LST-010.mp3",
+        "contentKey": "LST-010",
+        "bytes": 91584,
+        "frames": 636,
+        "seconds": 15.264,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "16d5521a6ee07c30b7dffa4f11d5baf6a8e57c16df615f6a30ab6a7238e3eeac"
+      },
+      {
+        "file": "LST-011.mp3",
+        "contentKey": "LST-011",
+        "bytes": 106272,
+        "frames": 738,
+        "seconds": 17.712,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "089778a0b3ae6da9e061d3724388a49fe960200072430f7ee91d9d56f5057ef2"
+      },
+      {
+        "file": "LST-012.mp3",
+        "contentKey": "LST-012",
+        "bytes": 112896,
+        "frames": 784,
+        "seconds": 18.816,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "946c44cfafbf646c63deefdccabdb8c4d55f737cc125aa70c55a31da269eda78"
+      },
+      {
+        "file": "LST-013.mp3",
+        "contentKey": "LST-013",
+        "bytes": 97488,
+        "frames": 677,
+        "seconds": 16.248,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "03a4b08119615990890acca645491f4c67b85f7d2934f060ce901f1b5225dc62"
+      },
+      {
+        "file": "LST-014.mp3",
+        "contentKey": "LST-014",
+        "bytes": 106848,
+        "frames": 742,
+        "seconds": 17.808,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "58e25eb2f640c3428e4b221a36dc21690f3863a63b6925ff011c3e4b0c0eb4ea"
+      },
+      {
+        "file": "LST-015.mp3",
+        "contentKey": "LST-015",
+        "bytes": 97776,
+        "frames": 679,
+        "seconds": 16.296,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "b83047e36744aae6f62e6403e0f42af4a032f1d199d9a87e3dda69ef7dbfd2cf"
+      },
+      {
+        "file": "LST-016.mp3",
+        "contentKey": "LST-016",
+        "bytes": 85968,
+        "frames": 597,
+        "seconds": 14.328,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "b0cec7d184f3d03d27ae4c5ceaa5ce1d92b7044d8715da766eea9d58357561cf"
+      },
+      {
+        "file": "LST-017.mp3",
+        "contentKey": "LST-017",
+        "bytes": 73008,
+        "frames": 507,
+        "seconds": 12.168,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "46ec9ebc5448185ad826606e6b87c28e886a4d31b59f5b46c8639c9985ea049d"
+      },
+      {
+        "file": "LST-018.mp3",
+        "contentKey": "LST-018",
+        "bytes": 80784,
+        "frames": 561,
+        "seconds": 13.464,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "ce89488eb658da6bfb36233f8bf8358ae11f824c48267606aff1d9b595cc9456"
+      },
+      {
+        "file": "LST-019.mp3",
+        "contentKey": "LST-019",
+        "bytes": 74016,
+        "frames": 514,
+        "seconds": 12.336,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "70d6044790e906001bb8d892a573e866b80958f5382a7a92fd8cbf39dce94d05"
+      },
+      {
+        "file": "LST-020.mp3",
+        "contentKey": "LST-020",
+        "bytes": 98208,
+        "frames": 682,
+        "seconds": 16.368,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "df9a5a120429779611e18c139e8eae594eef36d6bf10200482a422f10f7a8ee3"
+      },
+      {
+        "file": "LST-021.mp3",
+        "contentKey": "LST-021",
+        "bytes": 95040,
+        "frames": 660,
+        "seconds": 15.84,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "6505f903e5bf474c9d9abfc221502105f1a86be4454488c003b166d2d2d38542"
+      },
+      {
+        "file": "LST-022.mp3",
+        "contentKey": "LST-022",
+        "bytes": 81792,
+        "frames": 568,
+        "seconds": 13.632,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "2c1756ea2367eaa6f49729842f5e1984fae20a0df465f7a0bd97fc607f39f654"
+      },
+      {
+        "file": "LST-023.mp3",
+        "contentKey": "LST-023",
+        "bytes": 98064,
+        "frames": 681,
+        "seconds": 16.344,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "148600231eaf5de2b5ecf6ad48b450cab569adc77dd6f679c5af206402a8f3d3"
+      },
+      {
+        "file": "LST-024.mp3",
+        "contentKey": "LST-024",
+        "bytes": 118080,
+        "frames": 820,
+        "seconds": 19.68,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "2e4cbd2d6e4a3a8abec0289684dfbc3967b9eec0b2a49d2c8981b9ac3463ac5f"
+      },
+      {
+        "file": "LST-025.mp3",
+        "contentKey": "LST-025",
+        "bytes": 105984,
+        "frames": 736,
+        "seconds": 17.664,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "14a42d30df23369a0bb259949bf4e00c47f8e81866caf694d7e41311ca4fceea"
+      },
+      {
+        "file": "LST-026.mp3",
+        "contentKey": "LST-026",
+        "bytes": 87696,
+        "frames": 609,
+        "seconds": 14.616,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "b917827ac8eece4ea239e9ddf4d88f82f6454fddffbfbb05d92713c2133e93d5"
+      },
+      {
+        "file": "LST-027.mp3",
+        "contentKey": "LST-027",
+        "bytes": 108576,
+        "frames": 754,
+        "seconds": 18.096,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "4bec007d65bed4e74eea3e1b98f97a238131469967da7b1b0486555e258db336"
+      },
+      {
+        "file": "LST-028.mp3",
+        "contentKey": "LST-028",
+        "bytes": 313920,
+        "frames": 2180,
+        "seconds": 52.32,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "ae4512aa2e94624cc70dd83f434fa7a2931562c532cdaeca6346883291984e66"
+      },
+      {
+        "file": "LST-029.mp3",
+        "contentKey": "LST-029",
+        "bytes": 282672,
+        "frames": 1963,
+        "seconds": 47.112,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "04ff5a2a75233fe1a74245b8eefd834171afc00f12c8f5279310099380175d17"
+      },
+      {
+        "file": "LST-030.mp3",
+        "contentKey": "LST-030",
+        "bytes": 287712,
+        "frames": 1998,
+        "seconds": 47.952,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "7a68407f87dfd831ed8356fd497f8adc2479a4f7c58082a48cc47fa572bdd034"
+      },
+      {
+        "file": "LST-031.mp3",
+        "contentKey": "LST-031",
+        "bytes": 306144,
+        "frames": 2126,
+        "seconds": 51.024,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "81d26953912abf88fcc27271ac4d020b49f1d4a56f59ad3d3f0ca02079323168"
+      },
+      {
+        "file": "LST-032.mp3",
+        "contentKey": "LST-032",
+        "bytes": 342288,
+        "frames": 2377,
+        "seconds": 57.048,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "2b5e25befe915828093e7fa5be026be3569dcc029ae295b038f6a841514e75d9"
+      },
+      {
+        "file": "LST-033.mp3",
+        "contentKey": "LST-033",
+        "bytes": 339408,
+        "frames": 2357,
+        "seconds": 56.568,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "97401cb8b49f3640dcfab057163cd5b279da62f603ce51e76fcd272b4ee54fe0"
+      },
+      {
+        "file": "LST-034.mp3",
+        "contentKey": "LST-034",
+        "bytes": 341424,
+        "frames": 2371,
+        "seconds": 56.904,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "b4884f838d8c5a1501771f9facefe1caef0c5c25dd180ed002042516148b69ec"
+      },
+      {
+        "file": "LST-035.mp3",
+        "contentKey": "LST-035",
+        "bytes": 351504,
+        "frames": 2441,
+        "seconds": 58.584,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "f02e63cd3442cd8ee6b60e9a6371006195bf3440029d7f90ce8b5b8e635fcae2"
+      },
+      {
+        "file": "LST-036.mp3",
+        "contentKey": "LST-036",
+        "bytes": 335088,
+        "frames": 2327,
+        "seconds": 55.848,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "72f8a0a662be931cdf21f4fad9be457383c7acdafb38ae82676b5d0420bc76fb"
+      },
+      {
+        "file": "LST-037.mp3",
+        "contentKey": "LST-037",
+        "bytes": 327024,
+        "frames": 2271,
+        "seconds": 54.504,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "e044eff6a78deceaf933258979e5688daf417b9ca28d1a984f796b4a024a5ac3"
+      },
+      {
+        "file": "LST-038.mp3",
+        "contentKey": "LST-038",
+        "bytes": 331632,
+        "frames": 2303,
+        "seconds": 55.272,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "391c902365e2be435a7772d8ba4dcf75f6167f89b3405cce47dab627ab6fb3dd"
+      },
+      {
+        "file": "LST-039.mp3",
+        "contentKey": "LST-039",
+        "bytes": 28944,
+        "frames": 201,
+        "seconds": 4.824,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "de227f7604f1b5057ab6ae901f1d0e1577142f3254b2f9e7980ac4dc64a2e0b1"
+      },
+      {
+        "file": "LST-040.mp3",
+        "contentKey": "LST-040",
+        "bytes": 27072,
+        "frames": 188,
+        "seconds": 4.512,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "57e26b96d84b555874e900caf051be11c92f7faeb9c4fa7035a593db5b4b444a"
+      },
+      {
+        "file": "LST-041.mp3",
+        "contentKey": "LST-041",
+        "bytes": 313632,
+        "frames": 2178,
+        "seconds": 52.272,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "05073217cfe999e2bc22cce3ce461e204ba4045ab06400facc6e1996ea05589a"
+      },
+      {
+        "file": "LST-042.mp3",
+        "contentKey": "LST-042",
+        "bytes": 312336,
+        "frames": 2169,
+        "seconds": 52.056,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "245b4e971325d728f8d9f88425b2bc5f8d2eff902d5374301d1fd193cffe215a"
+      },
+      {
+        "file": "LST-043.mp3",
+        "contentKey": "LST-043",
+        "bytes": 272736,
+        "frames": 1894,
+        "seconds": 45.456,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "2152408de227615de3451c2a70c5a2942835400819ed373ed322dffbdcc94853"
+      },
+      {
+        "file": "LST-044.mp3",
+        "contentKey": "LST-044",
+        "bytes": 299952,
+        "frames": 2083,
+        "seconds": 49.992,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "f19b1a3fdce935ff64f8013932be9b59bc2481a64c70cb3628e350cc678ce6b1"
+      },
+      {
+        "file": "LST-045.mp3",
+        "contentKey": "LST-045",
+        "bytes": 308736,
+        "frames": 2144,
+        "seconds": 51.456,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "df0b9e9fa22283191acfc798d868f7873db1197145e48140120ef1836e5a67d8"
+      },
+      {
+        "file": "LST-046.mp3",
+        "contentKey": "LST-046",
+        "bytes": 326016,
+        "frames": 2264,
+        "seconds": 54.336,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "f3f20b9c762f44b7eee9384a1cdc5f42747dcc44324e7532540e21e045d6a262"
+      },
+      {
+        "file": "LST-047.mp3",
+        "contentKey": "LST-047",
+        "bytes": 330768,
+        "frames": 2297,
+        "seconds": 55.128,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "b57c0850b70c7a89f7c64c2431b4e1c0d4e9511eb74fc0929a1de1d0493dc9da"
+      },
+      {
+        "file": "LST-048.mp3",
+        "contentKey": "LST-048",
+        "bytes": 337248,
+        "frames": 2342,
+        "seconds": 56.208,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "a8276c1364bae97fb48c3103f682204ce7e63f42bdf5c76e0d5e2520af74d06d"
+      },
+      {
+        "file": "LST-049.mp3",
+        "contentKey": "LST-049",
+        "bytes": 324144,
+        "frames": 2251,
+        "seconds": 54.024,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "92d2fa0310e5b0edd86b35e91df2684422830042a14a89d81e0254472f1f1dfb"
+      },
+      {
+        "file": "LST-050.mp3",
+        "contentKey": "LST-050",
+        "bytes": 354384,
+        "frames": 2461,
+        "seconds": 59.064,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "3361854e5a8a01c479bbb3ae41e3678407ce07ddcb3aba858b3d1940d416bbaf"
+      },
+      {
+        "file": "LST-051.mp3",
+        "contentKey": "LST-051",
+        "bytes": 26064,
+        "frames": 181,
+        "seconds": 4.344,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "5d9e8aa8459bdd9015ba2ce101fca4a672f77beed0e3f3884734631ad488829c"
+      },
+      {
+        "file": "LST-052.mp3",
+        "contentKey": "LST-052",
+        "bytes": 26640,
+        "frames": 185,
+        "seconds": 4.44,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "7f2f1fe63860e9d72fe78610107e5f38765655d2904aadd717e1ca56efa40d0e"
+      },
+      {
+        "file": "LST-053.mp3",
+        "contentKey": "LST-053",
+        "bytes": 301536,
+        "frames": 2094,
+        "seconds": 50.256,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "39a489f19a3105a330d8358e593e1b1488a94474f10e79f23325c51152a0df9e"
+      },
+      {
+        "file": "LST-054.mp3",
+        "contentKey": "LST-054",
+        "bytes": 318960,
+        "frames": 2215,
+        "seconds": 53.16,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "d8ea13aaf942de53bff92d9e8c73af360fc051a555b69b0a0897212d5eb3035a"
+      },
+      {
+        "file": "LST-055.mp3",
+        "contentKey": "LST-055",
+        "bytes": 337680,
+        "frames": 2345,
+        "seconds": 56.28,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "a60badd01fbcbc467cd163683d2bfb1e218a0e90d0025744c7da978ef5045c6d"
+      },
+      {
+        "file": "LST-056.mp3",
+        "contentKey": "LST-056",
+        "bytes": 341136,
+        "frames": 2369,
+        "seconds": 56.856,
+        "bitrateKbps": 48,
+        "sampleRateHz": 24000,
+        "mpegVersion": "MPEG-2",
+        "sha256": "0a044f8e843864106be46e109d1df3b50c04961200641d4d44bd81b9874c90f6"
+      }
+    ],
+    "listeningScriptsWithAudioPath": 56,
+    "listeningScriptsWithMissingAudioFile": [],
+    "perListeningScript": [
+      {
+        "contentKey": "LST-001",
+        "passageType": "sound",
+        "jpCharLength": 38,
+        "audioFile": "LST-001.mp3",
+        "audioSeconds": 6.48
+      },
+      {
+        "contentKey": "LST-002",
+        "passageType": "sound",
+        "jpCharLength": 36,
+        "audioFile": "LST-002.mp3",
+        "audioSeconds": 5.88
+      },
+      {
+        "contentKey": "LST-003",
+        "passageType": "sound",
+        "jpCharLength": 20,
+        "audioFile": "LST-003.mp3",
+        "audioSeconds": 4.104
+      },
+      {
+        "contentKey": "LST-004",
+        "passageType": "sound",
+        "jpCharLength": 19,
+        "audioFile": "LST-004.mp3",
+        "audioSeconds": 3.816
+      },
+      {
+        "contentKey": "LST-005",
+        "passageType": "sound",
+        "jpCharLength": 28,
+        "audioFile": "LST-005.mp3",
+        "audioSeconds": 4.872
+      },
+      {
+        "contentKey": "LST-006",
+        "passageType": "words",
+        "jpCharLength": 56,
+        "audioFile": "LST-006.mp3",
+        "audioSeconds": 13.008
+      },
+      {
+        "contentKey": "LST-007",
+        "passageType": "words",
+        "jpCharLength": 62,
+        "audioFile": "LST-007.mp3",
+        "audioSeconds": 15.096
+      },
+      {
+        "contentKey": "LST-008",
+        "passageType": "words",
+        "jpCharLength": 61,
+        "audioFile": "LST-008.mp3",
+        "audioSeconds": 16.392
+      },
+      {
+        "contentKey": "LST-009",
+        "passageType": "words",
+        "jpCharLength": 62,
+        "audioFile": "LST-009.mp3",
+        "audioSeconds": 14.568
+      },
+      {
+        "contentKey": "LST-010",
+        "passageType": "words",
+        "jpCharLength": 60,
+        "audioFile": "LST-010.mp3",
+        "audioSeconds": 15.264
+      },
+      {
+        "contentKey": "LST-011",
+        "passageType": "dialogue",
+        "jpCharLength": 69,
+        "audioFile": "LST-011.mp3",
+        "audioSeconds": 17.712
+      },
+      {
+        "contentKey": "LST-012",
+        "passageType": "dialogue",
+        "jpCharLength": 74,
+        "audioFile": "LST-012.mp3",
+        "audioSeconds": 18.816
+      },
+      {
+        "contentKey": "LST-013",
+        "passageType": "dialogue",
+        "jpCharLength": 64,
+        "audioFile": "LST-013.mp3",
+        "audioSeconds": 16.248
+      },
+      {
+        "contentKey": "LST-014",
+        "passageType": "dialogue",
+        "jpCharLength": 74,
+        "audioFile": "LST-014.mp3",
+        "audioSeconds": 17.808
+      },
+      {
+        "contentKey": "LST-015",
+        "passageType": "dialogue",
+        "jpCharLength": 63,
+        "audioFile": "LST-015.mp3",
+        "audioSeconds": 16.296
+      },
+      {
+        "contentKey": "LST-016",
+        "passageType": "monologue",
+        "jpCharLength": 64,
+        "audioFile": "LST-016.mp3",
+        "audioSeconds": 14.328
+      },
+      {
+        "contentKey": "LST-017",
+        "passageType": "monologue",
+        "jpCharLength": 52,
+        "audioFile": "LST-017.mp3",
+        "audioSeconds": 12.168
+      },
+      {
+        "contentKey": "LST-018",
+        "passageType": "monologue",
+        "jpCharLength": 52,
+        "audioFile": "LST-018.mp3",
+        "audioSeconds": 13.464
+      },
+      {
+        "contentKey": "LST-019",
+        "passageType": "monologue",
+        "jpCharLength": 51,
+        "audioFile": "LST-019.mp3",
+        "audioSeconds": 12.336
+      },
+      {
+        "contentKey": "LST-020",
+        "passageType": "announcement",
+        "jpCharLength": 68,
+        "audioFile": "LST-020.mp3",
+        "audioSeconds": 16.368
+      },
+      {
+        "contentKey": "LST-021",
+        "passageType": "announcement",
+        "jpCharLength": 66,
+        "audioFile": "LST-021.mp3",
+        "audioSeconds": 15.84
+      },
+      {
+        "contentKey": "LST-022",
+        "passageType": "announcement",
+        "jpCharLength": 56,
+        "audioFile": "LST-022.mp3",
+        "audioSeconds": 13.632
+      },
+      {
+        "contentKey": "LST-023",
+        "passageType": "announcement",
+        "jpCharLength": 58,
+        "audioFile": "LST-023.mp3",
+        "audioSeconds": 16.344
+      },
+      {
+        "contentKey": "LST-024",
+        "passageType": "dialogue",
+        "jpCharLength": 91,
+        "audioFile": "LST-024.mp3",
+        "audioSeconds": 19.68
+      },
+      {
+        "contentKey": "LST-025",
+        "passageType": "dialogue",
+        "jpCharLength": 72,
+        "audioFile": "LST-025.mp3",
+        "audioSeconds": 17.664
+      },
+      {
+        "contentKey": "LST-026",
+        "passageType": "dialogue",
+        "jpCharLength": 61,
+        "audioFile": "LST-026.mp3",
+        "audioSeconds": 14.616
+      },
+      {
+        "contentKey": "LST-027",
+        "passageType": "dialogue",
+        "jpCharLength": 72,
+        "audioFile": "LST-027.mp3",
+        "audioSeconds": 18.096
+      },
+      {
+        "contentKey": "LST-028",
+        "passageType": "announcement",
+        "jpCharLength": 244,
+        "audioFile": "LST-028.mp3",
+        "audioSeconds": 52.32
+      },
+      {
+        "contentKey": "LST-029",
+        "passageType": "announcement",
+        "jpCharLength": 233,
+        "audioFile": "LST-029.mp3",
+        "audioSeconds": 47.112
+      },
+      {
+        "contentKey": "LST-030",
+        "passageType": "announcement",
+        "jpCharLength": 232,
+        "audioFile": "LST-030.mp3",
+        "audioSeconds": 47.952
+      },
+      {
+        "contentKey": "LST-031",
+        "passageType": "announcement",
+        "jpCharLength": 238,
+        "audioFile": "LST-031.mp3",
+        "audioSeconds": 51.024
+      },
+      {
+        "contentKey": "LST-032",
+        "passageType": "dialogue",
+        "jpCharLength": 242,
+        "audioFile": "LST-032.mp3",
+        "audioSeconds": 57.048
+      },
+      {
+        "contentKey": "LST-033",
+        "passageType": "dialogue",
+        "jpCharLength": 238,
+        "audioFile": "LST-033.mp3",
+        "audioSeconds": 56.568
+      },
+      {
+        "contentKey": "LST-034",
+        "passageType": "dialogue",
+        "jpCharLength": 237,
+        "audioFile": "LST-034.mp3",
+        "audioSeconds": 56.904
+      },
+      {
+        "contentKey": "LST-035",
+        "passageType": "dialogue",
+        "jpCharLength": 240,
+        "audioFile": "LST-035.mp3",
+        "audioSeconds": 58.584
+      },
+      {
+        "contentKey": "LST-036",
+        "passageType": "dialogue",
+        "jpCharLength": 237,
+        "audioFile": "LST-036.mp3",
+        "audioSeconds": 55.848
+      },
+      {
+        "contentKey": "LST-037",
+        "passageType": "dialogue",
+        "jpCharLength": 246,
+        "audioFile": "LST-037.mp3",
+        "audioSeconds": 54.504
+      },
+      {
+        "contentKey": "LST-038",
+        "passageType": "dialogue",
+        "jpCharLength": 241,
+        "audioFile": "LST-038.mp3",
+        "audioSeconds": 55.272
+      },
+      {
+        "contentKey": "LST-039",
+        "passageType": "sound",
+        "jpCharLength": 26,
+        "audioFile": "LST-039.mp3",
+        "audioSeconds": 4.824
+      },
+      {
+        "contentKey": "LST-040",
+        "passageType": "sound",
+        "jpCharLength": 26,
+        "audioFile": "LST-040.mp3",
+        "audioSeconds": 4.512
+      },
+      {
+        "contentKey": "LST-041",
+        "passageType": "announcement",
+        "jpCharLength": 233,
+        "audioFile": "LST-041.mp3",
+        "audioSeconds": 52.272
+      },
+      {
+        "contentKey": "LST-042",
+        "passageType": "announcement",
+        "jpCharLength": 231,
+        "audioFile": "LST-042.mp3",
+        "audioSeconds": 52.056
+      },
+      {
+        "contentKey": "LST-043",
+        "passageType": "announcement",
+        "jpCharLength": 226,
+        "audioFile": "LST-043.mp3",
+        "audioSeconds": 45.456
+      },
+      {
+        "contentKey": "LST-044",
+        "passageType": "announcement",
+        "jpCharLength": 227,
+        "audioFile": "LST-044.mp3",
+        "audioSeconds": 49.992
+      },
+      {
+        "contentKey": "LST-045",
+        "passageType": "dialogue",
+        "jpCharLength": 235,
+        "audioFile": "LST-045.mp3",
+        "audioSeconds": 51.456
+      },
+      {
+        "contentKey": "LST-046",
+        "passageType": "dialogue",
+        "jpCharLength": 238,
+        "audioFile": "LST-046.mp3",
+        "audioSeconds": 54.336
+      },
+      {
+        "contentKey": "LST-047",
+        "passageType": "dialogue",
+        "jpCharLength": 232,
+        "audioFile": "LST-047.mp3",
+        "audioSeconds": 55.128
+      },
+      {
+        "contentKey": "LST-048",
+        "passageType": "dialogue",
+        "jpCharLength": 237,
+        "audioFile": "LST-048.mp3",
+        "audioSeconds": 56.208
+      },
+      {
+        "contentKey": "LST-049",
+        "passageType": "dialogue",
+        "jpCharLength": 239,
+        "audioFile": "LST-049.mp3",
+        "audioSeconds": 54.024
+      },
+      {
+        "contentKey": "LST-050",
+        "passageType": "dialogue",
+        "jpCharLength": 242,
+        "audioFile": "LST-050.mp3",
+        "audioSeconds": 59.064
+      },
+      {
+        "contentKey": "LST-051",
+        "passageType": "sound",
+        "jpCharLength": 22,
+        "audioFile": "LST-051.mp3",
+        "audioSeconds": 4.344
+      },
+      {
+        "contentKey": "LST-052",
+        "passageType": "sound",
+        "jpCharLength": 27,
+        "audioFile": "LST-052.mp3",
+        "audioSeconds": 4.44
+      },
+      {
+        "contentKey": "LST-053",
+        "passageType": "announcement",
+        "jpCharLength": 232,
+        "audioFile": "LST-053.mp3",
+        "audioSeconds": 50.256
+      },
+      {
+        "contentKey": "LST-054",
+        "passageType": "announcement",
+        "jpCharLength": 246,
+        "audioFile": "LST-054.mp3",
+        "audioSeconds": 53.16
+      },
+      {
+        "contentKey": "LST-055",
+        "passageType": "dialogue",
+        "jpCharLength": 237,
+        "audioFile": "LST-055.mp3",
+        "audioSeconds": 56.28
+      },
+      {
+        "contentKey": "LST-056",
+        "passageType": "dialogue",
+        "jpCharLength": 250,
+        "audioFile": "LST-056.mp3",
+        "audioSeconds": 56.856
+      }
+    ]
+  },
+  "pracEvalOverlap": {
+    "method": "ID intersection between lesson_practice (PRAC) and lesson_evaluation (EVAL) questionIds of the same lesson. normalizedContentOverlapCount additionally counts EVAL questions whose normalized prompt+options+correctAnswer key appears in the same lesson PRAC set (same normalization as duplicate-question detection).",
+    "practiceLessonCount": 124,
+    "evaluationLessonCount": 124,
+    "totalEvaluationQuestions": 620,
+    "totalOverlapQuestions": 0,
+    "totalNormalizedContentOverlapQuestions": 0,
+    "perLesson": [
+      {
+        "lessonId": "LES-GRA-001",
+        "practiceContentKey": "PRAC-LES-GRA-001",
+        "practiceQuestionCount": 38,
+        "evaluationContentKey": "EVAL-LES-GRA-001",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-002",
+        "practiceContentKey": "PRAC-LES-GRA-002",
+        "practiceQuestionCount": 18,
+        "evaluationContentKey": "EVAL-LES-GRA-002",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-003",
+        "practiceContentKey": "PRAC-LES-GRA-003",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-GRA-003",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-004",
+        "practiceContentKey": "PRAC-LES-GRA-004",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-GRA-004",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-005",
+        "practiceContentKey": "PRAC-LES-GRA-005",
+        "practiceQuestionCount": 25,
+        "evaluationContentKey": "EVAL-LES-GRA-005",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-006",
+        "practiceContentKey": "PRAC-LES-GRA-006",
+        "practiceQuestionCount": 20,
+        "evaluationContentKey": "EVAL-LES-GRA-006",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-007",
+        "practiceContentKey": "PRAC-LES-GRA-007",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-GRA-007",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-008",
+        "practiceContentKey": "PRAC-LES-GRA-008",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-GRA-008",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-009",
+        "practiceContentKey": "PRAC-LES-GRA-009",
+        "practiceQuestionCount": 26,
+        "evaluationContentKey": "EVAL-LES-GRA-009",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-010",
+        "practiceContentKey": "PRAC-LES-GRA-010",
+        "practiceQuestionCount": 9,
+        "evaluationContentKey": "EVAL-LES-GRA-010",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-011",
+        "practiceContentKey": "PRAC-LES-GRA-011",
+        "practiceQuestionCount": 8,
+        "evaluationContentKey": "EVAL-LES-GRA-011",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-012",
+        "practiceContentKey": "PRAC-LES-GRA-012",
+        "practiceQuestionCount": 8,
+        "evaluationContentKey": "EVAL-LES-GRA-012",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-013",
+        "practiceContentKey": "PRAC-LES-GRA-013",
+        "practiceQuestionCount": 9,
+        "evaluationContentKey": "EVAL-LES-GRA-013",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-014",
+        "practiceContentKey": "PRAC-LES-GRA-014",
+        "practiceQuestionCount": 7,
+        "evaluationContentKey": "EVAL-LES-GRA-014",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-015",
+        "practiceContentKey": "PRAC-LES-GRA-015",
+        "practiceQuestionCount": 28,
+        "evaluationContentKey": "EVAL-LES-GRA-015",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-016",
+        "practiceContentKey": "PRAC-LES-GRA-016",
+        "practiceQuestionCount": 21,
+        "evaluationContentKey": "EVAL-LES-GRA-016",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-017",
+        "practiceContentKey": "PRAC-LES-GRA-017",
+        "practiceQuestionCount": 32,
+        "evaluationContentKey": "EVAL-LES-GRA-017",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-018",
+        "practiceContentKey": "PRAC-LES-GRA-018",
+        "practiceQuestionCount": 30,
+        "evaluationContentKey": "EVAL-LES-GRA-018",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-019",
+        "practiceContentKey": "PRAC-LES-GRA-019",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-GRA-019",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-020",
+        "practiceContentKey": "PRAC-LES-GRA-020",
+        "practiceQuestionCount": 27,
+        "evaluationContentKey": "EVAL-LES-GRA-020",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-021",
+        "practiceContentKey": "PRAC-LES-GRA-021",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-GRA-021",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-022",
+        "practiceContentKey": "PRAC-LES-GRA-022",
+        "practiceQuestionCount": 7,
+        "evaluationContentKey": "EVAL-LES-GRA-022",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-023",
+        "practiceContentKey": "PRAC-LES-GRA-023",
+        "practiceQuestionCount": 39,
+        "evaluationContentKey": "EVAL-LES-GRA-023",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-GRA-024",
+        "practiceContentKey": "PRAC-LES-GRA-024",
+        "practiceQuestionCount": 38,
+        "evaluationContentKey": "EVAL-LES-GRA-024",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-001",
+        "practiceContentKey": "PRAC-LES-KAN-001",
+        "practiceQuestionCount": 13,
+        "evaluationContentKey": "EVAL-LES-KAN-001",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-002",
+        "practiceContentKey": "PRAC-LES-KAN-002",
+        "practiceQuestionCount": 9,
+        "evaluationContentKey": "EVAL-LES-KAN-002",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-003",
+        "practiceContentKey": "PRAC-LES-KAN-003",
+        "practiceQuestionCount": 34,
+        "evaluationContentKey": "EVAL-LES-KAN-003",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-004",
+        "practiceContentKey": "PRAC-LES-KAN-004",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-KAN-004",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-005",
+        "practiceContentKey": "PRAC-LES-KAN-005",
+        "practiceQuestionCount": 7,
+        "evaluationContentKey": "EVAL-LES-KAN-005",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-006",
+        "practiceContentKey": "PRAC-LES-KAN-006",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-KAN-006",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-007",
+        "practiceContentKey": "PRAC-LES-KAN-007",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-KAN-007",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-008",
+        "practiceContentKey": "PRAC-LES-KAN-008",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-KAN-008",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-009",
+        "practiceContentKey": "PRAC-LES-KAN-009",
+        "practiceQuestionCount": 8,
+        "evaluationContentKey": "EVAL-LES-KAN-009",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-010",
+        "practiceContentKey": "PRAC-LES-KAN-010",
+        "practiceQuestionCount": 7,
+        "evaluationContentKey": "EVAL-LES-KAN-010",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-011",
+        "practiceContentKey": "PRAC-LES-KAN-011",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-KAN-011",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-012",
+        "practiceContentKey": "PRAC-LES-KAN-012",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-KAN-012",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-013",
+        "practiceContentKey": "PRAC-LES-KAN-013",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-KAN-013",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-014",
+        "practiceContentKey": "PRAC-LES-KAN-014",
+        "practiceQuestionCount": 9,
+        "evaluationContentKey": "EVAL-LES-KAN-014",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-015",
+        "practiceContentKey": "PRAC-LES-KAN-015",
+        "practiceQuestionCount": 26,
+        "evaluationContentKey": "EVAL-LES-KAN-015",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-016",
+        "practiceContentKey": "PRAC-LES-KAN-016",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-KAN-016",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-017",
+        "practiceContentKey": "PRAC-LES-KAN-017",
+        "practiceQuestionCount": 27,
+        "evaluationContentKey": "EVAL-LES-KAN-017",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-018",
+        "practiceContentKey": "PRAC-LES-KAN-018",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-KAN-018",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-019",
+        "practiceContentKey": "PRAC-LES-KAN-019",
+        "practiceQuestionCount": 33,
+        "evaluationContentKey": "EVAL-LES-KAN-019",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-KAN-020",
+        "practiceContentKey": "PRAC-LES-KAN-020",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-KAN-020",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-LST-001",
+        "practiceContentKey": "PRAC-LES-LST-001",
+        "practiceQuestionCount": 27,
+        "evaluationContentKey": "EVAL-LES-LST-001",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-LST-002",
+        "practiceContentKey": "PRAC-LES-LST-002",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-LST-002",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-LST-003",
+        "practiceContentKey": "PRAC-LES-LST-003",
+        "practiceQuestionCount": 33,
+        "evaluationContentKey": "EVAL-LES-LST-003",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-LST-004",
+        "practiceContentKey": "PRAC-LES-LST-004",
+        "practiceQuestionCount": 12,
+        "evaluationContentKey": "EVAL-LES-LST-004",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-LST-005",
+        "practiceContentKey": "PRAC-LES-LST-005",
+        "practiceQuestionCount": 36,
+        "evaluationContentKey": "EVAL-LES-LST-005",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-LST-006",
+        "practiceContentKey": "PRAC-LES-LST-006",
+        "practiceQuestionCount": 33,
+        "evaluationContentKey": "EVAL-LES-LST-006",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-RDG-001",
+        "practiceContentKey": "PRAC-LES-RDG-001",
+        "practiceQuestionCount": 7,
+        "evaluationContentKey": "EVAL-LES-RDG-001",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-RDG-002",
+        "practiceContentKey": "PRAC-LES-RDG-002",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-RDG-002",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-RDG-003",
+        "practiceContentKey": "PRAC-LES-RDG-003",
+        "practiceQuestionCount": 25,
+        "evaluationContentKey": "EVAL-LES-RDG-003",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-RDG-004",
+        "practiceContentKey": "PRAC-LES-RDG-004",
+        "practiceQuestionCount": 46,
+        "evaluationContentKey": "EVAL-LES-RDG-004",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-RDG-005",
+        "practiceContentKey": "PRAC-LES-RDG-005",
+        "practiceQuestionCount": 19,
+        "evaluationContentKey": "EVAL-LES-RDG-005",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-RDG-006",
+        "practiceContentKey": "PRAC-LES-RDG-006",
+        "practiceQuestionCount": 64,
+        "evaluationContentKey": "EVAL-LES-RDG-006",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-001",
+        "practiceContentKey": "PRAC-LES-VOC-001",
+        "practiceQuestionCount": 43,
+        "evaluationContentKey": "EVAL-LES-VOC-001",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-002",
+        "practiceContentKey": "PRAC-LES-VOC-002",
+        "practiceQuestionCount": 38,
+        "evaluationContentKey": "EVAL-LES-VOC-002",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-003",
+        "practiceContentKey": "PRAC-LES-VOC-003",
+        "practiceQuestionCount": 16,
+        "evaluationContentKey": "EVAL-LES-VOC-003",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-004",
+        "practiceContentKey": "PRAC-LES-VOC-004",
+        "practiceQuestionCount": 8,
+        "evaluationContentKey": "EVAL-LES-VOC-004",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-005",
+        "practiceContentKey": "PRAC-LES-VOC-005",
+        "practiceQuestionCount": 20,
+        "evaluationContentKey": "EVAL-LES-VOC-005",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-006",
+        "practiceContentKey": "PRAC-LES-VOC-006",
+        "practiceQuestionCount": 13,
+        "evaluationContentKey": "EVAL-LES-VOC-006",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-007",
+        "practiceContentKey": "PRAC-LES-VOC-007",
+        "practiceQuestionCount": 27,
+        "evaluationContentKey": "EVAL-LES-VOC-007",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-008",
+        "practiceContentKey": "PRAC-LES-VOC-008",
+        "practiceQuestionCount": 28,
+        "evaluationContentKey": "EVAL-LES-VOC-008",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-009",
+        "practiceContentKey": "PRAC-LES-VOC-009",
+        "practiceQuestionCount": 28,
+        "evaluationContentKey": "EVAL-LES-VOC-009",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-010",
+        "practiceContentKey": "PRAC-LES-VOC-010",
+        "practiceQuestionCount": 37,
+        "evaluationContentKey": "EVAL-LES-VOC-010",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-011",
+        "practiceContentKey": "PRAC-LES-VOC-011",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-VOC-011",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-012",
+        "practiceContentKey": "PRAC-LES-VOC-012",
+        "practiceQuestionCount": 25,
+        "evaluationContentKey": "EVAL-LES-VOC-012",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-013",
+        "practiceContentKey": "PRAC-LES-VOC-013",
+        "practiceQuestionCount": 32,
+        "evaluationContentKey": "EVAL-LES-VOC-013",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-014",
+        "practiceContentKey": "PRAC-LES-VOC-014",
+        "practiceQuestionCount": 24,
+        "evaluationContentKey": "EVAL-LES-VOC-014",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-015",
+        "practiceContentKey": "PRAC-LES-VOC-015",
+        "practiceQuestionCount": 35,
+        "evaluationContentKey": "EVAL-LES-VOC-015",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-016",
+        "practiceContentKey": "PRAC-LES-VOC-016",
+        "practiceQuestionCount": 40,
+        "evaluationContentKey": "EVAL-LES-VOC-016",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-017",
+        "practiceContentKey": "PRAC-LES-VOC-017",
+        "practiceQuestionCount": 19,
+        "evaluationContentKey": "EVAL-LES-VOC-017",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-018",
+        "practiceContentKey": "PRAC-LES-VOC-018",
+        "practiceQuestionCount": 15,
+        "evaluationContentKey": "EVAL-LES-VOC-018",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-019",
+        "practiceContentKey": "PRAC-LES-VOC-019",
+        "practiceQuestionCount": 21,
+        "evaluationContentKey": "EVAL-LES-VOC-019",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-020",
+        "practiceContentKey": "PRAC-LES-VOC-020",
+        "practiceQuestionCount": 8,
+        "evaluationContentKey": "EVAL-LES-VOC-020",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-021",
+        "practiceContentKey": "PRAC-LES-VOC-021",
+        "practiceQuestionCount": 7,
+        "evaluationContentKey": "EVAL-LES-VOC-021",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-022",
+        "practiceContentKey": "PRAC-LES-VOC-022",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-VOC-022",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-023",
+        "practiceContentKey": "PRAC-LES-VOC-023",
+        "practiceQuestionCount": 19,
+        "evaluationContentKey": "EVAL-LES-VOC-023",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-024",
+        "practiceContentKey": "PRAC-LES-VOC-024",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-VOC-024",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-025",
+        "practiceContentKey": "PRAC-LES-VOC-025",
+        "practiceQuestionCount": 12,
+        "evaluationContentKey": "EVAL-LES-VOC-025",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-026",
+        "practiceContentKey": "PRAC-LES-VOC-026",
+        "practiceQuestionCount": 76,
+        "evaluationContentKey": "EVAL-LES-VOC-026",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-027",
+        "practiceContentKey": "PRAC-LES-VOC-027",
+        "practiceQuestionCount": 48,
+        "evaluationContentKey": "EVAL-LES-VOC-027",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-028",
+        "practiceContentKey": "PRAC-LES-VOC-028",
+        "practiceQuestionCount": 43,
+        "evaluationContentKey": "EVAL-LES-VOC-028",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-029",
+        "practiceContentKey": "PRAC-LES-VOC-029",
+        "practiceQuestionCount": 42,
+        "evaluationContentKey": "EVAL-LES-VOC-029",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-030",
+        "practiceContentKey": "PRAC-LES-VOC-030",
+        "practiceQuestionCount": 41,
+        "evaluationContentKey": "EVAL-LES-VOC-030",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-031",
+        "practiceContentKey": "PRAC-LES-VOC-031",
+        "practiceQuestionCount": 46,
+        "evaluationContentKey": "EVAL-LES-VOC-031",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-032",
+        "practiceContentKey": "PRAC-LES-VOC-032",
+        "practiceQuestionCount": 40,
+        "evaluationContentKey": "EVAL-LES-VOC-032",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-033",
+        "practiceContentKey": "PRAC-LES-VOC-033",
+        "practiceQuestionCount": 33,
+        "evaluationContentKey": "EVAL-LES-VOC-033",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-034",
+        "practiceContentKey": "PRAC-LES-VOC-034",
+        "practiceQuestionCount": 54,
+        "evaluationContentKey": "EVAL-LES-VOC-034",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-035",
+        "practiceContentKey": "PRAC-LES-VOC-035",
+        "practiceQuestionCount": 40,
+        "evaluationContentKey": "EVAL-LES-VOC-035",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-036",
+        "practiceContentKey": "PRAC-LES-VOC-036",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-VOC-036",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-037",
+        "practiceContentKey": "PRAC-LES-VOC-037",
+        "practiceQuestionCount": 21,
+        "evaluationContentKey": "EVAL-LES-VOC-037",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-038",
+        "practiceContentKey": "PRAC-LES-VOC-038",
+        "practiceQuestionCount": 19,
+        "evaluationContentKey": "EVAL-LES-VOC-038",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-039",
+        "practiceContentKey": "PRAC-LES-VOC-039",
+        "practiceQuestionCount": 27,
+        "evaluationContentKey": "EVAL-LES-VOC-039",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-040",
+        "practiceContentKey": "PRAC-LES-VOC-040",
+        "practiceQuestionCount": 21,
+        "evaluationContentKey": "EVAL-LES-VOC-040",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-041",
+        "practiceContentKey": "PRAC-LES-VOC-041",
+        "practiceQuestionCount": 6,
+        "evaluationContentKey": "EVAL-LES-VOC-041",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-042",
+        "practiceContentKey": "PRAC-LES-VOC-042",
+        "practiceQuestionCount": 29,
+        "evaluationContentKey": "EVAL-LES-VOC-042",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-043",
+        "practiceContentKey": "PRAC-LES-VOC-043",
+        "practiceQuestionCount": 42,
+        "evaluationContentKey": "EVAL-LES-VOC-043",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-044",
+        "practiceContentKey": "PRAC-LES-VOC-044",
+        "practiceQuestionCount": 65,
+        "evaluationContentKey": "EVAL-LES-VOC-044",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-045",
+        "practiceContentKey": "PRAC-LES-VOC-045",
+        "practiceQuestionCount": 152,
+        "evaluationContentKey": "EVAL-LES-VOC-045",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-VOC-046",
+        "practiceContentKey": "PRAC-LES-VOC-046",
+        "practiceQuestionCount": 133,
+        "evaluationContentKey": "EVAL-LES-VOC-046",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-001",
+        "practiceContentKey": "PRAC-LES-WS-001",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-001",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-002",
+        "practiceContentKey": "PRAC-LES-WS-002",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-002",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-003",
+        "practiceContentKey": "PRAC-LES-WS-003",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-003",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-004",
+        "practiceContentKey": "PRAC-LES-WS-004",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-004",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-005",
+        "practiceContentKey": "PRAC-LES-WS-005",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-005",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-006",
+        "practiceContentKey": "PRAC-LES-WS-006",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-006",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-007",
+        "practiceContentKey": "PRAC-LES-WS-007",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-007",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-008",
+        "practiceContentKey": "PRAC-LES-WS-008",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-008",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-009",
+        "practiceContentKey": "PRAC-LES-WS-009",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-009",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-010",
+        "practiceContentKey": "PRAC-LES-WS-010",
+        "practiceQuestionCount": 8,
+        "evaluationContentKey": "EVAL-LES-WS-010",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-011",
+        "practiceContentKey": "PRAC-LES-WS-011",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-011",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-012",
+        "practiceContentKey": "PRAC-LES-WS-012",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-012",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-013",
+        "practiceContentKey": "PRAC-LES-WS-013",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-013",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-014",
+        "practiceContentKey": "PRAC-LES-WS-014",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-014",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-015",
+        "practiceContentKey": "PRAC-LES-WS-015",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-015",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-016",
+        "practiceContentKey": "PRAC-LES-WS-016",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-016",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-017",
+        "practiceContentKey": "PRAC-LES-WS-017",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-017",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-018",
+        "practiceContentKey": "PRAC-LES-WS-018",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-018",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-019",
+        "practiceContentKey": "PRAC-LES-WS-019",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-019",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-020",
+        "practiceContentKey": "PRAC-LES-WS-020",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-020",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-021",
+        "practiceContentKey": "PRAC-LES-WS-021",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-021",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      },
+      {
+        "lessonId": "LES-WS-022",
+        "practiceContentKey": "PRAC-LES-WS-022",
+        "practiceQuestionCount": 10,
+        "evaluationContentKey": "EVAL-LES-WS-022",
+        "evaluationQuestionCount": 5,
+        "overlapCount": 0,
+        "overlapQuestionIds": [],
+        "normalizedContentOverlapCount": 0
+      }
+    ]
+  },
+  "lessonsWithoutEvaluation": {
+    "count": 4,
+    "lessons": [
+      {
+        "contentKey": "LES-JLP-001",
+        "area": "jlpt_preparation",
+        "pathPosition": 125,
+        "title": "Mengenal format ujian JLPT N5"
+      },
+      {
+        "contentKey": "LES-JLP-002",
+        "area": "jlpt_preparation",
+        "pathPosition": 126,
+        "title": "Strategi bagian aksara dan kosakata"
+      },
+      {
+        "contentKey": "LES-JLP-003",
+        "area": "jlpt_preparation",
+        "pathPosition": 127,
+        "title": "Strategi tata bahasa dan membaca"
+      },
+      {
+        "contentKey": "LES-JLP-004",
+        "area": "jlpt_preparation",
+        "pathPosition": 128,
+        "title": "Strategi menyimak dan manajemen waktu"
+      }
+    ]
+  },
+  "pathTail": {
+    "last8Positions": [
+      {
+        "position": 121,
+        "lessonId": "LES-RDG-005",
+        "area": "reading",
+        "pathPosition": 121,
+        "hasEvaluation": true
+      },
+      {
+        "position": 122,
+        "lessonId": "LES-KAN-016",
+        "area": "kanji",
+        "pathPosition": 122,
+        "hasEvaluation": true
+      },
+      {
+        "position": 123,
+        "lessonId": "LES-LST-006",
+        "area": "listening",
+        "pathPosition": 123,
+        "hasEvaluation": true
+      },
+      {
+        "position": 124,
+        "lessonId": "LES-RDG-006",
+        "area": "reading",
+        "pathPosition": 124,
+        "hasEvaluation": true
+      },
+      {
+        "position": 125,
+        "lessonId": "LES-JLP-001",
+        "area": "jlpt_preparation",
+        "pathPosition": 125,
+        "hasEvaluation": false
+      },
+      {
+        "position": 126,
+        "lessonId": "LES-JLP-002",
+        "area": "jlpt_preparation",
+        "pathPosition": 126,
+        "hasEvaluation": false
+      },
+      {
+        "position": 127,
+        "lessonId": "LES-JLP-003",
+        "area": "jlpt_preparation",
+        "pathPosition": 127,
+        "hasEvaluation": false
+      },
+      {
+        "position": 128,
+        "lessonId": "LES-JLP-004",
+        "area": "jlpt_preparation",
+        "pathPosition": 128,
+        "hasEvaluation": false
+      }
+    ],
+    "tailLessons": {
+      "minPosition": 119,
+      "count": 10,
+      "lessons": [
+        {
+          "contentKey": "LES-KAN-020",
+          "area": "kanji",
+          "pathPosition": 119,
+          "hasEvaluation": true,
+          "title": "Kanji: Kata kerja & sekolah"
+        },
+        {
+          "contentKey": "LES-KAN-015",
+          "area": "kanji",
+          "pathPosition": 120,
+          "hasEvaluation": true,
+          "title": "Kanji: Kata sifat dan benda umum (bagian 1)"
+        },
+        {
+          "contentKey": "LES-RDG-005",
+          "area": "reading",
+          "pathPosition": 121,
+          "hasEvaluation": true,
+          "title": "Reading: Teks aktivitas sehari-hari"
+        },
+        {
+          "contentKey": "LES-KAN-016",
+          "area": "kanji",
+          "pathPosition": 122,
+          "hasEvaluation": true,
+          "title": "Kanji: Kata sifat dan benda umum (bagian 2)"
+        },
+        {
+          "contentKey": "LES-LST-006",
+          "area": "listening",
+          "pathPosition": 123,
+          "hasEvaluation": true,
+          "title": "Listening: Menentukan maksud pembicara"
+        },
+        {
+          "contentKey": "LES-RDG-006",
+          "area": "reading",
+          "pathPosition": 124,
+          "hasEvaluation": true,
+          "title": "Reading: Teks informasi sederhana"
+        },
+        {
+          "contentKey": "LES-JLP-001",
+          "area": "jlpt_preparation",
+          "pathPosition": 125,
+          "hasEvaluation": false,
+          "title": "Mengenal format ujian JLPT N5"
+        },
+        {
+          "contentKey": "LES-JLP-002",
+          "area": "jlpt_preparation",
+          "pathPosition": 126,
+          "hasEvaluation": false,
+          "title": "Strategi bagian aksara dan kosakata"
+        },
+        {
+          "contentKey": "LES-JLP-003",
+          "area": "jlpt_preparation",
+          "pathPosition": 127,
+          "hasEvaluation": false,
+          "title": "Strategi tata bahasa dan membaca"
+        },
+        {
+          "contentKey": "LES-JLP-004",
+          "area": "jlpt_preparation",
+          "pathPosition": 128,
+          "hasEvaluation": false,
+          "title": "Strategi menyimak dan manajemen waktu"
+        }
+      ]
+    },
+    "onlyLinkedTargetsThere": {
+      "method": "Using lessons-meta.json contentLinks across all lessons: a target counts as linked only in the tail when every lesson linking it has pathPosition >= 119 (and at least one tail lesson links it).",
+      "tailMinPosition": 119,
+      "tailLessonCount": 10,
+      "vocabulary": {
+        "linkedUniqueTargetCount": 1001,
+        "onlyInTailCount": 0,
+        "onlyInTailContentKeys": []
+      },
+      "kanji": {
+        "linkedUniqueTargetCount": 135,
+        "onlyInTailCount": 30,
+        "onlyInTailContentKeys": [
+          "KAN-017",
+          "KAN-018",
+          "KAN-066",
+          "KAN-068",
+          "KAN-069",
+          "KAN-070",
+          "KAN-072",
+          "KAN-073",
+          "KAN-076",
+          "KAN-077",
+          "KAN-078",
+          "KAN-089",
+          "KAN-090",
+          "KAN-091",
+          "KAN-092",
+          "KAN-093",
+          "KAN-094",
+          "KAN-095",
+          "KAN-096",
+          "KAN-097",
+          "KAN-098",
+          "KAN-099",
+          "KAN-100",
+          "KAN-106",
+          "KAN-113",
+          "KAN-117",
+          "KAN-118",
+          "KAN-123",
+          "KAN-133",
+          "KAN-135"
+        ]
+      },
+      "grammar": {
+        "linkedUniqueTargetCount": 74,
+        "onlyInTailCount": 0,
+        "onlyInTailContentKeys": []
+      }
+    }
+  },
+  "vocabularyInScorableQuestionsHeuristic": {
+    "method": "TEXTUAL HEURISTIC ONLY (not a target/use judgment): a vocabulary entry counts as \"mentioned\" when its word, kana, or kanjiForm (non-empty fields) appears as a substring in the JSON text of {prompt, options, correctAnswer, explanation} of any scorable question. Substring matching can count incidental distractor/context mentions and short words can match inside longer words; absence here only means no textual occurrence in scorable question text, not proof that the word is never assessed.",
+    "scorableQuestionsSearched": 2923,
+    "vocabularyTotal": 1001,
+    "notMentionedCount": 0,
+    "notMentioned": []
+  },
+  "duplicateScorableQuestions": {
+    "method": "Scorable questions grouped by normalized prompt+options+correctAnswer (strings trimmed, lowercased, whitespace collapsed; array/object order preserved as authored, so reordered options are not duplicates). Flashcard (non-scorable) questions excluded.",
+    "groupCount": 0,
+    "questionCount": 0,
+    "groups": []
+  },
+  "simulations": [
+    {
+      "contentKey": "SIM-001",
+      "title": "Simulasi Ujian N5 #1",
+      "questionCount": 70,
+      "sections": [
+        {
+          "contentKey": "SIM-001-A",
+          "title": "文字・語彙 (Aksara dan Kosakata)",
+          "position": 1,
+          "suggestedMinutes": 20,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "character_recognition": 3,
+            "fill_in_blank": 3,
+            "multiple_choice": 14
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 3,
+            "medium": 10
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-001-B",
+          "title": "文法 (Tata Bahasa)",
+          "position": 2,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "multiple_choice": 15
+          },
+          "difficulties": {
+            "easy": 4,
+            "hard": 4,
+            "medium": 7
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-001-C",
+          "title": "読解 (Membaca)",
+          "position": 3,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "reading_comprehension": 15
+          },
+          "difficulties": {
+            "easy": 6,
+            "hard": 3,
+            "medium": 6
+          },
+          "uniquePassageCount": 6,
+          "uniquePassageIds": [
+            "RDG-046",
+            "RDG-047",
+            "RDG-048",
+            "RDG-049",
+            "RDG-050",
+            "RDG-051"
+          ],
+          "uniquePassageJpChars": 986,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-001-D",
+          "title": "聴解 (Mendengarkan)",
+          "position": 4,
+          "suggestedMinutes": 30,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "listening_comprehension": 20
+          },
+          "difficulties": {
+            "easy": 6,
+            "hard": 4,
+            "medium": 10
+          },
+          "uniquePassageCount": 5,
+          "uniquePassageIds": [
+            "LST-028",
+            "LST-029",
+            "LST-030",
+            "LST-031",
+            "LST-032"
+          ],
+          "uniquePassageJpChars": 1189,
+          "audioSecondsUniquePassages": 255.456
+        }
+      ]
+    },
+    {
+      "contentKey": "SIM-002",
+      "title": "Simulasi Ujian N5 #2",
+      "questionCount": 70,
+      "sections": [
+        {
+          "contentKey": "SIM-002-A",
+          "title": "文字・語彙 (Aksara dan Kosakata)",
+          "position": 1,
+          "suggestedMinutes": 20,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "character_recognition": 3,
+            "fill_in_blank": 3,
+            "multiple_choice": 14
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 3,
+            "medium": 10
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-002-B",
+          "title": "文法 (Tata Bahasa)",
+          "position": 2,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "multiple_choice": 15
+          },
+          "difficulties": {
+            "easy": 5,
+            "hard": 4,
+            "medium": 6
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-002-C",
+          "title": "読解 (Membaca)",
+          "position": 3,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "reading_comprehension": 15
+          },
+          "difficulties": {
+            "easy": 6,
+            "hard": 3,
+            "medium": 6
+          },
+          "uniquePassageCount": 6,
+          "uniquePassageIds": [
+            "RDG-052",
+            "RDG-053",
+            "RDG-054",
+            "RDG-055",
+            "RDG-056",
+            "RDG-057"
+          ],
+          "uniquePassageJpChars": 988,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-002-D",
+          "title": "聴解 (Mendengarkan)",
+          "position": 4,
+          "suggestedMinutes": 30,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "listening_comprehension": 20
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 4,
+            "medium": 9
+          },
+          "uniquePassageCount": 5,
+          "uniquePassageIds": [
+            "LST-033",
+            "LST-034",
+            "LST-035",
+            "LST-036",
+            "LST-037"
+          ],
+          "uniquePassageJpChars": 1198,
+          "audioSecondsUniquePassages": 282.408
+        }
+      ]
+    },
+    {
+      "contentKey": "SIM-003",
+      "title": "Simulasi Ujian N5 #3",
+      "questionCount": 70,
+      "sections": [
+        {
+          "contentKey": "SIM-003-A",
+          "title": "文字・語彙 (Aksara dan Kosakata)",
+          "position": 1,
+          "suggestedMinutes": 20,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "character_recognition": 3,
+            "fill_in_blank": 3,
+            "multiple_choice": 14
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 4,
+            "medium": 9
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-003-B",
+          "title": "文法 (Tata Bahasa)",
+          "position": 2,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "multiple_choice": 15
+          },
+          "difficulties": {
+            "easy": 4,
+            "hard": 4,
+            "medium": 7
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-003-C",
+          "title": "読解 (Membaca)",
+          "position": 3,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "reading_comprehension": 15
+          },
+          "difficulties": {
+            "easy": 6,
+            "hard": 3,
+            "medium": 6
+          },
+          "uniquePassageCount": 6,
+          "uniquePassageIds": [
+            "RDG-058",
+            "RDG-059",
+            "RDG-060",
+            "RDG-061",
+            "RDG-062",
+            "RDG-063"
+          ],
+          "uniquePassageJpChars": 915,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-003-D",
+          "title": "聴解 (Mendengarkan)",
+          "position": 4,
+          "suggestedMinutes": 30,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "listening_comprehension": 20
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 5,
+            "medium": 8
+          },
+          "uniquePassageCount": 5,
+          "uniquePassageIds": [
+            "LST-038",
+            "LST-041",
+            "LST-042",
+            "LST-053",
+            "LST-054"
+          ],
+          "uniquePassageJpChars": 1183,
+          "audioSecondsUniquePassages": 263.016
+        }
+      ]
+    },
+    {
+      "contentKey": "SIM-004",
+      "title": "Simulasi Ujian N5 #4",
+      "questionCount": 70,
+      "sections": [
+        {
+          "contentKey": "SIM-004-A",
+          "title": "文字・語彙 (Aksara dan Kosakata)",
+          "position": 1,
+          "suggestedMinutes": 20,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "character_recognition": 3,
+            "fill_in_blank": 3,
+            "multiple_choice": 14
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 5,
+            "medium": 8
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-004-B",
+          "title": "文法 (Tata Bahasa)",
+          "position": 2,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "multiple_choice": 15
+          },
+          "difficulties": {
+            "easy": 5,
+            "hard": 3,
+            "medium": 7
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-004-C",
+          "title": "読解 (Membaca)",
+          "position": 3,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "reading_comprehension": 15
+          },
+          "difficulties": {
+            "easy": 6,
+            "hard": 3,
+            "medium": 6
+          },
+          "uniquePassageCount": 6,
+          "uniquePassageIds": [
+            "RDG-064",
+            "RDG-065",
+            "RDG-066",
+            "RDG-067",
+            "RDG-068",
+            "RDG-069"
+          ],
+          "uniquePassageJpChars": 907,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-004-D",
+          "title": "聴解 (Mendengarkan)",
+          "position": 4,
+          "suggestedMinutes": 30,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "listening_comprehension": 20
+          },
+          "difficulties": {
+            "easy": 7,
+            "hard": 4,
+            "medium": 9
+          },
+          "uniquePassageCount": 5,
+          "uniquePassageIds": [
+            "LST-043",
+            "LST-044",
+            "LST-045",
+            "LST-046",
+            "LST-047"
+          ],
+          "uniquePassageJpChars": 1158,
+          "audioSecondsUniquePassages": 256.368
+        }
+      ]
+    },
+    {
+      "contentKey": "SIM-005",
+      "title": "Simulasi Ujian N5 #5",
+      "questionCount": 70,
+      "sections": [
+        {
+          "contentKey": "SIM-005-A",
+          "title": "文字・語彙 (Aksara dan Kosakata)",
+          "position": 1,
+          "suggestedMinutes": 20,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "character_recognition": 3,
+            "fill_in_blank": 3,
+            "multiple_choice": 14
+          },
+          "difficulties": {
+            "easy": 8,
+            "hard": 4,
+            "medium": 8
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-005-B",
+          "title": "文法 (Tata Bahasa)",
+          "position": 2,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "multiple_choice": 15
+          },
+          "difficulties": {
+            "easy": 4,
+            "hard": 4,
+            "medium": 7
+          },
+          "uniquePassageCount": 0,
+          "uniquePassageIds": [],
+          "uniquePassageJpChars": 0,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-005-C",
+          "title": "読解 (Membaca)",
+          "position": 3,
+          "suggestedMinutes": 20,
+          "questionCount": 15,
+          "resolvedQuestionCount": 15,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "reading_comprehension": 15
+          },
+          "difficulties": {
+            "easy": 2,
+            "hard": 3,
+            "medium": 10
+          },
+          "uniquePassageCount": 6,
+          "uniquePassageIds": [
+            "RDG-070",
+            "RDG-071",
+            "RDG-072",
+            "RDG-073",
+            "RDG-074",
+            "RDG-075"
+          ],
+          "uniquePassageJpChars": 971,
+          "audioSecondsUniquePassages": 0
+        },
+        {
+          "contentKey": "SIM-005-D",
+          "title": "聴解 (Mendengarkan)",
+          "position": 4,
+          "suggestedMinutes": 30,
+          "questionCount": 20,
+          "resolvedQuestionCount": 20,
+          "missingQuestionIds": [],
+          "questionTypes": {
+            "listening_comprehension": 20
+          },
+          "difficulties": {
+            "easy": 8,
+            "hard": 3,
+            "medium": 9
+          },
+          "uniquePassageCount": 5,
+          "uniquePassageIds": [
+            "LST-048",
+            "LST-049",
+            "LST-050",
+            "LST-055",
+            "LST-056"
+          ],
+          "uniquePassageJpChars": 1205,
+          "audioSecondsUniquePassages": 282.432
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "description": "Mempelajari 4 kanji kelompok kata sifat dan benda umum.",
   "sequence": 16,
   "levelCode": "L2",
-  "pathPosition": 112,
+  "pathPosition": 122,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -181,5 +181,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "ee5877471d4ca583e23726e35977a880d84fa1f7dcd52e3f15e76012fccb00ba"
+  "contentHash": "210f1cc72c470286652f3605e83948a836cd8b4fc1a2738403c34243a15d3400"
 }

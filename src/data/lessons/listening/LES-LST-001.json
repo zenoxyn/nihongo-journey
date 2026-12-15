@@ -6,7 +6,7 @@
   "description": "Latihan listening bertema mengenali bunyi dengan 6 materi.",
   "sequence": 1,
   "levelCode": "L1",
-  "pathPosition": 41,
+  "pathPosition": 43,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -316,5 +316,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "baf3dc23202a871472aa919fab2ee79585ed0d00562694ee5b1e5fbe1edbac88"
+  "contentHash": "3fb0be08f7e224e412235584839e1c7906830b82a66c5337c544a81299fdb074"
 }

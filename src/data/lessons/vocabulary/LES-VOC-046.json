@@ -6,8 +6,8 @@
   "description": "Mempelajari 12 kosakata bertema tempat, transportasi, dan cuaca.",
   "sequence": 21,
   "levelCode": "L2",
-  "pathPosition": 122,
-  "hasEvaluation": false,
+  "pathPosition": 61,
+  "hasEvaluation": true,
   "status": "published",
   "blocks": [
     {
@@ -1462,5 +1462,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "51ae459ac6ef5aa91ddf39c88010ab5b1b51efcce614c07f24305ad1e56947d4"
+  "contentHash": "280d13be31df75f9effa44db4d55ea21f91b6c0a555548b1292960bc4f25c0e5"
 }

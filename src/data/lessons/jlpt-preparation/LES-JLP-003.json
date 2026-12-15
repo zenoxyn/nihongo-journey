@@ -6,7 +6,7 @@
   "description": "Strategi tata bahasa dan membaca",
   "sequence": 3,
   "levelCode": "L3",
-  "pathPosition": 117,
+  "pathPosition": 127,
   "hasEvaluation": false,
   "status": "published",
   "blocks": [
@@ -67,5 +67,5 @@
   "sources": [
     "SRC-006"
   ],
-  "contentHash": "fd5f606fdd3b6d3e79317ae6bfc7f71b88da1be37f035c737102d38b72618a0f"
+  "contentHash": "67ca9f745a9bf8365e16c098ded15960bad7bbd22497ff400ad154c76e487404"
 }

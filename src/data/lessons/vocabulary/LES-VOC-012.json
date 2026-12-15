@@ -6,7 +6,7 @@
   "description": "Mempelajari 15 kosakata bertema sekolah dan pendidikan.",
   "sequence": 12,
   "levelCode": "L2",
-  "pathPosition": 39,
+  "pathPosition": 40,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -244,5 +244,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "f97045fc3c6ab18d5961c728d44608f7c88a9aaa223a042ee3cec773f6387d3e"
+  "contentHash": "9e463a1b1ae5899bbaa1ef53832be5ac474ec445871315a593c8fb1255ee1923"
 }

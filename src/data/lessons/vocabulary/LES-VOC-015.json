@@ -6,7 +6,7 @@
   "description": "Mempelajari 15 kosakata bertema benda sehari-hari.",
   "sequence": 15,
   "levelCode": "L2",
-  "pathPosition": 45,
+  "pathPosition": 47,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -358,5 +358,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "49a75f103810db51343f62ce333fe7ffc91a2e5989af2927f30b245a07e44014"
+  "contentHash": "6a355b5b43c2bd73a3966392c900fbea7936846775a1ea2924dc72b8c74a1faf"
 }

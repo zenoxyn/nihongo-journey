@@ -6,7 +6,7 @@
   "description": "Mempelajari 7 kanji kelompok posisi dan ukuran.",
   "sequence": 7,
   "levelCode": "L1",
-  "pathPosition": 82,
+  "pathPosition": 86,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -134,5 +134,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "ed18b1a6e1cac47b6eb7babe6b90739734f6c6e941e542ee061472728106e680"
+  "contentHash": "64f16f5f6968784abba322cc4ce8ef40293083144493121b7758c327747c7dd9"
 }

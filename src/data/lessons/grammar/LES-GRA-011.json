@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Kata sifat-i (positif/negatif/lampau).",
   "sequence": 11,
   "levelCode": "L2",
-  "pathPosition": 59,
+  "pathPosition": 62,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -77,5 +77,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "190dd9da8a125411411c922281c3a21f4befab073cfcf1135a01216ecf8c7324"
+  "contentHash": "e13cc89e6c5ffa64be2f4bc20db6fb87ee14191889d3834a37dc0dc3eece4b84"
 }

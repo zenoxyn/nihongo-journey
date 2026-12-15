@@ -6,7 +6,7 @@
   "description": "Mempelajari 15 kosakata bertema hobi.",
   "sequence": 30,
   "levelCode": "L2",
-  "pathPosition": 76,
+  "pathPosition": 79,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -346,5 +346,5 @@
     "SRC-002",
     "SRC-005"
   ],
-  "contentHash": "a2f2cfa0a14e2605dbd1f9cf267fe127c03ff8f60c158b7f8a3e02025b6d8cf1"
+  "contentHash": "1e49c0a3158cd88935c734f9417f406344c77509bd5af42bcf483e30a5e50e9f"
 }

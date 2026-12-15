@@ -6,7 +6,7 @@
   "description": "Latihan reading bertema paragraf pendek dengan 5 materi.",
   "sequence": 4,
   "levelCode": "L2",
-  "pathPosition": 101,
+  "pathPosition": 107,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -875,5 +875,5 @@
     "SRC-001",
     "SRC-007"
   ],
-  "contentHash": "3822e609cdb0eb00cbeb201d2bd1a6d3ec1453298516e76ed19bd736c6f82ec0"
+  "contentHash": "a54401f8d95b955bd2d859930e85ffa20cc64c16c124d7e14beed674a93f3107"
 }

@@ -6,7 +6,7 @@
   "description": "Mempelajari pola: Waktu: 〜時 〜分, に dan ごろ・ぐらい; Jumlah dan kata bantu hitung.",
   "sequence": 14,
   "levelCode": "L3",
-  "pathPosition": 72,
+  "pathPosition": 75,
   "hasEvaluation": true,
   "status": "published",
   "blocks": [
@@ -77,5 +77,5 @@
     "SRC-003",
     "SRC-001"
   ],
-  "contentHash": "e13193489724af47741a70a8022ca34e20732b381268b69e40481bd3f48a2c06"
+  "contentHash": "7ebc3a8e93f4fd2ee7e8e680182e89ebfb51b5e57888747db5cf704900909e81"
 }

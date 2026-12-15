@@ -3,7 +3,7 @@
   "unitId": "UNIT-042",
   "area": "kanji",
   "title": "Kanji: Hari dan unsur alam (bagian 1)",
-  "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+  "description": "Mempelajari 16 kanji kelompok hari dan unsur alam.",
   "sequence": 3,
   "levelCode": "L1",
   "pathPosition": 67,
@@ -221,7 +221,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 8 kanji kelompok hari dan unsur alam. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 16 kanji kelompok hari dan unsur alam. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -328,5 +328,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "34ce3697be606bc6e1c094313db84bd021c881adea92308a6e056a7d873ec00b"
+  "contentHash": "79fcf7e876fa2c95ba53273397544056e68fd2b6f2bc20d106386ec90945e304"
 }

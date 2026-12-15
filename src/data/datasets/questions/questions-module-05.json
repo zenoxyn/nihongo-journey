@@ -8966,8 +8966,8 @@
     "correctAnswer": "Di bandara.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "B penutup: 「空港でお待ちしています」= kami menunggu di bandara. Tempat lain adalah titik tunggu audio lain.",
-    "contentHash": "890639be1eb04e9c5deced4c681d6cff21fa0a6ef39f83d6416487bffeb3dd18"
+    "explanation": "B penutup: 「空港で待っています」= kami menunggu di bandara. Tempat lain adalah titik tunggu audio lain.",
+    "contentHash": "9ddc70234ee20ce96de9be361496d5591dabe723e2a94afdc8b077341f8bef69"
   },
   {
     "contentKey": "QST-RL-0361",
@@ -11691,8 +11691,8 @@
     "correctAnswer": "Di bawah atap yang tidak terkena hujan.",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Pengumuman berkata 「バスが来るまで雨の当たらない軒の下で静かにお待ちください」= tunggulah dengan tenang di bawah atap yang tidak terkena hujan sampai bus datang (sekitar 08.40).",
-    "contentHash": "ec2c8025365b51305350a0d3c36569cbd167371db210c6cb3ced17ef3ad3d35b"
+    "explanation": "Pengumuman berkata 「バスが来るまで雨の当たらない軒の下で静かに待ってください」= tunggulah dengan tenang di bawah atap yang tidak terkena hujan sampai bus datang (sekitar 08.40).",
+    "contentHash": "3a14ce2b2ac10d1aa5a148708a84c44b6eb303ed0e9319039363512bd8b45863"
   },
   {
     "contentKey": "QST-RL-0470",

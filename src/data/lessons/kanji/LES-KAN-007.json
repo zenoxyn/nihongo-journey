@@ -3,7 +3,7 @@
   "unitId": "UNIT-045",
   "area": "kanji",
   "title": "Kanji: Posisi dan ukuran",
-  "description": "Mempelajari 7 kanji kelompok posisi dan ukuran.",
+  "description": "Mempelajari 10 kanji kelompok posisi dan ukuran.",
   "sequence": 7,
   "levelCode": "L1",
   "pathPosition": 86,
@@ -69,13 +69,93 @@
             "とお.い"
           ],
           "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-137",
+          "char": "上",
+          "meaning_id": "atas",
+          "onyomi": [
+            "ジョウ",
+            "ショウ"
+          ],
+          "kunyomi": [
+            "うえ",
+            "あ.がる",
+            "あ.げる"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-138",
+          "char": "下",
+          "meaning_id": "bawah",
+          "onyomi": [
+            "カ",
+            "ゲ"
+          ],
+          "kunyomi": [
+            "した",
+            "しも",
+            "くだ.る",
+            "くだ.す"
+          ],
+          "stroke_count": 3
+        },
+        {
+          "kanji_id": "KAN-139",
+          "char": "中",
+          "meaning_id": "tengah / dalam",
+          "onyomi": [
+            "チュウ"
+          ],
+          "kunyomi": [
+            "なか"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-140",
+          "char": "長",
+          "meaning_id": "panjang",
+          "onyomi": [
+            "チョウ"
+          ],
+          "kunyomi": [
+            "なが.い"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-141",
+          "char": "高",
+          "meaning_id": "tinggi",
+          "onyomi": [
+            "コウ"
+          ],
+          "kunyomi": [
+            "たか.い"
+          ],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-143",
+          "char": "少",
+          "meaning_id": "sedikit",
+          "onyomi": [
+            "ショウ"
+          ],
+          "kunyomi": [
+            "すこ.し",
+            "すくな.い"
+          ],
+          "stroke_count": 4
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 7 kanji kelompok posisi dan ukuran. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 10 kanji kelompok posisi dan ukuran. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -125,6 +205,30 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-088"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-137"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-138"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-139"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-140"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-141"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-143"
     }
   ],
   "prerequisites": [
@@ -134,5 +238,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "64f16f5f6968784abba322cc4ce8ef40293083144493121b7758c327747c7dd9"
+  "contentHash": "60ea6ef7c7d0c81de6724dbf1070085f643cf69643dda85e954e59a4938bbe83"
 }

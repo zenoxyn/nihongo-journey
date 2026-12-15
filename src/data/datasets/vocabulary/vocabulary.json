@@ -15,11 +15,11 @@
     "exampleReading": "おはよう、 やまだ さん。",
     "exampleRomaji": "Ohayō, Yamada san.",
     "exampleTranslationId": "Selamat pagi, Yamada.",
-    "usageNote": "おはようおはよう adalah sapaan pagi yang akrab untuk keluarga/teman dekat. Untuk guru, atasan, atau orang yang dihormati dipakai おはようございます (VOC-002).",
+    "usageNote": "おはよう adalah sapaan pagi yang akrab untuk keluarga/teman dekat. Untuk guru, atasan, atau orang yang dihormati dipakai おはようございます (VOC-002).",
     "reviewNote": null,
     "searchText": "おはよう  おはよう ohayō ohayo selamat pagi (akrab) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "2b5a5538e5c95021a8fde0ad3714512f15cc000b30b5696548d95a3b93e363bd"
+    "contentHash": "bb1ca2261f7754e31779aa1e56ad9800a1c10f46dff77606c932ab2a395e2520"
   },
   {
     "contentKey": "VOC-002",
@@ -323,11 +323,11 @@
     "exampleReading": "はは は りょうり が じょうず です。",
     "exampleRomaji": "Haha wa ryōri ga jōzu desu.",
     "exampleTranslationId": "Ibu saya pandai memasak.",
-    "usageNote": "母はは dipakai untuk menyebut ibu sendiri kepada orang luar (humble). Bentuk sopan untuk ibu orang lain, atau saat memanggil ibu sendiri, adalah お母さん (VOC-137).",
+    "usageNote": "母（はは） dipakai untuk menyebut ibu sendiri kepada orang luar (humble). Bentuk sopan untuk ibu orang lain, atau saat memanggil ibu sendiri, adalah お母さん (VOC-137).",
     "reviewNote": null,
     "searchText": "母 母 はは haha haha ibu (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "385991a10b12b9bdc04be0853b31a8f8d11845fe947531fe2405b23334c609b1"
+    "contentHash": "2def1b9655d9eca6458d1db10f87ab2afebfa4a9c0e6fda123a3e75ab212054b"
   },
   {
     "contentKey": "VOC-016",
@@ -345,11 +345,11 @@
     "exampleReading": "たなか さん は せんせい です。",
     "exampleRomaji": "Tanaka san wa sensei desu.",
     "exampleTranslationId": "Tanaka adalah guru.",
-    "usageNote": "先生せんせい selain guru/dosen juga dipakai sebagai gelar/sapaan sopan untuk dokter, pengacara, politisi, dan profesional lain. Contohnya 先生、おはようございます.",
+    "usageNote": "先生（せんせい） selain guru/dosen juga dipakai sebagai gelar/sapaan sopan untuk dokter, pengacara, politisi, dan profesional lain. Contohnya 先生、おはようございます.",
     "reviewNote": null,
     "searchText": "先生 先生 せんせい sensei sensei guru / dosen keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "35816e3cca8dbedca3ff766f2927b99be0d71a413958c0ac8bcd0cc30d0c18a2"
+    "contentHash": "929f7de386af147f9b87deb950ceb5e8a4ddfba03041a10df11445b20c7f7274"
   },
   {
     "contentKey": "VOC-017",
@@ -411,11 +411,11 @@
     "exampleReading": "わたし は だいがくせい です。",
     "exampleRomaji": "Watashi wa daigakusei desu.",
     "exampleTranslationId": "Saya mahasiswa.",
-    "usageNote": "学生がくせい adalah pembelajar di sekolah/universitas secara umum; dalam keseharian ia sering terasa sebagai mahasiswa. Siswa sekolah dasar-menengah yang diajari guru adalah 生徒せいと (VOC-948).",
+    "usageNote": "学生（がくせい） adalah pembelajar di sekolah/universitas secara umum; dalam keseharian ia sering terasa sebagai mahasiswa. Siswa sekolah dasar-menengah yang diajari guru adalah 生徒せいと (VOC-948).",
     "reviewNote": null,
     "searchText": "学生 学生 がくせい gakusei gakusei pelajar / mahasiswa sekolah dan belajar",
     "status": "published",
-    "contentHash": "af259d4c05884ebdbd3138936578dda1b0d1622fb46c44e3fde5f3c9efbcf438"
+    "contentHash": "25a67e154fce522e574df0f8b0eaa292efc0ce0aceeaa7518c3ff1af8b6218b7"
   },
   {
     "contentKey": "VOC-020",
@@ -587,11 +587,11 @@
     "exampleReading": "ともだち は としょかん で べんきょう します。",
     "exampleRomaji": "Tomodachi wa toshokan de benkyō shimasu.",
     "exampleTranslationId": "Teman belajar di perpustakaan.",
-    "usageNote": "図書館としょかん adalah perpustakaan sebagai fasilitas/gedung, misalnya perpustakaan kota atau sekolah. Ruang perpustakaan kecil di dalam sekolah adalah 図書室 (VOC-378).",
+    "usageNote": "図書館（としょかん） adalah perpustakaan sebagai fasilitas/gedung, misalnya perpustakaan kota atau sekolah. Ruang perpustakaan kecil di dalam sekolah adalah 図書室 (VOC-378).",
     "reviewNote": null,
     "searchText": "図書館 図書館 としょかん toshokan toshokan perpustakaan tempat dan transportasi",
     "status": "published",
-    "contentHash": "6eba6519b60c7a81285e3be65df78c4feafd4be285f7dea61753f703db5bae9d"
+    "contentHash": "46414e377e6abb7bbc714e9d83ce1531daf2428048e0c69e4a5e90796a673b90"
   },
   {
     "contentKey": "VOC-028",
@@ -631,11 +631,11 @@
     "exampleReading": "きょう は いい てんき です ね。",
     "exampleRomaji": "Kyō wa ii tenki desu ne.",
     "exampleTranslationId": "Hari ini cuacanya bagus ya.",
-    "usageNote": "天気てんき adalah cuaca hari ini/prakiraan (天気がいい, 天気が悪い). Musim dalam setahun adalah 季節きせつ (VOC-517), bukan 天気.",
+    "usageNote": "天気（てんき） adalah cuaca hari ini/prakiraan (天気がいい, 天気が悪い). Musim dalam setahun adalah 季節きせつ (VOC-517), bukan 天気.",
     "reviewNote": null,
     "searchText": "天気 天気 てんき tenki tenki cuaca alam, cuaca, hewan, dan tubuh",
     "status": "published",
-    "contentHash": "55d500fd457403792f45f452cba45d3073d5c0f542c6f43186073e7dbd496182"
+    "contentHash": "2aacb00ea30b456c6b8b27e8c00719ca8d139fea29d75f75c75fbe31ff54dfad"
   },
   {
     "contentKey": "VOC-030",
@@ -829,11 +829,11 @@
     "exampleReading": "この へや は おおきい です。",
     "exampleRomaji": "Kono heya wa ōkii desu.",
     "exampleTranslationId": "Kamar ini besar.",
-    "usageNote": "大きいおおきい dapat menjadi predikat dan keterangan sebelum kata benda (大きい家). Bentuk khusus hanya sebelum kata benda adalah 大きな (VOC-920).",
+    "usageNote": "大きい（おおきい） dapat menjadi predikat dan keterangan sebelum kata benda (大きい家). Bentuk khusus hanya sebelum kata benda adalah 大きな (VOC-920).",
     "reviewNote": null,
     "searchText": "大きい 大きい おおきい ōkii okii besar kata sifat",
     "status": "published",
-    "contentHash": "80463e527fa0e7e4cabed28b41d2ec192f4502aceba56ec07f235244d2c87dae"
+    "contentHash": "513029e2ca90128886426c9f88bd74a1b66cf25bc26ce6bb80735fed71937cd4"
   },
   {
     "contentKey": "VOC-039",
@@ -851,11 +851,11 @@
     "exampleReading": "あたらしい くつ を かいました。",
     "exampleRomaji": "Atarashii kutsu o kaimashita.",
     "exampleTranslationId": "Saya membeli sepatu baru.",
-    "usageNote": "新しいあたらしい untuk benda yang baru dibuat/diperoleh; lawannya untuk benda lama adalah 古い (VOC-202). Umur orang yang muda dinyatakan dengan 若い (VOC-401), bukan 新しい.",
+    "usageNote": "新しい（あたらしい） untuk benda yang baru dibuat/diperoleh; lawannya untuk benda lama adalah 古い (VOC-202). Umur orang yang muda dinyatakan dengan 若い (VOC-401), bukan 新しい.",
     "reviewNote": null,
     "searchText": "新しい 新しい あたらしい atarashii atarashii baru kata sifat",
     "status": "published",
-    "contentHash": "74b3797cb2e1e00637e656581f5a596143dca190f5ec49cc875b65f49ea09bf3"
+    "contentHash": "e0e1b3938fe5e74852bfa2941633dc5ec2ad552f4366166a0327a41c514bcd12"
   },
   {
     "contentKey": "VOC-040",
@@ -873,11 +873,11 @@
     "exampleReading": "この とけい は たかい です。",
     "exampleRomaji": "Kono tokei wa takai desu.",
     "exampleTranslationId": "Jam tangan ini mahal.",
-    "usageNote": "高いたかい bermakna ganda: tinggi (高い山) dan mahal (高い時計). Lawan untuk 'tinggi' adalah 低い (VOC-818), lawan untuk 'mahal' adalah 安い (VOC-203).",
+    "usageNote": "高い（たかい） bermakna ganda: tinggi (高い山) dan mahal (高い時計). Lawan untuk 'tinggi' adalah 低い (VOC-818), lawan untuk 'mahal' adalah 安い (VOC-203).",
     "reviewNote": null,
     "searchText": "高い 高い たかい takai takai tinggi / mahal kata sifat",
     "status": "published",
-    "contentHash": "028f78e6822020af7783bd91e6139f5389e328df97f74fbfeed79baf1c8e0e56"
+    "contentHash": "f5cb9ab6c3f55498a1b50fd838d8d60813504e4cd33a8ee64c051391ac79ea0e"
   },
   {
     "contentKey": "VOC-041",
@@ -1115,11 +1115,11 @@
     "exampleReading": "せんしゅう ともだち に あいました。",
     "exampleRomaji": "Senshū tomodachi ni aimashita.",
     "exampleTranslationId": "Minggu lalu saya bertemu teman.",
-    "usageNote": "先週せんしゅう berarti minggu lalu. Lawan arahnya adalah 来週らいしゅう; minggu ini adalah 今週こんしゅう.",
+    "usageNote": "先週（せんしゅう） berarti minggu lalu. Lawan arahnya adalah 来週らいしゅう; minggu ini adalah 今週こんしゅう.",
     "reviewNote": null,
     "searchText": "先週 先週 せんしゅう senshū senshu minggu lalu waktu dan tanggal",
     "status": "published",
-    "contentHash": "9d609af80901e63d2e514531ad5eab805eafa82d084a2fca9f90fc5b4e48afd9"
+    "contentHash": "e6cdd87da75508d1d77c370eb07180b096b834d4673834216bdf27def6eab9d1"
   },
   {
     "contentKey": "VOC-052",
@@ -1665,11 +1665,11 @@
     "exampleReading": "じかん が すこし あります。",
     "exampleRomaji": "Jikan ga sukoshi arimasu.",
     "exampleTranslationId": "Saya punya sedikit waktu.",
-    "usageNote": "時間じかん adalah lama/durasi waktu atau jam pelajaran: 三時間勉強する. Untuk menunjuk pukul berapa, yang dipakai adalah 時刻じこく atau susunan angka-jam.",
+    "usageNote": "時間（じかん） adalah lama/durasi waktu atau jam pelajaran: 三時間勉強する. Untuk menunjuk pukul berapa, yang dipakai adalah 時刻じこく atau susunan angka-jam.",
     "reviewNote": null,
     "searchText": "時間 時間 じかん jikan jikan waktu / jam (lama waktu) angka dan kata bantu bilangan",
     "status": "published",
-    "contentHash": "3ed6680cfdb33c8d1bb206f8d29afab0ae8403a5b0a90a26482aa31b7e3a6d13"
+    "contentHash": "825d1ea5852d1d1d907f77b38372003da3ba183ccb957a20b61432f55f5df081"
   },
   {
     "contentKey": "VOC-077",
@@ -1973,11 +1973,11 @@
     "exampleReading": "しがつ に がっこう が はじまります。",
     "exampleRomaji": "Shigatsu ni gakkō ga hajimarimasu.",
     "exampleTranslationId": "Pada April sekolah dimulai.",
-    "usageNote": "四月しがつ dibaca しがつ, bukan よんがつ. Pola bulannya mengikuti on'yomi tertentu: 一月いちがつ, 四月しがつ, 七月しちがつ.",
+    "usageNote": "四月（しがつ） dibaca しがつ, bukan よんがつ. Pola bulannya mengikuti on'yomi tertentu: 一月いちがつ, 四月しがつ, 七月しちがつ.",
     "reviewNote": null,
     "searchText": "四月 四月 しがつ shigatsu shigatsu April waktu dan tanggal",
     "status": "published",
-    "contentHash": "d1bf13a9fc9113243a6ca37aef551ca187a42fd6f9ddb01ee49d1e1b5cd7628b"
+    "contentHash": "7140f78a5f62e45585935b626eff0bb2debe6e6d880325d8a871998eb50ed2b0"
   },
   {
     "contentKey": "VOC-091",
@@ -2039,11 +2039,11 @@
     "exampleReading": "しちがつ は あつい です。",
     "exampleRomaji": "Shichigatsu wa atsui desu.",
     "exampleTranslationId": "Juli panas.",
-    "usageNote": "七月しちがつ adalah bacaan baku untuk bulan Juli dalam susunan ini. Tanggal tujuh adalah 七日なのか, bukan しちにち dalam penggunaan umum.",
+    "usageNote": "七月（しちがつ） adalah bacaan baku untuk bulan Juli dalam susunan ini. Tanggal tujuh adalah 七日なのか, bukan しちにち dalam penggunaan umum.",
     "reviewNote": null,
     "searchText": "七月 七月 しちがつ shichigatsu shichigatsu Juli waktu dan tanggal",
     "status": "published",
-    "contentHash": "9adc35057c45ce085529fd9f619dfa520d5f1fea1a9e663fab9fe172f8bd1238"
+    "contentHash": "8026cdf35b052bd502465d1519abd1d5c1efc76d77988650f71f34ad9becba4a"
   },
   {
     "contentKey": "VOC-094",
@@ -2083,11 +2083,11 @@
     "exampleReading": "くがつ に あたらしい ほん を かいます。",
     "exampleRomaji": "Kugatsu ni atarashii hon o kaimasu.",
     "exampleTranslationId": "Pada September saya membeli buku baru.",
-    "usageNote": "九月くがつ adalah bacaan khusus untuk bulan September. Tanggal sembilan adalah 九日ここのか; sembilan orang adalah 九人きゅうにん.",
+    "usageNote": "九月（くがつ） adalah bacaan khusus untuk bulan September. Tanggal sembilan adalah 九日ここのか; sembilan orang adalah 九人きゅうにん.",
     "reviewNote": null,
     "searchText": "九月 九月 くがつ kugatsu kugatsu September waktu dan tanggal",
     "status": "published",
-    "contentHash": "93bf5f6112895a0f97be5ce70f16b6fd0e995e96ccbe2a4c55348bf69738bbdd"
+    "contentHash": "ce313d86134ec10d739a51dd6457b4677b67415b79a0e3572f8e69266ae5e5bc"
   },
   {
     "contentKey": "VOC-096",
@@ -2259,11 +2259,11 @@
     "exampleReading": "こんしゅう は いそがしい です。",
     "exampleRomaji": "Konshū wa isogashii desu.",
     "exampleTranslationId": "Minggu ini sibuk.",
-    "usageNote": "今週こんしゅう menunjuk minggu ini sebagai titik waktu. Untuk durasi dua minggu dipakai 二週間しゅうかん.",
+    "usageNote": "今週（こんしゅう） menunjuk minggu ini sebagai titik waktu. Untuk durasi dua minggu dipakai 二週間しゅうかん.",
     "reviewNote": null,
     "searchText": "今週 今週 こんしゅう konshū konshu minggu ini waktu dan tanggal",
     "status": "published",
-    "contentHash": "3549847cb756829d2eaf815bc20d6da1b5e676e364edb4b3e77bd733b1118052"
+    "contentHash": "511e24e0b4c73b4eebde2e16a8d881bddf7482dcd177600f045e531b72fb50ce"
   },
   {
     "contentKey": "VOC-104",
@@ -2281,11 +2281,11 @@
     "exampleReading": "らいしゅう にほん へ いきます。",
     "exampleRomaji": "Raishū Nihon e ikimasu.",
     "exampleTranslationId": "Minggu depan saya pergi ke Jepang.",
-    "usageNote": "来週らいしゅう berarti minggu depan. Bedakan dengan 週間しゅうかん yang dipakai sebagai durasi, misalnya 二週間日本にいます.",
+    "usageNote": "来週（らいしゅう） berarti minggu depan. Bedakan dengan 週間しゅうかん yang dipakai sebagai durasi, misalnya 二週間日本にいます.",
     "reviewNote": null,
     "searchText": "来週 来週 らいしゅう raishū raishu minggu depan waktu dan tanggal",
     "status": "published",
-    "contentHash": "80506a5145ee2c324acef3a78f426e168a56388786833ceed1fb60dbffd04b7b"
+    "contentHash": "7a2d30445448f2b11501ac8a99b0b4b15497b77234466e78aef0156bfd3693eb"
   },
   {
     "contentKey": "VOC-105",
@@ -2303,11 +2303,11 @@
     "exampleReading": "せんげつ あたらしい くるま を かいました。",
     "exampleRomaji": "Sengetsu atarashii kuruma o kaimashita.",
     "exampleTranslationId": "Bulan lalu saya membeli mobil baru.",
-    "usageNote": "先月せんげつ berarti bulan lalu. Jangan tertukar dengan 来月らいげつ (bulan depan); tahun lalu adalah 去年きょねん.",
+    "usageNote": "先月（せんげつ） berarti bulan lalu. Jangan tertukar dengan 来月らいげつ (bulan depan); tahun lalu adalah 去年きょねん.",
     "reviewNote": null,
     "searchText": "先月 先月 せんげつ sengetsu sengetsu bulan lalu waktu dan tanggal",
     "status": "published",
-    "contentHash": "ad05ef2138761d014b382204ae69c4af2e112e173c42442052b0c68d30a44ceb"
+    "contentHash": "dce32a8b17fad0d408a3be30bfaabd8b6434476e4e37852532d3e3947dd5f66a"
   },
   {
     "contentKey": "VOC-106",
@@ -2325,11 +2325,11 @@
     "exampleReading": "らいげつ から はたらきます。",
     "exampleRomaji": "Raigetsu kara hatarakimasu.",
     "exampleTranslationId": "Mulai bulan depan saya bekerja.",
-    "usageNote": "来月らいげつ berarti bulan depan. Pasangannya adalah 先月せんげつ (bulan lalu) dan 今月こんげつ (bulan ini).",
+    "usageNote": "来月（らいげつ） berarti bulan depan. Pasangannya adalah 先月せんげつ (bulan lalu) dan 今月こんげつ (bulan ini).",
     "reviewNote": null,
     "searchText": "来月 来月 らいげつ raigetsu raigetsu bulan depan waktu dan tanggal",
     "status": "published",
-    "contentHash": "8ec54cbbf86090d0d742926009b6d64ae46f9f3cde76e73c88b6fb2cddf18417"
+    "contentHash": "b6f790b2cdca83e1a372372c7ef0bf4423400f73905d811ca4107b889b044bfe"
   },
   {
     "contentKey": "VOC-107",
@@ -2347,11 +2347,11 @@
     "exampleReading": "まいにち うんどう します。",
     "exampleRomaji": "Mainichi undō shimasu.",
     "exampleTranslationId": "Setiap hari saya berolahraga.",
-    "usageNote": "毎日まいにち berarti setiap hari sebagai keterangan kebiasaan. Untuk hari ini saja dipakai 今日きょう.",
+    "usageNote": "毎日（まいにち） berarti setiap hari sebagai keterangan kebiasaan. Untuk hari ini saja dipakai 今日きょう.",
     "reviewNote": null,
     "searchText": "毎日 毎日 まいにち mainichi mainichi setiap hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "c1cc7af6b5273e790056e2b661293eaa5876b5200a3808b38b55d979825e1dd6"
+    "contentHash": "205ae4e7a534905ed57a51643011bdeed6d4c9f452372006429dfb8941c4f91c"
   },
   {
     "contentKey": "VOC-108",
@@ -2369,11 +2369,11 @@
     "exampleReading": "まいしゅう にちようび に はたらきます。",
     "exampleRomaji": "Maishū nichiyōbi ni hatarakimasu.",
     "exampleTranslationId": "Setiap minggu saya bekerja pada hari Minggu.",
-    "usageNote": "毎週まいしゅう berarti setiap minggu, misalnya 毎週日曜日に働く. Beda dengan 今週こんしゅう (minggu ini) dan 二週間しゅうかん (durasi dua minggu).",
+    "usageNote": "毎週（まいしゅう） berarti setiap minggu, misalnya 毎週日曜日に働く. Beda dengan 今週こんしゅう (minggu ini) dan 二週間しゅうかん (durasi dua minggu).",
     "reviewNote": null,
     "searchText": "毎週 毎週 まいしゅう maishū maishu setiap minggu waktu dan tanggal",
     "status": "published",
-    "contentHash": "644d2c112161db29d2dbc03bfda0c071bc26d7bd9d1dd1757cbdf7dce4835216"
+    "contentHash": "d94ab0e91639a0a9f18333a70132900d3dab364b4aec317af637c0ee6ff640b7"
   },
   {
     "contentKey": "VOC-109",
@@ -2435,11 +2435,11 @@
     "exampleReading": "きょうしつ は にかい です。",
     "exampleRomaji": "Kyōshitsu wa nikai desu.",
     "exampleTranslationId": "Ruang kelas ada di lantai dua.",
-    "usageNote": "教室きょうしつ adalah ruangan tempat pelajaran berlangsung (教室は二階です). Kegiatan pelajarannya sendiri adalah 授業 (VOC-114).",
+    "usageNote": "教室（きょうしつ） adalah ruangan tempat pelajaran berlangsung (教室は二階です). Kegiatan pelajarannya sendiri adalah 授業 (VOC-114).",
     "reviewNote": null,
     "searchText": "教室 教室 きょうしつ kyōshitsu kyoshitsu ruang kelas sekolah dan belajar",
     "status": "published",
-    "contentHash": "6f7f711a207752756d7fe1099978a88f00b43fac0c75bbd10950382090431b35"
+    "contentHash": "7e2d65d9fdb1dfa7e248f8e750ecb3d339c42d68c62b513c54248337333dc62b"
   },
   {
     "contentKey": "VOC-112",
@@ -2501,11 +2501,11 @@
     "exampleReading": "じゅぎょう は くじ に はじまります。",
     "exampleRomaji": "Jugyō wa kuji ni hajimarimasu.",
     "exampleTranslationId": "Pelajaran dimulai jam sembilan.",
-    "usageNote": "授業じゅぎょう adalah pelajaran/sesi belajar sebagai kegiatan (授業を受ける, 授業が始まる). Ruangnya adalah 教室 (VOC-111).",
+    "usageNote": "授業（じゅぎょう） adalah pelajaran/sesi belajar sebagai kegiatan (授業を受ける, 授業が始まる). Ruangnya adalah 教室 (VOC-111).",
     "reviewNote": null,
     "searchText": "授業 授業 じゅぎょう jugyō jugyo pelajaran di kelas sekolah dan belajar",
     "status": "published",
-    "contentHash": "5ad734b76232ef88a3f933f7a2391bfe514d0e6e7fff2d9ea5ad6c0ad25947d5"
+    "contentHash": "716b685164b737e8fa0ca8333b224a31b9abb5334ed8b36bda39f3e69d652899"
   },
   {
     "contentKey": "VOC-115",
@@ -2699,11 +2699,11 @@
     "exampleReading": "ごはん を たべます。",
     "exampleRomaji": "Gohan o tabemasu.",
     "exampleTranslationId": "Saya makan nasi.",
-    "usageNote": "ご飯ごはん berarti nasi yang sudah dimasak, dan dalam frasa seperti 朝ごはん ia juga menunjuk makanannya. Beras mentah/belum dimasak adalah kata lain.",
+    "usageNote": "ご飯（ごはん） berarti nasi yang sudah dimasak, dan dalam frasa seperti 朝ごはん ia juga menunjuk makanannya. Beras mentah/belum dimasak adalah kata lain.",
     "reviewNote": null,
     "searchText": "ご飯 ご飯 ごはん gohan gohan nasi / makanan makanan dan minuman",
     "status": "published",
-    "contentHash": "60b8ad82c0bcd5a560f73ce31aaf2ba63249ef6fc44210bf7b1efe8ef4f02932"
+    "contentHash": "6523c260165827852861f243c0f2f3a5e0cc678e6e3916dd4b89875077d808db"
   },
   {
     "contentKey": "VOC-124",
@@ -3029,11 +3029,11 @@
     "exampleReading": "あに は だいがくせい です。",
     "exampleRomaji": "Ani wa daigakusei desu.",
     "exampleTranslationId": "Kakak laki-laki saya mahasiswa.",
-    "usageNote": "兄あに adalah kakak laki-laki saya sendiri bila bercerita kepada orang luar. Kakak laki-laki orang lain atau sapaan sopannya adalah お兄さん (VOC-917).",
+    "usageNote": "兄（あに） adalah kakak laki-laki saya sendiri bila bercerita kepada orang luar. Kakak laki-laki orang lain atau sapaan sopannya adalah お兄さん (VOC-917).",
     "reviewNote": null,
     "searchText": "兄 兄 あに ani ani kakak laki-laki (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "3092743e4d42ffda32edd80bec494fdd01ccc8715960a3345ba0522623076fa8"
+    "contentHash": "875669eeeb8e20db1c1f963b07a6cf06de21ec2deafe7c49d523699b222e3dc2"
   },
   {
     "contentKey": "VOC-139",
@@ -3051,11 +3051,11 @@
     "exampleReading": "あね は とうきょう に すんで います。",
     "exampleRomaji": "Ane wa Tōkyō ni sunde imasu.",
     "exampleTranslationId": "Kakak perempuan saya tinggal di Tokyo.",
-    "usageNote": "姉あね adalah kakak perempuan saya sendiri bila bercerita kepada orang luar. Kakak perempuan orang lain atau sapaan sopannya adalah お姉さん (VOC-916).",
+    "usageNote": "姉（あね） adalah kakak perempuan saya sendiri bila bercerita kepada orang luar. Kakak perempuan orang lain atau sapaan sopannya adalah お姉さん (VOC-916).",
     "reviewNote": null,
     "searchText": "姉 姉 あね ane ane kakak perempuan (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "f6477b7e6cd0fd7da06e923ffbf8bc34608b5d5759e2edc4710a84b97d3b3315"
+    "contentHash": "44a5acc94cfed5543c0618b5ba49738df0a2f39e83e7eeab205ab526eadc9eef"
   },
   {
     "contentKey": "VOC-140",
@@ -3227,11 +3227,11 @@
     "exampleReading": "いえ に かえります。",
     "exampleRomaji": "Ie ni kaerimasu.",
     "exampleTranslationId": "Saya pulang ke rumah.",
-    "usageNote": "家いえ adalah rumah sebagai tempat tinggal yang utuh; tujuan pulang adalah 家に帰る. Satu ruangan di dalam rumah adalah 部屋へや (VOC-020).",
+    "usageNote": "家（いえ） adalah rumah sebagai tempat tinggal yang utuh; tujuan pulang adalah 家に帰る. Satu ruangan di dalam rumah adalah 部屋へや (VOC-020).",
     "reviewNote": null,
     "searchText": "家 家 いえ ie ie rumah rumah dan benda harian",
     "status": "published",
-    "contentHash": "fa3141a92b8cf5454aff00e64fa78aeb84a60aa5829a2d890b88d91aa3b0fa66"
+    "contentHash": "d182b169dda8f70def77b8b94afbcf0878474d8ab9c64e02be3c324665b49dda"
   },
   {
     "contentKey": "VOC-148",
@@ -3535,11 +3535,11 @@
     "exampleReading": "びょういん へ いきます。",
     "exampleRomaji": "Byōin e ikimasu.",
     "exampleTranslationId": "Saya pergi ke rumah sakit.",
-    "usageNote": "病院びょういん adalah tempat/institusi perawatan. Orang profesinya yang merawat adalah 医者いしゃ (VOC-144); kepadanyalah pasien diperiksa/diberi resep.",
+    "usageNote": "病院（びょういん） adalah tempat/institusi perawatan. Orang profesinya yang merawat adalah 医者いしゃ (VOC-144); kepadanyalah pasien diperiksa/diberi resep.",
     "reviewNote": null,
     "searchText": "病院 病院 びょういん byōin byoin rumah sakit tempat dan transportasi",
     "status": "published",
-    "contentHash": "0d60d88450be998e76ef96f8fff51b557220cb08f41a56c4974a9652eeeaa59a"
+    "contentHash": "978ed9f3ae90ad34948ea77215aac4add1817cb5667b4013fc8d87e0586db7e9"
   },
   {
     "contentKey": "VOC-162",
@@ -4019,11 +4019,11 @@
     "exampleReading": "ともだち が きます。",
     "exampleRomaji": "Tomodachi ga kimasu.",
     "exampleTranslationId": "Teman datang.",
-    "usageNote": "来るくる adalah verba tidak teratur: 来ない, 来て, 来ます. Arahnya mendekati pembicara/tempat pembicara berada, lawan arah pergi adalah 行く.",
+    "usageNote": "来る（くる） adalah verba tidak teratur: 来ない, 来て, 来ます. Arahnya mendekati pembicara/tempat pembicara berada, lawan arah pergi adalah 行く.",
     "reviewNote": null,
     "searchText": "来る 来る くる kuru kuru datang kata kerja harian",
     "status": "published",
-    "contentHash": "243ac89585b6ad9cc8f9b5c37864464fcefed3dc65f10b2fd2137a4a4ab7cc82"
+    "contentHash": "ced10f425e1eda59727643a80d6bbb713cf4e223bf997616efe152af06f4b84f"
   },
   {
     "contentKey": "VOC-184",
@@ -4041,11 +4041,11 @@
     "exampleReading": "しちじ に かえります。",
     "exampleRomaji": "Shichiji ni kaerimasu.",
     "exampleTranslationId": "Saya pulang jam tujuh.",
-    "usageNote": "帰るかえる berarti pulang ke rumah/sekolah/kantor sebagai basis. Untuk kembali ke tempat lain yang bukan basis, dipakai 戻る (VOC-461).",
+    "usageNote": "帰る（かえる） berarti pulang ke rumah/sekolah/kantor sebagai basis. Untuk kembali ke tempat lain yang bukan basis, dipakai 戻る (VOC-461).",
     "reviewNote": null,
     "searchText": "帰る 帰る かえる kaeru kaeru pulang kata kerja harian",
     "status": "published",
-    "contentHash": "0a6afa492cbed2ecba6ec071a09d80cc6d7d333aebfdf9dc0a6dcf2b8b2da953"
+    "contentHash": "6b830305072e77ab666904c51fd9b64f13297e7406db325fba0ec0a0d9860f69"
   },
   {
     "contentKey": "VOC-185",
@@ -4107,11 +4107,11 @@
     "exampleReading": "かいしゃ で はたらきます。",
     "exampleRomaji": "Kaisha de hatarakimasu.",
     "exampleTranslationId": "Saya bekerja di kantor.",
-    "usageNote": "働くはたらく adalah aktivitas bekerja dengan tempat memakai で: 会社で働きます. Status sebagai karyawan suatu perusahaan dinyatakan dengan 勤める (VOC-984).",
+    "usageNote": "働く（はたらく） adalah aktivitas bekerja dengan tempat memakai で: 会社で働きます. Status sebagai karyawan suatu perusahaan dinyatakan dengan 勤める (VOC-984).",
     "reviewNote": null,
     "searchText": "働く 働く はたらく hataraku hataraku bekerja kata kerja harian",
     "status": "published",
-    "contentHash": "39892191dacb723e191df9d87624e3d57237675a235db876db348379419c16aa"
+    "contentHash": "1745d7ab588ed541010c4749f2dc9aeb8904d095e64b0d5715e3bc5330d8cbd3"
   },
   {
     "contentKey": "VOC-188",
@@ -4129,11 +4129,11 @@
     "exampleReading": "ともだち に あいます。",
     "exampleRomaji": "Tomodachi ni aimashimasu.",
     "exampleTranslationId": "Saya bertemu teman.",
-    "usageNote": "会うあう memakai partikel に untuk orang yang ditemui: 友達に会う, bukan 友達を会う. Untuk menyatakan bersama pergi bertemu, pola 友達と会う juga lazim.",
+    "usageNote": "会う（あう） memakai partikel に untuk orang yang ditemui: 友達に会う, bukan 友達を会う. Untuk menyatakan bersama pergi bertemu, pola 友達と会う juga lazim.",
     "reviewNote": null,
     "searchText": "会う 会う あう au au bertemu kata kerja harian",
     "status": "published",
-    "contentHash": "70493df563296f6105584d2335e375c86ac91c840dce198b589066865b79507a"
+    "contentHash": "055c3a520a36867ff9eaba5d5a25a719b49e0e217c1d2545ba13a25732ef534e"
   },
   {
     "contentKey": "VOC-189",
@@ -4151,11 +4151,11 @@
     "exampleReading": "ともだち と にほんご で はなします。",
     "exampleRomaji": "Tomodachi to nihongo de hanashimasu.",
     "exampleTranslationId": "Saya berbicara dengan teman dalam bahasa Jepang.",
-    "usageNote": "話すはなす: orang lawan bicara memakai と (友達と話す), sedangkan bahasa yang dipakai memakai で (日本語で話す).",
+    "usageNote": "話す（はなす）: orang lawan bicara memakai と (友達と話す), sedangkan bahasa yang dipakai memakai で (日本語で話す).",
     "reviewNote": null,
     "searchText": "話す 話す はなす hanasu hanasu berbicara / bercakap-cakap kata kerja harian",
     "status": "published",
-    "contentHash": "2900a187b23dd38f1577a53921cc5b70dcccf58ceb9773245286a8e25095cdc7"
+    "contentHash": "8cf55836711db28e01ffd5cff780f19c8db5c22f47e2bc97a020b6b8e9ac97ad"
   },
   {
     "contentKey": "VOC-190",
@@ -4173,11 +4173,11 @@
     "exampleReading": "おんがく を ききます。",
     "exampleRomaji": "Ongaku o kikimasu.",
     "exampleTranslationId": "Saya mendengarkan musik.",
-    "usageNote": "聞くきく adalah mendengarkan secara sengaja: 音楽を聞く, 話を聞く. Bila bunyi terdengar tanpa sengaja, dipakai 聞こえる (VOC-244).",
+    "usageNote": "聞く（きく） adalah mendengarkan secara sengaja: 音楽を聞く, 話を聞く. Bila bunyi terdengar tanpa sengaja, dipakai 聞こえる (VOC-244).",
     "reviewNote": null,
     "searchText": "聞く 聞く きく kiku kiku mendengar / mendengarkan kata kerja harian",
     "status": "published",
-    "contentHash": "90a80da910c6cfa5636acb7277a5490304fe9cb12f5b6e81ef9270d832d3a863"
+    "contentHash": "84c02411f89ca59fc954edc4e7692611a32881a380ee24110771aa7f130ca7ad"
   },
   {
     "contentKey": "VOC-191",
@@ -4283,11 +4283,11 @@
     "exampleReading": "えいが を みます。",
     "exampleRomaji": "Eiga o mimasu.",
     "exampleTranslationId": "Saya menonton film.",
-    "usageNote": "見るみる adalah melihat secara sengaja: 映画を見る, 写真を見る. Pasangannya: 見える 'terlihat dengan sendirinya' dan 見せる 'memperlihatkan'.",
+    "usageNote": "見る（みる） adalah melihat secara sengaja: 映画を見る, 写真を見る. Pasangannya: 見える 'terlihat dengan sendirinya' dan 見せる 'memperlihatkan'.",
     "reviewNote": null,
     "searchText": "見る 見る みる miru miru melihat kata kerja harian",
     "status": "published",
-    "contentHash": "e17bd7d8e430b2bbad61883641d752da96df3642f53ed3bc8f66a89516e3c2e4"
+    "contentHash": "1c2d707be8252f97c94ea71bb38c5561fba6669dc9326c77220f8bc237b618ad"
   },
   {
     "contentKey": "VOC-196",
@@ -4349,11 +4349,11 @@
     "exampleReading": "へや に はいります。",
     "exampleRomaji": "Heya ni hairimasu.",
     "exampleTranslationId": "Saya masuk kamar.",
-    "usageNote": "入るはいる adalah intransitif 'masuk' dengan tujuan memakai に: 部屋に入る, お風呂に入る. Transitif 'memasukkan' adalah 入れる (VOC-487).",
+    "usageNote": "入る（はいる） adalah intransitif 'masuk' dengan tujuan memakai に: 部屋に入る, お風呂に入る. Transitif 'memasukkan' adalah 入れる (VOC-487).",
     "reviewNote": null,
     "searchText": "入る 入る はいる hairu hairu masuk kata kerja harian",
     "status": "published",
-    "contentHash": "551a16b2442eca60d5d92fb97a9956ca246026200e35b586efed5ec2c27e266b"
+    "contentHash": "34a2350af890dffd89b02a006e4f54931948e624ce7a7b362e725672da19c377"
   },
   {
     "contentKey": "VOC-199",
@@ -4371,11 +4371,11 @@
     "exampleReading": "へや を でます。",
     "exampleRomaji": "Heya o demasu.",
     "exampleTranslationId": "Saya keluar dari kamar.",
-    "usageNote": "出るでる: tempat yang ditinggalkan memakai を (部屋を出る), sedangkan asal keluar memakai から (学校から出る). Perbedaan partikel ini penting.",
+    "usageNote": "出る（でる）: tempat yang ditinggalkan memakai を (部屋を出る), sedangkan asal keluar memakai から (学校から出る). Perbedaan partikel ini penting.",
     "reviewNote": null,
     "searchText": "出る 出る でる deru deru keluar kata kerja harian",
     "status": "published",
-    "contentHash": "e6503db76da1f2919ab6090b2c615efb82a692a8bd7e2c57f9fa2f8e54f33d19"
+    "contentHash": "cbc730834d406c9fa1ad3708007ba1084f8a1a1df2d91fab00b9f071361c5415"
   },
   {
     "contentKey": "VOC-200",
@@ -4415,11 +4415,11 @@
     "exampleReading": "ちいさい いぬ です。",
     "exampleRomaji": "Chīsai inu desu.",
     "exampleTranslationId": "Anjingnya kecil.",
-    "usageNote": "小さいちいさい dapat menjadi predikat dan keterangan sebelum kata benda (小さい犬). Bentuk khusus hanya sebelum kata benda adalah 小さな (VOC-783).",
+    "usageNote": "小さい（ちいさい） dapat menjadi predikat dan keterangan sebelum kata benda (小さい犬). Bentuk khusus hanya sebelum kata benda adalah 小さな (VOC-783).",
     "reviewNote": null,
     "searchText": "小さい 小さい ちいさい chīsai chisai kecil kata sifat",
     "status": "published",
-    "contentHash": "594fa222b9965f7afbf8e1e1a84dbf6870f8238743e1f32735ab519d16155183"
+    "contentHash": "a02badc9c8d67532adc48e6e4808707a7b16a2ceddd9d0eb97fcd6b1d3b40d7c"
   },
   {
     "contentKey": "VOC-202",
@@ -4437,11 +4437,11 @@
     "exampleReading": "ふるい いえ です。",
     "exampleRomaji": "Furui ie desu.",
     "exampleTranslationId": "Rumahnya tua.",
-    "usageNote": "古いふるい untuk benda, rumah, atau hal yang sudah lama ada/dipakai. Untuk umur orang yang muda lawannya adalah 若い (VOC-401), bukan 古い.",
+    "usageNote": "古い（ふるい） untuk benda, rumah, atau hal yang sudah lama ada/dipakai. Untuk umur orang yang muda lawannya adalah 若い (VOC-401), bukan 古い.",
     "reviewNote": null,
     "searchText": "古い 古い ふるい furui furui tua / lama (benda) kata sifat",
     "status": "published",
-    "contentHash": "2cda3365b93ed6248ca354af7c291f2262b81b295445babeb9aea3109b808f8e"
+    "contentHash": "8da07032defb22373df862cde6f6f3b54303bd833d0c24acb60bc580424fa8ba"
   },
   {
     "contentKey": "VOC-203",
@@ -4459,11 +4459,11 @@
     "exampleReading": "やすい きっぷ を かいました。",
     "exampleRomaji": "Yasui kippu o kaimashita.",
     "exampleTranslationId": "Saya membeli tiket murah.",
-    "usageNote": "安いやすい khusus harga yang murah. Bedakan kanjinya dengan 易しい 'mudah' (VOC-403) yang berbunyi yasashii.",
+    "usageNote": "安い（やすい） khusus harga yang murah. Bedakan kanjinya dengan 易しい 'mudah' (VOC-403) yang berbunyi yasashii.",
     "reviewNote": null,
     "searchText": "安い 安い やすい yasui yasui murah kata sifat",
     "status": "published",
-    "contentHash": "dda967cff2e216b5818942a88b010154c2bfa7ccbf6e39926d3bb1cfdc365ced"
+    "contentHash": "8dd6911929939aed51c56332360a4587fb86087ccc05533f76ddeda01e9cd7c4"
   },
   {
     "contentKey": "VOC-204",
@@ -4525,11 +4525,11 @@
     "exampleReading": "なつ の ごご は あつい です。",
     "exampleRomaji": "Natsu no gogo wa atsui desu.",
     "exampleTranslationId": "Pada sore hari di musim panas, udaranya panas.",
-    "usageNote": "暑いあつい khusus suhu udara yang panas (夏は暑いです). Benda/panas yang disentuh atau minuman panas memakai 熱いあつい, bukan 暑い.",
+    "usageNote": "暑い（あつい） khusus suhu udara yang panas (夏は暑いです). Benda/panas yang disentuh atau minuman panas memakai 熱いあつい, bukan 暑い.",
     "reviewNote": null,
     "searchText": "暑い 暑い あつい atsui atsui panas (udara) kata sifat",
     "status": "published",
-    "contentHash": "7567dd6a04ac1ae7c0c78d9c5494ba930764e4e807e70f869c90e2881f29b4ce"
+    "contentHash": "6cf5854ccaa2900dbb7673b11e5edebef40372bab635d2ae277702bfa989a33e"
   },
   {
     "contentKey": "VOC-207",
@@ -4547,11 +4547,11 @@
     "exampleReading": "きょう は さむい です。",
     "exampleRomaji": "Kyō wa samui desu.",
     "exampleTranslationId": "Hari ini dingin.",
-    "usageNote": "寒いさむい untuk udara dingin yang dirasakan tubuh (冬は寒いです). Benda yang dingin saat disentuh memakai 冷たい (VOC-208).",
+    "usageNote": "寒い（さむい） untuk udara dingin yang dirasakan tubuh (冬は寒いです). Benda yang dingin saat disentuh memakai 冷たい (VOC-208).",
     "reviewNote": null,
     "searchText": "寒い 寒い さむい samui samui dingin (udara) kata sifat",
     "status": "published",
-    "contentHash": "b7883416d193cb5894a12e854856f0157048963bf95a048f7788e5e0bdc851ff"
+    "contentHash": "c4632ec7a8916564702c12e5ee295afb20ab89561d97a36157caee8bcf38633a"
   },
   {
     "contentKey": "VOC-208",
@@ -4569,11 +4569,11 @@
     "exampleReading": "つめたい おちゃ を のみます。",
     "exampleRomaji": "Tsumetai ocha o nomimasu.",
     "exampleTranslationId": "Saya minum teh dingin.",
-    "usageNote": "冷たいつめたい untuk benda/minuman yang dingin saat disentuh atau dirasakan: 冷たい水, 冷たい風. Udara dingin secara umum memakai 寒い (VOC-207).",
+    "usageNote": "冷たい（つめたい） untuk benda/minuman yang dingin saat disentuh atau dirasakan: 冷たい水, 冷たい風. Udara dingin secara umum memakai 寒い (VOC-207).",
     "reviewNote": null,
     "searchText": "冷たい 冷たい つめたい tsumetai tsumetai dingin (terasa dingin pada benda) kata sifat",
     "status": "published",
-    "contentHash": "f3f64bce4fa0eae4a77a1db57311c2d76b0b9514677f4928a45569012d1c4ba6"
+    "contentHash": "82894b5060d3125202d26471ec86a9dee9b5afd76d083978aaabc311a7f4be48"
   },
   {
     "contentKey": "VOC-209",
@@ -4591,11 +4591,11 @@
     "exampleReading": "きょう は いそがしい です。",
     "exampleRomaji": "Kyō wa isogashii desu.",
     "exampleTranslationId": "Hari ini sibuk.",
-    "usageNote": "忙しいいそがしい untuk orang atau jadwal yang padat. Lawan keadaan mempunyai waktu luang adalah 暇ひま (VOC-417).",
+    "usageNote": "忙しい（いそがしい） untuk orang atau jadwal yang padat. Lawan keadaan mempunyai waktu luang adalah 暇ひま (VOC-417).",
     "reviewNote": null,
     "searchText": "忙しい 忙しい いそがしい isogashii isogashii sibuk kata sifat",
     "status": "published",
-    "contentHash": "0931d2be43dcb9186222ba23ee59b48ad5b7167f818bb0ff081710fa3b0d7065"
+    "contentHash": "12f6b8cc194f0de68931ef8bbfd39420f67dff823be9f22819c3526e0af11296"
   },
   {
     "contentKey": "VOC-210",
@@ -4613,11 +4613,11 @@
     "exampleReading": "たのしい りょこう でした。",
     "exampleRomaji": "Tanoshii ryokō deshita.",
     "exampleTranslationId": "Perjalanannya menyenangkan.",
-    "usageNote": "楽しいたのしい untuk pengalaman/kegiatan yang menyenangkan dan dirasakan seru (楽しい旅行). Konten yang menarik/lucu adalah 面白い (VOC-914).",
+    "usageNote": "楽しい（たのしい） untuk pengalaman/kegiatan yang menyenangkan dan dirasakan seru (楽しい旅行). Konten yang menarik/lucu adalah 面白い (VOC-914).",
     "reviewNote": null,
     "searchText": "楽しい 楽しい たのしい tanoshii tanoshii menyenangkan / seru kata sifat",
     "status": "published",
-    "contentHash": "1518f764cb15bb83b0fa565fb70cf8c03ada1795386fbff346577e00225be401"
+    "contentHash": "fc5f118d52fb55013e1ec319e628320b969da43ac90ddf789c9c8f6fc8fe5760"
   },
   {
     "contentKey": "VOC-211",
@@ -4657,11 +4657,11 @@
     "exampleReading": "かんたん な しつもん です。",
     "exampleRomaji": "Kantan na shitsumon desu.",
     "exampleTranslationId": "Pertanyaan yang mudah.",
-    "usageNote": "簡単かんたん adalah adjektiva-na yang menekankan sederhana dan tidak rumit (簡単な仕事, 簡単な方法). Untuk isi yang mudah dipahami, 易しい (VOC-403) juga lazim.",
+    "usageNote": "簡単（かんたん） adalah adjektiva-na yang menekankan sederhana dan tidak rumit (簡単な仕事, 簡単な方法). Untuk isi yang mudah dipahami, 易しい (VOC-403) juga lazim.",
     "reviewNote": null,
     "searchText": "簡単 簡単 かんたん kantan kantan mudah / sederhana kata sifat",
     "status": "published",
-    "contentHash": "5da278c2f194e3e00cb9bf98b1596050579a91ccdc81cb19a819cbfe14bb2a56"
+    "contentHash": "837d24d64d46026e6c813ffd1156a6bf69ddc2539fdba1a7e76787c726be9992"
   },
   {
     "contentKey": "VOC-213",
@@ -4679,11 +4679,11 @@
     "exampleReading": "ありがとう、 たすかりました。",
     "exampleRomaji": "Arigatō, tasukarimashita.",
     "exampleTranslationId": "Terima kasih, tertolong sekali.",
-    "usageNote": "ありがとうありがとう adalah terima kasih kasual untuk teman/keluarga. Bentuk sopannya adalah ありがとうございます (VOC-005).",
+    "usageNote": "ありがとう adalah terima kasih kasual untuk teman/keluarga. Bentuk sopannya adalah ありがとうございます (VOC-005).",
     "reviewNote": null,
     "searchText": "ありがとう  ありがとう arigatō arigato terima kasih (akrab) salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "3b6e21735975ecb0ed477eb913a2c95e61822a7413d4440a23475448d6043dbd"
+    "contentHash": "61164eac4ce8fdc86ab5f93d56927c05b64474b9a5037f1f5aad15f08a2ba2a0"
   },
   {
     "contentKey": "VOC-214",
@@ -4855,11 +4855,11 @@
     "exampleReading": "せんせい は せいと に にほんご を おしえます。",
     "exampleRomaji": "Sensei wa seito ni Nihongo o oshiemasu.",
     "exampleTranslationId": "Guru mengajar bahasa Jepang kepada murid.",
-    "usageNote": "教えるおしえる: orang yang diajar memakai に dan materi memakai を (先生は生徒に日本語を教える). Arah sebaliknya belajar dari guru adalah 習う (VOC-247).",
+    "usageNote": "教える（おしえる）: orang yang diajar memakai に dan materi memakai を (先生は生徒に日本語を教える). Arah sebaliknya belajar dari guru adalah 習う (VOC-247).",
     "reviewNote": null,
     "searchText": "教える 教える おしえる oshieru oshieru mengajar kata kerja harian",
     "status": "published",
-    "contentHash": "dc03d6fe7d50f049f052283764645a3fbc1830ecd533e99f30d8b410951e98c7"
+    "contentHash": "58164ca292ab6fceb4142f3690f6f5db4a6e03ef539e0bd5198d4e89ece70943"
   },
   {
     "contentKey": "VOC-222",
@@ -4877,11 +4877,11 @@
     "exampleReading": "ほん を ともだち から かります。",
     "exampleRomaji": "Hon o tomodachi kara karimasu.",
     "exampleTranslationId": "Saya meminjam buku dari teman.",
-    "usageNote": "借りるかりる memakai から untuk orang/pihak asal: 友達から本を借りる. Meminjamkan kepada orang adalah 貸す (VOC-258).",
+    "usageNote": "借りる（かりる） memakai から untuk orang/pihak asal: 友達から本を借りる. Meminjamkan kepada orang adalah 貸す (VOC-258).",
     "reviewNote": null,
     "searchText": "借りる 借りる かりる kariru kariru meminjam kata kerja harian",
     "status": "published",
-    "contentHash": "c5741142efa55e57cd0238466aba8f42617d7aaee943ea1f3e66e7d6417e5670"
+    "contentHash": "18e7124755993fd99ee94846bc47eabd4e69af233bd7a2fdc94ce72b2ca82dc2"
   },
   {
     "contentKey": "VOC-223",
@@ -4899,11 +4899,11 @@
     "exampleReading": "せいふく を きます。",
     "exampleRomaji": "Seifuku o kimasu.",
     "exampleTranslationId": "Saya memakai seragam.",
-    "usageNote": "着るきる dipakai untuk pakaian bagian atas/badan seperti 制服・セーター・シャツ. Pakaian dan alas kaki bagian bawah memakai 履く (VOC-464); bacaan きる berbeda dari 着く 'tiba'.",
+    "usageNote": "着る（きる） dipakai untuk pakaian bagian atas/badan seperti 制服・セーター・シャツ. Pakaian dan alas kaki bagian bawah memakai 履く (VOC-464); bacaan きる berbeda dari 着く 'tiba'.",
     "reviewNote": null,
     "searchText": "着る 着る きる kiru kiru memakai (pakaian) kata kerja harian",
     "status": "published",
-    "contentHash": "999073da88f7391c587f20ffd17f20df21625b5f1dd1620e423d3deaad2f3ddc"
+    "contentHash": "c4e28e623ac2e4c0405fcdff0b2aaa44fc2ae3ceb350ec2c8d5e17bbbbc9614d"
   },
   {
     "contentKey": "VOC-224",
@@ -4965,11 +4965,11 @@
     "exampleReading": "しゃしん を みせます。",
     "exampleRomaji": "Shashin o misemasu.",
     "exampleTranslationId": "Saya menunjukkan foto.",
-    "usageNote": "見せるみせる: orang yang diperlihatkan memakai に dan benda yang diperlihatkan memakai を (写真を友達に見せる).",
+    "usageNote": "見せる（みせる）: orang yang diperlihatkan memakai に dan benda yang diperlihatkan memakai を (写真を友達に見せる).",
     "reviewNote": null,
     "searchText": "見せる 見せる みせる miseru miseru menunjukkan kata kerja harian",
     "status": "published",
-    "contentHash": "e992f87038d67e38d3439258a3daaf76644b8189268e7944e317251dc0a723c3"
+    "contentHash": "c5ebf56ee382d79e24b1e57880a8f400c25a75556184e962e74261b7e9986908"
   },
   {
     "contentKey": "VOC-227",
@@ -5097,11 +5097,11 @@
     "exampleReading": "せんせい の しつもん に こたえます。",
     "exampleRomaji": "Sensei no shitsumon ni kotaemasu.",
     "exampleTranslationId": "Saya menjawab pertanyaan guru.",
-    "usageNote": "答えるこたえる memakai に untuk pertanyaan yang dijawab: 質問に答える, bukan 質問を答える.",
+    "usageNote": "答える（こたえる） memakai に untuk pertanyaan yang dijawab: 質問に答える, bukan 質問を答える.",
     "reviewNote": null,
     "searchText": "答える 答える こたえる kotaeru kotaeru menjawab kata kerja harian",
     "status": "published",
-    "contentHash": "6454a5f3a6b92bf3de4bf68cf434eb7ec679234e927b4c62e7251ef19c12f804"
+    "contentHash": "a419d48c85cbc8ceb7a6120b86a415afebdea57b3e900b51592c9d013886d1c8"
   },
   {
     "contentKey": "VOC-233",
@@ -5141,11 +5141,11 @@
     "exampleReading": "にほん の せいかつ に なれます。",
     "exampleRomaji": "Nihon no seikatsu ni naremasu.",
     "exampleTranslationId": "Saya terbiasa dengan kehidupan di Jepang.",
-    "usageNote": "慣れるなれる memakai に untuk hal yang menjadi biasa: 日本の生活に慣れる, 寒さに慣れる.",
+    "usageNote": "慣れる（なれる） memakai に untuk hal yang menjadi biasa: 日本の生活に慣れる, 寒さに慣れる.",
     "reviewNote": null,
     "searchText": "慣れる 慣れる なれる nareru nareru terbiasa kata kerja harian",
     "status": "published",
-    "contentHash": "c043bd981f41ff3581c1281b0d8e74a05d11be29994d7d69de5f8d8a34f553fb"
+    "contentHash": "c29d19c202f0fe37090c98a67e54de67660bdc262d8ab6ccffda3ab7902345e3"
   },
   {
     "contentKey": "VOC-235",
@@ -5317,11 +5317,11 @@
     "exampleReading": "シャワー を あびます。",
     "exampleRomaji": "Shawā o abimasu.",
     "exampleTranslationId": "Saya mandi shower.",
-    "usageNote": "浴びるあびる sangat lazim dalam kolokasi tetap シャワーを浴びる 'mandi shower'. Berendam di bak mandi bukan 浴びる, melainkan お風呂に入る.",
+    "usageNote": "浴びる（あびる） sangat lazim dalam kolokasi tetap シャワーを浴びる 'mandi shower'. Berendam di bak mandi bukan 浴びる, melainkan お風呂に入る.",
     "reviewNote": null,
     "searchText": "浴びる 浴びる あびる abiru abiru mandi (menguyur) kata kerja harian",
     "status": "published",
-    "contentHash": "0a1abcc0bbf3e8a7c68aca6b30c1ae92899b924ee456967bcdab7a649d724978"
+    "contentHash": "84a7dadc7c7bfc9fc85a056368efc35120ba0146c38cddbe5c3b6de3aa0d14d2"
   },
   {
     "contentKey": "VOC-243",
@@ -5339,11 +5339,11 @@
     "exampleReading": "かべ に え を かけます。",
     "exampleRomaji": "Kabe ni e o kakemasu.",
     "exampleTranslationId": "Saya menggantung gambar di dinding.",
-    "usageNote": "掛けるかける: 壁に絵を掛ける 'menggantung gambar di dinding' (tempat memakai に). Kolokasi lain yang penting: 眼鏡を掛ける 'memakai kacamata'.",
+    "usageNote": "掛ける（かける）: 壁に絵を掛ける 'menggantung gambar di dinding' (tempat memakai に). Kolokasi lain yang penting: 眼鏡を掛ける 'memakai kacamata'.",
     "reviewNote": null,
     "searchText": "掛ける 掛ける かける kakeru kakeru menggantung / menaruh kata kerja harian",
     "status": "published",
-    "contentHash": "f6a055e9ac128ecf03891d5b2c78c067f93846d87408e7bda599b4f81c8305e2"
+    "contentHash": "4d3369a443f917273ed988cbff274a32ef76054e8d24936c0260df8a5a0727cc"
   },
   {
     "contentKey": "VOC-244",
@@ -5361,11 +5361,11 @@
     "exampleReading": "とり の こえ が きこえます。",
     "exampleRomaji": "Tori no koe ga kikoemasu.",
     "exampleTranslationId": "Suara burung terdengar.",
-    "usageNote": "聞こえるきこえる: bunyi terdengar sampai ke telinga tanpa disengaja, subjeknya bunyi itu (鳥の声が聞こえる). Mendengarkan dengan sengaja adalah 聞く.",
+    "usageNote": "聞こえる（きこえる）: bunyi terdengar sampai ke telinga tanpa disengaja, subjeknya bunyi itu (鳥の声が聞こえる). Mendengarkan dengan sengaja adalah 聞く.",
     "reviewNote": null,
     "searchText": "聞こえる 聞こえる きこえる kikoeru kikoeru terdengar kata kerja harian",
     "status": "published",
-    "contentHash": "014ea3a13c00e4278109c9a0cc5421cb57e344680a1c17bc818ea776bed1e17a"
+    "contentHash": "adca8c7017b2d4df9fa567a9ad0edd6dbc6c4f08d2174036836e88c231de89b3"
   },
   {
     "contentKey": "VOC-245",
@@ -5383,11 +5383,11 @@
     "exampleReading": "にほんご は むずかしい と おもいます。",
     "exampleRomaji": "Nihongo wa muzukashii to omoimasu.",
     "exampleTranslationId": "Saya pikir bahasa Jepang itu sulit.",
-    "usageNote": "思うおもう lazim diikuti klausa + と思う untuk menyatakan pendapat: 日本語は難しいと思います. Objek langsung berupa pendapat memakai pola ini.",
+    "usageNote": "思う（おもう） lazim diikuti klausa + と思う untuk menyatakan pendapat: 日本語は難しいと思います. Objek langsung berupa pendapat memakai pola ini.",
     "reviewNote": null,
     "searchText": "思う 思う おもう omō omo berpikir / merasa kata kerja harian",
     "status": "published",
-    "contentHash": "aceb03bee462654e195883fac00e8f2bd3c4cb7c086ff9d58536a6fb91951edf"
+    "contentHash": "9daa0b47962f0bccc84b84bf8eb96e781038896fd0e66caa56770faf22328038"
   },
   {
     "contentKey": "VOC-246",
@@ -5405,11 +5405,11 @@
     "exampleReading": "ありがとう と いいます。",
     "exampleRomaji": "Arigatō to iimasu.",
     "exampleTranslationId": "Saya mengatakan terima kasih.",
-    "usageNote": "言ういう lazim diikuti kutipan + と言う: ありがとうと言います. Bercakap-cakap dengan orang memakai 話す (VOC-189).",
+    "usageNote": "言う（いう） lazim diikuti kutipan + と言う: ありがとうと言います. Bercakap-cakap dengan orang memakai 話す (VOC-189).",
     "reviewNote": null,
     "searchText": "言う 言う いう iu iu berkata kata kerja harian",
     "status": "published",
-    "contentHash": "e031df2cad92330c9770488ea17fad3387b84e9176a60a84df749bee3fd4c6be"
+    "contentHash": "39ec670f87b2feecbbaa14a7f146932b7865e0a1abd4efe49c76c84c1aa1dab2"
   },
   {
     "contentKey": "VOC-247",
@@ -5427,11 +5427,11 @@
     "exampleReading": "にほんご を ならいます。",
     "exampleRomaji": "Nihongo o naraimasu.",
     "exampleTranslationId": "Saya mempelajari bahasa Jepang.",
-    "usageNote": "習うならう memakai に untuk guru/sumber belajar: 先生に日本語を習う. Mengajar orang lain adalah 教える (VOC-221).",
+    "usageNote": "習う（ならう） memakai に untuk guru/sumber belajar: 先生に日本語を習う. Mengajar orang lain adalah 教える (VOC-221).",
     "reviewNote": null,
     "searchText": "習う 習う ならう narau narau mempelajari kata kerja harian",
     "status": "published",
-    "contentHash": "7366a6f478a9c2894ea435ff6a145d2f40a66016cc2ed0966cd1a069be52e4eb"
+    "contentHash": "8ec5f070dcaf4738345acad935de2f420887ee3ab2147379bfcbd37e1f4ee4ae"
   },
   {
     "contentKey": "VOC-248",
@@ -5449,11 +5449,11 @@
     "exampleReading": "パソコン を つかいます。",
     "exampleRomaji": "Pasokon o tsukaimasu.",
     "exampleTranslationId": "Saya menggunakan komputer.",
-    "usageNote": "使うつかう memakai を untuk alat/benda yang digunakan: パソコンを使います, 辞書を使います. Kemampuan memakai bahasa dinyatakan dengan partikel で pada kata lain (日本語で話す).",
+    "usageNote": "使う（つかう） memakai を untuk alat/benda yang digunakan: パソコンを使います, 辞書を使います. Kemampuan memakai bahasa dinyatakan dengan partikel で pada kata lain (日本語で話す).",
     "reviewNote": null,
     "searchText": "使う 使う つかう tsukau tsukau menggunakan kata kerja harian",
     "status": "published",
-    "contentHash": "4a032183583064bc45b1da49200bc6ac3967d844e991cab677ad80b2817f64ec"
+    "contentHash": "bf1f3006d0d1fab4154732eda81288d92074c92dc5bdabcc89a4de412c428807"
   },
   {
     "contentKey": "VOC-249",
@@ -5515,11 +5515,11 @@
     "exampleReading": "せんせい に ほん を もらいます。",
     "exampleRomaji": "Sensei ni hon o moraimasu.",
     "exampleTranslationId": "Saya menerima buku dari guru.",
-    "usageNote": "もらうもらう menyatakan menerima dari orang lain; pemberi memakai に/から: 先生に本をもらいます. Arah pemberiannya berlawanan dengan 渡す (VOC-472).",
+    "usageNote": "もらう menyatakan menerima dari orang lain; pemberi memakai に/から: 先生に本をもらいます. Arah pemberiannya berlawanan dengan 渡す (VOC-472).",
     "reviewNote": null,
     "searchText": "もらう  もらう morau morau menerima (dari orang lain) kata kerja harian",
     "status": "published",
-    "contentHash": "15fe3751cdce60d5b1001f19c24eb39a6e0215c34bd512959fc71cc2e8c3d6cf"
+    "contentHash": "8c447003d55b071580799c9d3d1bb3b76a4f91561a35b1fd67add6763bccec6e"
   },
   {
     "contentKey": "VOC-252",
@@ -5559,11 +5559,11 @@
     "exampleReading": "テーブル に ほん を おきます。",
     "exampleRomaji": "Tēburu ni hon o okimasu.",
     "exampleTranslationId": "Saya meletakkan buku di meja.",
-    "usageNote": "置くおく transitif 'meletakkan'; tempat letaknya memakai に: テーブルに本を置きます. Berdiri sendiri/ada di tempat memakai ある/いる.",
+    "usageNote": "置く（おく） transitif 'meletakkan'; tempat letaknya memakai に: テーブルに本を置きます. Berdiri sendiri/ada di tempat memakai ある/いる.",
     "reviewNote": null,
     "searchText": "置く 置く おく oku oku meletakkan kata kerja harian",
     "status": "published",
-    "contentHash": "58429dd72aab2eeac32474cee38b77f8f94b0f87d6dc289adfe5fbac794ff46c"
+    "contentHash": "26c2085baf3d43e15c72f9470fdc9bc8b34c9e0dcb1298d48761fee9852bff23"
   },
   {
     "contentKey": "VOC-254",
@@ -5581,11 +5581,11 @@
     "exampleReading": "にもつ が とどきます。",
     "exampleRomaji": "Nimotsu ga todokimasu.",
     "exampleTranslationId": "Paket sampai.",
-    "usageNote": "届くとどく intransitif untuk barang yang tiba dengan subjek が: 荷物が届きます. Jangan memakai を; orang tiba di tempat memakai 着く (VOC-460).",
+    "usageNote": "届く（とどく） intransitif untuk barang yang tiba dengan subjek が: 荷物が届きます. Jangan memakai を; orang tiba di tempat memakai 着く (VOC-460).",
     "reviewNote": null,
     "searchText": "届く 届く とどく todoku todoku sampai (barang tiba) kata kerja harian",
     "status": "published",
-    "contentHash": "9df23f615f36faca6f6722161ebb2c9fc8f9666a995dcd195cbc0d6a2e59358b"
+    "contentHash": "c9645145476ac17acf3e9d49d88851e7671473cad9df8c791f3a1e1e49c41069"
   },
   {
     "contentKey": "VOC-255",
@@ -5669,11 +5669,11 @@
     "exampleReading": "ともだち に くるま を かします。",
     "exampleRomaji": "Tomodachi ni kuruma o kashimasu.",
     "exampleTranslationId": "Saya meminjamkan mobil kepada teman.",
-    "usageNote": "貸すかす transitif 'meminjamkan'; orang yang dipinjami memakai に: 友達に車を貸します. Meminjam dari orang adalah 借りる (VOC-222).",
+    "usageNote": "貸す（かす） transitif 'meminjamkan'; orang yang dipinjami memakai に: 友達に車を貸します. Meminjam dari orang adalah 借りる (VOC-222).",
     "reviewNote": null,
     "searchText": "貸す 貸す かす kasu kasu meminjamkan kata kerja harian",
     "status": "published",
-    "contentHash": "7d2bc1d92565f70d8f3c512fb7cc15e2403ad5efa8fc4ab3ac00b355e26b49d8"
+    "contentHash": "614c4b81a31cbf3e05b9c83bc4344c773d6e0e3325f0f56e116243218f5561b3"
   },
   {
     "contentKey": "VOC-259",
@@ -5691,11 +5691,11 @@
     "exampleReading": "ごみ を だします。",
     "exampleRomaji": "Gomi o dashimasu.",
     "exampleTranslationId": "Saya membuang sampah.",
-    "usageNote": "出すだす mempunyai banyak kolokasi: ゴミを出す 'membuang sampah keluar', 手紙を出す 'mengirim surat', 声を出す 'mengeluarkan suara'. Arti 'mengeluarkan' bergantung pada objeknya.",
+    "usageNote": "出す（だす） mempunyai banyak kolokasi: ゴミを出す 'membuang sampah keluar', 手紙を出す 'mengirim surat', 声を出す 'mengeluarkan suara'. Arti 'mengeluarkan' bergantung pada objeknya.",
     "reviewNote": null,
     "searchText": "出す 出す だす dasu dasu mengeluarkan kata kerja harian",
     "status": "published",
-    "contentHash": "c7cd343b58d0d9c4743eb1c9ace3ea915bbdfa25e748c896580c220e33147b40"
+    "contentHash": "4526bf9a31d0a18bbb6079bda5d6b7e88de2742b4935999b025f13f2d1fce50c"
   },
   {
     "contentKey": "VOC-260",
@@ -5713,11 +5713,11 @@
     "exampleReading": "ボタン を おします。",
     "exampleRomaji": "Botan o oshimasu.",
     "exampleTranslationId": "Saya menekan tombol.",
-    "usageNote": "押すおす berarti mendorong/menekan dengan objek を: ボタンを押す, ドアを押す. Pada tanda pintu ia berpasangan dengan 引く 'tarik' (VOC-816).",
+    "usageNote": "押す（おす） berarti mendorong/menekan dengan objek を: ボタンを押す, ドアを押す. Pada tanda pintu ia berpasangan dengan 引く 'tarik' (VOC-816).",
     "reviewNote": null,
     "searchText": "押す 押す おす osu osu mendorong / menekan kata kerja harian",
     "status": "published",
-    "contentHash": "abd566003860e1bca1760d1712b83a68d9c3dae564c85eec45bee839f33c851d"
+    "contentHash": "e32d3e1a2c47291422e7b650e6bb57647e6cf185d275771469e6c8781c7fbcac"
   },
   {
     "contentKey": "VOC-261",
@@ -5735,11 +5735,11 @@
     "exampleReading": "ほん を かえします。",
     "exampleRomaji": "Hon o kaesimasu.",
     "exampleTranslationId": "Saya mengembalikan buku.",
-    "usageNote": "返すかえす berarti mengembalikan benda kepada pemiliknya: 本を返します. Bunyinya mirip 帰るかえる 'pulang' tetapi kanji dan artinya berbeda.",
+    "usageNote": "返す（かえす） berarti mengembalikan benda kepada pemiliknya: 本を返します. Bunyinya mirip 帰るかえる 'pulang' tetapi kanji dan artinya berbeda.",
     "reviewNote": null,
     "searchText": "返す 返す かえす kaesu kaesu mengembalikan kata kerja harian",
     "status": "published",
-    "contentHash": "13a553781cfbecd3fe9320609bb9ce62243ca407609303844a9b3cc7df04f9fd"
+    "contentHash": "132be8f6e947f65aaed3b4e5fa0fc22092722485cced17324c736adc19589aa5"
   },
   {
     "contentKey": "VOC-262",
@@ -5757,11 +5757,11 @@
     "exampleReading": "かぎ を さがします。",
     "exampleRomaji": "Kagi o sagashimasu.",
     "exampleTranslationId": "Saya mencari kunci.",
-    "usageNote": "探すさがす adalah proses mencari sesuatu yang belum ditemukan: 鍵を探します. Keberhasilan menemukan dinyatakan dengan 見つける (VOC-484).",
+    "usageNote": "探す（さがす） adalah proses mencari sesuatu yang belum ditemukan: 鍵を探します. Keberhasilan menemukan dinyatakan dengan 見つける (VOC-484).",
     "reviewNote": null,
     "searchText": "探す 探す さがす sagasu sagasu mencari kata kerja harian",
     "status": "published",
-    "contentHash": "7ca2f02b7b9805cbfd66a7370cb4f371cfa82a5afa63aa0c1f789f3b51504be3"
+    "contentHash": "579e42535d96fb353f5df323d2eb70c68d2e4bc9bce474fd13d451b5c0b77c3d"
   },
   {
     "contentKey": "VOC-263",
@@ -5801,11 +5801,11 @@
     "exampleReading": "くるま を なおします。",
     "exampleRomaji": "Kuruma o naoshimasu.",
     "exampleTranslationId": "Saya memperbaiki mobil.",
-    "usageNote": "直すなおす transitif 'memperbaiki': 車を直します. Subjek keadaan yang membaik sendiri memakai verba intransitif lain.",
+    "usageNote": "直す（なおす） transitif 'memperbaiki': 車を直します. Subjek keadaan yang membaik sendiri memakai verba intransitif lain.",
     "reviewNote": null,
     "searchText": "直す 直す なおす naosu naosu memperbaiki kata kerja harian",
     "status": "published",
-    "contentHash": "cce370f8d92222ef10c83dac9341fc0cc9f849fedc3795d35d0d58b314302829"
+    "contentHash": "11f9c2d3ee62d0f15a0dfb9079dd420ab7ff3c7058a5a6981cb46c355fcfaf1a"
   },
   {
     "contentKey": "VOC-265",
@@ -5823,11 +5823,11 @@
     "exampleReading": "せんせい が たちます。",
     "exampleRomaji": "Sensei ga tachimasu.",
     "exampleTranslationId": "Guru berdiri.",
-    "usageNote": "立つたつ: 立っている berarti 'sedang berdiri' sebagai keadaan, sedangkan 席を立つ berarti 'meninggalkan kursi/tempat duduk'.",
+    "usageNote": "立つ（たつ）: 立っている berarti 'sedang berdiri' sebagai keadaan, sedangkan 席を立つ berarti 'meninggalkan kursi/tempat duduk'.",
     "reviewNote": null,
     "searchText": "立つ 立つ たつ tatsu tatsu berdiri kata kerja harian",
     "status": "published",
-    "contentHash": "93dd2c3a9286f49f1dfb72853c1643e11702c292f11094c017f4f0bab71a9dbb"
+    "contentHash": "0929158e73b5d786a1adb1c5eadf0d8a92d4e48bccf872e2abd0ac4a2729f3f0"
   },
   {
     "contentKey": "VOC-266",
@@ -5845,11 +5845,11 @@
     "exampleReading": "えき で ともだち を まちます。",
     "exampleRomaji": "Eki de tomodachi o machimasu.",
     "exampleTranslationId": "Saya menunggu teman di stasiun.",
-    "usageNote": "待つまつ memakai を untuk orang/hal yang ditunggu: 駅で友達を待ちます. Tempat menunggu memakai で.",
+    "usageNote": "待つ（まつ） memakai を untuk orang/hal yang ditunggu: 駅で友達を待ちます. Tempat menunggu memakai で.",
     "reviewNote": null,
     "searchText": "待つ 待つ まつ matsu matsu menunggu kata kerja harian",
     "status": "published",
-    "contentHash": "ef97073e8e0f875e1b4da197a66bb67d92947510b38b605cc4c04bef69225058"
+    "contentHash": "9baca5e884571532824177e6980a48d1b6950d4fcc76b409068a7ef646493de3"
   },
   {
     "contentKey": "VOC-267",
@@ -5867,11 +5867,11 @@
     "exampleReading": "かばん を もちます。",
     "exampleRomaji": "Kaban o mochimasu.",
     "exampleTranslationId": "Saya membawa tas.",
-    "usageNote": "持つもつ berarti memegang/membawa dalam keadaan terus-menerus: かばんを持っています 'saya sedang membawa tas'. Membawa sesuatu ke suatu tempat memakai 持ってくる.",
+    "usageNote": "持つ（もつ） berarti memegang/membawa dalam keadaan terus-menerus: かばんを持っています 'saya sedang membawa tas'. Membawa sesuatu ke suatu tempat memakai 持ってくる.",
     "reviewNote": null,
     "searchText": "持つ 持つ もつ motsu motsu memegang / membawa kata kerja harian",
     "status": "published",
-    "contentHash": "0898525b1695fbc10123ad144cf60bd2e2c178c90a0cd04811d07a4df4bbc152"
+    "contentHash": "5c9090de5b11fd31e87fa4c0e6d21abfdc136d9d067ec3c209a45230252eaa83"
   },
   {
     "contentKey": "VOC-268",
@@ -5911,11 +5911,11 @@
     "exampleReading": "ねこ は しにました。",
     "exampleRomaji": "Neko wa shinimashita.",
     "exampleTranslationId": "Kucing itu mati.",
-    "usageNote": "死ぬしぬ adalah pengecualian godan baris な: bentuk negatifnya 死なない (bukan 死にない), bentuk て adalah 死んで. Subjeknya makhluk hidup (猫は死にました).",
+    "usageNote": "死ぬ（しぬ） adalah pengecualian godan baris な: bentuk negatifnya 死なない (bukan 死にない), bentuk て adalah 死んで. Subjeknya makhluk hidup (猫は死にました).",
     "reviewNote": null,
     "searchText": "死ぬ 死ぬ しぬ shinu shinu meninggal / mati kata kerja harian",
     "status": "published",
-    "contentHash": "edf5ea5632166c28f5ea012a1a1834cc669bc4d513343f09494af84a3bb87677"
+    "contentHash": "aec0dd9bb08f151248ebbf732ea325cd769faee0f8de56d3b7ed0b7d07791893"
   },
   {
     "contentKey": "VOC-270",
@@ -6065,11 +6065,11 @@
     "exampleReading": "なまえ を しって います。",
     "exampleRomaji": "Namae o shitte imasu.",
     "exampleTranslationId": "Saya tahu namanya.",
-    "usageNote": "知るしる dalam bentuk 知っている menyatakan keadaan 'sudah tahu sekarang', bukan sedang mengetahui. Lawannya 知らない berarti 'tidak tahu'.",
+    "usageNote": "知る（しる） dalam bentuk 知っている menyatakan keadaan 'sudah tahu sekarang', bukan sedang mengetahui. Lawannya 知らない berarti 'tidak tahu'.",
     "reviewNote": null,
     "searchText": "知る 知る しる shiru shiru tahu / mengenal kata kerja harian",
     "status": "published",
-    "contentHash": "6d4037cb2f733dc960060b4e57fb194fb5207a1c0b2d9707f0d2944f1c122cb1"
+    "contentHash": "f079edbf85edbd4e651975b86f0131f1360935d290ad6900e11ab1fe915413e5"
   },
   {
     "contentKey": "VOC-277",
@@ -6109,11 +6109,11 @@
     "exampleReading": "かみ を きます。",
     "exampleRomaji": "Kami o kirimasu.",
     "exampleTranslationId": "Saya memotong kertas.",
-    "usageNote": "切るきる memakai を untuk benda yang dipotong: 紙を切ります, パンを切ります. Bacaan dan kanji ini berbeda dari 着る 'memakai pakaian'.",
+    "usageNote": "切る（きる） memakai を untuk benda yang dipotong: 紙を切ります, パンを切ります. Bacaan dan kanji ini berbeda dari 着る 'memakai pakaian'.",
     "reviewNote": null,
     "searchText": "切る 切る きる kiru kiru memotong kata kerja harian",
     "status": "published",
-    "contentHash": "a31e24daccd03f310121102f6e1dc8c4b2b0fbcf17247a5b5cb9effa87f43340"
+    "contentHash": "4d6e30bc394baac023e5f82b48467b469484cc9cb2127013fc058b7a621fb5e9"
   },
   {
     "contentKey": "VOC-279",
@@ -6153,11 +6153,11 @@
     "exampleReading": "しゃしん を とります。",
     "exampleRomaji": "Shashin o torimasu.",
     "exampleTranslationId": "Saya mengambil foto.",
-    "usageNote": "撮るとる khusus untuk mengambil gambar/video: 写真を撮る, 動画を撮る. Mengambil benda secara umum adalah 取る (VOC-281); keduanya berbunyi sama toru.",
+    "usageNote": "撮る（とる） khusus untuk mengambil gambar/video: 写真を撮る, 動画を撮る. Mengambil benda secara umum adalah 取る (VOC-281); keduanya berbunyi sama toru.",
     "reviewNote": null,
     "searchText": "撮る 撮る とる toru toru memotret / mengambil (gambar) kata kerja harian",
     "status": "published",
-    "contentHash": "7bc19bbe2616b61b123c0c92e4c27bc3f98ba0c0018f0d42e91283406872e6be"
+    "contentHash": "0fdfc4256959b0cbf5195447665246c6ed945a9f517da04abee5f9eaf6cb0a3d"
   },
   {
     "contentKey": "VOC-281",
@@ -6175,11 +6175,11 @@
     "exampleReading": "ほん を とります。",
     "exampleRomaji": "Hon o torimasu.",
     "exampleTranslationId": "Saya mengambil buku.",
-    "usageNote": "取るとる berarti mengambil/mengambil dengan tangan: 本を取ります. Kolokasi penting lain: 休みを取る 'mengambil hari libur'. Untuk foto/video dipakai 撮る (VOC-280).",
+    "usageNote": "取る（とる） berarti mengambil/mengambil dengan tangan: 本を取ります. Kolokasi penting lain: 休みを取る 'mengambil hari libur'. Untuk foto/video dipakai 撮る (VOC-280).",
     "reviewNote": null,
     "searchText": "取る 取る とる toru toru mengambil kata kerja harian",
     "status": "published",
-    "contentHash": "5e38a609f42e284a657becd42d64b067e5ac06fc6c16e41965963cf153bc339a"
+    "contentHash": "fb792f49e1a91881eada1c2b520abaa1484341336ba2b9d864229298150a08a7"
   },
   {
     "contentKey": "VOC-282",
@@ -6615,11 +6615,11 @@
     "exampleReading": "おふろ に はいります。",
     "exampleRomaji": "Ofuro ni hairimasu.",
     "exampleTranslationId": "Saya masuk ke kamar mandi.",
-    "usageNote": "お風呂おふろ adalah bak mandi/berendam: お風呂に入ります 'berendam di bak'. Mandi di bawah air mengalir adalah シャワーを浴びる (VOC-242).",
+    "usageNote": "お風呂（おふろ） adalah bak mandi/berendam: お風呂に入ります 'berendam di bak'. Mandi di bawah air mengalir adalah シャワーを浴びる (VOC-242).",
     "reviewNote": null,
     "searchText": "お風呂 お風呂 おふろ ofuro ofuro bak mandi / kamar mandi rumah dan benda harian",
     "status": "published",
-    "contentHash": "e383a058d1e5cafeb73520794c77a0eccef54670b5d2b4134a1e4e11dae516cc"
+    "contentHash": "ec47070a8962c59f29d5d4ad19122d9a4001f1ffc205e904a0c1d8bd77d86cf1"
   },
   {
     "contentKey": "VOC-302",
@@ -7033,11 +7033,11 @@
     "exampleReading": "つき が きれい です。",
     "exampleRomaji": "Tsuki ga kirei desu.",
     "exampleTranslationId": "Bulannya indah.",
-    "usageNote": "月つき dalam contoh ini berarti benda langit 'bulan' di langit (月がきれいです). Bulan kalender sesudah angka dibaca 〜月がつ/げつ (一月いちがつ), bukan つき.",
+    "usageNote": "月（つき） dalam contoh ini berarti benda langit 'bulan' di langit (月がきれいです). Bulan kalender sesudah angka dibaca 〜月がつ/げつ (一月いちがつ), bukan つき.",
     "reviewNote": null,
     "searchText": "月 月 つき tsuki tsuki bulan alam, cuaca, hewan, dan tubuh",
     "status": "published",
-    "contentHash": "e17551f7f6b40ec5148800ffb94443a3d79f7e1aa5033cda46863012fdf7d907"
+    "contentHash": "0d6e0216e04eecc5a5bfcb5681f4456cd38ae8b7c181e91b3be11fe5e90fd24f"
   },
   {
     "contentKey": "VOC-321",
@@ -7737,11 +7737,11 @@
     "exampleReading": "そふ は にほん に います。",
     "exampleRomaji": "Sofu wa Nihon ni imasu.",
     "exampleTranslationId": "Kakek saya ada di Jepang.",
-    "usageNote": "祖父そふ adalah kakek saya sendiri dalam penyebutan humble. Kakek orang lain atau orang tua laki-laki yang disapa sopan adalah おじいさん (VOC-354).",
+    "usageNote": "祖父（そふ） adalah kakek saya sendiri dalam penyebutan humble. Kakek orang lain atau orang tua laki-laki yang disapa sopan adalah おじいさん (VOC-354).",
     "reviewNote": null,
     "searchText": "祖父 祖父 そふ sofu sofu kakek (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "779a58401072fcf762945daa3747a0f9e095846fd2218250f60b23e03675aec4"
+    "contentHash": "da4f4b3448288b7aa865ad6bea267f29842a0822cd56d459a9069091759c0343"
   },
   {
     "contentKey": "VOC-353",
@@ -7759,11 +7759,11 @@
     "exampleReading": "そぼ は りょうり が じょうず です。",
     "exampleRomaji": "Sobo wa ryōri ga jōzu desu.",
     "exampleTranslationId": "Nenek saya pandai memasak.",
-    "usageNote": "祖母そぼ adalah nenek saya sendiri dalam penyebutan humble. Nenek orang lain atau perempuan tua yang disapa sopan adalah おばあさん (VOC-355).",
+    "usageNote": "祖母（そぼ） adalah nenek saya sendiri dalam penyebutan humble. Nenek orang lain atau perempuan tua yang disapa sopan adalah おばあさん (VOC-355).",
     "reviewNote": null,
     "searchText": "祖母 祖母 そぼ sobo sobo nenek (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "b6072793e1ff4e245dd2548228f6da3ecc66c959e7c880657ff4dcefe0458e47"
+    "contentHash": "4bb8dea9af6fc45d06556b01bd4f0812af772fc4b652db93a25c94c1001fd405"
   },
   {
     "contentKey": "VOC-354",
@@ -7847,11 +7847,11 @@
     "exampleReading": "むすこ は がくせい です。",
     "exampleRomaji": "Musuko wa gakusei desu.",
     "exampleTranslationId": "Anak laki-laki saya pelajar.",
-    "usageNote": "息子むすこ adalah anak laki-laki saya sendiri dalam penyebutan humble. Anak laki-laki orang lain secara sopan adalah 息子さん.",
+    "usageNote": "息子（むすこ） adalah anak laki-laki saya sendiri dalam penyebutan humble. Anak laki-laki orang lain secara sopan adalah 息子さん.",
     "reviewNote": null,
     "searchText": "息子 息子 むすこ musuko musuko anak laki-laki (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "b4efd5966e35a65fd1cc16db52616e2f782a2a0214856ace13df04fe5184e8a8"
+    "contentHash": "32ccfa188777e74b2d0b6b4ca235218555f4d0bad6bf7e4a28d512cdd7996b2b"
   },
   {
     "contentKey": "VOC-358",
@@ -7869,11 +7869,11 @@
     "exampleReading": "むすめ は だいがくせい です。",
     "exampleRomaji": "Musume wa daigakusei desu.",
     "exampleTranslationId": "Anak perempuan saya mahasiswa.",
-    "usageNote": "娘むすめ adalah anak perempuan saya sendiri dalam penyebutan humble. Anak perempuan orang lain secara sopan adalah 娘さん.",
+    "usageNote": "娘（むすめ） adalah anak perempuan saya sendiri dalam penyebutan humble. Anak perempuan orang lain secara sopan adalah 娘さん.",
     "reviewNote": null,
     "searchText": "娘 娘 むすめ musume musume anak perempuan (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "c890203541bd1d5e828edd352f4e51d980ea25f9f4f0c16d0dc27055adafa42d"
+    "contentHash": "876fcd511929ef50a1fa1cd45528a859de59a0cebb6e44f66101439e257573ce"
   },
   {
     "contentKey": "VOC-359",
@@ -7913,11 +7913,11 @@
     "exampleReading": "おっと は かいしゃいん です。",
     "exampleRomaji": "Otto wa kaishain desu.",
     "exampleTranslationId": "Suami saya pegawai perusahaan.",
-    "usageNote": "夫おっと adalah suami saya sendiri dalam penyebutan humble kepada orang luar. Suami orang lain secara sopan adalah ご主人.",
+    "usageNote": "夫（おっと） adalah suami saya sendiri dalam penyebutan humble kepada orang luar. Suami orang lain secara sopan adalah ご主人.",
     "reviewNote": null,
     "searchText": "夫 夫 おっと otto otto suami (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "65ba9e46ae599e4450325a7af3be1b4a7152c532057adbfbc6baacba242c63a2"
+    "contentHash": "774fbefbb9ec2f71b701d5e7b53d26b463b99fb7f04667a1245a1fc18be3f88b"
   },
   {
     "contentKey": "VOC-361",
@@ -7935,11 +7935,11 @@
     "exampleReading": "つま は せんせい です。",
     "exampleRomaji": "Tsuma wa sensei desu.",
     "exampleTranslationId": "Istri saya guru.",
-    "usageNote": "妻つま adalah istri saya sendiri dalam penyebutan humble kepada orang luar. Istri orang lain secara sopan adalah 奥さん (VOC-912).",
+    "usageNote": "妻（つま） adalah istri saya sendiri dalam penyebutan humble kepada orang luar. Istri orang lain secara sopan adalah 奥さん (VOC-912).",
     "reviewNote": null,
     "searchText": "妻 妻 つま tsuma tsuma istri (sendiri) keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "b15e96f78a8faa3d5199e540dc570142adb093f9bf1f431e64021cf16ebcf517"
+    "contentHash": "cdf3088a075f153944e8d456b102fd7f3919457e54aff3216d267e248cd46924"
   },
   {
     "contentKey": "VOC-362",
@@ -8309,11 +8309,11 @@
     "exampleReading": "としょしつ は さんがい です。",
     "exampleRomaji": "Toshoshitsu wa sangai desu.",
     "exampleTranslationId": "Ruang perpustakaan ada di lantai tiga.",
-    "usageNote": "図書室としょしつ adalah ruang perpustakaan di dalam gedung (sekolah/kantor), lebih kecil daripada 図書館としょかん sebagai fasilitas.",
+    "usageNote": "図書室（としょしつ） adalah ruang perpustakaan di dalam gedung (sekolah/kantor), lebih kecil daripada 図書館としょかん sebagai fasilitas.",
     "reviewNote": null,
     "searchText": "図書室 図書室 としょしつ toshoshitsu toshoshitsu ruang perpustakaan sekolah dan belajar",
     "status": "published",
-    "contentHash": "bfc6563bc7908d2b2a994d0545b3868e331e1ece1a5a6362cd4ee2270727955b"
+    "contentHash": "c7d60a34a16a3ef30d509efc8f78b1b29da0305e16a52e587951b391f5443fb0"
   },
   {
     "contentKey": "VOC-379",
@@ -8595,11 +8595,11 @@
     "exampleReading": "あかるい へや です。",
     "exampleRomaji": "Akarui heya desu.",
     "exampleTranslationId": "Kamarnya terang.",
-    "usageNote": "明るいあかるい untuk ruangan/cahaya yang terang, dan secara kiasan orang/suasana yang ceria. Lawannya 暗い (VOC-392) juga dapat berarti suram.",
+    "usageNote": "明るい（あかるい） untuk ruangan/cahaya yang terang, dan secara kiasan orang/suasana yang ceria. Lawannya 暗い (VOC-392) juga dapat berarti suram.",
     "reviewNote": null,
     "searchText": "明るい 明るい あかるい akarui akarui terang kata sifat",
     "status": "published",
-    "contentHash": "0ba3208bd53ccd71d66179f5a32e6b484b1f20c512addeeea083025497d3b5d5"
+    "contentHash": "4b324a3d758bcdb06eb36a1bb7ed4500bd78a29d45e77c836766ba0650755ca9"
   },
   {
     "contentKey": "VOC-392",
@@ -8617,11 +8617,11 @@
     "exampleReading": "くらい へや です。",
     "exampleRomaji": "Kurai heya desu.",
     "exampleTranslationId": "Kamarnya gelap.",
-    "usageNote": "暗いくらい untuk ruangan/cahaya yang gelap, dan secara kiasan suasana hati yang suram. Lawan terangnya adalah 明るい (VOC-391).",
+    "usageNote": "暗い（くらい） untuk ruangan/cahaya yang gelap, dan secara kiasan suasana hati yang suram. Lawan terangnya adalah 明るい (VOC-391).",
     "reviewNote": null,
     "searchText": "暗い 暗い くらい kurai kurai gelap kata sifat",
     "status": "published",
-    "contentHash": "73da4e176dcd9ea5305fb966a2174433e037507cef88be1060c2680c1fba40f9"
+    "contentHash": "91a4d4b9ed28a4f762c5e082e989004ebd9f425b9014973f205e1ec08e9ebd16"
   },
   {
     "contentKey": "VOC-393",
@@ -8683,11 +8683,11 @@
     "exampleReading": "おもい かばん です。",
     "exampleRomaji": "Omoi kaban desu.",
     "exampleTranslationId": "Tasnya berat.",
-    "usageNote": "重いおもい terutama untuk berat benda (重いかばん), dan secara kiasan penyakit yang serius (重い病気). Ringan bendanya adalah 軽い (VOC-396).",
+    "usageNote": "重い（おもい） terutama untuk berat benda (重いかばん), dan secara kiasan penyakit yang serius (重い病気). Ringan bendanya adalah 軽い (VOC-396).",
     "reviewNote": null,
     "searchText": "重い 重い おもい omoi omoi berat kata sifat",
     "status": "published",
-    "contentHash": "dfeb88bb1090e0d8188b2886b51069bf629494a3976fe451bfc253255b6d81ff"
+    "contentHash": "a79da1b75fdff60066c749f1b9621473602da3d709436c35dfab82f6aec078df"
   },
   {
     "contentKey": "VOC-396",
@@ -8705,11 +8705,11 @@
     "exampleReading": "かるい かばん です。",
     "exampleRomaji": "Karui kaban desu.",
     "exampleTranslationId": "Tasnya ringan.",
-    "usageNote": "軽いかるい untuk benda yang ringan, dan secara kiasan gejala yang ringan (軽い風邪 'pilek ringan'). Berat bendanya adalah 重い (VOC-395).",
+    "usageNote": "軽い（かるい） untuk benda yang ringan, dan secara kiasan gejala yang ringan (軽い風邪 'pilek ringan'). Berat bendanya adalah 重い (VOC-395).",
     "reviewNote": null,
     "searchText": "軽い 軽い かるい karui karui ringan kata sifat",
     "status": "published",
-    "contentHash": "4604c41cf780a84a983d77a2e71bf83756f78b025aed895458a48aabac641854"
+    "contentHash": "f06e40ebd6f0936679da4657a97430fb2bccc550a8a2419351ffc607de458a6a"
   },
   {
     "contentKey": "VOC-397",
@@ -8727,11 +8727,11 @@
     "exampleReading": "はやい くるま です。",
     "exampleRomaji": "Hayai kuruma desu.",
     "exampleTranslationId": "Mobilnya cepat.",
-    "usageNote": "速いはやい untuk kecepatan gerak (速い車, 速く走る). Waktu yang lebih awal/cepat selesai lebih sering memakai bentuk lain seperti 早い/早く, bukan 速い.",
+    "usageNote": "速い（はやい） untuk kecepatan gerak (速い車, 速く走る). Waktu yang lebih awal/cepat selesai lebih sering memakai bentuk lain seperti 早い/早く, bukan 速い.",
     "reviewNote": null,
     "searchText": "速い 速い はやい hayai hayai cepat kata sifat",
     "status": "published",
-    "contentHash": "53522c55218c83d9de73a551e3938e72018da6679dc6914a68987182e43bbdbb"
+    "contentHash": "bc789f476bcdaf096d0240cd65d901db8f2839dbc4882471ee2161bcb1fbe661"
   },
   {
     "contentKey": "VOC-398",
@@ -8749,11 +8749,11 @@
     "exampleReading": "おそい でんしゃ です。",
     "exampleRomaji": "Osoi densha desu.",
     "exampleTranslationId": "Keretanya lambat.",
-    "usageNote": "遅いおそい berarti lambat (遅い電車 'kereta yang lambat'). Kereta yang terlambat jadwalnya dinyatakan dengan 遅れた電車, dari 遅れる (VOC-485).",
+    "usageNote": "遅い（おそい） berarti lambat (遅い電車 'kereta yang lambat'). Kereta yang terlambat jadwalnya dinyatakan dengan 遅れた電車, dari 遅れる (VOC-485).",
     "reviewNote": null,
     "searchText": "遅い 遅い おそい osoi osoi lambat kata sifat",
     "status": "published",
-    "contentHash": "3d2f6a58250761a23b2bbcc620e1bd8f91ae9b0944fe3eb5c550857e35e8dc56"
+    "contentHash": "870246f2b3e75aafbc0ed2073880e0b77072383d2f743fa9509208316667cf80"
   },
   {
     "contentKey": "VOC-399",
@@ -8815,11 +8815,11 @@
     "exampleReading": "わかい がくせい です。",
     "exampleRomaji": "Wakai gakusei desu.",
     "exampleTranslationId": "Siswanya muda.",
-    "usageNote": "若いわかい untuk umur/penampilan orang yang muda. Benda lama memakai 古い (VOC-202), sedangkan benda baru memakai 新しい (VOC-039).",
+    "usageNote": "若い（わかい） untuk umur/penampilan orang yang muda. Benda lama memakai 古い (VOC-202), sedangkan benda baru memakai 新しい (VOC-039).",
     "reviewNote": null,
     "searchText": "若い 若い わかい wakai wakai muda kata sifat",
     "status": "published",
-    "contentHash": "27972aabf7d49c027ac8a9648fb67a310685ea67649d391a0744d01015e46b81"
+    "contentHash": "9f493b91533def4e0af4db9893d840c09516a58b2e9e0a004a3bed4d7e88bc5f"
   },
   {
     "contentKey": "VOC-402",
@@ -8837,11 +8837,11 @@
     "exampleReading": "むずかしい しつもん です。",
     "exampleRomaji": "Muzukashii shitsumon desu.",
     "exampleTranslationId": "Pertanyaannya sulit.",
-    "usageNote": "難しいむずかしい untuk hal yang sulit dipahami/dikerjakan (難しい日本語, 難しい問題). Lawan langsungnya untuk isi yang mudah dipahami adalah 易しい (VOC-403).",
+    "usageNote": "難しい（むずかしい） untuk hal yang sulit dipahami/dikerjakan (難しい日本語, 難しい問題). Lawan langsungnya untuk isi yang mudah dipahami adalah 易しい (VOC-403).",
     "reviewNote": null,
     "searchText": "難しい 難しい むずかしい muzukashii muzukashii sulit kata sifat",
     "status": "published",
-    "contentHash": "5d7aba3d2546632ae3f675d6988b3f8d86f53d119f83dd1b22c8d46d76eebac3"
+    "contentHash": "0ba40338de87d16a37417603785ba60d110dda40a192815c656daae8aa40fc5f"
   },
   {
     "contentKey": "VOC-403",
@@ -8925,11 +8925,11 @@
     "exampleReading": "わたし は うれしい です。",
     "exampleRomaji": "Watashi wa ureshii desu.",
     "exampleTranslationId": "Saya senang.",
-    "usageNote": "嬉しいうれしい adalah reaksi senang terhadap kabar/kejadian yang menggembirakan (嬉しい知らせ). Ini berbeda dari 楽しい (VOC-210) yang menilai kegiatannya menyenangkan.",
+    "usageNote": "嬉しい（うれしい） adalah reaksi senang terhadap kabar/kejadian yang menggembirakan (嬉しい知らせ). Ini berbeda dari 楽しい (VOC-210) yang menilai kegiatannya menyenangkan.",
     "reviewNote": null,
     "searchText": "嬉しい 嬉しい うれしい ureshii ureshii senang kata sifat",
     "status": "published",
-    "contentHash": "895a1e839fabe6eb01e3570fec42cd74aaedbd0d8f2a0be8578b5c5ef956e691"
+    "contentHash": "e2f2f6efe4fd531a40533a2b52e20f94600d930aab225b72d5650a03c8fdc69c"
   },
   {
     "contentKey": "VOC-407",
@@ -9035,11 +9035,11 @@
     "exampleReading": "わたし は だいじょうぶ です。",
     "exampleRomaji": "Watashi wa daijōbu desu.",
     "exampleTranslationId": "Saya tidak apa-apa.",
-    "usageNote": "大丈夫だいじょうぶ menanyakan/menyatakan keadaan aman atau baik-baik saja: 大丈夫ですか, 私は大丈夫です. Sebagai jawaban atas tawaran ia juga dapat berarti 'tidak apa-apa, terima kasih'.",
+    "usageNote": "大丈夫（だいじょうぶ） menanyakan/menyatakan keadaan aman atau baik-baik saja: 大丈夫ですか, 私は大丈夫です. Sebagai jawaban atas tawaran ia juga dapat berarti 'tidak apa-apa, terima kasih'.",
     "reviewNote": null,
     "searchText": "大丈夫 大丈夫 だいじょうぶ daijōbu daijobu tidak apa-apa kata sifat",
     "status": "published",
-    "contentHash": "6eb3ad3502da804ad9bd6c6dc9fc455b0b69da7b8c1cb1b45e4f8b97bf606f2c"
+    "contentHash": "77fc36953cc013df0955cd82f03e02aad023c3bf3b19a4782d4bbe9183d0dfd9"
   },
   {
     "contentKey": "VOC-412",
@@ -9057,11 +9057,11 @@
     "exampleReading": "じょうず な かしゅ です。",
     "exampleRomaji": "Jōzu na kashu desu.",
     "exampleTranslationId": "Dia penyanyi yang mahir.",
-    "usageNote": "上手じょうず adalah adjektiva-na untuk terampil dalam suatu hal: 上手に歌う, 上手な歌手. Lawannya 下手 (VOC-413).",
+    "usageNote": "上手（じょうず） adalah adjektiva-na untuk terampil dalam suatu hal: 上手に歌う, 上手な歌手. Lawannya 下手 (VOC-413).",
     "reviewNote": null,
     "searchText": "上手 上手 じょうず jōzu jozu mahir kata sifat",
     "status": "published",
-    "contentHash": "f5aee4e8d27f8dfc2debdba650d2b23ba7a1ed057f9bae5d1ae01e7281a52638"
+    "contentHash": "f2ea6763e95d830705abb02b7acc50c9a38ccc69a9886e81b4db701e63d5ebba"
   },
   {
     "contentKey": "VOC-413",
@@ -9079,11 +9079,11 @@
     "exampleReading": "へた な かしゅ です。",
     "exampleRomaji": "Heta na kashu desu.",
     "exampleTranslationId": "Dia penyanyi yang tidak pandai.",
-    "usageNote": "下手へた adalah adjektiva-na untuk tidak terampil dalam suatu hal: 下手な歌. Hindari bentuk hinaan 下手くそ dalam percakapan sopan.",
+    "usageNote": "下手（へた） adalah adjektiva-na untuk tidak terampil dalam suatu hal: 下手な歌. Hindari bentuk hinaan 下手くそ dalam percakapan sopan.",
     "reviewNote": null,
     "searchText": "下手 下手 へた heta heta tidak pandai kata sifat",
     "status": "published",
-    "contentHash": "aa1288ae21c4353303cd7097174f0d108c758aa0c0e6d1c1da9b8b64a151b3f0"
+    "contentHash": "dfd25a7407fc4c417f99a5aa8a93749e8d8236b802e205be80ad8efa59838dcf"
   },
   {
     "contentKey": "VOC-414",
@@ -9167,11 +9167,11 @@
     "exampleReading": "きょう は ひま です。",
     "exampleRomaji": "Kyō wa hima desu.",
     "exampleTranslationId": "Hari ini luang.",
-    "usageNote": "暇ひま adalah adjektiva-na untuk orang yang mempunyai waktu luang: 今日は暇です. Lawan padatnya adalah 忙しい (VOC-209).",
+    "usageNote": "暇（ひま） adalah adjektiva-na untuk orang yang mempunyai waktu luang: 今日は暇です. Lawan padatnya adalah 忙しい (VOC-209).",
     "reviewNote": null,
     "searchText": "暇 暇 ひま hima hima luang kata sifat",
     "status": "published",
-    "contentHash": "ccfbac304e21471a82ac4efdc98748ab50f9d1ac877d85344561b884a8b7a807"
+    "contentHash": "e4375c5f301005cadb30bfacc2b00a9d5405cbedc12164ef5f060a46fa081261"
   },
   {
     "contentKey": "VOC-418",
@@ -9189,11 +9189,11 @@
     "exampleReading": "へや は きれい です。",
     "exampleRomaji": "Heya wa kirei desu.",
     "exampleTranslationId": "Kamarnya bersih.",
-    "usageNote": "きれいきれい mempunyai dua arti utama: bersih/rapi (きれいな部屋) dan indah/cantik (きれいな花). Contoh kalimatnya yang hanya tentang kamar bersih dapat menyesatkan bila arti keduanya tidak dijelaskan.",
+    "usageNote": "きれい mempunyai dua arti utama: bersih/rapi (きれいな部屋) dan indah/cantik (きれいな花). Contoh kalimatnya yang hanya tentang kamar bersih dapat menyesatkan bila arti keduanya tidak dijelaskan.",
     "reviewNote": null,
     "searchText": "きれい  きれい kirei kirei bersih kata sifat",
     "status": "published",
-    "contentHash": "9e59c2b694aebc688878b758b07df7032c74e381bc073456e8bf755620996360"
+    "contentHash": "7e5c525ee0dbdf7340a7db71c918c468adf1772a7a23bd02251273ca596cae90"
   },
   {
     "contentKey": "VOC-419",
@@ -9211,11 +9211,11 @@
     "exampleReading": "みち は きけん です。",
     "exampleRomaji": "Michi wa kiken desu.",
     "exampleTranslationId": "Jalannya berbahaya.",
-    "usageNote": "危険きけん adalah adjektiva-na yang menyatakan sifat berbahaya secara umum (この道は危険です). Peringatan spontan atas bahaya yang dekat memakai 危ない (VOC-770).",
+    "usageNote": "危険（きけん） adalah adjektiva-na yang menyatakan sifat berbahaya secara umum (この道は危険です). Peringatan spontan atas bahaya yang dekat memakai 危ない (VOC-770).",
     "reviewNote": null,
     "searchText": "危険 危険 きけん kiken kiken berbahaya kata sifat",
     "status": "published",
-    "contentHash": "de07dd492e52d92a561ce90b3fc7635db1e4063874bea41e5daaf15de6b25f51"
+    "contentHash": "14b0d0cb311f93085b4a553560c8abba6357b2a4b75c5f7969953c3de43f7843"
   },
   {
     "contentKey": "VOC-420",
@@ -10047,11 +10047,11 @@
     "exampleReading": "にちようび に やすみます。",
     "exampleRomaji": "Nichiyōbi ni yasumimasu.",
     "exampleTranslationId": "Saya beristirahat pada hari Minggu.",
-    "usageNote": "休むやすむ mempunyai dua nuansa: tidak masuk sekolah/kantor (学校を休む) dan beristirahat pada hari libur (日曜日に休みます). Kolokasi yang pertama memakai を.",
+    "usageNote": "休む（やすむ） mempunyai dua nuansa: tidak masuk sekolah/kantor (学校を休む) dan beristirahat pada hari libur (日曜日に休みます). Kolokasi yang pertama memakai を.",
     "reviewNote": null,
     "searchText": "休む 休む やすむ yasumu yasumu beristirahat / mengambil libur kata kerja harian",
     "status": "published",
-    "contentHash": "072bc5d5c33e5b64df27b30f3ac05bcea16a98ec06413f57c948b4ca95006231"
+    "contentHash": "c3797d7689f5c287ea883f9fff1a6a47164d19f09837f87ac3dc918cd3cc576f"
   },
   {
     "contentKey": "VOC-458",
@@ -10069,11 +10069,11 @@
     "exampleReading": "にほんご が わかります。",
     "exampleRomaji": "Nihongo ga wakarimasu.",
     "exampleTranslationId": "Saya mengerti bahasa Jepang.",
-    "usageNote": "分かるわかる memakai が untuk hal yang dipahami: 日本語が分かります, 答えが分かります. Mengetahui fakta/orang memakai 知る (VOC-276).",
+    "usageNote": "分かる（わかる） memakai が untuk hal yang dipahami: 日本語が分かります, 答えが分かります. Mengetahui fakta/orang memakai 知る (VOC-276).",
     "reviewNote": null,
     "searchText": "分かる 分かる わかる wakaru wakaru mengerti / memahami kata kerja harian",
     "status": "published",
-    "contentHash": "f5e42ec0329705fedaa4c76b0c96eb73bb6829e2a316763423a7c8b3de8a3d48"
+    "contentHash": "3343a5877bf9d992d32db3a60e7d696d24345f6a3861efce579a586eada08059"
   },
   {
     "contentKey": "VOC-459",
@@ -10091,11 +10091,11 @@
     "exampleReading": "バス に のります。",
     "exampleRomaji": "Basu ni norimasu.",
     "exampleTranslationId": "Saya naik bus.",
-    "usageNote": "乗るのる memakai に untuk kendaraan yang dinaiki: バスに乗る, 電車に乗ります. Turun dari kendaraan memakai 降りる (VOC-477).",
+    "usageNote": "乗る（のる） memakai に untuk kendaraan yang dinaiki: バスに乗る, 電車に乗ります. Turun dari kendaraan memakai 降りる (VOC-477).",
     "reviewNote": null,
     "searchText": "乗る 乗る のる noru noru menaiki kendaraan kata kerja harian",
     "status": "published",
-    "contentHash": "0b16e0438c19531ba7f58a202cab0f595fb45ffa658940cc9202264244b4b691"
+    "contentHash": "beeea9c71882228b3c60d5a917ff4d735853ccd15be152abb117cc9f94024ba3"
   },
   {
     "contentKey": "VOC-460",
@@ -10113,11 +10113,11 @@
     "exampleReading": "えき に つきます。",
     "exampleRomaji": "Eki ni tsukimasu.",
     "exampleTranslationId": "Saya tiba di stasiun.",
-    "usageNote": "着くつく berarti tiba/sampai dengan tujuan memakai に: 駅に着きます. Bedakan kanjinya dengan 着るきる 'memakai pakaian' (VOC-223).",
+    "usageNote": "着く（つく） berarti tiba/sampai dengan tujuan memakai に: 駅に着きます. Bedakan kanjinya dengan 着るきる 'memakai pakaian' (VOC-223).",
     "reviewNote": null,
     "searchText": "着く 着く つく tsuku tsuku tiba / sampai kata kerja harian",
     "status": "published",
-    "contentHash": "8256c7fd693bf669445bcc24331786d2360392d77bc58898163e0d638f244a3e"
+    "contentHash": "05661ea304cf4da8ca796309a918536c478b2a9d8fa3f9537bc89191ee48767f"
   },
   {
     "contentKey": "VOC-461",
@@ -10135,11 +10135,11 @@
     "exampleReading": "いえ に もどります。",
     "exampleRomaji": "Ie ni modorimasu.",
     "exampleTranslationId": "Saya kembali ke rumah.",
-    "usageNote": "戻るもどる berarti kembali ke tempat semula (家に戻る, 元の場所に戻る). Pulang ke basis rumah/sekolah adalah 帰る (VOC-184).",
+    "usageNote": "戻る（もどる） berarti kembali ke tempat semula (家に戻る, 元の場所に戻る). Pulang ke basis rumah/sekolah adalah 帰る (VOC-184).",
     "reviewNote": null,
     "searchText": "戻る 戻る もどる modoru modoru kembali kata kerja harian",
     "status": "published",
-    "contentHash": "41f5e5236d30a597e1a91e81e4591003ff7afb781657771a88d4f63f24d214f0"
+    "contentHash": "3914f76abc42859ffdac2e5238bd6c3030f9d6e34904488474a69ef0ed622db9"
   },
   {
     "contentKey": "VOC-462",
@@ -10157,11 +10157,11 @@
     "exampleReading": "じゅぎょう が おわります。",
     "exampleRomaji": "Jugyō ga owarimasu.",
     "exampleTranslationId": "Pelajaran berakhir.",
-    "usageNote": "終わるおわる intransitif: pelajaran/film berakhir dengan subjek が (授業が終わります). Jangan memakai を; 'mengakhiri' secara transitif adalah kata lain (終える).",
+    "usageNote": "終わる（おわる） intransitif: pelajaran/film berakhir dengan subjek が (授業が終わります). Jangan memakai を; 'mengakhiri' secara transitif adalah kata lain (終える).",
     "reviewNote": null,
     "searchText": "終わる 終わる おわる owaru owaru berakhir / selesai kata kerja harian",
     "status": "published",
-    "contentHash": "20f77d6964830d2b12dbc3f94b5a5fbb8a77bc8056b8fbe653edc8a680c880c5"
+    "contentHash": "69ea70f69f0fa8b6ecd8b2da1ce2029c4fda09d3bc0fcc863643d400f68e6ff4"
   },
   {
     "contentKey": "VOC-463",
@@ -10201,11 +10201,11 @@
     "exampleReading": "くつ を はきます。",
     "exampleRomaji": "Kutsu o hakimasu.",
     "exampleTranslationId": "Saya memakai sepatu.",
-    "usageNote": "履くはく dipakai untuk alas kaki dan pakaian bawah yang dimasukkan kaki: 靴を履く, 靴下を履く, ズボンを履きます. Pakaian atas memakai 着る (VOC-223).",
+    "usageNote": "履く（はく） dipakai untuk alas kaki dan pakaian bawah yang dimasukkan kaki: 靴を履く, 靴下を履く, ズボンを履きます. Pakaian atas memakai 着る (VOC-223).",
     "reviewNote": null,
     "searchText": "履く 履く はく haku haku memakai (sepatu) kata kerja harian",
     "status": "published",
-    "contentHash": "35b1b0419b2026d29b9ba60236136509f11e2b4bf3e8d52d88126b25a955bfec"
+    "contentHash": "be78d81de067ab96d7dc2b980798ed6aec14d025e4000bca375af40eb491a1ce"
   },
   {
     "contentKey": "VOC-465",
@@ -10223,11 +10223,11 @@
     "exampleReading": "くつ を ぬぎます。",
     "exampleRomaji": "Kutsu o nugimasu.",
     "exampleTranslationId": "Saya melepas sepatu.",
-    "usageNote": "脱ぐぬぐ berarti melepas pakaian/alas kaki yang sedang dipakai: 靴を脱ぐ, 上着を脱ぎます. Memakai pakaian adalah 着る (VOC-223), memakai sepatu adalah 履く (VOC-464).",
+    "usageNote": "脱ぐ（ぬぐ） berarti melepas pakaian/alas kaki yang sedang dipakai: 靴を脱ぐ, 上着を脱ぎます. Memakai pakaian adalah 着る (VOC-223), memakai sepatu adalah 履く (VOC-464).",
     "reviewNote": null,
     "searchText": "脱ぐ 脱ぐ ぬぐ nugu nugu melepas (pakaian/sepatu) kata kerja harian",
     "status": "published",
-    "contentHash": "e286283b07c06b74c0412ef0d20394378c1c248c6638f25a703df758e59c3f1a"
+    "contentHash": "75597e13b5b9e33a230580b9f28773807ab96db35ad165ae52346ca9cd6253d0"
   },
   {
     "contentKey": "VOC-466",
@@ -10267,11 +10267,11 @@
     "exampleReading": "おんがく を たのしみます。",
     "exampleRomaji": "Ongaku o tanoshimimasu.",
     "exampleTranslationId": "Saya menikmati musik.",
-    "usageNote": "楽しむたのしむ transitif 'menikmati' dengan objek を: 音楽を楽しむ, 旅行を楽しむ. Penggunaan adjektivanya adalah 楽しい 'menyenangkan' (VOC-210).",
+    "usageNote": "楽しむ（たのしむ） transitif 'menikmati' dengan objek を: 音楽を楽しむ, 旅行を楽しむ. Penggunaan adjektivanya adalah 楽しい 'menyenangkan' (VOC-210).",
     "reviewNote": null,
     "searchText": "楽しむ 楽しむ たのしむ tanoshimu tanoshimu menikmati kata kerja harian",
     "status": "published",
-    "contentHash": "655d371ace344d0ed701626f69c14f67f9b3ebc04c6009a04b94e3877a569661"
+    "contentHash": "d13f8a2faa8c2fb6c9b4ca7b79530e15475d1d2fc2b6e2422319dca7d8596dda"
   },
   {
     "contentKey": "VOC-468",
@@ -10355,11 +10355,11 @@
     "exampleReading": "みち を わたります。",
     "exampleRomaji": "Michi o watarimasu.",
     "exampleTranslationId": "Saya menyeberang jalan.",
-    "usageNote": "渡るわたる memakai を untuk jalan/jembatan/sungai yang diseberangi: 道を渡る, 橋を渡ります. Menyerahkan benda kepada orang adalah 渡す (VOC-472).",
+    "usageNote": "渡る（わたる） memakai を untuk jalan/jembatan/sungai yang diseberangi: 道を渡る, 橋を渡ります. Menyerahkan benda kepada orang adalah 渡す (VOC-472).",
     "reviewNote": null,
     "searchText": "渡る 渡る わたる wataru wataru menyeberang kata kerja harian",
     "status": "published",
-    "contentHash": "ef10145f920f0c1f16dd82145dec7e1128a60cf0f809fcaaccf7379e659685cc"
+    "contentHash": "f9e4f13e07c775bd3a8d3814be2a9d1ae2ac28b911b4ea9e52a7ea83463c9f5e"
   },
   {
     "contentKey": "VOC-472",
@@ -10377,11 +10377,11 @@
     "exampleReading": "ほん を ともだち に わたします。",
     "exampleRomaji": "Hon o tomodachi ni watasimasu.",
     "exampleTranslationId": "Saya menyerahkan buku kepada teman.",
-    "usageNote": "渡すわたす: benda yang diserahkan memakai を dan orang penerimanya memakai に (本を友達に渡します). Menyeberang adalah 渡る (VOC-471).",
+    "usageNote": "渡す（わたす）: benda yang diserahkan memakai を dan orang penerimanya memakai に (本を友達に渡します). Menyeberang adalah 渡る (VOC-471).",
     "reviewNote": null,
     "searchText": "渡す 渡す わたす watasu watasu menyerahkan kata kerja harian",
     "status": "published",
-    "contentHash": "3d2c05b52fbd3f1b278b798b1b0caf6615b61fa46f558a38e86cf3cfe306b381"
+    "contentHash": "56008fc2c2b3526947dd113dd2d94a09656e15a4ad9f679214317b08eb0ac582"
   },
   {
     "contentKey": "VOC-473",
@@ -10443,11 +10443,11 @@
     "exampleReading": "せんせい の となり に すわります。",
     "exampleRomaji": "Sensei no tonari ni suwarimasu.",
     "exampleTranslationId": "Saya duduk di sebelah guru.",
-    "usageNote": "座るすわる memakai に untuk kursi/tempat duduk: いすに座ります, 先生の隣に座ります. Keadaan sedang duduk dinyatakan dengan 座っている.",
+    "usageNote": "座る（すわる） memakai に untuk kursi/tempat duduk: いすに座ります, 先生の隣に座ります. Keadaan sedang duduk dinyatakan dengan 座っている.",
     "reviewNote": null,
     "searchText": "座る 座る すわる suwaru suwaru duduk kata kerja harian",
     "status": "published",
-    "contentHash": "53a5f15d58ce8cb23b141f0444d78e9633b34f007e3a72804484ccd9be03e7fa"
+    "contentHash": "ed8dfe0fe21406f92284358007ace4395463305fee3e81c1f5a34f4ac6f880a8"
   },
   {
     "contentKey": "VOC-476",
@@ -10487,11 +10487,11 @@
     "exampleReading": "バス を おります。",
     "exampleRomaji": "Basu o orimasu.",
     "exampleTranslationId": "Saya turun dari bus.",
-    "usageNote": "降りるおりる memakai を untuk kendaraan yang dituruni: バスを降ります, 電車を降ります. Hujan/salju turun memakai 降る (VOC-796) dengan subjek が.",
+    "usageNote": "降りる（おりる） memakai を untuk kendaraan yang dituruni: バスを降ります, 電車を降ります. Hujan/salju turun memakai 降る (VOC-796) dengan subjek が.",
     "reviewNote": null,
     "searchText": "降りる 降りる おりる oriru oriru turun (dari kendaraan) kata kerja harian",
     "status": "published",
-    "contentHash": "31f80037ece292f2ca3add5c9eef102757c3bb5d73c702fb2c738e6b5fe6f8b9"
+    "contentHash": "6cac25ccfd120f674a518407d58ea7de83b321e13db78bc45678b972304918e2"
   },
   {
     "contentKey": "VOC-478",
@@ -10641,11 +10641,11 @@
     "exampleReading": "かぎ を みつけます。",
     "exampleRomaji": "Kagi o mitsukemasu.",
     "exampleTranslationId": "Saya menemukan kunci.",
-    "usageNote": "見つけるみつける menyatakan hasil berhasil menemukan setelah mencari: 鍵を見つけます. Proses mencarinya adalah 探す (VOC-262).",
+    "usageNote": "見つける（みつける） menyatakan hasil berhasil menemukan setelah mencari: 鍵を見つけます. Proses mencarinya adalah 探す (VOC-262).",
     "reviewNote": null,
     "searchText": "見つける 見つける みつける mitsukeru mitsukeru menemukan kata kerja harian",
     "status": "published",
-    "contentHash": "45e0aae98f593fa171f725e387309ebfc97719c9a82c3ad78ba142820345534a"
+    "contentHash": "e5157d20dc73b615ec2d17b294c73631df325df795a755c005c67a0d58aa7ad5"
   },
   {
     "contentKey": "VOC-485",
@@ -10685,11 +10685,11 @@
     "exampleReading": "がっこう の あと で つかれます。",
     "exampleRomaji": "Gakkō no ato de tsukaremasu.",
     "exampleTranslationId": "Saya lelah setelah sekolah.",
-    "usageNote": "疲れるつかれる intransitif; keadaan sekarang 'sedang lelah' dinyatakan dengan 疲れている, misalnya 学校の後で疲れています.",
+    "usageNote": "疲れる（つかれる） intransitif; keadaan sekarang 'sedang lelah' dinyatakan dengan 疲れている, misalnya 学校の後で疲れています.",
     "reviewNote": null,
     "searchText": "疲れる 疲れる つかれる tsukareru tsukareru menjadi lelah kata kerja harian",
     "status": "published",
-    "contentHash": "ff0d5c77ed31129a5df714de0b914302ab2d7bd1db04d5a90041116942811681"
+    "contentHash": "eb7960c700798022269829ae73e36721a3c98a104e30979efa49218e475a4620"
   },
   {
     "contentKey": "VOC-487",
@@ -10729,11 +10729,11 @@
     "exampleReading": "でんき を つけます。",
     "exampleRomaji": "Denki o tsukemasu.",
     "exampleTranslationId": "Saya menyalakan lampu.",
-    "usageNote": "つけるつける transitif 'menyalakan': 電気をつけます, テレビをつけます. Pasangan memadamkannya adalah 消す (VOC-263); tiba di tempat adalah 着く (VOC-460).",
+    "usageNote": "つける transitif 'menyalakan': 電気をつけます, テレビをつけます. Pasangan memadamkannya adalah 消す (VOC-263); tiba di tempat adalah 着く (VOC-460).",
     "reviewNote": null,
     "searchText": "つける  つける tsukeru tsukeru menyalakan kata kerja harian",
     "status": "published",
-    "contentHash": "54a0b83ba3eb5dc4f40aa46fbae4a1a922425e230f9e06ba90f467faadafab07"
+    "contentHash": "cecb1bfaf57cce8e6e9dca7bf5f23417f8ff61f35cc27ef76c6460ba447723df"
   },
   {
     "contentKey": "VOC-489",
@@ -10751,11 +10751,11 @@
     "exampleReading": "やま が みえます。",
     "exampleRomaji": "Yama ga miemasu.",
     "exampleTranslationId": "Gunung terlihat.",
-    "usageNote": "見えるみえる: sesuatu terlihat dengan sendirinya oleh mata (山が見えます). Melihat secara sengaja adalah 見る; memperlihatkan adalah 見せる.",
+    "usageNote": "見える（みえる）: sesuatu terlihat dengan sendirinya oleh mata (山が見えます). Melihat secara sengaja adalah 見る; memperlihatkan adalah 見せる.",
     "reviewNote": null,
     "searchText": "見える 見える みえる mieru mieru terlihat kata kerja harian",
     "status": "published",
-    "contentHash": "bf1b08563b8f9c8dc8bfa3d813c201fef58ee9cb5092b65a90f3d8c0584c43d4"
+    "contentHash": "2d108adacc88fc986f62ee7cf60d9fa6e440f2b74fe72f0f0707f556b6a4fafb"
   },
   {
     "contentKey": "VOC-490",
@@ -10817,11 +10817,11 @@
     "exampleReading": "けさ はやく おきました。",
     "exampleRomaji": "Kesa hayaku okimashita.",
     "exampleTranslationId": "Pagi ini saya bangun lebih awal.",
-    "usageNote": "今朝けさ berarti 'pagi ini' dengan bacaan khusus. Lawannya untuk semalam adalah 昨夜ゆうべ; 今晩こんばん berarti malam ini.",
+    "usageNote": "今朝（けさ） berarti 'pagi ini' dengan bacaan khusus. Lawannya untuk semalam adalah 昨夜ゆうべ; 今晩こんばん berarti malam ini.",
     "reviewNote": null,
     "searchText": "今朝 今朝 けさ kesa kesa pagi ini waktu dan tanggal",
     "status": "published",
-    "contentHash": "32e6edddcd1f49fc497ae4e5549d61073d5c3ed7201682c312ce4dd9331417ba"
+    "contentHash": "a8a57c2906cb686b51c671595a6c14be81e48d95c7079c31861c9d4683032147"
   },
   {
     "contentKey": "VOC-493",
@@ -10839,11 +10839,11 @@
     "exampleReading": "こんばん えいが を みます。",
     "exampleRomaji": "Konban eiga o mimasu.",
     "exampleTranslationId": "Malam ini saya menonton film.",
-    "usageNote": "今晩こんばん menunjuk malam ini (petang menjelang malam). Bandingkan 夜よる (malam secara umum) dan 晩ばん (petang menjelang malam).",
+    "usageNote": "今晩（こんばん） menunjuk malam ini (petang menjelang malam). Bandingkan 夜よる (malam secara umum) dan 晩ばん (petang menjelang malam).",
     "reviewNote": null,
     "searchText": "今晩 今晩 こんばん konban konban malam ini waktu dan tanggal",
     "status": "published",
-    "contentHash": "23910d7592831e20e19e3af7bb807c8d9817db3166646369b46d5e8e705f2f70"
+    "contentHash": "369c742cb5ff5e1acc8c6d9ae0b8aa650842d9c6a2097fcbf45634d5b3864dd5"
   },
   {
     "contentKey": "VOC-494",
@@ -10927,11 +10927,11 @@
     "exampleReading": "ことし は にほんご を べんきょう します。",
     "exampleRomaji": "Kotoshi wa nihongo o benkyō shimasu.",
     "exampleTranslationId": "Tahun ini saya belajar bahasa Jepang.",
-    "usageNote": "今年ことし adalah bacaan khusus untuk 'tahun ini'. Urutannya: 去年きょねん → 今年 → 来年らいねん.",
+    "usageNote": "今年（ことし） adalah bacaan khusus untuk 'tahun ini'. Urutannya: 去年きょねん → 今年 → 来年らいねん.",
     "reviewNote": null,
     "searchText": "今年 今年 ことし kotoshi kotoshi tahun ini waktu dan tanggal",
     "status": "published",
-    "contentHash": "e1bac37baae0115f07b2c1bacbaa1c01b4c2c2e2266fc07a6fd17be96ec74431"
+    "contentHash": "fe4f63789149090998fa9025c0436a870e6c258159b037824f7b5ac9db80a774"
   },
   {
     "contentKey": "VOC-498",
@@ -10949,11 +10949,11 @@
     "exampleReading": "きょねん にほん へ いきました。",
     "exampleRomaji": "Kyonen Nihon e ikimashita.",
     "exampleTranslationId": "Tahun lalu saya pergi ke Jepang.",
-    "usageNote": "去年きょねん adalah bacaan khusus untuk 'tahun lalu'. Urutannya: 一昨年おととし → 去年 → 今年ことし → 来年らいねん.",
+    "usageNote": "去年（きょねん） adalah bacaan khusus untuk 'tahun lalu'. Urutannya: 一昨年おととし → 去年 → 今年ことし → 来年らいねん.",
     "reviewNote": null,
     "searchText": "去年 去年 きょねん kyonen kyonen tahun lalu waktu dan tanggal",
     "status": "published",
-    "contentHash": "1610736834fae14e819d1baae2c6e26060de2dd14412f57228107a84db960628"
+    "contentHash": "8e68b34b6661d5776eb7c3ce787301f061ea92014a52e6a7e921e3c8957c367a"
   },
   {
     "contentKey": "VOC-499",
@@ -10971,11 +10971,11 @@
     "exampleReading": "らいねん にほん へ いきます。",
     "exampleRomaji": "Rainen Nihon e ikimasu.",
     "exampleTranslationId": "Tahun depan saya pergi ke Jepang.",
-    "usageNote": "来年らいねん berarti tahun depan. Lawannya tahun lalu adalah 去年きょねん; dua tahun lagi adalah 再来年さらいねん.",
+    "usageNote": "来年（らいねん） berarti tahun depan. Lawannya tahun lalu adalah 去年きょねん; dua tahun lagi adalah 再来年さらいねん.",
     "reviewNote": null,
     "searchText": "来年 来年 らいねん rainen rainen tahun depan waktu dan tanggal",
     "status": "published",
-    "contentHash": "0adf27a97a0aa6bbbff37cb1ec8486cda2dbcdc140854edce32ef83c8d15bf6a"
+    "contentHash": "f1a41ddb08eabbc02d06fd9f830b40ab0030770f272ded07a0a98ac4ef1d5fa3"
   },
   {
     "contentKey": "VOC-500",
@@ -10993,11 +10993,11 @@
     "exampleReading": "まいあさ ろくじ に おきます。",
     "exampleRomaji": "Maiasa rokuji ni okimasu.",
     "exampleTranslationId": "Setiap pagi saya bangun pukul enam.",
-    "usageNote": "毎朝まいあさ berarti setiap pagi, gabungan 毎まい + 朝あさ. Lawannya setiap malam adalah 毎晩まいばん.",
+    "usageNote": "毎朝（まいあさ） berarti setiap pagi, gabungan 毎まい + 朝あさ. Lawannya setiap malam adalah 毎晩まいばん.",
     "reviewNote": null,
     "searchText": "毎朝 毎朝 まいあさ maiasa maiasa setiap pagi waktu dan tanggal",
     "status": "published",
-    "contentHash": "b1bf141392bbbd8a195f43d7c0dd1e7a5e409ac74af29c0662d4ecee190272fe"
+    "contentHash": "bfd8793d490144563d81e8a4e1dc20abd95f32a709077761e43eca0611a22d27"
   },
   {
     "contentKey": "VOC-501",
@@ -11015,11 +11015,11 @@
     "exampleReading": "まいばん じゅうじ に ねます。",
     "exampleRomaji": "Maiban jūji ni nemasu.",
     "exampleTranslationId": "Setiap malam saya tidur pukul sepuluh.",
-    "usageNote": "毎晩まいばん berarti setiap malam/petang sebagai kebiasaan. Beda dengan 今晩こんばん yang hanya berarti malam ini.",
+    "usageNote": "毎晩（まいばん） berarti setiap malam/petang sebagai kebiasaan. Beda dengan 今晩こんばん yang hanya berarti malam ini.",
     "reviewNote": null,
     "searchText": "毎晩 毎晩 まいばん maiban maiban setiap malam waktu dan tanggal",
     "status": "published",
-    "contentHash": "08270131db7b8c4a20d9bc7ea7a67865f62df58fb16d2ef98e9d7316fa066c24"
+    "contentHash": "bf83fe37406ff89a1902b7e289569c87cd1971a16e28b19c1dfed09af4691c8c"
   },
   {
     "contentKey": "VOC-502",
@@ -11037,11 +11037,11 @@
     "exampleReading": "まいげつ ほん を かいます。",
     "exampleRomaji": "Maigetsu hon o kaimasu.",
     "exampleTranslationId": "Setiap bulan saya membeli buku.",
-    "usageNote": "毎月まいげつ berarti setiap bulan sebagai kebiasaan. Bulan ini dalam kalender adalah 今月こんげつ.",
+    "usageNote": "毎月（まいげつ） berarti setiap bulan sebagai kebiasaan. Bulan ini dalam kalender adalah 今月こんげつ.",
     "reviewNote": null,
     "searchText": "毎月 毎月 まいげつ maigetsu maigetsu setiap bulan waktu dan tanggal",
     "status": "published",
-    "contentHash": "c69996a3ef36561f14b0ffb1df92205586f12825cce0eaaaed2f03c566bd025b"
+    "contentHash": "f45cd62a4fa19de7d2f2dd42cd1c61af20b82bf9a5cc9f75dd3dd57025928570"
   },
   {
     "contentKey": "VOC-503",
@@ -11059,11 +11059,11 @@
     "exampleReading": "まいとし にほん へ いきます。",
     "exampleRomaji": "Maitoshi Nihon e ikimasu.",
     "exampleTranslationId": "Setiap tahun saya pergi ke Jepang.",
-    "usageNote": "毎年まいとし berarti setiap tahun; bacaan 年 di sini adalah とし, bukan ねん. Tahun ini saja adalah 今年ことし.",
+    "usageNote": "毎年（まいとし） berarti setiap tahun; bacaan 年 di sini adalah とし, bukan ねん. Tahun ini saja adalah 今年ことし.",
     "reviewNote": null,
     "searchText": "毎年 毎年 まいとし maitoshi maitoshi setiap tahun waktu dan tanggal",
     "status": "published",
-    "contentHash": "feb0bf5eef411117f0098c8e907d07b9222fc7ce83ea930e0b8fc88ec18024d3"
+    "contentHash": "3d904c501fb07668cbd5b567f32004e0891f8a4551c4a71181bee16cc35aa679"
   },
   {
     "contentKey": "VOC-504",
@@ -11081,11 +11081,11 @@
     "exampleReading": "あさ は すずしい です。",
     "exampleRomaji": "Asa wa suzushii desu.",
     "exampleTranslationId": "Pagi hari sejuk.",
-    "usageNote": "朝あさ adalah pagi hari (dari fajar sampai menjelang siang). 今朝けさ berarti pagi ini; 毎朝まいあさ berarti setiap pagi.",
+    "usageNote": "朝（あさ） adalah pagi hari (dari fajar sampai menjelang siang). 今朝けさ berarti pagi ini; 毎朝まいあさ berarti setiap pagi.",
     "reviewNote": null,
     "searchText": "朝 朝 あさ asa asa pagi hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "c702eeba4c606746ab92cb3671badd39e4f5c10d9f9571186c042e20c3da9740"
+    "contentHash": "4447446e3979dd28db97ca5f1a40e2a2e17d09a35bc0a1d6936bb2af7fa489b0"
   },
   {
     "contentKey": "VOC-505",
@@ -11103,11 +11103,11 @@
     "exampleReading": "ひる は あつい です。",
     "exampleRomaji": "Hiru wa atsui desu.",
     "exampleTranslationId": "Siang hari panas.",
-    "usageNote": "昼ひる adalah siang hari di sekitar tengah hari. Bedakan dengan 昼ごはん (makan siang) dan 正午しょうご (pukul 12 tepat).",
+    "usageNote": "昼（ひる） adalah siang hari di sekitar tengah hari. Bedakan dengan 昼ごはん (makan siang) dan 正午しょうご (pukul 12 tepat).",
     "reviewNote": null,
     "searchText": "昼 昼 ひる hiru hiru siang hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "97ab7731ad0939ad648ac7a16502e865355f9bc0ec9e3a7a96eff67311fbbb17"
+    "contentHash": "93a221b58e9f8f7b6c988ed8ef9cbd3880c93402389e54d4c36a6e4d9cd33a17"
   },
   {
     "contentKey": "VOC-506",
@@ -11125,11 +11125,11 @@
     "exampleReading": "よる は しずか です。",
     "exampleRomaji": "Yoru wa shizuka desu.",
     "exampleTranslationId": "Malam hari tenang.",
-    "usageNote": "夜よる adalah malam secara umum. Malam ini adalah 今晩こんばん, semalam adalah 昨夜ゆうべ, dan tengah malam adalah 真夜中まよなか.",
+    "usageNote": "夜（よる） adalah malam secara umum. Malam ini adalah 今晩こんばん, semalam adalah 昨夜ゆうべ, dan tengah malam adalah 真夜中まよなか.",
     "reviewNote": null,
     "searchText": "夜 夜 よる yoru yoru malam hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "76a963749f6f10c4c8e84b8bc020ae98379d6c5bea2ada52476718e0502ff09c"
+    "contentHash": "08765be584be60c8bb7baca1b6b5163b7096099178191bbc88fcce54f3c31f39"
   },
   {
     "contentKey": "VOC-507",
@@ -11147,11 +11147,11 @@
     "exampleReading": "ゆうがた こうえん を さんぽ します。",
     "exampleRomaji": "Yūgata kōen o sanpo shimasu.",
     "exampleTranslationId": "Pada sore hari saya berjalan-jalan di taman.",
-    "usageNote": "夕方ゆうがた adalah sore hari menjelang matahari terbenam, sebelum 晩ばん (petang menjelang malam).",
+    "usageNote": "夕方（ゆうがた） adalah sore hari menjelang matahari terbenam, sebelum 晩ばん (petang menjelang malam).",
     "reviewNote": null,
     "searchText": "夕方 夕方 ゆうがた yūgata yugata sore hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "b70c9378242ed76e944639f19eb2c2dbf990c01448d725cd7861a22b68422dd4"
+    "contentHash": "a939f93bb3c100691347509b478ce4679b7402d94531081e0bf299114e5c06f4"
   },
   {
     "contentKey": "VOC-508",
@@ -11169,11 +11169,11 @@
     "exampleReading": "ばん は はやく ねます。",
     "exampleRomaji": "Ban wa hayaku nemasu.",
     "exampleTranslationId": "Pada malam hari saya tidur lebih awal.",
-    "usageNote": "晩ばん adalah petang menjelang malam, misalnya waktu makan malam. Malam ini adalah 今晩こんばん; 夜よる lebih luas untuk malam.",
+    "usageNote": "晩（ばん） adalah petang menjelang malam, misalnya waktu makan malam. Malam ini adalah 今晩こんばん; 夜よる lebih luas untuk malam.",
     "reviewNote": null,
     "searchText": "晩 晩 ばん ban ban petang menjelang malam waktu dan tanggal",
     "status": "published",
-    "contentHash": "26f8643b1fe608c1b67df622d3f422292dcad20291c00a79c0b25fc25d5fb7d8"
+    "contentHash": "2e2cb7b74f6c0d7b1c7ffb2e1e229539d91591dfc9663a3a0e19394034e3cec8"
   },
   {
     "contentKey": "VOC-509",
@@ -11191,11 +11191,11 @@
     "exampleReading": "ごぜん くじ に がっこう へ いきます。",
     "exampleRomaji": "Gozen kuji ni gakkō e ikimasu.",
     "exampleTranslationId": "Pukul sembilan pagi saya pergi ke sekolah.",
-    "usageNote": "午前ごぜん ditulis di depan angka jam: 午前9時 'pukul 9 pagi'. Urutannya kebalikan dari bahasa Indonesia yang menaruh keterangan sesudah angka.",
+    "usageNote": "午前（ごぜん） ditulis di depan angka jam: 午前9時 'pukul 9 pagi'. Urutannya kebalikan dari bahasa Indonesia yang menaruh keterangan sesudah angka.",
     "reviewNote": null,
     "searchText": "午前 午前 ごぜん gozen gozen pagi (sebelum tengah hari) waktu dan tanggal",
     "status": "published",
-    "contentHash": "d242ee277d5e206920ca541437de2f3d1fd775f0b050c133f740ffbfdbf2b693"
+    "contentHash": "03803435fe4ff68e3b15cb2fab21107d7973e78a2a3431b47c962735f6203561"
   },
   {
     "contentKey": "VOC-510",
@@ -11213,11 +11213,11 @@
     "exampleReading": "ごご さんじ に あいます。",
     "exampleRomaji": "Gogo sanji ni aimasu.",
     "exampleTranslationId": "Saya bertemu pukul tiga sore.",
-    "usageNote": "午後ごご ditulis di depan angka jam: 午後3時 'pukul 3 sore'. Lawannya 午前ごぜん juga selalu di depan angka jam.",
+    "usageNote": "午後（ごご） ditulis di depan angka jam: 午後3時 'pukul 3 sore'. Lawannya 午前ごぜん juga selalu di depan angka jam.",
     "reviewNote": null,
     "searchText": "午後 午後 ごご gogo gogo setelah tengah hari (pm) waktu dan tanggal",
     "status": "published",
-    "contentHash": "fb1f21cdde2266645838eb6714a64540136d6a5f80944abfc2084e87f7713b7d"
+    "contentHash": "93f2a0d90747da7dcbb8e05d491f6aa3ff874409c50273b08b4fa08626a4a5c1"
   },
   {
     "contentKey": "VOC-511",
@@ -11257,11 +11257,11 @@
     "exampleReading": "いま は まよなか です。",
     "exampleRomaji": "Ima wa mayonaka desu.",
     "exampleTranslationId": "Sekarang tengah malam.",
-    "usageNote": "真夜中まよなか berarti tengah malam, lebih khusus daripada 夜よる. Contohnya: 今は真夜中です 'sekarang tengah malam'.",
+    "usageNote": "真夜中（まよなか） berarti tengah malam, lebih khusus daripada 夜よる. Contohnya: 今は真夜中です 'sekarang tengah malam'.",
     "reviewNote": null,
     "searchText": "真夜中 真夜中 まよなか mayonaka mayonaka tengah malam waktu dan tanggal",
     "status": "published",
-    "contentHash": "4bef581a6c45dd71aabdd7555dfd223898b6e36962ef5080292ef745d7162c00"
+    "contentHash": "191f0be541157c72e17a4a732494c6a71885f0d56233736009eef4c14b9357a9"
   },
   {
     "contentKey": "VOC-513",
@@ -11279,11 +11279,11 @@
     "exampleReading": "しゅうまつ は やすみ です。",
     "exampleRomaji": "Shūmatsu wa yasumi desu.",
     "exampleTranslationId": "Akhir pekan libur.",
-    "usageNote": "週末しゅうまつ adalah akhir pekan, biasanya Sabtu-Minggu. Kata ini menunjuk hari dalam struktur minggu, bukan status libur seseorang.",
+    "usageNote": "週末（しゅうまつ） adalah akhir pekan, biasanya Sabtu-Minggu. Kata ini menunjuk hari dalam struktur minggu, bukan status libur seseorang.",
     "reviewNote": null,
     "searchText": "週末 週末 しゅうまつ shūmatsu shumatsu akhir pekan waktu dan tanggal",
     "status": "published",
-    "contentHash": "6034a39d9c7f8c78dff160bd08d01959fdd6a4491c7224d146caa6e9ca62b638"
+    "contentHash": "b6d13d8d97c5db43ef19e0c4e4f66c7bce57e81d2c2927c5b0d4090b70dd092e"
   },
   {
     "contentKey": "VOC-514",
@@ -11301,11 +11301,11 @@
     "exampleReading": "へいじつ は はたらきます。",
     "exampleRomaji": "Heijitsu wa hatarakimasu.",
     "exampleTranslationId": "Pada hari kerja saya bekerja.",
-    "usageNote": "平日へいじつ adalah hari kerja sekolah/kantor, biasanya Senin-Jumat. Lawannya antara lain 週末しゅうまつ dan 祝日しゅくじつ.",
+    "usageNote": "平日（へいじつ） adalah hari kerja sekolah/kantor, biasanya Senin-Jumat. Lawannya antara lain 週末しゅうまつ dan 祝日しゅくじつ.",
     "reviewNote": null,
     "searchText": "平日 平日 へいじつ heijitsu heijitsu hari kerja waktu dan tanggal",
     "status": "published",
-    "contentHash": "753eae10c8ceb7f2f7d418cea9a7db1b9f0282f715b75186f0eab04eab07a3ea"
+    "contentHash": "ba0939886313ce0e797919832be2bc538e28428aa7780fba3ac56fdf5039e5cd"
   },
   {
     "contentKey": "VOC-515",
@@ -11323,11 +11323,11 @@
     "exampleReading": "きゅうじつ は いえ に います。",
     "exampleRomaji": "Kyūjitsu wa ie ni imasu.",
     "exampleTranslationId": "Pada hari libur saya berada di rumah.",
-    "usageNote": "休日きゅうじつ adalah hari tidak bekerja secara umum. Keadaan 'sedang libur/tidak masuk' dari sisi seseorang atau lembaga adalah 休みやすみ.",
+    "usageNote": "休日（きゅうじつ） adalah hari tidak bekerja secara umum. Keadaan 'sedang libur/tidak masuk' dari sisi seseorang atau lembaga adalah 休みやすみ.",
     "reviewNote": null,
     "searchText": "休日 休日 きゅうじつ kyūjitsu kyujitsu hari libur waktu dan tanggal",
     "status": "published",
-    "contentHash": "e74182e6a7710151587c6f42a01d0b8700af17bb627f60ed25f1cd36186831c2"
+    "contentHash": "1bfaebfb524e33bdc9b50b3ea8606fc9616e8fc15a91bf624e2af806e0aa9a91"
   },
   {
     "contentKey": "VOC-516",
@@ -11345,11 +11345,11 @@
     "exampleReading": "しゅくじつ は がっこう が やすみ です。",
     "exampleRomaji": "Shukujitsu wa gakkō ga yasumi desu.",
     "exampleTranslationId": "Pada hari libur nasional sekolah libur.",
-    "usageNote": "祝日しゅくじつ khusus hari libur nasional yang ditetapkan negara. 休日 lebih umum untuk hari tidak bekerja (termasuk akhir pekan).",
+    "usageNote": "祝日（しゅくじつ） khusus hari libur nasional yang ditetapkan negara. 休日 lebih umum untuk hari tidak bekerja (termasuk akhir pekan).",
     "reviewNote": null,
     "searchText": "祝日 祝日 しゅくじつ shukujitsu shukujitsu hari libur nasional waktu dan tanggal",
     "status": "published",
-    "contentHash": "61b7be3b71bf667fd746f950f8fc4a94e2163713b6d40af4ceb0ab7581d633fb"
+    "contentHash": "c496a5360d41e0168b3b18b7c9248c7d77578ffc5ff6524c22d06a328b0c6f80"
   },
   {
     "contentKey": "VOC-517",
@@ -11367,11 +11367,11 @@
     "exampleReading": "きせつ が かわります。",
     "exampleRomaji": "Kisetsu ga kawarimasu.",
     "exampleTranslationId": "Musim berganti.",
-    "usageNote": "季節きせつ adalah musim dalam setahun (春・夏・秋・冬), bukan cuaca hari ini. Cuaca hari ini adalah 天気てんき.",
+    "usageNote": "季節（きせつ） adalah musim dalam setahun (春・夏・秋・冬), bukan cuaca hari ini. Cuaca hari ini adalah 天気てんき.",
     "reviewNote": null,
     "searchText": "季節 季節 きせつ kisetsu kisetsu musim waktu dan tanggal",
     "status": "published",
-    "contentHash": "070c1a0a81baafac2423e0add385d8af25b73162a9b534fd3f958c93f552fb54"
+    "contentHash": "2be6ca1891de0fb387ed71b893e84c305785b4920c53f26e05bba5174eb68fe4"
   },
   {
     "contentKey": "VOC-518",
@@ -11389,11 +11389,11 @@
     "exampleReading": "えき で じこく を ききました。",
     "exampleRomaji": "Eki de jikoku o kikimashita.",
     "exampleTranslationId": "Di stasiun saya bertanya tentang waktu.",
-    "usageNote": "時刻じこく adalah penunjuk waktu (pukul berapa), seperti dalam 時刻表じこくひょう. Bedakan dengan 時間じかん yang berarti durasi.",
+    "usageNote": "時刻（じこく） adalah penunjuk waktu (pukul berapa), seperti dalam 時刻表じこくひょう. Bedakan dengan 時間じかん yang berarti durasi.",
     "reviewNote": null,
     "searchText": "時刻 時刻 じこく jikoku jikoku waktu (menunjukkan pukul) waktu dan tanggal",
     "status": "published",
-    "contentHash": "55788796e42b187b968a85ff67d695a08745c6067e8176933531414f1c6f5be5"
+    "contentHash": "a2aafed117d6a79c377cb6538ee4473116b3a95f02e8f09968d2d5f07d76c202"
   },
   {
     "contentKey": "VOC-519",
@@ -11411,11 +11411,11 @@
     "exampleReading": "はんじかん まちました。",
     "exampleRomaji": "Hanjikan machimashita.",
     "exampleTranslationId": "Saya menunggu setengah jam.",
-    "usageNote": "半時間はんじかん berarti setengah jam sebagai durasi. Untuk 'setengah lewat' pada jam, polanya adalah 〜時半 (三時半さんじはん).",
+    "usageNote": "半時間（はんじかん） berarti setengah jam sebagai durasi. Untuk 'setengah lewat' pada jam, polanya adalah 〜時半 (三時半さんじはん).",
     "reviewNote": null,
     "searchText": "半時間 半時間 はんじかん hanjikan hanjikan setengah jam waktu dan tanggal",
     "status": "published",
-    "contentHash": "e04db113c2a511bd9a1b98906d21af3e6f54eaf84d511f7f27fb4d46fd58add3"
+    "contentHash": "705da84c1a31e3475344fc52e233f4dc810d6c2a3c266b7851a8981a2c852042"
   },
   {
     "contentKey": "VOC-520",
@@ -12269,11 +12269,11 @@
     "exampleReading": "きょう は あたたかい です。",
     "exampleRomaji": "Kyō wa atatakai desu.",
     "exampleTranslationId": "Hari ini hangat.",
-    "usageNote": "暖かいあたたかい untuk cuaca hangat yang nyaman (春の日は暖かいです). Lawannya yang lebih panas adalah 暑い (VOC-206); cairan suam-suam kuku adalah 温い (VOC-906).",
+    "usageNote": "暖かい（あたたかい） untuk cuaca hangat yang nyaman (春の日は暖かいです). Lawannya yang lebih panas adalah 暑い (VOC-206); cairan suam-suam kuku adalah 温い (VOC-906).",
     "reviewNote": null,
     "searchText": "暖かい 暖かい あたたかい atatakai atatakai hangat (cuaca) kata sifat",
     "status": "published",
-    "contentHash": "6447fc4973109e2cf283d0d25c8afa1b84f35eabb8ed2fc6e4d246fbf4a487e0"
+    "contentHash": "50050d777ab785ecdb1bdc22bac4f4d18d9bd1af39b82302c9e74fa1ea40cb57"
   },
   {
     "contentKey": "VOC-559",
@@ -12291,11 +12291,11 @@
     "exampleReading": "きょう は すずしい です。",
     "exampleRomaji": "Kyō wa suzushii desu.",
     "exampleTranslationId": "Hari ini sejuk.",
-    "usageNote": "涼しいすずしい untuk cuaca/angin sejuk yang menyenangkan, sering pada musim gugur. Benda yang dingin disentuh tetap 冷たい (VOC-208).",
+    "usageNote": "涼しい（すずしい） untuk cuaca/angin sejuk yang menyenangkan, sering pada musim gugur. Benda yang dingin disentuh tetap 冷たい (VOC-208).",
     "reviewNote": null,
     "searchText": "涼しい 涼しい すずしい suzushii suzushii sejuk kata sifat",
     "status": "published",
-    "contentHash": "3173281e99844b19ad4a96dc3894183b31a4b4e68cb6525b474bb617c23d2582"
+    "contentHash": "5e026ed4a508da4bc0c236456b30c260597754850164d6663d6f0c9348cc2422"
   },
   {
     "contentKey": "VOC-560",
@@ -12511,11 +12511,11 @@
     "exampleReading": "この いし は かたい です。",
     "exampleRomaji": "Kono ishi wa katai desu.",
     "exampleTranslationId": "Batu ini keras.",
-    "usageNote": "硬いかたい untuk benda yang keras disentuh (硬い石, 硬いパン). 'Sulit' secara intelektual umumnya adalah 難しい (VOC-402), meskipun 硬い問題 juga dapat berarti soal yang berat.",
+    "usageNote": "硬い（かたい） untuk benda yang keras disentuh (硬い石, 硬いパン). 'Sulit' secara intelektual umumnya adalah 難しい (VOC-402), meskipun 硬い問題 juga dapat berarti soal yang berat.",
     "reviewNote": null,
     "searchText": "硬い 硬い かたい katai katai keras kata sifat",
     "status": "published",
-    "contentHash": "4af56a11fcf4a6d4272c25c4bfdfc83665601fe3adefba62f2bc6ac21aeb6344"
+    "contentHash": "688428538277e5c853504051f3da663c0e1bd2192958b6896d54c6f4cd7c3a7b"
   },
   {
     "contentKey": "VOC-570",
@@ -12599,11 +12599,11 @@
     "exampleReading": "きょう は むしあつい です。",
     "exampleRomaji": "Kyō wa mushiatsui desu.",
     "exampleTranslationId": "Hari ini gerah.",
-    "usageNote": "蒸し暑いむしあつい khusus panas lembap yang gerah (musim hujan). Hari panas kering cukup dinyatakan dengan 暑い (VOC-206).",
+    "usageNote": "蒸し暑い（むしあつい） khusus panas lembap yang gerah (musim hujan). Hari panas kering cukup dinyatakan dengan 暑い (VOC-206).",
     "reviewNote": null,
     "searchText": "蒸し暑い 蒸し暑い むしあつい mushiatsui mushiatsui gerah kata sifat",
     "status": "published",
-    "contentHash": "d473a1b3ae706449bfe7d7eff862954d5f22759708d593fba6c19be34a47d610"
+    "contentHash": "8ea8f3cf00e1abb71882f0c22ca802b91195b3abe69716d439cb35b785c7d50d"
   },
   {
     "contentKey": "VOC-574",
@@ -12885,11 +12885,11 @@
     "exampleReading": "わたし は ねこ が すき です。",
     "exampleRomaji": "Watashi wa neko ga suki desu.",
     "exampleTranslationId": "Saya suka kucing.",
-    "usageNote": "好きすき lazim memakai struktur 私は〜が好きです, dengan hal yang disukai sebagai subjek が. Bentuk sebelum kata benda adalah 好きな (好きな本).",
+    "usageNote": "好き（すき） lazim memakai struktur 私は〜が好きです, dengan hal yang disukai sebagai subjek が. Bentuk sebelum kata benda adalah 好きな (好きな本).",
     "reviewNote": null,
     "searchText": "好き 好き すき suki suki suka kata sifat",
     "status": "published",
-    "contentHash": "636fd84e33d819f1f96d41876bfbac7e30af5db48663e3538cdc62ca8757e1ce"
+    "contentHash": "f1954ee6a1e9e8b3dfdafe71979a2ba5e0df124f7058b5b9d0b96893640d4426"
   },
   {
     "contentKey": "VOC-587",
@@ -12907,11 +12907,11 @@
     "exampleReading": "わたし は いぬ が きらい です。",
     "exampleRomaji": "Watashi wa inu ga kirai desu.",
     "exampleTranslationId": "Saya tidak suka anjing.",
-    "usageNote": "嫌いきらい lazim memakai struktur 私は〜が嫌いです dan kedengarannya lebih tegas daripada 'tidak terlalu suka'. Lawannya adalah 好き (VOC-586).",
+    "usageNote": "嫌い（きらい） lazim memakai struktur 私は〜が嫌いです dan kedengarannya lebih tegas daripada 'tidak terlalu suka'. Lawannya adalah 好き (VOC-586).",
     "reviewNote": null,
     "searchText": "嫌い 嫌い きらい kirai kirai tidak suka kata sifat",
     "status": "published",
-    "contentHash": "0de859ebad30c8aebd304493f6d086cb589644ab398541f9be58602e9297edf7"
+    "contentHash": "050f0f9e9b2710d8bc77f3667276784dce845fed5d860117eebbe809cdc88326"
   },
   {
     "contentKey": "VOC-588",
@@ -12951,11 +12951,11 @@
     "exampleReading": "めがね を かけます。",
     "exampleRomaji": "Megane o kakemasu.",
     "exampleTranslationId": "Saya memakai kacamata.",
-    "usageNote": "眼鏡めがね dipakai dengan verba 掛ける: 眼鏡を掛けます 'memakai kacamata'. Verba 着る/履く tidak dipakai untuk kacamata.",
+    "usageNote": "眼鏡（めがね） dipakai dengan verba 掛ける: 眼鏡を掛けます 'memakai kacamata'. Verba 着る/履く tidak dipakai untuk kacamata.",
     "reviewNote": null,
     "searchText": "眼鏡 眼鏡 めがね megane megane kacamata rumah dan benda harian",
     "status": "published",
-    "contentHash": "05f76f6a9e2f438daf7f76a6fb5f5a91deb7914d06988c9caf51d8aacdca3fd4"
+    "contentHash": "6152c7263dc1411d134a3a14c70be52fe7f580ffbf7c11b9e2d3565a06965920"
   },
   {
     "contentKey": "VOC-590",
@@ -15613,11 +15613,11 @@
     "exampleReading": "しけん の ため に がんばります。",
     "exampleRomaji": "Shiken no tame ni ganbarimasu.",
     "exampleTranslationId": "Saya akan berusaha untuk ujian.",
-    "usageNote": "頑張りますがんばります adalah pernyataan tekad dari pembicara sendiri: 'saya akan berusaha'. Menyemangati orang lain memakai 頑張ってください (VOC-711).",
+    "usageNote": "頑張ります（がんばります） adalah pernyataan tekad dari pembicara sendiri: 'saya akan berusaha'. Menyemangati orang lain memakai 頑張ってください (VOC-711).",
     "reviewNote": null,
     "searchText": "頑張ります 頑張ります がんばります ganbarimasu ganbarimasu saya akan berusaha / semangat salam dan ungkapan sehari-hari",
     "status": "published",
-    "contentHash": "24daf0476b1ac1dbbb6de4f381b04c58e63b9a4c7428f843eb1b53cded8e2687"
+    "contentHash": "4f04986823895cf5485aa67dbb5c3d428a0813a3b5e5ef47a7f98b0bd7094eea"
   },
   {
     "contentKey": "VOC-711",
@@ -16889,11 +16889,11 @@
     "exampleReading": "この みち は あぶない です。",
     "exampleRomaji": "Kono michi wa abunai desu.",
     "exampleTranslationId": "Jalan ini berbahaya.",
-    "usageNote": "危ないあぶない adalah peringatan untuk bahaya yang segera/terlihat dekat: 危ないです 'awas, berbahaya!'. Keadaan berbahaya secara umum sebagai sifat adalah 危険きけん (VOC-419).",
+    "usageNote": "危ない（あぶない） adalah peringatan untuk bahaya yang segera/terlihat dekat: 危ないです 'awas, berbahaya!'. Keadaan berbahaya secara umum sebagai sifat adalah 危険きけん (VOC-419).",
     "reviewNote": null,
     "searchText": "危ない 危ない あぶない abunai abunai berbahaya kata sifat",
     "status": "published",
-    "contentHash": "b2c1b0726da5f7a5a4fecfd9ac219c10f2dacd05ac1dfd5d5c73945983bb06b5"
+    "contentHash": "b2c5f4e672c0feed1d71f071ec6e13d7303526210dd406bd5c661937e9a75097"
   },
   {
     "contentKey": "VOC-771",
@@ -16911,11 +16911,11 @@
     "exampleReading": "て を あげます。",
     "exampleRomaji": "Te o agemasu.",
     "exampleTranslationId": "Saya mengangkat tangan.",
-    "usageNote": "上げるあげる transitif 'mengangkat': 手を上げます. Ia memerlukan objek を; bergerak naik sendiri dinyatakan dengan verba intransitif lain.",
+    "usageNote": "上げる（あげる） transitif 'mengangkat': 手を上げます. Ia memerlukan objek を; bergerak naik sendiri dinyatakan dengan verba intransitif lain.",
     "reviewNote": null,
     "searchText": "上げる 上げる あげる ageru ageru mengangkat kata kerja harian",
     "status": "published",
-    "contentHash": "d014515f9e17ab6352198123839f97945a66664c1e4eacb2ff26b8dfce961c32"
+    "contentHash": "0558951bb5a1e434c3747507c7d7a3baad0f3e98662c4d4a897a932380ef7876"
   },
   {
     "contentKey": "VOC-772",
@@ -16977,11 +16977,11 @@
     "exampleReading": "あと で でんわ します。",
     "exampleRomaji": "Ato de denwa shimasu.",
     "exampleTranslationId": "Nanti saya menelepon.",
-    "usageNote": "後あと sebagai waktu berarti 'sesudah/nanti', terutama dalam 後で電話します 'nanti saya telepon'. Untuk 'belakang' secara ruang dipakai 後ろうしろ.",
+    "usageNote": "後（あと） sebagai waktu berarti 'sesudah/nanti', terutama dalam 後で電話します 'nanti saya telepon'. Untuk 'belakang' secara ruang dipakai 後ろうしろ.",
     "reviewNote": null,
     "searchText": "後 後 あと ato ato belakang; sesudah waktu dan tanggal",
     "status": "published",
-    "contentHash": "055deac006857b7dd494e90207e9d6b92cc5d259197411c0db104d6d9b4d6070"
+    "contentHash": "f231868c5bbd8c258d3ec4c00a2cd595d00670699aaa6c80dd891fb72c5efef0"
   },
   {
     "contentKey": "VOC-775",
@@ -17131,11 +17131,11 @@
     "exampleReading": "こたえ は ちがいます。",
     "exampleRomaji": "Kotae wa chigaimasu.",
     "exampleTranslationId": "Jawabannya berbeda.",
-    "usageNote": "違うちがう berarti berbeda atau salah dengan subjek が: 答えは違います, 考えが違います. Ia verba, bukan adjektiva-na.",
+    "usageNote": "違う（ちがう） berarti berbeda atau salah dengan subjek が: 答えは違います, 考えが違います. Ia verba, bukan adjektiva-na.",
     "reviewNote": null,
     "searchText": "違う 違う ちがう chigau chigau berbeda kata kerja harian",
     "status": "published",
-    "contentHash": "f49362faade3dafeaf0d06eb39ee45db9c5f9789aa87055d4095ea876d570d55"
+    "contentHash": "e6adff3c3298afae5fdfa48163801819073eb0b7c5b3ba382006f098f7032375"
   },
   {
     "contentKey": "VOC-783",
@@ -17153,11 +17153,11 @@
     "exampleReading": "ちいさな いぬ が います。",
     "exampleRomaji": "Chīsana inu ga imasu.",
     "exampleTranslationId": "Ada anjing kecil.",
-    "usageNote": "小さなちいさな hanya dipakai sebelum kata benda (小さな犬がいます) dan tidak dapat menjadi predikat seperti 小さなです. Bentuk predikatnya adalah 小さい.",
+    "usageNote": "小さな（ちいさな） hanya dipakai sebelum kata benda (小さな犬がいます) dan tidak dapat menjadi predikat seperti 小さなです. Bentuk predikatnya adalah 小さい.",
     "reviewNote": null,
     "searchText": "小さな 小さな ちいさな chīsana chisana kecil kata sifat",
     "status": "published",
-    "contentHash": "20246db8ec7081b0423691c493f7d23d11447f91d1bdf2afb1e53315f7161fc1"
+    "contentHash": "49ea77773a416e971f72f57316e523aeba361ee6aa3ecd094e760da76ac10526"
   },
   {
     "contentKey": "VOC-784",
@@ -17439,11 +17439,11 @@
     "exampleReading": "あめ が ふります。",
     "exampleRomaji": "Ame ga furimasu.",
     "exampleTranslationId": "Hujan turun.",
-    "usageNote": "降るふる intransitif khusus untuk hujan/salju dengan subjek が: 雨が降る, 雪が降ります. Turun dari kendaraan memakai 降りる (VOC-477).",
+    "usageNote": "降る（ふる） intransitif khusus untuk hujan/salju dengan subjek が: 雨が降る, 雪が降ります. Turun dari kendaraan memakai 降りる (VOC-477).",
     "reviewNote": null,
     "searchText": "降る 降る ふる furu furu turun (hujan/salju) kata kerja harian",
     "status": "published",
-    "contentHash": "c417b13899f99c94dd9e5829d769a0ef38ff698b9a911fbc952735c51476c396"
+    "contentHash": "d767798d88214ea87cf4d352939a190b728ee90882e24b587c0c93e140416d43"
   },
   {
     "contentKey": "VOC-797",
@@ -17681,11 +17681,11 @@
     "exampleReading": "さんじはん に あいましょう。",
     "exampleRomaji": "Sanjihan ni aimashō.",
     "exampleTranslationId": "Mari bertemu pukul tiga tiga puluh.",
-    "usageNote": "半はん sesudah angka jam berarti 'setengah lewat': 三時半さんじはん 'pukul setengah empat'. Jangan tertukar dengan 半分はんぶん yang berarti setengah bagian.",
+    "usageNote": "半（はん） sesudah angka jam berarti 'setengah lewat': 三時半さんじはん 'pukul setengah empat'. Jangan tertukar dengan 半分はんぶん yang berarti setengah bagian.",
     "reviewNote": null,
     "searchText": "半 半 はん han han setengah waktu dan tanggal",
     "status": "published",
-    "contentHash": "1b177cea66664de120ed3e7c149c7f76b802e0d16893db5506a59421b24d921a"
+    "contentHash": "81fbe880bacb44638601eff3dc30034e67856eeaa3b3bb6a096a9d9b06852cc5"
   },
   {
     "contentKey": "VOC-808",
@@ -17747,11 +17747,11 @@
     "exampleReading": "きょう は はれます。",
     "exampleRomaji": "Kyō wa haremasu.",
     "exampleTranslationId": "Hari ini cerah.",
-    "usageNote": "晴れるはれる intransitif cuaca: 空が晴れる, 天気が晴れます 'cuaca menjadi cerah'. Kata bendanya adalah 晴れ (VOC-525); 曇る adalah lawannya (VOC-871).",
+    "usageNote": "晴れる（はれる） intransitif cuaca: 空が晴れる, 天気が晴れます 'cuaca menjadi cerah'. Kata bendanya adalah 晴れ (VOC-525); 曇る adalah lawannya (VOC-871).",
     "reviewNote": null,
     "searchText": "晴れる 晴れる はれる hareru hareru cerah kata kerja harian",
     "status": "published",
-    "contentHash": "37e25badaf97b058b43ca59a3dc465d330e7adf382854437b17934186a6c8905"
+    "contentHash": "f047c8a434a2679427b0a3572a24f2fd9cce08c44966ace860219275a38461d4"
   },
   {
     "contentKey": "VOC-811",
@@ -17791,11 +17791,11 @@
     "exampleReading": "はつか に しけん が あります。",
     "exampleRomaji": "Hatsuka ni shiken ga arimasu.",
     "exampleTranslationId": "Ada ujian tanggal dua puluh.",
-    "usageNote": "二十日はつか berarti tanggal dua puluh dan merupakan pengecualian. Umur dua puluh tahun adalah 二十歳はたち, bukan はつか.",
+    "usageNote": "二十日（はつか） berarti tanggal dua puluh dan merupakan pengecualian. Umur dua puluh tahun adalah 二十歳はたち, bukan はつか.",
     "reviewNote": null,
     "searchText": "二十日 二十日 はつか hatsuka hatsuka tanggal dua puluh; dua puluh hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "71cf7f9710697b8d9580fa4dcd895111280aeca109195bcdbedd4365e6388e77"
+    "contentHash": "1ba93c1230b5cea7796304e061e8b38114c1f808160234d2750b86130206642d"
   },
   {
     "contentKey": "VOC-813",
@@ -17879,11 +17879,11 @@
     "exampleReading": "ドア を ひいて ください。",
     "exampleRomaji": "Doa o hiite kudasai.",
     "exampleTranslationId": "Tolong tarik pintunya.",
-    "usageNote": "引くひく berarti menarik: ドアを引いてください. Pada tanda pintu ia berpasangan dengan 押す (VOC-260). Kolokasi lain: 辞書を引く 'melihat kamus'.",
+    "usageNote": "引く（ひく） berarti menarik: ドアを引いてください. Pada tanda pintu ia berpasangan dengan 押す (VOC-260). Kolokasi lain: 辞書を引く 'melihat kamus'.",
     "reviewNote": null,
     "searchText": "引く 引く ひく hiku hiku menarik kata kerja harian",
     "status": "published",
-    "contentHash": "61844188ad41c3a7ef8a1402297325311e896165ee60f3a66df413967ccdd21c"
+    "contentHash": "cb40fa16e1c1cd6de6416f5d96db9ccde6b53da4a7c4ea0c4f494ed347ce9eb1"
   },
   {
     "contentKey": "VOC-817",
@@ -17901,11 +17901,11 @@
     "exampleReading": "ピアノ を ひきます。",
     "exampleRomaji": "Piano o hikimasu.",
     "exampleTranslationId": "Saya memainkan piano.",
-    "usageNote": "弾くひく berarti memainkan alat musik: ピアノを弾きます, ギターを弾きます. Bacaan hiku sama dengan 引く 'menarik' tetapi kanji dan objeknya berbeda.",
+    "usageNote": "弾く（ひく） berarti memainkan alat musik: ピアノを弾きます, ギターを弾きます. Bacaan hiku sama dengan 引く 'menarik' tetapi kanji dan objeknya berbeda.",
     "reviewNote": null,
     "searchText": "弾く 弾く ひく hiku hiku memainkan kata kerja harian",
     "status": "published",
-    "contentHash": "a5a559bb9a37976c5fac5f027e9d4ac1a0252115f0ac21afb8a53a4b87d13016"
+    "contentHash": "25668eb0a5b0f2a099f1494e19c48ee9c69e4d187f2894e2a18f55f4a386e8d6"
   },
   {
     "contentKey": "VOC-818",
@@ -17923,11 +17923,11 @@
     "exampleReading": "この つくえ は ひくい です。",
     "exampleRomaji": "Kono tsukue wa hikui desu.",
     "exampleTranslationId": "Meja ini rendah.",
-    "usageNote": "低いひくい untuk ketinggian/posisi/posisi yang rendah, misalnya 低い山 dan 低い声 'suara rendah'. Harga murah lebih lazim dinyatakan dengan 安い (VOC-203).",
+    "usageNote": "低い（ひくい） untuk ketinggian/posisi/posisi yang rendah, misalnya 低い山 dan 低い声 'suara rendah'. Harga murah lebih lazim dinyatakan dengan 安い (VOC-203).",
     "reviewNote": null,
     "searchText": "低い 低い ひくい hikui hikui rendah kata sifat",
     "status": "published",
-    "contentHash": "643427e3185cdd254bcc0d2c623f6f8ea101fe7de5cc1f508293a15116753a4b"
+    "contentHash": "b4260eb4af0783383024102cbe3455632dbd326defdac9e17b249690ad053977"
   },
   {
     "contentKey": "VOC-819",
@@ -17989,11 +17989,11 @@
     "exampleReading": "ほんとう です か。",
     "exampleRomaji": "Hontō desu ka.",
     "exampleTranslationId": "Benarkah itu?",
-    "usageNote": "本当ほんとう dipakai dalam 本当ですか 'benarkah?'; bentuk keterangan 'benar-benar' adalah 本当にほんとうに. Bentuk kasual lisan yang umum adalah ほんと.",
+    "usageNote": "本当（ほんとう） dipakai dalam 本当ですか 'benarkah?'; bentuk keterangan 'benar-benar' adalah 本当にほんとうに. Bentuk kasual lisan yang umum adalah ほんと.",
     "reviewNote": null,
     "searchText": "本当 本当 ほんとう hontō honto kebenaran kata sifat",
     "status": "published",
-    "contentHash": "3d590a8f3d895482d3c991b8cbfd45e50056c7c57b62bf14e020ba45ef0a3155"
+    "contentHash": "39eb77da45e892b95c42b352ea1c9da4b098c3908ea335203cf51df8d97b2b99"
   },
   {
     "contentKey": "VOC-822",
@@ -18011,11 +18011,11 @@
     "exampleReading": "あたらしい じてんしゃ が ほしい です。",
     "exampleRomaji": "Atarashii jitensha ga hoshii desu.",
     "exampleTranslationId": "Saya ingin sepeda baru.",
-    "usageNote": "欲しいほしい memakai が untuk benda yang diinginkan: 新しい自転車が欲しいです. Keinginan melakukan verba dinyatakan dengan bentuk 〜たい, bukan 欲しい.",
+    "usageNote": "欲しい（ほしい） memakai が untuk benda yang diinginkan: 新しい自転車が欲しいです. Keinginan melakukan verba dinyatakan dengan bentuk 〜たい, bukan 欲しい.",
     "reviewNote": null,
     "searchText": "欲しい 欲しい ほしい hoshii hoshii ingin kata sifat",
     "status": "published",
-    "contentHash": "fe8dc4f7587cecf78b4469f27176993be0932c122b5682576262afd794223a16"
+    "contentHash": "0a01acfe3dc9faf5d957ac754fc092cac341dc1f2ebd2bf06f973cb035d55b3e"
   },
   {
     "contentKey": "VOC-823",
@@ -18165,11 +18165,11 @@
     "exampleReading": "いま、 べんきょう します。",
     "exampleRomaji": "Ima, benkyō shimasu.",
     "exampleTranslationId": "Sekarang saya belajar.",
-    "usageNote": "今いま berarti sekarang sebagai titik waktu: 今、勉強します 'sekarang saya belajar'. Untuk 'mulai sekarang' dipakai 今からいまから.",
+    "usageNote": "今（いま） berarti sekarang sebagai titik waktu: 今、勉強します 'sekarang saya belajar'. Untuk 'mulai sekarang' dipakai 今からいまから.",
     "reviewNote": null,
     "searchText": "今 今 いま ima ima sekarang waktu dan tanggal",
     "status": "published",
-    "contentHash": "b99468e382f88747d91fdd53e9d24aa0979ef3d374bc621198c322f4327dbe9d"
+    "contentHash": "494a68b9733ae327dac75e29eccf61ebbd0d5805a9b655a3b9c1a1ade4c99254"
   },
   {
     "contentKey": "VOC-830",
@@ -18275,11 +18275,11 @@
     "exampleReading": "うで が いたい です。",
     "exampleRomaji": "Ude ga itai desu.",
     "exampleTranslationId": "Lengan saya sakit.",
-    "usageNote": "痛いいたい dipakai dengan bagian tubuh sebagai subjek が: 頭が痛いです, 腕が痛いです. Rasa pedas pada makanan adalah 辛いからい (VOC-560).",
+    "usageNote": "痛い（いたい） dipakai dengan bagian tubuh sebagai subjek が: 頭が痛いです, 腕が痛いです. Rasa pedas pada makanan adalah 辛いからい (VOC-560).",
     "reviewNote": null,
     "searchText": "痛い 痛い いたい itai itai sakit kata sifat",
     "status": "published",
-    "contentHash": "a4fd997132acc3ba65ce0b20547fbd154319d0590ef1e5aab574f9d35ea81e58"
+    "contentHash": "6ace5529c96e4f1a748fe11e6d1d9fae5468ef5297b8d67a6cdfde0bb3eaa9a1"
   },
   {
     "contentKey": "VOC-835",
@@ -18407,11 +18407,11 @@
     "exampleReading": "じぶん の ほん を よみます。",
     "exampleRomaji": "Jibun no hon o yomimasu.",
     "exampleTranslationId": "Saya membaca buku saya sendiri.",
-    "usageNote": "自分じぶん adalah kata refleksif 'diri sendiri' yang acuannya subjek kalimat: 自分の本を読みます. Subjeknya berganti, orang yang dimaksud ikut berganti.",
+    "usageNote": "自分（じぶん） adalah kata refleksif 'diri sendiri' yang acuannya subjek kalimat: 自分の本を読みます. Subjeknya berganti, orang yang dimaksud ikut berganti.",
     "reviewNote": null,
     "searchText": "自分 自分 じぶん jibun jibun diri sendiri keluarga, orang, dan pekerjaan",
     "status": "published",
-    "contentHash": "bfb9211110dde1939e94c7db8f9dd8dc45025536389c1f04df23cb15f5825e16"
+    "contentHash": "0af302ba657168516266b914e6e261befe03a482653651a4d5178b9b9311fbde"
   },
   {
     "contentKey": "VOC-841",
@@ -18539,11 +18539,11 @@
     "exampleReading": "にほんご の べんきょう は じかん が かかります。",
     "exampleRomaji": "Nihongo no benkyō wa jikan ga kakarimasu.",
     "exampleTranslationId": "Belajar bahasa Jepang memerlukan waktu.",
-    "usageNote": "掛かるかかる: 時間が掛かる berarti 'membutuhkan waktu' (subjeknya waktu yang diperlukan). Kolokasi lain: 電話が掛かる 'ada telepon masuk'.",
+    "usageNote": "掛かる（かかる）: 時間が掛かる berarti 'membutuhkan waktu' (subjeknya waktu yang diperlukan). Kolokasi lain: 電話が掛かる 'ada telepon masuk'.",
     "reviewNote": null,
     "searchText": "掛かる 掛かる かかる kakaru kakaru memerlukan kata kerja harian",
     "status": "published",
-    "contentHash": "4a3f7dc3ffc8ead956878767a3f021e21c2857340c3110f02e95129c752df477"
+    "contentHash": "9f75bbeec48d540c305f093f8d567daf92f7d13026a45e0f853ce27dc3f6490d"
   },
   {
     "contentKey": "VOC-847",
@@ -18935,11 +18935,11 @@
     "exampleReading": "こんげつ にほん へ いきます。",
     "exampleRomaji": "Kongetsu Nihon e ikimasu.",
     "exampleTranslationId": "Bulan ini saya pergi ke Jepang.",
-    "usageNote": "今月こんげつ berarti bulan ini dalam kalender. Beda dengan 毎月まいげつ yang berarti setiap bulan sebagai kebiasaan.",
+    "usageNote": "今月（こんげつ） berarti bulan ini dalam kalender. Beda dengan 毎月まいげつ yang berarti setiap bulan sebagai kebiasaan.",
     "reviewNote": null,
     "searchText": "今月 今月 こんげつ kongetsu kongetsu bulan ini waktu dan tanggal",
     "status": "published",
-    "contentHash": "0a64c737be682d539ae3b175fc718feabd86e7651b2b516fd16d740f9c832d15"
+    "contentHash": "dfa16a31245f8dc9c94b91d19886ab12535122f7f918726b1354a94735efed12"
   },
   {
     "contentKey": "VOC-865",
@@ -19089,11 +19089,11 @@
     "exampleReading": "きょう は くもります。",
     "exampleRomaji": "Kyō wa kumorimasu.",
     "exampleTranslationId": "Hari ini mendung.",
-    "usageNote": "曇るくもる intransitif cuaca: 空が曇る 'langit menjadi mendung'. Kata bendanya adalah 曇り (VOC-526); lawannya 晴れる (VOC-810).",
+    "usageNote": "曇る（くもる） intransitif cuaca: 空が曇る 'langit menjadi mendung'. Kata bendanya adalah 曇り (VOC-526); lawannya 晴れる (VOC-810).",
     "reviewNote": null,
     "searchText": "曇る 曇る くもる kumoru kumoru mendung kata kerja harian",
     "status": "published",
-    "contentHash": "6e33180810036a9a7138658af96896021d0eda27da946696d07477987adda854"
+    "contentHash": "69be625777e9397e00b3cbc8e8924811c66f466f9ea335af39287d0f094a7a74"
   },
   {
     "contentKey": "VOC-872",
@@ -19419,11 +19419,11 @@
     "exampleReading": "みっか に ともだち と あいます。",
     "exampleRomaji": "Mikka ni tomodachi to aimasu.",
     "exampleTranslationId": "Saya bertemu teman tanggal tiga.",
-    "usageNote": "三日みっか berarti tanggal tiga atau tiga hari dan bacaan tanggalnya tidak teratur. Contohnya 三日に会う 'bertemu pada tanggal tiga'; durasi murni biasanya 三日間みっかかん.",
+    "usageNote": "三日（みっか） berarti tanggal tiga atau tiga hari dan bacaan tanggalnya tidak teratur. Contohnya 三日に会う 'bertemu pada tanggal tiga'; durasi murni biasanya 三日間みっかかん.",
     "reviewNote": null,
     "searchText": "三日 三日 みっか mikka mikka tanggal tiga; tiga hari waktu dan tanggal",
     "status": "published",
-    "contentHash": "8a073c164e9bf8027304d133dbab8fd3663d8ab403d7763c8c5063fafe04c936"
+    "contentHash": "65968a47275acd8955309885fe2c30e4ced4d874e56ae8073411cd46bb357f5d"
   },
   {
     "contentKey": "VOC-887",
@@ -19551,11 +19551,11 @@
     "exampleReading": "むいか に がっこう へ いきます。",
     "exampleRomaji": "Muika ni gakkō e ikimasu.",
     "exampleTranslationId": "Saya pergi ke sekolah tanggal enam.",
-    "usageNote": "六日むいか berarti tanggal enam. Bacaan tanggal 1-10 bersifat khusus dan tidak mengikuti bacaan angka biasa seperti ろく.",
+    "usageNote": "六日（むいか） berarti tanggal enam. Bacaan tanggal 1-10 bersifat khusus dan tidak mengikuti bacaan angka biasa seperti ろく.",
     "reviewNote": null,
     "searchText": "六日 六日 むいか muika muika tanggal enam waktu dan tanggal",
     "status": "published",
-    "contentHash": "367002461063ffe86d42cc8abe32db3abf3bef766e2b321b4eb50583a8c7e434"
+    "contentHash": "b22de5d43be6f6c718a00ff8c0d4d59399fc023f1ceed48c230857d7eec8a42a"
   },
   {
     "contentKey": "VOC-893",
@@ -19727,11 +19727,11 @@
     "exampleReading": "なのか に しけん が あります。",
     "exampleRomaji": "Nanoka ni shiken ga arimasu.",
     "exampleTranslationId": "Tanggal tujuh ada ujian.",
-    "usageNote": "七日なのか berarti tanggal tujuh atau tujuh hari. Bulan tujuh adalah 七月しちがつ, jadi konteks penyebutan yang menentukan bacaannya.",
+    "usageNote": "七日（なのか） berarti tanggal tujuh atau tujuh hari. Bulan tujuh adalah 七月しちがつ, jadi konteks penyebutan yang menentukan bacaannya.",
     "reviewNote": null,
     "searchText": "七日 七日 なのか nanoka nanoka tanggal tujuh waktu dan tanggal",
     "status": "published",
-    "contentHash": "b034981c326c02d4174117f692330a9b718778f4d169ece5188c8d017229fc23"
+    "contentHash": "a4378435a5193ea18065c050db8d5c3c6bb5f45151a31e962769fd21998e742d"
   },
   {
     "contentKey": "VOC-901",
@@ -19859,11 +19859,11 @@
     "exampleReading": "この おちゃ は ぬるい です。",
     "exampleRomaji": "Kono ocha wa nurui desu.",
     "exampleTranslationId": "Teh ini suam-suam kuku.",
-    "usageNote": "温いぬるい untuk cairan/bak mandi yang suam-suam kuku, bukan cuaca hangat yang nyaman. Cuaca hangat nyaman adalah 暖かい (VOC-558).",
+    "usageNote": "温い（ぬるい） untuk cairan/bak mandi yang suam-suam kuku, bukan cuaca hangat yang nyaman. Cuaca hangat nyaman adalah 暖かい (VOC-558).",
     "reviewNote": null,
     "searchText": "温い 温い ぬるい nurui nurui suam-suam kuku kata sifat",
     "status": "published",
-    "contentHash": "1e34303e740e4376158c281ef532c737ad355463b81465ae25a816889e2a09c2"
+    "contentHash": "5d7f8861140fd9ab106044390b743e5fb08dcd0e103d788f4666d4a86ee4a247"
   },
   {
     "contentKey": "VOC-907",
@@ -20035,11 +20035,11 @@
     "exampleReading": "この ほん は おもしろい です。",
     "exampleRomaji": "Kono hon wa omoshiroi desu.",
     "exampleTranslationId": "Buku ini menarik.",
-    "usageNote": "面白いおもしろい untuk buku/film/cerita yang menarik atau lucu. Pengalaman pribadi yang menyenangkan dinyatakan dengan 楽しい (VOC-210).",
+    "usageNote": "面白い（おもしろい） untuk buku/film/cerita yang menarik atau lucu. Pengalaman pribadi yang menyenangkan dinyatakan dengan 楽しい (VOC-210).",
     "reviewNote": null,
     "searchText": "面白い 面白い おもしろい omoshiroi omoshiroi menarik; lucu kata sifat",
     "status": "published",
-    "contentHash": "73fd9e3c6072e14de8496104c81c9244bdc86ad2880640b4e10cec05e40b4350"
+    "contentHash": "5fb059b6b77616f2f76dcbbf33fff5cd1fa947d183d70b3d4d32c262fd40ac1a"
   },
   {
     "contentKey": "VOC-915",
@@ -20629,11 +20629,11 @@
     "exampleReading": "はる に なると こうえん に はな が さきます。",
     "exampleRomaji": "Haru ni naru to kōen ni hana ga sakimasu.",
     "exampleTranslationId": "Ketika musim semi tiba, bunga mekar di taman.",
-    "usageNote": "咲くさく intransitif khusus bunga yang mekar, subjeknya bunga dengan が: 花が咲きます. Jangan memakai を untuk bunga yang mekar sendiri.",
+    "usageNote": "咲く（さく） intransitif khusus bunga yang mekar, subjeknya bunga dengan が: 花が咲きます. Jangan memakai を untuk bunga yang mekar sendiri.",
     "reviewNote": null,
     "searchText": "咲く 咲く さく saku saku mekar kata kerja harian",
     "status": "published",
-    "contentHash": "17bcb0ea0383f3f48397d7149fe02e96b391029f5ff98d8188707b4a563c061f"
+    "contentHash": "e0154ab087d07918994838da6ae9679f381f8811619094e73cba53ed34a84dd6"
   },
   {
     "contentKey": "VOC-942",
@@ -20717,11 +20717,11 @@
     "exampleReading": "あめ な ので かさ を さします。",
     "exampleRomaji": "Ame na node kasa o sashimasu.",
     "exampleTranslationId": "Karena hujan, saya membuka payung.",
-    "usageNote": "差すさす hampir selalu berkolokasi dengan 傘を差す 'membuka payung dan menahannya di atas kepala'. Untuk payung tertutup atau benda lain, verba ini tidak dipakai.",
+    "usageNote": "差す（さす） hampir selalu berkolokasi dengan 傘を差す 'membuka payung dan menahannya di atas kepala'. Untuk payung tertutup atau benda lain, verba ini tidak dipakai.",
     "reviewNote": null,
     "searchText": "差す 差す さす sasu sasu membuka (payung) kata kerja harian",
     "status": "published",
-    "contentHash": "f23d50da32481d0fd315554481eb2e8b7441313a120ac7fcf6a5362cebf2904c"
+    "contentHash": "fe808906f0881998513d05cd3d6211aeb641dbeb7587ff4fbe430dcfe711d7da"
   },
   {
     "contentKey": "VOC-946",
@@ -20783,11 +20783,11 @@
     "exampleReading": "せいと が としょかん で べんきょう します。",
     "exampleRomaji": "Seito ga toshokan de benkyō shimasu.",
     "exampleTranslationId": "Siswa belajar di perpustakaan.",
-    "usageNote": "生徒せいと adalah siswa/peserta didik yang berada di bawah seorang guru, terutama sekolah dasar-menengah. Mahasiswa secara umum adalah 学生がくせい/大学生 (VOC-019/VOC-363).",
+    "usageNote": "生徒（せいと） adalah siswa/peserta didik yang berada di bawah seorang guru, terutama sekolah dasar-menengah. Mahasiswa secara umum adalah 学生がくせい/大学生 (VOC-019/VOC-363).",
     "reviewNote": null,
     "searchText": "生徒 生徒 せいと seito seito siswa sekolah dan belajar",
     "status": "published",
-    "contentHash": "ebff4d35bee77253bb191eb527b493dc9df01a43faf7d26824fafc52ba85b4ae"
+    "contentHash": "daf179d9cc427d7be5c49f9ffe3e1213ba6b98c18d0e0095381cfb2f0c937da8"
   },
   {
     "contentKey": "VOC-949",
@@ -21091,11 +21091,11 @@
     "exampleReading": "たばこ を すいます。",
     "exampleRomaji": "Tabako o suimasu.",
     "exampleTranslationId": "Saya merokok.",
-    "usageNote": "吸うすう bergantung pada objeknya: たばこを吸う 'merokok', 空気を吸う 'menghirup udara'. Keduanya transitif dengan を.",
+    "usageNote": "吸う（すう） bergantung pada objeknya: たばこを吸う 'merokok', 空気を吸う 'menghirup udara'. Keduanya transitif dengan を.",
     "reviewNote": null,
     "searchText": "吸う 吸う すう sū su merokok kata kerja harian",
     "status": "published",
-    "contentHash": "49a85c3b77a48dd7d2061f2c5a7e0deb39110636de757cdb4d2dec93e93fd9cc"
+    "contentHash": "5896a444c40d2036a84561dc6df198ad60e6773abdc9b5f09e246c51f4c02e7b"
   },
   {
     "contentKey": "VOC-963",
@@ -21179,11 +21179,11 @@
     "exampleReading": "たいへん な しごと です。",
     "exampleRomaji": "Taihen na shigoto desu.",
     "exampleTranslationId": "Ini pekerjaan yang berat.",
-    "usageNote": "大変たいへん sebagai adjektiva-na berarti berat/sulit ditangani (大変な仕事です) dan sering membuka permintaan maaf/simpati. Kata yang sama juga dipakai sebagai keterangan kasual 'sangat' (大変暑い).",
+    "usageNote": "大変（たいへん） sebagai adjektiva-na berarti berat/sulit ditangani (大変な仕事です) dan sering membuka permintaan maaf/simpati. Kata yang sama juga dipakai sebagai keterangan kasual 'sangat' (大変暑い).",
     "reviewNote": null,
     "searchText": "大変 大変 たいへん taihen taihen berat; sulit kata sifat",
     "status": "published",
-    "contentHash": "12bb55817407d583768282cc07ccb98f471cfddd7b8ebe952d380032679fa865"
+    "contentHash": "673b098b4815c7963e81db2505a699884f88a06923c196a6d8484e0bc7ca133e"
   },
   {
     "contentKey": "VOC-967",
@@ -21377,11 +21377,11 @@
     "exampleReading": "その とき ともだち に あいました。",
     "exampleRomaji": "Sono toki tomodachi ni aimashita.",
     "exampleTranslationId": "Saat itu saya bertemu teman.",
-    "usageNote": "時とき berarti 'saat/ketika' dan lazim membentuk その時 'pada saat itu'. Bedakan dengan bacaan jam 〜時じ, misalnya 三時さんじ; 時刻じこく adalah penunjuk pukulnya.",
+    "usageNote": "時（とき） berarti 'saat/ketika' dan lazim membentuk その時 'pada saat itu'. Bedakan dengan bacaan jam 〜時じ, misalnya 三時さんじ; 時刻じこく adalah penunjuk pukulnya.",
     "reviewNote": null,
     "searchText": "時 時 とき toki toki saat waktu dan tanggal",
     "status": "published",
-    "contentHash": "374d8abd292447c2a9124e5e63b092be6196a333df58794c6255b2651a968d40"
+    "contentHash": "93e48561370a3ac56173fb103d7e02ee4a5c089ca683e6d1775eb5e9e1e9c656"
   },
   {
     "contentKey": "VOC-976",
@@ -21421,11 +21421,11 @@
     "exampleReading": "バス が とまります。",
     "exampleRomaji": "Basu ga tomarimasu.",
     "exampleTranslationId": "Bus berhenti.",
-    "usageNote": "止まるとまる intransitif 'berhenti': バスが止まります, 車が止まります. Menghentikan sesuatu secara transitif adalah kata lain (止める).",
+    "usageNote": "止まる（とまる） intransitif 'berhenti': バスが止まります, 車が止まります. Menghentikan sesuatu secara transitif adalah kata lain (止める).",
     "reviewNote": null,
     "searchText": "止まる 止まる とまる tomaru tomaru berhenti kata kerja harian",
     "status": "published",
-    "contentHash": "b5c67e1d99e7a6424c4827c0098dfdae80c9397fc8d1f07fb1627aba9b0c5504"
+    "contentHash": "4f546c8f4148fd10c007499ab247c23c1c7a68b23b3422e8ddf47cabf489b3df"
   },
   {
     "contentKey": "VOC-978",
@@ -21465,11 +21465,11 @@
     "exampleReading": "とおか に ともだち に あいます。",
     "exampleRomaji": "Tōka ni tomodachi ni aimasu.",
     "exampleTranslationId": "Tanggal sepuluh saya bertemu teman.",
-    "usageNote": "十日とおか berarti tanggal sepuluh. Bacaan とおか khusus dan muncul juga pada 二十日はつか untuk tanggal dua puluh.",
+    "usageNote": "十日（とおか） berarti tanggal sepuluh. Bacaan とおか khusus dan muncul juga pada 二十日はつか untuk tanggal dua puluh.",
     "reviewNote": null,
     "searchText": "十日 十日 とおか tōka toka tanggal sepuluh waktu dan tanggal",
     "status": "published",
-    "contentHash": "270057c433fed4e7516a168d77e691732f19ba41cef50c659e49724e6df7e12a"
+    "contentHash": "0ec60e61c71705fc6d89535f084b32cce774e23bd927a9fcb86510c13ab46a79"
   },
   {
     "contentKey": "VOC-980",
@@ -21487,11 +21487,11 @@
     "exampleReading": "おじいさん は とし を とって います。",
     "exampleRomaji": "Ojīsan wa toshi o totte imasu.",
     "exampleTranslationId": "Kakek sudah berusia.",
-    "usageNote": "年とし dalam 年を取る berarti usia bertambah (menjadi tua). Tahun kalender sesudah angka dibaca 〜年ねん, misalnya 2026年.",
+    "usageNote": "年（とし） dalam 年を取る berarti usia bertambah (menjadi tua). Tahun kalender sesudah angka dibaca 〜年ねん, misalnya 2026年.",
     "reviewNote": null,
     "searchText": "年 年 とし toshi toshi tahun waktu dan tanggal",
     "status": "published",
-    "contentHash": "e787c9f7791508ed67037376f6185ac6bf77a5463fae1e5d1886d1438e3fc906"
+    "contentHash": "b77ac40c02c9e2caf199efbf34208f50a1c536bc252f2c5563aae9a3778ffd9c"
   },
   {
     "contentKey": "VOC-981",
@@ -21553,11 +21553,11 @@
     "exampleReading": "この えいが は つまらない です。",
     "exampleRomaji": "Kono eiga wa tsumaranai desu.",
     "exampleTranslationId": "Film ini membosankan.",
-    "usageNote": "詰まらないつまらない adalah lawan 面白い (VOC-914) untuk konten yang membosankan, misalnya つまらない映画. Ia penilaian terhadap isi, bukan rasa lelah.",
+    "usageNote": "詰まらない（つまらない） adalah lawan 面白い (VOC-914) untuk konten yang membosankan, misalnya つまらない映画. Ia penilaian terhadap isi, bukan rasa lelah.",
     "reviewNote": null,
     "searchText": "詰まらない 詰まらない つまらない tsumaranai tsumaranai membosankan kata sifat",
     "status": "published",
-    "contentHash": "e0e71fcab4e456d2da3b78aa16f537591c7e36017601e37778b9d487d23fc08a"
+    "contentHash": "05f93a5f7e51b141165d91de53f9adcc6b9efeb2ebc30a57402c4cf027f8df00"
   },
   {
     "contentKey": "VOC-984",
@@ -21575,11 +21575,11 @@
     "exampleReading": "ぎんこう に つとめて います。",
     "exampleRomaji": "Ginkō ni tsutomete imasu.",
     "exampleTranslationId": "Saya bekerja di bank.",
-    "usageNote": "勤めるつとめる memakai に untuk perusahaan/organisasi tempat terikat bekerja: 銀行に勤めています. Aktivitas bekerja secara umum adalah 働く (VOC-187).",
+    "usageNote": "勤める（つとめる） memakai に untuk perusahaan/organisasi tempat terikat bekerja: 銀行に勤めています. Aktivitas bekerja secara umum adalah 働く (VOC-187).",
     "reviewNote": null,
     "searchText": "勤める 勤める つとめる tsutomeru tsutomeru bekerja di kata kerja harian",
     "status": "published",
-    "contentHash": "be6ad68f5f863a3d18ec4d2e64b4061eaef01692b4acdb928956782a2dfd986a"
+    "contentHash": "29530624f7b58d0484ebd38cf6b4036ed4e38925feebd5eda28672f7762861be"
   },
   {
     "contentKey": "VOC-985",
@@ -21685,11 +21685,11 @@
     "exampleReading": "てんき が わるい です。",
     "exampleRomaji": "Tenki ga warui desu.",
     "exampleTranslationId": "Cuaca buruk.",
-    "usageNote": "悪いわるい untuk cuaca/kondisi yang buruk (天気が悪いです) dan dalam 気分が悪い berarti 'merasa tidak enak/mual'. Nilai moral orang yang buruk juga memakai 悪い人.",
+    "usageNote": "悪い（わるい） untuk cuaca/kondisi yang buruk (天気が悪いです) dan dalam 気分が悪い berarti 'merasa tidak enak/mual'. Nilai moral orang yang buruk juga memakai 悪い人.",
     "reviewNote": null,
     "searchText": "悪い 悪い わるい warui warui buruk kata sifat",
     "status": "published",
-    "contentHash": "e099cef6d952b2dd09e5e03f9c787f824ee53bbf3a8e8a1ec0c7819ffc3e1b3e"
+    "contentHash": "3fc31ea5846a11280ff68f7cd8910bb96f13785301ba13c1a5f01d4f90bcd0e5"
   },
   {
     "contentKey": "VOC-990",
@@ -21751,11 +21751,11 @@
     "exampleReading": "きょう は やすみ です。",
     "exampleRomaji": "Kyō wa yasumi desu.",
     "exampleTranslationId": "Hari ini libur.",
-    "usageNote": "休みやすみ menunjuk keadaan libur/tidak masuk: 今日は休みです. Untuk libur sekolah yang panjang dipakai 夏休み/冬休み; mengambil libur adalah 休みを取る.",
+    "usageNote": "休み（やすみ） menunjuk keadaan libur/tidak masuk: 今日は休みです. Untuk libur sekolah yang panjang dipakai 夏休み/冬休み; mengambil libur adalah 休みを取る.",
     "reviewNote": null,
     "searchText": "休み 休み やすみ yasumi yasumi hari libur waktu dan tanggal",
     "status": "published",
-    "contentHash": "d3d7138c21d422f23de1b51b625d005ac2a65e1d60489b0882a47d334ad75dd9"
+    "contentHash": "22a3d3d46db9c80c46dd86c7115a2716f6531cf03fe0a3c804cbe6762e6eadaa"
   },
   {
     "contentKey": "VOC-993",
@@ -21817,11 +21817,11 @@
     "exampleReading": "よっか に えいが を みます。",
     "exampleRomaji": "Yokka ni eiga o mimasu.",
     "exampleTranslationId": "Tanggal empat saya menonton film.",
-    "usageNote": "四日よっか berarti tanggal empat atau empat hari, dengan bacaan khusus よっか. Sebagai tanggal ia memakai partikel に: 四日に行く.",
+    "usageNote": "四日（よっか） berarti tanggal empat atau empat hari, dengan bacaan khusus よっか. Sebagai tanggal ia memakai partikel に: 四日に行く.",
     "reviewNote": null,
     "searchText": "四日 四日 よっか yokka yokka tanggal empat waktu dan tanggal",
     "status": "published",
-    "contentHash": "12ea69e9e74ba4953a378987e5212e3ac1639d12571fbbb0b676a012d45e8394"
+    "contentHash": "fb2200eb11f687ac4bab2e72516b4796abae109d6ce62a2a57b89047cc8dde60"
   },
   {
     "contentKey": "VOC-996",
@@ -21927,11 +21927,11 @@
     "exampleReading": "ゆうべ あめ が ふりました。",
     "exampleRomaji": "Yūbe, ame ga furimashita.",
     "exampleTranslationId": "Semalam hujan turun.",
-    "usageNote": "昨夜ゆうべ berarti tadi malam/semalam, dengan bacaan khusus ゆうべ. Jangan tertukar dengan 夜よる yang berarti malam secara umum.",
+    "usageNote": "昨夜（ゆうべ） berarti tadi malam/semalam, dengan bacaan khusus ゆうべ. Jangan tertukar dengan 夜よる yang berarti malam secara umum.",
     "reviewNote": null,
     "searchText": "昨夜 昨夜 ゆうべ yūbe yube semalam waktu dan tanggal",
     "status": "published",
-    "contentHash": "f24e502e13ea00fba04db105c16d2bb796a4922c36eb60066f05158975f9b368"
+    "contentHash": "cbfa651e51299ee3fa1479e1e7b12d47d324a665a578eece9410c370c156dedf"
   },
   {
     "contentKey": "VOC-1001",

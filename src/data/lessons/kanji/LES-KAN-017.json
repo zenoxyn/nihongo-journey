@@ -3,7 +3,7 @@
   "unitId": "UNIT-047",
   "area": "kanji",
   "title": "Kanji: Angka & waktu lanjutan",
-  "description": "Mempelajari 10 kanji kelompok angka dan waktu lanjutan.",
+  "description": "Mempelajari 19 kanji kelompok angka dan waktu lanjutan.",
   "sequence": 11,
   "levelCode": "L2",
   "pathPosition": 102,
@@ -231,13 +231,26 @@
             "ここの.つ"
           ],
           "stroke_count": 2
+        },
+        {
+          "kanji_id": "KAN-144",
+          "char": "夕",
+          "meaning_id": "sore",
+          "onyomi": [
+            "セキ"
+          ],
+          "kunyomi": [
+            "ゆう",
+            "ゆうべ"
+          ],
+          "stroke_count": 3
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Kanji angka lanjutan 百 (hyaku, seratus), 千 (sen, seribu), 万 (man, sepuluh ribu), dan 円 (en, yen) dipakai terutama dengan bacaan onyomi dalam kata majemuk dan harga. Kanji waktu 年 (nen/toshi, tahun), 月 (getsu/gatsu/tsuki, bulan), 分 (fun/bun, menit), 今 (kon/ima, sekarang), 朝 (chō/asa, pagi), dan 夜 (ya/yoru, malam) adalah fondasi membaca tanggal dan jadwal. Perhatikan 月 yang berubah bacaan: つき untuk bulan di langit, がつ untuk nama bulan kalender, dan ゲツ/ガツ dalam kata majemuk seperti 今月 (kongetsu)."
+      "payload": "Kanji angka lanjutan 百 (hyaku, seratus), 千 (sen, seribu), 万 (man, sepuluh ribu), dan 円 (en, yen) dipakai terutama dengan bacaan onyomi dalam kata majemuk dan harga. Kanji waktu 年 (nen/toshi, tahun), 月 (getsu/gatsu/tsuki, bulan), 分 (fun/bun, menit), 今 (kon/ima, sekarang), 朝 (chō/asa, pagi), dan 夜 (ya/yoru, malam) adalah fondasi membaca tanggal dan jadwal. Perhatikan 月 yang berubah bacaan: つき untuk bulan di langit, がつ untuk nama bulan kalender, dan ゲツ/ガツ dalam kata majemuk seperti 今月 (kongetsu). Kanji waktu tambahan adalah 夕 (yū, sore)."
     },
     {
       "blockType": "examples",
@@ -356,6 +369,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-024"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-144"
     }
   ],
   "prerequisites": [],
@@ -363,5 +380,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "68413736a8b8be3328001fb2673f004fa10e674921c9e0b35f6ca39e4daa1a91"
+  "contentHash": "ac84c760987470cdc2195377a5cf78d63be7dde740cf845196496dbfdc255025"
 }

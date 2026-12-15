@@ -3,7 +3,7 @@
   "unitId": "UNIT-041",
   "area": "kanji",
   "title": "Kanji: Angka dan satuan (bagian 1)",
-  "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
+  "description": "Mempelajari 5 kanji kelompok angka dan satuan.",
   "sequence": 1,
   "levelCode": "L1",
   "pathPosition": 57,
@@ -88,7 +88,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 7 kanji kelompok angka dan satuan. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 5 kanji kelompok angka dan satuan. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -164,5 +164,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "da6faade4ccb8933b1067a182f1323da6b21672e8cee7bd1e8421cc8cc4835c2"
+  "contentHash": "beec324c3cd34edaad6174a7d6a49ad68353bb2adb72390b8e75d730d02ef437"
 }

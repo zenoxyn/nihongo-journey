@@ -3,7 +3,7 @@
   "unitId": "UNIT-050",
   "area": "kanji",
   "title": "Kanji: Kata sifat dan benda umum (bagian 2)",
-  "description": "Mempelajari 4 kanji kelompok kata sifat dan benda umum.",
+  "description": "Mempelajari 10 kanji kelompok kata sifat dan benda umum.",
   "sequence": 16,
   "levelCode": "L2",
   "pathPosition": 122,
@@ -104,13 +104,50 @@
             "いき"
           ],
           "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-152",
+          "char": "銀",
+          "meaning_id": "perak",
+          "onyomi": [
+            "ギン"
+          ],
+          "kunyomi": [
+            "しろ"
+          ],
+          "stroke_count": 14
+        },
+        {
+          "kanji_id": "KAN-159",
+          "char": "薬",
+          "meaning_id": "obat",
+          "onyomi": [
+            "ヤク"
+          ],
+          "kunyomi": [
+            "くすり"
+          ],
+          "stroke_count": 16
+        },
+        {
+          "kanji_id": "KAN-175",
+          "char": "元",
+          "meaning_id": "asal / semula",
+          "onyomi": [
+            "ゲン",
+            "ガン"
+          ],
+          "kunyomi": [
+            "もと"
+          ],
+          "stroke_count": 4
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 4 kanji kelompok kata sifat dan benda umum. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 10 kanji kelompok kata sifat dan benda umum. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -172,6 +209,18 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-100"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-152"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-159"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-175"
     }
   ],
   "prerequisites": [
@@ -181,5 +230,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "210f1cc72c470286652f3605e83948a836cd8b4fc1a2738403c34243a15d3400"
+  "contentHash": "33fbeaf663e8f15174d4456f4c193013a513e800c858890eefc34afef3afdbc1"
 }

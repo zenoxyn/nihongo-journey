@@ -32,6 +32,44 @@
             "ひがし"
           ],
           "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-148",
+          "char": "外",
+          "meaning_id": "luar",
+          "onyomi": [
+            "ガイ",
+            "ゲ"
+          ],
+          "kunyomi": [
+            "そと",
+            "はず.す",
+            "はず.れる"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-158",
+          "char": "院",
+          "meaning_id": "institusi / lembaga",
+          "onyomi": [
+            "イン"
+          ],
+          "kunyomi": [],
+          "stroke_count": 10
+        },
+        {
+          "kanji_id": "KAN-176",
+          "char": "京",
+          "meaning_id": "ibu kota",
+          "onyomi": [
+            "ケイ",
+            "キョウ"
+          ],
+          "kunyomi": [
+            "みやこ"
+          ],
+          "stroke_count": 8
         }
       ]
     },
@@ -76,6 +114,18 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-014"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-148"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-158"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-176"
     }
   ],
   "prerequisites": [
@@ -85,5 +135,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "8672eded3163febe786368e0f9b205a2a3704902543b9dd59b4bfcdc4d291e90"
+  "contentHash": "94f49bfa4a9219908ed9f9c8365162b9947dd60142e6d31b6ef9005c724133c1"
 }

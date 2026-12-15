@@ -3,7 +3,7 @@
   "unitId": "UNIT-049",
   "area": "kanji",
   "title": "Kanji: Kata kerja (bagian 1)",
-  "description": "Mempelajari 8 kanji kelompok kata kerja.",
+  "description": "Mempelajari 9 kanji kelompok kata kerja.",
   "sequence": 13,
   "levelCode": "L2",
   "pathPosition": 116,
@@ -70,13 +70,81 @@
             "あ.う"
           ],
           "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-149",
+          "char": "出",
+          "meaning_id": "keluar",
+          "onyomi": [
+            "スイ",
+            "シュツ"
+          ],
+          "kunyomi": [
+            "で.る",
+            "で.かける",
+            "だ.す"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-165",
+          "char": "休",
+          "meaning_id": "istirahat / libur",
+          "onyomi": [
+            "キュウ"
+          ],
+          "kunyomi": [
+            "やす.む"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-167",
+          "char": "歩",
+          "meaning_id": "berjalan",
+          "onyomi": [
+            "ホ",
+            "ブ",
+            "フ"
+          ],
+          "kunyomi": [
+            "ある.く",
+            "あゆ.む"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-169",
+          "char": "止",
+          "meaning_id": "berhenti",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "と.まる",
+            "や.む",
+            "と.める"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-171",
+          "char": "思",
+          "meaning_id": "berpikir",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "おも.う"
+          ],
+          "stroke_count": 9
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 8 kanji kelompok kata kerja. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 9 kanji kelompok kata kerja. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -126,6 +194,26 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-079"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-149"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-165"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-167"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-169"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-171"
     }
   ],
   "prerequisites": [
@@ -135,5 +223,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "91d6085fe3c7648edc340797e3aa7f93fa0a7e197df5f93333099129947a65fc"
+  "contentHash": "b5abd6b6c640def47a48dfd1e743c7d235ad080e8ee0bb52152d238683728187"
 }

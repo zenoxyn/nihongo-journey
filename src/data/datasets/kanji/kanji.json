@@ -6111,5 +6111,2049 @@
     "searchText": "来 datang ライ く.る rai kuru rai kuru kata kerja",
     "status": "published",
     "contentHash": "434ee220e313b9ff154e943c85bed9df61dd379f778fe7d2c7c92002638e3c18"
+  },
+  {
+    "contentKey": "KAN-136",
+    "kanjiChar": "字",
+    "meaningId": "huruf / aksara",
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "あざ",
+      "あざな"
+    ],
+    "onyomiRomaji": [
+      "ji"
+    ],
+    "kunyomiRomaji": [
+      "aza",
+      "azana"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "漢字",
+        "reading": "かんじ",
+        "romaji": "kanji",
+        "meaningId": "huruf kanji"
+      },
+      {
+        "word": "文字",
+        "reading": "もじ",
+        "romaji": "moji",
+        "meaningId": "huruf"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "漢字を書きます。",
+      "reading": "かんじ を かきます。",
+      "romaji": "Kanji o kakimasu.",
+      "translationId": "Saya menulis huruf kanji."
+    },
+    "usageNote": "字 dibaca ジ dalam kata majemuk seperti 漢字, tetapi あざ sebagai arti huruf secara umum.",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "字 huruf / aksara ジ あざ あざな ji aza azana ji aza azana sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "2712dafd04f72efb54f62f2992406c873e9dc3d9fd261dea308c3d3ccd11ae6d"
+  },
+  {
+    "contentKey": "KAN-137",
+    "kanjiChar": "上",
+    "meaningId": "atas",
+    "onyomi": [
+      "ジョウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "うえ",
+      "あ.がる",
+      "あ.げる"
+    ],
+    "onyomiRomaji": [
+      "jō",
+      "shō"
+    ],
+    "kunyomiRomaji": [
+      "ue",
+      "agaru",
+      "ageru"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "romaji": "jōzu",
+        "meaningId": "mahir"
+      },
+      {
+        "word": "上",
+        "reading": "うえ",
+        "romaji": "ue",
+        "meaningId": "atas"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "机の上に本があります。",
+      "reading": "つくえ の うえ に ほん が あります。",
+      "romaji": "Tsukue no ue ni hon ga arimasu.",
+      "translationId": "Di atas meja ada buku."
+    },
+    "usageNote": "上 dibaca ジョウ dalam kata seperti 上手, tetapi うえ sebagai kata mandiri yang berarti atas.",
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "上 atas ジョウ ショウ うえ あ.がる あ.げる jō shō ue agaru ageru jō shō ue agaru ageru posisi dan ukuran",
+    "status": "published",
+    "contentHash": "a32f9267dc79e6195befb17976b2cfd84f5b2e4be92b278f771c98a12668b606"
+  },
+  {
+    "contentKey": "KAN-138",
+    "kanjiChar": "下",
+    "meaningId": "bawah",
+    "onyomi": [
+      "カ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "した",
+      "しも",
+      "くだ.る",
+      "くだ.す"
+    ],
+    "onyomiRomaji": [
+      "ka",
+      "ge"
+    ],
+    "kunyomiRomaji": [
+      "shita",
+      "shimo",
+      "kudaru",
+      "kudasu"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "下手",
+        "reading": "へた",
+        "romaji": "heta",
+        "meaningId": "tidak mahir"
+      },
+      {
+        "word": "地下",
+        "reading": "ちか",
+        "romaji": "chika",
+        "meaningId": "bawah tanah"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "猫は机の下にいます。",
+      "reading": "ねこ は つくえ の した に います。",
+      "romaji": "Neko wa tsukue no shita ni imasu.",
+      "translationId": "Kucing ada di bawah meja."
+    },
+    "usageNote": "下 dibaca ゲ dalam 地下, tetapi した sebagai kata mandiri yang berarti bawah.",
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "下 bawah カ ゲ した しも くだ.る くだ.す ka ge shita shimo kudaru kudasu ka ge shita shimo kudaru kudasu posisi dan ukuran",
+    "status": "published",
+    "contentHash": "a8d1ad36900733db3330497b6630737d030643eb130cd96a94bdff0bc32fcea0"
+  },
+  {
+    "contentKey": "KAN-139",
+    "kanjiChar": "中",
+    "meaningId": "tengah / dalam",
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "onyomiRomaji": [
+      "chū"
+    ],
+    "kunyomiRomaji": [
+      "naka"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "中",
+        "reading": "なか",
+        "romaji": "naka",
+        "meaningId": "tengah"
+      },
+      {
+        "word": "中国",
+        "reading": "ちゅうごく",
+        "romaji": "chūgoku",
+        "meaningId": "Tiongkok"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "部屋の中に猫がいます。",
+      "reading": "へや の なか に ねこ が います。",
+      "romaji": "Heya no naka ni neko ga imasu.",
+      "translationId": "Di dalam ruangan ada kucing."
+    },
+    "usageNote": "中 dibaca チュウ dalam kata majemuk seperti 中国, tetapi なか sebagai kata mandiri.",
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "中 tengah / dalam チュウ なか chū naka chū naka posisi dan ukuran",
+    "status": "published",
+    "contentHash": "6ae23ca3845a8bf27d26f8d2eb11bcbbbf6e9e6491815b1fd4963d43130211a7"
+  },
+  {
+    "contentKey": "KAN-140",
+    "kanjiChar": "長",
+    "meaningId": "panjang",
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "なが.い"
+    ],
+    "onyomiRomaji": [
+      "chō"
+    ],
+    "kunyomiRomaji": [
+      "nagai"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "長い",
+        "reading": "ながい",
+        "romaji": "nagai",
+        "meaningId": "panjang"
+      },
+      {
+        "word": "校長",
+        "reading": "こうちょう",
+        "romaji": "kōchō",
+        "meaningId": "kepala sekolah"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "この道は長いです。",
+      "reading": "この みち は ながい です。",
+      "romaji": "Kono michi wa nagai desu.",
+      "translationId": "Jalan ini panjang."
+    },
+    "usageNote": "長 dibaca チョウ dalam kata majemuk, tetapi ながい sebagai kata sifat yang berarti panjang.",
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "長 panjang チョウ なが.い chō nagai chō nagai posisi dan ukuran",
+    "status": "published",
+    "contentHash": "36fe506443c0c2ff04f15e380e19c4d2fe7465b15aa068ad12dae5ca8aab3054"
+  },
+  {
+    "contentKey": "KAN-141",
+    "kanjiChar": "高",
+    "meaningId": "tinggi",
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "たか.い"
+    ],
+    "onyomiRomaji": [
+      "kō"
+    ],
+    "kunyomiRomaji": [
+      "takai"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "高い",
+        "reading": "たかい",
+        "romaji": "takai",
+        "meaningId": "tinggi"
+      },
+      {
+        "word": "高校",
+        "reading": "こうこう",
+        "romaji": "kōkō",
+        "meaningId": "sekolah menengah atas"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "山はとても高いです。",
+      "reading": "やま は とても たかい です。",
+      "romaji": "Yama wa totemo takai desu.",
+      "translationId": "Gunung sangat tinggi."
+    },
+    "usageNote": "高 dibaca コウ dalam kata majemuk, tetapi たかい sebagai kata sifat yang berarti tinggi.",
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "高 tinggi コウ たか.い kō takai kō takai posisi dan ukuran",
+    "status": "published",
+    "contentHash": "43b93381243f829291fc6ecfc044600d4218dd1db0b62446033635aa81ebe71d"
+  },
+  {
+    "contentKey": "KAN-142",
+    "kanjiChar": "安",
+    "meaningId": "aman / tenang / murah",
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "やす.い"
+    ],
+    "onyomiRomaji": [
+      "an"
+    ],
+    "kunyomiRomaji": [
+      "yasui"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "安い",
+        "reading": "やすい",
+        "romaji": "yasui",
+        "meaningId": "murah"
+      },
+      {
+        "word": "安心",
+        "reading": "あんしん",
+        "romaji": "anshin",
+        "meaningId": "tenang"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "この店は安くて便利です。",
+      "reading": "この みせ は やすくて べんり です。",
+      "romaji": "Kono mise wa yasukute benri desu.",
+      "translationId": "Toko ini murah dan praktis."
+    },
+    "usageNote": "安 dibaca アン dalam kata majemuk seperti 安心, tetapi やすい sebagai kata sifat yang berarti murah.",
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "安 aman / tenang / murah アン やす.い an yasui an yasui kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "1a1a09c559cf61bd0808056b2f1cc1d8e4d40aac660f59917a0451228bb7528e"
+  },
+  {
+    "contentKey": "KAN-143",
+    "kanjiChar": "少",
+    "meaningId": "sedikit",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "すこ.し",
+      "すくな.い"
+    ],
+    "onyomiRomaji": [
+      "shō"
+    ],
+    "kunyomiRomaji": [
+      "sukoshi",
+      "sukunai"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "少し",
+        "reading": "すこし",
+        "romaji": "sukoshi",
+        "meaningId": "sedikit"
+      },
+      {
+        "word": "少年",
+        "reading": "しょうねん",
+        "romaji": "shōnen",
+        "meaningId": "pemuda"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "日本語を少し勉強します。",
+      "reading": "にほんご を すこし べんきょう します。",
+      "romaji": "Nihongo o sukoshi benkyō shimasu.",
+      "translationId": "Saya belajar bahasa Jepang sedikit."
+    },
+    "usageNote": "少 dibaca ショウ dalam kata majemuk, tetapi すこし sebagai kata keterangan yang berarti sedikit.",
+    "groupName": "Posisi dan ukuran",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "少 sedikit ショウ すこ.し すくな.い shō sukoshi sukunai shō sukoshi sukunai posisi dan ukuran",
+    "status": "published",
+    "contentHash": "e267eb273fa18e0309c92c51783f341cd9120b4582981845e5a46cf23fd17d1e"
+  },
+  {
+    "contentKey": "KAN-144",
+    "kanjiChar": "夕",
+    "meaningId": "sore",
+    "onyomi": [
+      "セキ"
+    ],
+    "kunyomi": [
+      "ゆう",
+      "ゆうべ"
+    ],
+    "onyomiRomaji": [
+      "seki"
+    ],
+    "kunyomiRomaji": [
+      "yū",
+      "yūbe"
+    ],
+    "strokeCount": 3,
+    "exampleWords": [
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "romaji": "yūgata",
+        "meaningId": "sore hari"
+      },
+      {
+        "word": "夕べ",
+        "reading": "ゆうべ",
+        "romaji": "yūbe",
+        "meaningId": "tadi sore/malam"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "夕方、公園を歩きます。",
+      "reading": "ゆうがた、こうえん を あるきます。",
+      "romaji": "Yūgata, kōen o arukimasu.",
+      "translationId": "Pada sore hari, saya berjalan di taman."
+    },
+    "usageNote": "夕 dibaca ゆう sebagai kata mandiri, tetapi セキ hanya dalam kata majemuk seperti 夕食 (makan malam).",
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "夕 sore セキ ゆう ゆうべ seki yū yūbe seki yū yūbe waktu",
+    "status": "published",
+    "contentHash": "85b5706c0555f7b144fceb54a7d85efd9bf923744e2da1d606be8dcb0f1b8849"
+  },
+  {
+    "contentKey": "KAN-145",
+    "kanjiChar": "曜",
+    "meaningId": "hari (dalam seminggu)",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "yō"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 18,
+    "exampleWords": [
+      {
+        "word": "曜日",
+        "reading": "ようび",
+        "romaji": "yōbi",
+        "meaningId": "hari (dalam seminggu)"
+      },
+      {
+        "word": "日曜日",
+        "reading": "にちようび",
+        "romaji": "nichiyōbi",
+        "meaningId": "hari Minggu"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "今日は何曜日ですか。",
+      "reading": "きょう は なんようび です か。",
+      "romaji": "Kyō wa nan'yōbi desu ka.",
+      "translationId": "Hari ini hari apa?"
+    },
+    "usageNote": "曜 hanya dibaca ヨウ dan selalu menempel pada kanji hari, misalnya 日曜日 dan 月曜日.",
+    "groupName": "Waktu",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "曜 hari (dalam seminggu) ヨウ yō yō waktu",
+    "status": "published",
+    "contentHash": "de2689f211e489f7b1fb930fcdd9c68f1de83271ef815bfb1200b0dffbd2e1d6"
+  },
+  {
+    "contentKey": "KAN-146",
+    "kanjiChar": "半",
+    "meaningId": "setengah",
+    "onyomi": [
+      "ハン"
+    ],
+    "kunyomi": [
+      "なか.ば"
+    ],
+    "onyomiRomaji": [
+      "han"
+    ],
+    "kunyomiRomaji": [
+      "nakaba"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "半分",
+        "reading": "はんぶん",
+        "romaji": "hanbun",
+        "meaningId": "setengah"
+      },
+      {
+        "word": "半",
+        "reading": "はん",
+        "romaji": "han",
+        "meaningId": "setengah"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "パンを半分食べました。",
+      "reading": "パン を はんぶん たべました。",
+      "romaji": "Pan o hanbun tabemashita.",
+      "translationId": "Saya makan setengah roti."
+    },
+    "usageNote": "半 dibaca ハン dalam kata majemuk dan angka waktu, misalnya 半分 dan 三時半.",
+    "groupName": "Angka dan satuan",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "半 setengah ハン なか.ば han nakaba han nakaba angka dan satuan",
+    "status": "published",
+    "contentHash": "d7088655362683aa2831a2d9dfe7cc06164dbf8dc5cd9cc40fdeae8726712fb7"
+  },
+  {
+    "contentKey": "KAN-147",
+    "kanjiChar": "内",
+    "meaningId": "dalam / bagian dalam",
+    "onyomi": [
+      "ナイ",
+      "ダイ"
+    ],
+    "kunyomi": [
+      "うち"
+    ],
+    "onyomiRomaji": [
+      "nai",
+      "dai"
+    ],
+    "kunyomiRomaji": [
+      "uchi"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "内",
+        "reading": "うち",
+        "romaji": "uchi",
+        "meaningId": "dalam"
+      },
+      {
+        "word": "案内",
+        "reading": "あんない",
+        "romaji": "annai",
+        "meaningId": "panduan/petunjuk"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "家の内側は静かです。",
+      "reading": "いえ の うちがわ は しずか です。",
+      "romaji": "Ie no uchigawa wa shizuka desu.",
+      "translationId": "Bagian dalam rumah tenang."
+    },
+    "usageNote": "内 dibaca ウチ sebagai kata mandiri, tetapi ナイ dalam kata majemuk seperti 案内 dan 国内.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "内 dalam / bagian dalam ナイ ダイ うち nai dai uchi nai dai uchi tempat dan arah",
+    "status": "published",
+    "contentHash": "9f179c56824ec2f27bc92ca3ec6981b7219eb2325b3dd4bcf344562aca67bdef"
+  },
+  {
+    "contentKey": "KAN-148",
+    "kanjiChar": "外",
+    "meaningId": "luar",
+    "onyomi": [
+      "ガイ",
+      "ゲ"
+    ],
+    "kunyomi": [
+      "そと",
+      "はず.す",
+      "はず.れる"
+    ],
+    "onyomiRomaji": [
+      "gai",
+      "ge"
+    ],
+    "kunyomiRomaji": [
+      "soto",
+      "hazusu",
+      "hazureru"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "外",
+        "reading": "そと",
+        "romaji": "soto",
+        "meaningId": "luar"
+      },
+      {
+        "word": "外国",
+        "reading": "がいこく",
+        "romaji": "gaikoku",
+        "meaningId": "negara asing"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "家の外は雨です。",
+      "reading": "いえ の そと は あめ です。",
+      "romaji": "Ie no soto wa ame desu.",
+      "translationId": "Di luar rumah hujan."
+    },
+    "usageNote": "外 dibaca ソト sebagai kata mandiri, tetapi ガイ dalam kata majemuk seperti 外国.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "外 luar ガイ ゲ そと はず.す はず.れる gai ge soto hazusu hazureru gai ge soto hazusu hazureru tempat dan arah",
+    "status": "published",
+    "contentHash": "d76b304e102f022735f119edf765b98c341da6766e87d0d91899dac137cfb08d"
+  },
+  {
+    "contentKey": "KAN-149",
+    "kanjiChar": "出",
+    "meaningId": "keluar",
+    "onyomi": [
+      "スイ",
+      "シュツ"
+    ],
+    "kunyomi": [
+      "で.る",
+      "で.かける",
+      "だ.す"
+    ],
+    "onyomiRomaji": [
+      "sui",
+      "shutsu"
+    ],
+    "kunyomiRomaji": [
+      "deru",
+      "dekakeru",
+      "dasu"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "出る",
+        "reading": "でる",
+        "romaji": "deru",
+        "meaningId": "keluar/pergi"
+      },
+      {
+        "word": "出発",
+        "reading": "しゅっぱつ",
+        "romaji": "shuppatsu",
+        "meaningId": "keberangkatan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "明日、東京へ出ます。",
+      "reading": "あした、とうきょう へ でます。",
+      "romaji": "Ashita, Tōkyō e demasu.",
+      "translationId": "Besok, saya pergi ke Tokyo."
+    },
+    "usageNote": "出 dibaca でる sebagai kata kerja, tetapi スイ dan シュツ dalam kata majemuk seperti 出発.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "出 keluar スイ シュツ で.る で.かける だ.す sui shutsu deru dekakeru dasu sui shutsu deru dekakeru dasu kata kerja",
+    "status": "published",
+    "contentHash": "bb9913a133636568cebea1debacd4696aeec0ce0db3ecfbfc3d94038138ae436"
+  },
+  {
+    "contentKey": "KAN-150",
+    "kanjiChar": "入",
+    "meaningId": "masuk",
+    "onyomi": [
+      "ニュウ"
+    ],
+    "kunyomi": [
+      "い.る",
+      "はい.る",
+      "い.れる"
+    ],
+    "onyomiRomaji": [
+      "nyū"
+    ],
+    "kunyomiRomaji": [
+      "iru",
+      "hairu",
+      "ireru"
+    ],
+    "strokeCount": 2,
+    "exampleWords": [
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "romaji": "iriguchi",
+        "meaningId": "pintu masuk"
+      },
+      {
+        "word": "入る",
+        "reading": "はいる",
+        "romaji": "hairu",
+        "meaningId": "masuk"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "部屋に入ります。",
+      "reading": "へや に はいります。",
+      "romaji": "Heya ni hairimasu.",
+      "translationId": "Saya masuk ruangan."
+    },
+    "usageNote": "入口 dibaca いりぐち (bacaan khusus), sedangkan 入る dibaca はいる sebagai kata kerja.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "入 masuk ニュウ い.る はい.る い.れる nyū iru hairu ireru nyū iru hairu ireru kata kerja",
+    "status": "published",
+    "contentHash": "01c5d169148fdd71dbaa2ba2b6a2bda2d02e30bf86cf451bbac12b6a1c453c8e"
+  },
+  {
+    "contentKey": "KAN-151",
+    "kanjiChar": "道",
+    "meaningId": "jalan",
+    "onyomi": [
+      "ドウ",
+      "トウ"
+    ],
+    "kunyomi": [
+      "みち"
+    ],
+    "onyomiRomaji": [
+      "dō",
+      "tō"
+    ],
+    "kunyomiRomaji": [
+      "michi"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "道",
+        "reading": "みち",
+        "romaji": "michi",
+        "meaningId": "jalan"
+      },
+      {
+        "word": "道路",
+        "reading": "どうろ",
+        "romaji": "dōro",
+        "meaningId": "jalan raya"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "この道は駅へ行きます。",
+      "reading": "この みち は えき へ いきます。",
+      "romaji": "Kono michi wa eki e ikimasu.",
+      "translationId": "Jalan ini menuju stasiun."
+    },
+    "usageNote": "道 dibaca ミチ sebagai kata mandiri, tetapi ドウ dalam kata majemuk seperti 道路 dan 鉄道.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "道 jalan ドウ トウ みち dō tō michi dō tō michi tempat dan arah",
+    "status": "published",
+    "contentHash": "3416baa1d974a4e0572328a0b642c4ba7a3455d4cc0aff14f1bddb9438523692"
+  },
+  {
+    "contentKey": "KAN-152",
+    "kanjiChar": "銀",
+    "meaningId": "perak",
+    "onyomi": [
+      "ギン"
+    ],
+    "kunyomi": [
+      "しろ"
+    ],
+    "onyomiRomaji": [
+      "gin"
+    ],
+    "kunyomiRomaji": [
+      "shiro"
+    ],
+    "strokeCount": 14,
+    "exampleWords": [
+      {
+        "word": "銀行",
+        "reading": "ぎんこう",
+        "romaji": "ginkō",
+        "meaningId": "bank"
+      },
+      {
+        "word": "銀",
+        "reading": "ぎん",
+        "romaji": "gin",
+        "meaningId": "perak"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "銀行は駅の近くにあります。",
+      "reading": "ぎんこう は えき の ちかく に あります。",
+      "romaji": "Ginkō wa eki no chikaku ni arimasu.",
+      "translationId": "Bank ada di dekat stasiun."
+    },
+    "usageNote": "銀 dibaca ギン dalam kata majemuk seperti 銀行, yang berarti bank.",
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "銀 perak ギン しろ gin shiro gin shiro kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "7f0441a03678afd5d24f51b43a4e68640897ad6747a2a4a883f3f4cf2095248b"
+  },
+  {
+    "contentKey": "KAN-153",
+    "kanjiChar": "図",
+    "meaningId": "gambar / peta",
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "はか.る"
+    ],
+    "onyomiRomaji": [
+      "zu",
+      "to"
+    ],
+    "kunyomiRomaji": [
+      "hakaru"
+    ],
+    "strokeCount": 7,
+    "exampleWords": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "romaji": "toshokan",
+        "meaningId": "perpustakaan"
+      },
+      {
+        "word": "地図",
+        "reading": "ちず",
+        "romaji": "chizu",
+        "meaningId": "peta"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "図書館で本を借ります。",
+      "reading": "としょかん で ほん を かります。",
+      "romaji": "Toshokan de hon o karimasu.",
+      "translationId": "Saya meminjam buku di perpustakaan."
+    },
+    "usageNote": "図 dibaca ズ dalam kata majemuk seperti 図書館, tetapi 地図 dibaca ちず (bacaan campuran).",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "図 gambar / peta ズ ト はか.る zu to hakaru zu to hakaru sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "7fed7374c1bafe3bd20846d990343978cece1127d4e6e6129a83b738de9e4ec3"
+  },
+  {
+    "contentKey": "KAN-154",
+    "kanjiChar": "館",
+    "meaningId": "gedung / bangunan",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "やかた"
+    ],
+    "onyomiRomaji": [
+      "kan"
+    ],
+    "kunyomiRomaji": [
+      "yakata"
+    ],
+    "strokeCount": 16,
+    "exampleWords": [
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "romaji": "toshokan",
+        "meaningId": "perpustakaan"
+      },
+      {
+        "word": "体育館",
+        "reading": "たいいくかん",
+        "romaji": "taiikukan",
+        "meaningId": "gimnasium"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "体育館は学校の隣にあります。",
+      "reading": "たいいくかん は がっこう の となり に あります。",
+      "romaji": "Taiikukan wa gakkō no tonari ni arimasu.",
+      "translationId": "Gimnasium ada di sebelah sekolah."
+    },
+    "usageNote": "館 hanya dibaca カン dan menempel pada jenis gedung, misalnya 図書館 dan 体育館.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "館 gedung / bangunan カン やかた kan yakata kan yakata tempat dan arah",
+    "status": "published",
+    "contentHash": "5457f438a064d0d0d0c5dc31442af46484f39a23539c8d0581227d981e47f69f"
+  },
+  {
+    "contentKey": "KAN-155",
+    "kanjiChar": "公",
+    "meaningId": "umum / resmi",
+    "onyomi": [
+      "コウ",
+      "ク"
+    ],
+    "kunyomi": [
+      "おおやけ"
+    ],
+    "onyomiRomaji": [
+      "kō",
+      "ku"
+    ],
+    "kunyomiRomaji": [
+      "ōyake"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "romaji": "kōen",
+        "meaningId": "taman"
+      },
+      {
+        "word": "公共",
+        "reading": "こうきょう",
+        "romaji": "kōkyō",
+        "meaningId": "publik/umum"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "公園で犬と遊びます。",
+      "reading": "こうえん で いぬ と あそびます。",
+      "romaji": "Kōen de inu to asobimasu.",
+      "translationId": "Saya bermain dengan anjing di taman."
+    },
+    "usageNote": "公 dibaca コウ dalam kata majemuk seperti 公園, tetapi おおやけ sebagai kata mandiri yang berarti resmi/umum.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "公 umum / resmi コウ ク おおやけ kō ku ōyake kō ku ōyake tempat dan arah",
+    "status": "published",
+    "contentHash": "43f44ecbe0a80395632b6cbd4d134953ac13872d3fbb9cd28b45aa24f50c1571"
+  },
+  {
+    "contentKey": "KAN-156",
+    "kanjiChar": "園",
+    "meaningId": "taman / kebun",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "その"
+    ],
+    "onyomiRomaji": [
+      "en"
+    ],
+    "kunyomiRomaji": [
+      "sono"
+    ],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "romaji": "kōen",
+        "meaningId": "taman"
+      },
+      {
+        "word": "園",
+        "reading": "その",
+        "romaji": "sono",
+        "meaningId": "kebun/taman"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "公園に桜の木があります。",
+      "reading": "こうえん に さくら の き が あります。",
+      "romaji": "Kōen ni sakura no ki ga arimasu.",
+      "translationId": "Di taman ada pohon sakura."
+    },
+    "usageNote": "園 dibaca エン dalam kata majemuk seperti 公園, tetapi その sebagai kata mandiri yang berarti kebun.",
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "園 taman / kebun エン その en sono en sono hari dan unsur alam",
+    "status": "published",
+    "contentHash": "a05091c844fa383d49d0bf7a5d2a2fb269e04a384a8213e618c6ac2e3d2229c4"
+  },
+  {
+    "contentKey": "KAN-157",
+    "kanjiChar": "病",
+    "meaningId": "sakit / penyakit",
+    "onyomi": [
+      "ビョウ",
+      "ヘイ"
+    ],
+    "kunyomi": [
+      "や.む"
+    ],
+    "onyomiRomaji": [
+      "byō",
+      "hei"
+    ],
+    "kunyomiRomaji": [
+      "yamu"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "romaji": "byōin",
+        "meaningId": "rumah sakit"
+      },
+      {
+        "word": "病気",
+        "reading": "びょうき",
+        "romaji": "byōki",
+        "meaningId": "sakit/penyakit"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "母は今日病院へ行きます。",
+      "reading": "はは は きょう びょういん へ いきます。",
+      "romaji": "Haha wa kyō byōin e ikimasu.",
+      "translationId": "Ibu hari ini pergi ke rumah sakit."
+    },
+    "usageNote": "病 dibaca ビョウ dalam kata majemuk seperti 病院 dan 病気.",
+    "groupName": "Manusia dan keluarga",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "病 sakit / penyakit ビョウ ヘイ や.む byō hei yamu byō hei yamu manusia dan keluarga",
+    "status": "published",
+    "contentHash": "5b405450abc54ee3b851fa02affed04d8e3785af39ec700466f310c40c762405"
+  },
+  {
+    "contentKey": "KAN-158",
+    "kanjiChar": "院",
+    "meaningId": "institusi / lembaga",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "in"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "romaji": "byōin",
+        "meaningId": "rumah sakit"
+      },
+      {
+        "word": "入院",
+        "reading": "にゅういん",
+        "romaji": "nyūin",
+        "meaningId": "rawat inap"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "病院は町の中心にあります。",
+      "reading": "びょういん は まち の ちゅうしん に あります。",
+      "romaji": "Byōin wa machi no chūshin ni arimasu.",
+      "translationId": "Rumah sakit ada di pusat kota."
+    },
+    "usageNote": "院 hanya dibaca イン dan menempel pada nama lembaga, misalnya 病院 dan 大学院.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "院 institusi / lembaga イン in in tempat dan arah",
+    "status": "published",
+    "contentHash": "3484b4eadb98fbef6822e2e0dfb011de47ab3376d2c29105804959762cc4483a"
+  },
+  {
+    "contentKey": "KAN-159",
+    "kanjiChar": "薬",
+    "meaningId": "obat",
+    "onyomi": [
+      "ヤク"
+    ],
+    "kunyomi": [
+      "くすり"
+    ],
+    "onyomiRomaji": [
+      "yaku"
+    ],
+    "kunyomiRomaji": [
+      "kusuri"
+    ],
+    "strokeCount": 16,
+    "exampleWords": [
+      {
+        "word": "薬",
+        "reading": "くすり",
+        "romaji": "kusuri",
+        "meaningId": "obat"
+      },
+      {
+        "word": "薬局",
+        "reading": "やっきょく",
+        "romaji": "yakkyoku",
+        "meaningId": "apotek"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "薬を飲んで休みます。",
+      "reading": "くすり を のんで やすみます。",
+      "romaji": "Kusuri o nonde yasumimasu.",
+      "translationId": "Saya minum obat lalu beristirahat."
+    },
+    "usageNote": "薬 dibaca クスリ sebagai kata mandiri, tetapi ヤク dalam kata majemuk seperti 薬局.",
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "薬 obat ヤク くすり yaku kusuri yaku kusuri kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "1a13a8c5e1f27963299beba9c55dcf65655686c470f965a0fcef9f7484a3566d"
+  },
+  {
+    "contentKey": "KAN-160",
+    "kanjiChar": "事",
+    "meaningId": "hal / perkara",
+    "onyomi": [
+      "ジ",
+      "ズ"
+    ],
+    "kunyomi": [
+      "こと"
+    ],
+    "onyomiRomaji": [
+      "ji",
+      "zu"
+    ],
+    "kunyomiRomaji": [
+      "koto"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "romaji": "shigoto",
+        "meaningId": "pekerjaan"
+      },
+      {
+        "word": "大事",
+        "reading": "だいじ",
+        "romaji": "daiji",
+        "meaningId": "penting"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "仕事は明日までに終わります。",
+      "reading": "しごと は あした までに おわります。",
+      "romaji": "Shigoto wa ashita made ni owarimasu.",
+      "translationId": "Pekerjaan selesai sebelum besok."
+    },
+    "usageNote": "事 dibaca こと sebagai kata mandiri, tetapi ジ dalam kata majemuk seperti 仕事 (dibaca しごと).",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "事 hal / perkara ジ ズ こと ji zu koto ji zu koto sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "5c4ce2bc1f788db19996479373fb575ef69be8562900b0dbbab2bd39d579ed55"
+  },
+  {
+    "contentKey": "KAN-161",
+    "kanjiChar": "飲",
+    "meaningId": "minum",
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "の.む"
+    ],
+    "onyomiRomaji": [
+      "in"
+    ],
+    "kunyomiRomaji": [
+      "nomu"
+    ],
+    "strokeCount": 12,
+    "exampleWords": [
+      {
+        "word": "飲む",
+        "reading": "のむ",
+        "romaji": "nomu",
+        "meaningId": "minum"
+      },
+      {
+        "word": "飲み物",
+        "reading": "のみもの",
+        "romaji": "nomimono",
+        "meaningId": "minuman"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "水を飲みます。",
+      "reading": "みず を のみます。",
+      "romaji": "Mizu o nomimasu.",
+      "translationId": "Saya minum air."
+    },
+    "usageNote": "飲 dibaca のむ sebagai kata kerja, tetapi イン dalam kata majemuk seperti 飲み物 dan 飲食.",
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "飲 minum イン の.む in nomu in nomu kata kerja",
+    "status": "published",
+    "contentHash": "c6eb4764971ff75f6969c5f3fc0da16c04e23a03f764da13caf07515f622c8b6"
+  },
+  {
+    "contentKey": "KAN-162",
+    "kanjiChar": "物",
+    "meaningId": "benda / barang",
+    "onyomi": [
+      "ブツ",
+      "モツ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "onyomiRomaji": [
+      "butsu",
+      "motsu"
+    ],
+    "kunyomiRomaji": [
+      "mono"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "物",
+        "reading": "もの",
+        "romaji": "mono",
+        "meaningId": "benda"
+      },
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "romaji": "kaimono",
+        "meaningId": "belanja"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "買い物へ行きます。",
+      "reading": "かいもの へ いきます。",
+      "romaji": "Kaimono e ikimasu.",
+      "translationId": "Saya pergi berbelanja."
+    },
+    "usageNote": "物 dibaca モノ sebagai kata mandiri, tetapi ブツ dalam kata majemuk seperti 博物館 dan 動物.",
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "物 benda / barang ブツ モツ もの butsu motsu mono butsu motsu mono kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "1eb8379727ec2f16f7459735473fcf16cbc25ed7c2cd09bf4c4f367877ab904a"
+  },
+  {
+    "contentKey": "KAN-163",
+    "kanjiChar": "話",
+    "meaningId": "berbicara / cerita",
+    "onyomi": [
+      "ワ",
+      "ケイ"
+    ],
+    "kunyomi": [
+      "はな.す",
+      "はなし"
+    ],
+    "onyomiRomaji": [
+      "wa",
+      "kei"
+    ],
+    "kunyomiRomaji": [
+      "hanasu",
+      "hanashi"
+    ],
+    "strokeCount": 13,
+    "exampleWords": [
+      {
+        "word": "話す",
+        "reading": "はなす",
+        "romaji": "hanasu",
+        "meaningId": "berbicara"
+      },
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "romaji": "denwa",
+        "meaningId": "telepon"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "友達と話します。",
+      "reading": "ともだち と はなします。",
+      "romaji": "Tomodachi to hanashimasu.",
+      "translationId": "Saya berbicara dengan teman."
+    },
+    "usageNote": "話 dibaca はなす sebagai kata kerja dan はなし sebagai kata benda, tetapi ワ dalam kata majemuk seperti 電話.",
+    "groupName": "Kata kerja",
+    "levelCode": "L2",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "話 berbicara / cerita ワ ケイ はな.す はなし wa kei hanasu hanashi wa kei hanasu hanashi kata kerja",
+    "status": "published",
+    "contentHash": "c9f0f74242854d1eca40f3d5c994020c085e001ccecae810998fc9f566d4dc9f"
+  },
+  {
+    "contentKey": "KAN-164",
+    "kanjiChar": "教",
+    "meaningId": "mengajar",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おし.える",
+      "おそ.わる"
+    ],
+    "onyomiRomaji": [
+      "kyō"
+    ],
+    "kunyomiRomaji": [
+      "oshieru",
+      "osowaru"
+    ],
+    "strokeCount": 11,
+    "exampleWords": [
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "romaji": "kyōshitsu",
+        "meaningId": "ruang kelas"
+      },
+      {
+        "word": "教える",
+        "reading": "おしえる",
+        "romaji": "oshieru",
+        "meaningId": "mengajar"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "先生が漢字を教えます。",
+      "reading": "せんせい が かんじ を おしえます。",
+      "romaji": "Sensei ga kanji o oshiemasu.",
+      "translationId": "Guru mengajar kanji."
+    },
+    "usageNote": "教 dibaca おしえる sebagai kata kerja, tetapi キョウ dalam kata majemuk seperti 教室.",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "教 mengajar キョウ おし.える おそ.わる kyō oshieru osowaru kyō oshieru osowaru sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "b587f052a17c3a62667328de8cc5e70f6888190e8b8e123c095ee1c91880df85"
+  },
+  {
+    "contentKey": "KAN-165",
+    "kanjiChar": "休",
+    "meaningId": "istirahat / libur",
+    "onyomi": [
+      "キュウ"
+    ],
+    "kunyomi": [
+      "やす.む"
+    ],
+    "onyomiRomaji": [
+      "kyū"
+    ],
+    "kunyomiRomaji": [
+      "yasumu"
+    ],
+    "strokeCount": 6,
+    "exampleWords": [
+      {
+        "word": "休む",
+        "reading": "やすむ",
+        "romaji": "yasumu",
+        "meaningId": "beristirahat"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "romaji": "yasumi",
+        "meaningId": "libur/istirahat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "日曜日は家で休みます。",
+      "reading": "にちようび は いえ で やすみます。",
+      "romaji": "Nichiyōbi wa ie de yasumimasu.",
+      "translationId": "Pada hari Minggu saya beristirahat di rumah."
+    },
+    "usageNote": "休 dibaca やすむ sebagai kata kerja, tetapi キュウ dalam kata majemuk seperti 休日 (hari libur).",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "休 istirahat / libur キュウ やす.む kyū yasumu kyū yasumu kata kerja",
+    "status": "published",
+    "contentHash": "ac732aa6b38674b91de83a33729e21a48df1d666cd819adcfe482579671f9280"
+  },
+  {
+    "contentKey": "KAN-166",
+    "kanjiChar": "立",
+    "meaningId": "berdiri",
+    "onyomi": [
+      "リツ",
+      "リュウ"
+    ],
+    "kunyomi": [
+      "た.つ",
+      "たてる"
+    ],
+    "onyomiRomaji": [
+      "ritsu",
+      "ryū"
+    ],
+    "kunyomiRomaji": [
+      "tatsu",
+      "tateru"
+    ],
+    "strokeCount": 5,
+    "exampleWords": [
+      {
+        "word": "立つ",
+        "reading": "たつ",
+        "romaji": "tatsu",
+        "meaningId": "berdiri"
+      },
+      {
+        "word": "国立",
+        "reading": "こくりつ",
+        "romaji": "kokuritsu",
+        "meaningId": "nasional (negara)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "前に立って話します。",
+      "reading": "まえ に たって はなします。",
+      "romaji": "Mae ni tatte hanashimasu.",
+      "translationId": "Saya berdiri di depan lalu berbicara."
+    },
+    "usageNote": "立 dibaca たつ sebagai kata kerja, tetapi リツ dalam kata majemuk seperti 国立.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "立 berdiri リツ リュウ た.つ たてる ritsu ryū tatsu tateru ritsu ryū tatsu tateru kata kerja",
+    "status": "published",
+    "contentHash": "ee4d5ca0e7c7a669096fd1c89e734960e4b77ea1cdad968f8b29049e19a2e755"
+  },
+  {
+    "contentKey": "KAN-167",
+    "kanjiChar": "歩",
+    "meaningId": "berjalan",
+    "onyomi": [
+      "ホ",
+      "ブ",
+      "フ"
+    ],
+    "kunyomi": [
+      "ある.く",
+      "あゆ.む"
+    ],
+    "onyomiRomaji": [
+      "ho",
+      "bu",
+      "fu"
+    ],
+    "kunyomiRomaji": [
+      "aruku",
+      "ayumu"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "歩く",
+        "reading": "あるく",
+        "romaji": "aruku",
+        "meaningId": "berjalan"
+      },
+      {
+        "word": "散歩",
+        "reading": "さんぽ",
+        "romaji": "sanpo",
+        "meaningId": "berjalan-jalan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "学校まで歩きます。",
+      "reading": "がっこう まで あるきます。",
+      "romaji": "Gakkō made arukimasu.",
+      "translationId": "Saya berjalan sampai sekolah."
+    },
+    "usageNote": "歩 dibaca あるく sebagai kata kerja, tetapi ホ dan フ dalam kata majemuk seperti 散歩 dan 歩行.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "歩 berjalan ホ ブ フ ある.く あゆ.む ho bu fu aruku ayumu ho bu fu aruku ayumu kata kerja",
+    "status": "published",
+    "contentHash": "7e07ee87ac1657011c1993a77bbe1e5cc150606d1a89fb4013c33a1a2a990542"
+  },
+  {
+    "contentKey": "KAN-168",
+    "kanjiChar": "待",
+    "meaningId": "menunggu",
+    "onyomi": [
+      "タイ"
+    ],
+    "kunyomi": [
+      "ま.つ"
+    ],
+    "onyomiRomaji": [
+      "tai"
+    ],
+    "kunyomiRomaji": [
+      "matsu"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "待つ",
+        "reading": "まつ",
+        "romaji": "matsu",
+        "meaningId": "menunggu"
+      },
+      {
+        "word": "期待",
+        "reading": "きたい",
+        "romaji": "kitai",
+        "meaningId": "harapan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "駅で友達を待ちます。",
+      "reading": "えき で ともだち を まちます。",
+      "romaji": "Eki de tomodachi o machimasu.",
+      "translationId": "Saya menunggu teman di stasiun."
+    },
+    "usageNote": "待 dibaca まつ sebagai kata kerja, tetapi タイ dalam kata majemuk seperti 期待 dan 待合室.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "待 menunggu タイ ま.つ tai matsu tai matsu kata kerja",
+    "status": "published",
+    "contentHash": "48b7d36e68bccd05950346183a0f9fb368ea92b239690b2063a9ae497ab2d63b"
+  },
+  {
+    "contentKey": "KAN-169",
+    "kanjiChar": "止",
+    "meaningId": "berhenti",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "と.まる",
+      "や.む",
+      "と.める"
+    ],
+    "onyomiRomaji": [
+      "shi"
+    ],
+    "kunyomiRomaji": [
+      "tomaru",
+      "yamu",
+      "tomeru"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "止まる",
+        "reading": "とまる",
+        "romaji": "tomaru",
+        "meaningId": "berhenti"
+      },
+      {
+        "word": "中止",
+        "reading": "ちゅうし",
+        "romaji": "chūshi",
+        "meaningId": "pembatalan/penghentian"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "電車は駅で止まります。",
+      "reading": "でんしゃ は えき で とまります。",
+      "romaji": "Densha wa eki de tomarimasu.",
+      "translationId": "Kereta berhenti di stasiun."
+    },
+    "usageNote": "止 dibaca とまる sebagai kata kerja intransitif, tetapi シ dalam kata majemuk seperti 中止.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "止 berhenti シ と.まる や.む と.める shi tomaru yamu tomeru shi tomaru yamu tomeru kata kerja",
+    "status": "published",
+    "contentHash": "86e6843abd452956c14582f84d351bab81c3c7954ff53224ade833f4b744aa47"
+  },
+  {
+    "contentKey": "KAN-170",
+    "kanjiChar": "使",
+    "meaningId": "memakai / menggunakan",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つか.う"
+    ],
+    "onyomiRomaji": [
+      "shi"
+    ],
+    "kunyomiRomaji": [
+      "tsukau"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "使う",
+        "reading": "つかう",
+        "romaji": "tsukau",
+        "meaningId": "memakai"
+      },
+      {
+        "word": "使用",
+        "reading": "しよう",
+        "romaji": "shiyō",
+        "meaningId": "penggunaan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "パソコンを使います。",
+      "reading": "パソコン を つかいます。",
+      "romaji": "Pasokon o tsukaimasu.",
+      "translationId": "Saya memakai komputer."
+    },
+    "usageNote": "使 dibaca つかう sebagai kata kerja, tetapi シ dalam kata majemuk seperti 使用.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "使 memakai / menggunakan シ つか.う shi tsukau shi tsukau kata kerja",
+    "status": "published",
+    "contentHash": "00d16e0886b3a3fcecb9a7046534fa010c887d76d5ef26fb7ad53043fe51d615"
+  },
+  {
+    "contentKey": "KAN-171",
+    "kanjiChar": "思",
+    "meaningId": "berpikir",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "おも.う"
+    ],
+    "onyomiRomaji": [
+      "shi"
+    ],
+    "kunyomiRomaji": [
+      "omou"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "思う",
+        "reading": "おもう",
+        "romaji": "omou",
+        "meaningId": "berpikir"
+      },
+      {
+        "word": "思い",
+        "reading": "おもい",
+        "romaji": "omoi",
+        "meaningId": "pikiran/kenangan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "明日も勉強しようと思います。",
+      "reading": "あした も べんきょう しよう と おもいます。",
+      "romaji": "Ashita mo benkyō shiyō to omoimasu.",
+      "translationId": "Saya berpikir akan belajar lagi besok."
+    },
+    "usageNote": "思 dibaca おもう sebagai kata kerja, tetapi シ dalam kata majemuk seperti 思想.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "思 berpikir シ おも.う shi omou shi omou kata kerja",
+    "status": "published",
+    "contentHash": "827258a41e9e6c3d03c146746585b072791624a9eb2064d59c8c0a64e8a8820c"
+  },
+  {
+    "contentKey": "KAN-172",
+    "kanjiChar": "知",
+    "meaningId": "tahu",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "し.る"
+    ],
+    "onyomiRomaji": [
+      "chi"
+    ],
+    "kunyomiRomaji": [
+      "shiru"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "知る",
+        "reading": "しる",
+        "romaji": "shiru",
+        "meaningId": "tahu"
+      },
+      {
+        "word": "知人",
+        "reading": "ちじん",
+        "romaji": "chijin",
+        "meaningId": "kenalan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "その人の名前を知っています。",
+      "reading": "その ひと の なまえ を しって います。",
+      "romaji": "Sono hito no namae o shitte imasu.",
+      "translationId": "Saya tahu nama orang itu."
+    },
+    "usageNote": "知 dibaca しる sebagai kata kerja, tetapi チ dalam kata majemuk seperti 知人 dan 通知.",
+    "groupName": "Kata kerja",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "知 tahu チ し.る chi shiru chi shiru kata kerja",
+    "status": "published",
+    "contentHash": "b53dcbb4774e24330a2255d87c9429b9e3ef54e262992a7ac243b318bd682c78"
+  },
+  {
+    "contentKey": "KAN-173",
+    "kanjiChar": "天",
+    "meaningId": "langit",
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "あめ",
+      "あま"
+    ],
+    "onyomiRomaji": [
+      "ten"
+    ],
+    "kunyomiRomaji": [
+      "ame",
+      "ama"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "romaji": "tenki",
+        "meaningId": "cuaca"
+      },
+      {
+        "word": "雨天",
+        "reading": "うてん",
+        "romaji": "uten",
+        "meaningId": "cuaca hujan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "今日は天気がいいです。",
+      "reading": "きょう は てんき が いい です。",
+      "romaji": "Kyō wa tenki ga ii desu.",
+      "translationId": "Hari ini cuacanya bagus."
+    },
+    "usageNote": "天 dibaca テン dalam kata majemuk seperti 天気, tetapi あめ sebagai bacaan kunyomi lama.",
+    "groupName": "Hari dan unsur alam",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "天 langit テン あめ あま ten ame ama ten ame ama hari dan unsur alam",
+    "status": "published",
+    "contentHash": "cf35f095128f3609fe1204749876a5669371341e4028373e004dab93ad9de27e"
+  },
+  {
+    "contentKey": "KAN-174",
+    "kanjiChar": "午",
+    "meaningId": "tengah hari",
+    "onyomi": [
+      "ゴ"
+    ],
+    "kunyomi": [],
+    "onyomiRomaji": [
+      "go"
+    ],
+    "kunyomiRomaji": [],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "午前",
+        "reading": "ごぜん",
+        "romaji": "gozen",
+        "meaningId": "pagi (sebelum tengah hari)"
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "romaji": "gogo",
+        "meaningId": "sore (setelah tengah hari)"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "午前九時に学校へ行きます。",
+      "reading": "ごぜん くじ に がっこう へ いきます。",
+      "romaji": "Gozen kuji ni gakkō e ikimasu.",
+      "translationId": "Saya pergi ke sekolah pukul sembilan pagi."
+    },
+    "usageNote": "午 hanya dibaca ゴ dan selalu menempel pada 前 (sebelum) atau 後 (sesudah) untuk waktu pagi dan sore.",
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "午 tengah hari ゴ go go waktu",
+    "status": "published",
+    "contentHash": "35bd467c2450259da5f552daf3d705c771425e7c92ab39597bff447550855f14"
+  },
+  {
+    "contentKey": "KAN-175",
+    "kanjiChar": "元",
+    "meaningId": "asal / semula",
+    "onyomi": [
+      "ゲン",
+      "ガン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "onyomiRomaji": [
+      "gen",
+      "gan"
+    ],
+    "kunyomiRomaji": [
+      "moto"
+    ],
+    "strokeCount": 4,
+    "exampleWords": [
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "romaji": "genki",
+        "meaningId": "sehat/semangat"
+      },
+      {
+        "word": "元",
+        "reading": "もと",
+        "romaji": "moto",
+        "meaningId": "asal"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "元気に学校へ行きます。",
+      "reading": "げんき に がっこう へ いきます。",
+      "romaji": "Genki ni gakkō e ikimasu.",
+      "translationId": "Saya pergi ke sekolah dengan semangat."
+    },
+    "usageNote": "元 dibaca ゲン dalam kata majemuk seperti 元気, tetapi もと sebagai kata mandiri yang berarti asal.",
+    "groupName": "Kata sifat dan benda umum",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "元 asal / semula ゲン ガン もと gen gan moto gen gan moto kata sifat dan benda umum",
+    "status": "published",
+    "contentHash": "a3f654682fff527348a8b87ac6de73b2d87926913a58950a925dd04c3fe460c3"
+  },
+  {
+    "contentKey": "KAN-176",
+    "kanjiChar": "京",
+    "meaningId": "ibu kota",
+    "onyomi": [
+      "ケイ",
+      "キョウ"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "onyomiRomaji": [
+      "kei",
+      "kyō"
+    ],
+    "kunyomiRomaji": [
+      "miyako"
+    ],
+    "strokeCount": 8,
+    "exampleWords": [
+      {
+        "word": "東京",
+        "reading": "とうきょう",
+        "romaji": "tōkyō",
+        "meaningId": "Tokyo"
+      },
+      {
+        "word": "京都",
+        "reading": "きょうと",
+        "romaji": "kyōto",
+        "meaningId": "Kyoto"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "京都は昔の都です。",
+      "reading": "きょうと は むかし の みやこ です。",
+      "romaji": "Kyōto wa mukashi no miyako desu.",
+      "translationId": "Kyoto adalah ibu kota lama."
+    },
+    "usageNote": "京 dibaca キョウ dalam nama kota seperti 東京 dan 京都, tetapi みやこ sebagai kata mandiri yang berarti ibu kota.",
+    "groupName": "Tempat dan arah",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "京 ibu kota ケイ キョウ みやこ kei kyō miyako kei kyō miyako tempat dan arah",
+    "status": "published",
+    "contentHash": "2751d5b073fc74aa8b90471ebf593c2215b4d9d024624171eec088947f0918ab"
+  },
+  {
+    "contentKey": "KAN-177",
+    "kanjiChar": "室",
+    "meaningId": "ruangan",
+    "onyomi": [
+      "シツ"
+    ],
+    "kunyomi": [
+      "むろ"
+    ],
+    "onyomiRomaji": [
+      "shitsu"
+    ],
+    "kunyomiRomaji": [
+      "muro"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "romaji": "kyōshitsu",
+        "meaningId": "ruang kelas"
+      },
+      {
+        "word": "室",
+        "reading": "むろ",
+        "romaji": "muro",
+        "meaningId": "ruangan"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "教室は二階にあります。",
+      "reading": "きょうしつ は にかい に あります。",
+      "romaji": "Kyōshitsu wa nikai ni arimasu.",
+      "translationId": "Ruang kelas ada di lantai dua."
+    },
+    "usageNote": "室 dibaca シツ dalam kata majemuk seperti 教室, tetapi むろ sebagai kata mandiri yang berarti ruangan.",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "室 ruangan シツ むろ shitsu muro shitsu muro sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "233c5d11e6eb85ce4695935f8d1eb74dd3f24f76f05b6216892fe556cce155f4"
+  },
+  {
+    "contentKey": "KAN-178",
+    "kanjiChar": "紙",
+    "meaningId": "kertas",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "onyomiRomaji": [
+      "shi"
+    ],
+    "kunyomiRomaji": [
+      "kami"
+    ],
+    "strokeCount": 10,
+    "exampleWords": [
+      {
+        "word": "紙",
+        "reading": "かみ",
+        "romaji": "kami",
+        "meaningId": "kertas"
+      },
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "romaji": "tegami",
+        "meaningId": "surat"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "紙に名前を書きます。",
+      "reading": "かみ に なまえ を かきます。",
+      "romaji": "Kami ni namae o kakimasu.",
+      "translationId": "Saya menulis nama di kertas."
+    },
+    "usageNote": "紙 dibaca かみ sebagai kata mandiri, tetapi シ dalam kata majemuk seperti 手紙 (dibaca てがみ) dan 紙飛行機.",
+    "groupName": "Sekolah dan bahasa",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "紙 kertas シ かみ shi kami shi kami sekolah dan bahasa",
+    "status": "published",
+    "contentHash": "23d7acfb867c3382cad157f05711256893a4cea6784bab664691dc4fac4dea77"
+  },
+  {
+    "contentKey": "KAN-179",
+    "kanjiChar": "昨",
+    "meaningId": "kemarin",
+    "onyomi": [
+      "サク"
+    ],
+    "kunyomi": [
+      "きのう"
+    ],
+    "onyomiRomaji": [
+      "saku"
+    ],
+    "kunyomiRomaji": [
+      "kinō"
+    ],
+    "strokeCount": 9,
+    "exampleWords": [
+      {
+        "word": "昨日",
+        "reading": "きのう",
+        "romaji": "kinō",
+        "meaningId": "kemarin"
+      },
+      {
+        "word": "昨年",
+        "reading": "さくねん",
+        "romaji": "sakunen",
+        "meaningId": "tahun lalu"
+      }
+    ],
+    "exampleSentence": {
+      "japanese": "昨日は雨でした。",
+      "reading": "きのう は あめ でした。",
+      "romaji": "Kinō wa ame deshita.",
+      "translationId": "Kemarin hujan."
+    },
+    "usageNote": "昨 dibaca きのう dalam kata 昨日, tetapi サク dalam kata majemuk seperti 昨年.",
+    "groupName": "Waktu",
+    "levelCode": "L1",
+    "reviewNote": "Urutan goresan berdasarkan KanjiVG (CC BY-SA 3.0), tersimpan di datasets/writing-system/stroke-order.json.",
+    "searchText": "昨 kemarin サク きのう saku kinō saku kinō waktu",
+    "status": "published",
+    "contentHash": "bb3e5e2582d82e2efe028f880a06a2959e469cc7f2c6320b85dff1bdea99d383"
   }
 ]

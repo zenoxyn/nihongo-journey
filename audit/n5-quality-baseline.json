@@ -21,7 +21,7 @@
       "total": 220
     },
     "vocabulary": 1001,
-    "kanji": 135,
+    "kanji": 179,
     "grammarPatterns": 74,
     "grammarExamples": 444,
     "grammarExamplesByType": {
@@ -34,27 +34,27 @@
     "readingPassages": 75,
     "listeningScripts": 56,
     "questions": {
-      "total": 4024,
-      "scorable": 2923,
-      "flashcard": 1101,
+      "total": 4200,
+      "scorable": 3055,
+      "flashcard": 1145,
       "byType": {
-        "character_recognition": 207,
+        "character_recognition": 251,
         "fill_in_blank": 335,
-        "flashcard": 1101,
+        "flashcard": 1145,
         "listening_comprehension": 307,
         "matching": 196,
-        "multiple_choice": 654,
+        "multiple_choice": 698,
         "reading": 66,
         "reading_comprehension": 394,
         "sentence_arrangement": 134,
         "true_false": 244,
-        "typing_answer": 218,
+        "typing_answer": 262,
         "vocabulary_recall": 168
       },
       "scorableByDifficulty": {
-        "easy": 1424,
+        "easy": 1512,
         "hard": 243,
-        "medium": 1256
+        "medium": 1300
       }
     },
     "assessments": {
@@ -91,59 +91,59 @@
     "method": "JP character length = Unicode code-point count of the normalized passage text (see duplicatePassages.method). Median is the standard statistical median.",
     "reading": {
       "count": 75,
-      "totalChars": 9373,
-      "medianChars": 126,
-      "meanChars": 124.97,
+      "totalChars": 8450,
+      "medianChars": 119,
+      "meanChars": 112.67,
       "minChars": 15,
-      "maxChars": 181,
+      "maxChars": 159,
       "byType": {
         "announcement": {
           "count": 6,
-          "totalChars": 967,
-          "medianChars": 162.5,
-          "meanChars": 161.17,
-          "minChars": 135,
-          "maxChars": 181
+          "totalChars": 835,
+          "medianChars": 138,
+          "meanChars": 139.17,
+          "minChars": 121,
+          "maxChars": 159
         },
         "dialogue": {
           "count": 11,
-          "totalChars": 1430,
-          "medianChars": 138,
-          "meanChars": 130,
+          "totalChars": 1215,
+          "medianChars": 112,
+          "meanChars": 110.45,
           "minChars": 93,
-          "maxChars": 161
+          "maxChars": 121
         },
         "diary": {
           "count": 9,
-          "totalChars": 1191,
-          "medianChars": 125,
-          "meanChars": 132.33,
+          "totalChars": 1065,
+          "medianChars": 117,
+          "meanChars": 118.33,
           "minChars": 109,
-          "maxChars": 156
+          "maxChars": 125
         },
         "email": {
           "count": 8,
-          "totalChars": 1253,
-          "medianChars": 161,
-          "meanChars": 156.63,
-          "minChars": 133,
-          "maxChars": 173
+          "totalChars": 1119,
+          "medianChars": 141,
+          "meanChars": 139.88,
+          "minChars": 121,
+          "maxChars": 155
         },
         "notice": {
           "count": 18,
-          "totalChars": 2324,
-          "medianChars": 124,
-          "meanChars": 129.11,
-          "minChars": 108,
-          "maxChars": 169
+          "totalChars": 2193,
+          "medianChars": 122.5,
+          "meanChars": 121.83,
+          "minChars": 106,
+          "maxChars": 138
         },
         "paragraph": {
           "count": 10,
-          "totalChars": 1366,
-          "medianChars": 131.5,
-          "meanChars": 136.6,
-          "minChars": 110,
-          "maxChars": 170
+          "totalChars": 1181,
+          "medianChars": 116,
+          "meanChars": 118.1,
+          "minChars": 108,
+          "maxChars": 134
         },
         "sentences": {
           "count": 8,
@@ -391,178 +391,178 @@
         {
           "contentKey": "RDG-046",
           "passageType": "email",
-          "jpCharLength": 171
+          "jpCharLength": 150
         },
         {
           "contentKey": "RDG-047",
           "passageType": "email",
-          "jpCharLength": 167
+          "jpCharLength": 148
         },
         {
           "contentKey": "RDG-048",
           "passageType": "email",
-          "jpCharLength": 173
+          "jpCharLength": 155
         },
         {
           "contentKey": "RDG-049",
           "passageType": "email",
-          "jpCharLength": 167
+          "jpCharLength": 153
         },
         {
           "contentKey": "RDG-050",
           "passageType": "email",
-          "jpCharLength": 155
+          "jpCharLength": 125
         },
         {
           "contentKey": "RDG-051",
           "passageType": "email",
-          "jpCharLength": 153
+          "jpCharLength": 121
         },
         {
           "contentKey": "RDG-052",
           "passageType": "announcement",
-          "jpCharLength": 172
+          "jpCharLength": 146
         },
         {
           "contentKey": "RDG-053",
           "passageType": "announcement",
-          "jpCharLength": 181
+          "jpCharLength": 159
         },
         {
           "contentKey": "RDG-054",
           "passageType": "announcement",
-          "jpCharLength": 156
+          "jpCharLength": 121
         },
         {
           "contentKey": "RDG-055",
           "passageType": "announcement",
-          "jpCharLength": 154
+          "jpCharLength": 133
         },
         {
           "contentKey": "RDG-056",
           "passageType": "announcement",
-          "jpCharLength": 169
+          "jpCharLength": 141
         },
         {
           "contentKey": "RDG-057",
           "passageType": "diary",
-          "jpCharLength": 156
+          "jpCharLength": 116
         },
         {
           "contentKey": "RDG-058",
           "passageType": "diary",
-          "jpCharLength": 148
+          "jpCharLength": 120
         },
         {
           "contentKey": "RDG-059",
           "passageType": "diary",
-          "jpCharLength": 156
+          "jpCharLength": 125
         },
         {
           "contentKey": "RDG-060",
           "passageType": "diary",
-          "jpCharLength": 151
+          "jpCharLength": 124
         },
         {
           "contentKey": "RDG-061",
           "passageType": "dialogue",
-          "jpCharLength": 157
+          "jpCharLength": 116
         },
         {
           "contentKey": "RDG-062",
           "passageType": "dialogue",
-          "jpCharLength": 152
+          "jpCharLength": 109
         },
         {
           "contentKey": "RDG-063",
           "passageType": "dialogue",
-          "jpCharLength": 151
+          "jpCharLength": 115
         },
         {
           "contentKey": "RDG-064",
           "passageType": "dialogue",
-          "jpCharLength": 161
+          "jpCharLength": 120
         },
         {
           "contentKey": "RDG-065",
           "passageType": "dialogue",
-          "jpCharLength": 153
+          "jpCharLength": 121
         },
         {
           "contentKey": "RDG-066",
           "passageType": "dialogue",
-          "jpCharLength": 138
+          "jpCharLength": 116
         },
         {
           "contentKey": "RDG-067",
           "passageType": "paragraph",
-          "jpCharLength": 162
+          "jpCharLength": 125
         },
         {
           "contentKey": "RDG-068",
           "passageType": "paragraph",
-          "jpCharLength": 151
+          "jpCharLength": 109
         },
         {
           "contentKey": "RDG-069",
           "passageType": "paragraph",
-          "jpCharLength": 142
+          "jpCharLength": 108
         },
         {
           "contentKey": "RDG-070",
           "passageType": "paragraph",
-          "jpCharLength": 170
+          "jpCharLength": 134
         },
         {
           "contentKey": "RDG-071",
           "passageType": "paragraph",
-          "jpCharLength": 164
+          "jpCharLength": 128
         },
         {
           "contentKey": "RDG-072",
           "passageType": "notice",
-          "jpCharLength": 139
+          "jpCharLength": 106
         },
         {
           "contentKey": "RDG-073",
           "passageType": "notice",
-          "jpCharLength": 169
+          "jpCharLength": 138
         },
         {
           "contentKey": "RDG-074",
           "passageType": "notice",
-          "jpCharLength": 167
+          "jpCharLength": 135
         },
         {
           "contentKey": "RDG-075",
           "passageType": "notice",
-          "jpCharLength": 162
+          "jpCharLength": 127
         }
       ]
     },
     "listening": {
       "count": 56,
-      "totalChars": 7583,
+      "totalChars": 7316,
       "medianChars": 73,
-      "meanChars": 135.41,
+      "meanChars": 130.64,
       "minChars": 19,
-      "maxChars": 250,
+      "maxChars": 251,
       "byType": {
         "announcement": {
           "count": 14,
-          "totalChars": 2590,
-          "medianChars": 231.5,
-          "meanChars": 185,
+          "totalChars": 2484,
+          "medianChars": 219,
+          "meanChars": 177.43,
           "minChars": 56,
-          "maxChars": 246
+          "maxChars": 235
         },
         "dialogue": {
           "count": 24,
-          "totalChars": 4231,
-          "medianChars": 237,
-          "meanChars": 176.29,
+          "totalChars": 4070,
+          "medianChars": 220.5,
+          "meanChars": 169.58,
           "minChars": 61,
-          "maxChars": 250
+          "maxChars": 251
         },
         "monologue": {
           "count": 4,
@@ -688,7 +688,7 @@
         {
           "contentKey": "LST-020",
           "passageType": "announcement",
-          "jpCharLength": 68
+          "jpCharLength": 61
         },
         {
           "contentKey": "LST-021",
@@ -728,57 +728,57 @@
         {
           "contentKey": "LST-028",
           "passageType": "announcement",
-          "jpCharLength": 244
+          "jpCharLength": 229
         },
         {
           "contentKey": "LST-029",
           "passageType": "announcement",
-          "jpCharLength": 233
+          "jpCharLength": 221
         },
         {
           "contentKey": "LST-030",
           "passageType": "announcement",
-          "jpCharLength": 232
+          "jpCharLength": 231
         },
         {
           "contentKey": "LST-031",
           "passageType": "announcement",
-          "jpCharLength": 238
+          "jpCharLength": 227
         },
         {
           "contentKey": "LST-032",
           "passageType": "dialogue",
-          "jpCharLength": 242
+          "jpCharLength": 229
         },
         {
           "contentKey": "LST-033",
           "passageType": "dialogue",
-          "jpCharLength": 238
+          "jpCharLength": 241
         },
         {
           "contentKey": "LST-034",
           "passageType": "dialogue",
-          "jpCharLength": 237
+          "jpCharLength": 235
         },
         {
           "contentKey": "LST-035",
           "passageType": "dialogue",
-          "jpCharLength": 240
+          "jpCharLength": 235
         },
         {
           "contentKey": "LST-036",
           "passageType": "dialogue",
-          "jpCharLength": 237
+          "jpCharLength": 216
         },
         {
           "contentKey": "LST-037",
           "passageType": "dialogue",
-          "jpCharLength": 246
+          "jpCharLength": 236
         },
         {
           "contentKey": "LST-038",
           "passageType": "dialogue",
-          "jpCharLength": 241
+          "jpCharLength": 251
         },
         {
           "contentKey": "LST-039",
@@ -793,52 +793,52 @@
         {
           "contentKey": "LST-041",
           "passageType": "announcement",
-          "jpCharLength": 233
+          "jpCharLength": 217
         },
         {
           "contentKey": "LST-042",
           "passageType": "announcement",
-          "jpCharLength": 231
+          "jpCharLength": 213
         },
         {
           "contentKey": "LST-043",
           "passageType": "announcement",
-          "jpCharLength": 226
+          "jpCharLength": 232
         },
         {
           "contentKey": "LST-044",
           "passageType": "announcement",
-          "jpCharLength": 227
+          "jpCharLength": 215
         },
         {
           "contentKey": "LST-045",
           "passageType": "dialogue",
-          "jpCharLength": 235
+          "jpCharLength": 221
         },
         {
           "contentKey": "LST-046",
           "passageType": "dialogue",
-          "jpCharLength": 238
+          "jpCharLength": 210
         },
         {
           "contentKey": "LST-047",
           "passageType": "dialogue",
-          "jpCharLength": 232
+          "jpCharLength": 228
         },
         {
           "contentKey": "LST-048",
           "passageType": "dialogue",
-          "jpCharLength": 237
+          "jpCharLength": 221
         },
         {
           "contentKey": "LST-049",
           "passageType": "dialogue",
-          "jpCharLength": 239
+          "jpCharLength": 220
         },
         {
           "contentKey": "LST-050",
           "passageType": "dialogue",
-          "jpCharLength": 242
+          "jpCharLength": 224
         },
         {
           "contentKey": "LST-051",
@@ -853,12 +853,12 @@
         {
           "contentKey": "LST-053",
           "passageType": "announcement",
-          "jpCharLength": 232
+          "jpCharLength": 223
         },
         {
           "contentKey": "LST-054",
           "passageType": "announcement",
-          "jpCharLength": 246
+          "jpCharLength": 235
         },
         {
           "contentKey": "LST-055",
@@ -868,7 +868,7 @@
         {
           "contentKey": "LST-056",
           "passageType": "dialogue",
-          "jpCharLength": 250
+          "jpCharLength": 226
         }
       ]
     }
@@ -876,8 +876,8 @@
   "audio": {
     "method": "Parsed MPEG Layer III frame headers directly in Node (no ffprobe): skip ID3v2 if present, validate frame sync/version/layer/bitrate/sample-rate, frameLen = 144*bitrate/sampleRate (MPEG-1) or 72*bitrate/sampleRate (MPEG-2/2.5), duration += samplesPerFrame/sampleRate (1152 or 576). All valid frames counted, including the first (LAME/Xing) frame.",
     "fileCount": 56,
-    "totalBytes": 10372176,
-    "totalSeconds": 1728.696,
+    "totalBytes": 10113264,
+    "totalSeconds": 1685.544,
     "manifestEntryCount": 56,
     "manifestCheck": {
       "missingInManifest": [],
@@ -896,7 +896,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "0cbc08ff1ae4af544e8f7cf7cf18f07383455f87085c2bbc5adbc40319ca7077"
+        "sha256": "bc12cf4d3463e6ef2ccbe9060bd282dbbf0ef3ad7ac73eb72737d98e58cb2e4c"
       },
       {
         "file": "LST-002.mp3",
@@ -907,7 +907,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "3bd1d5bc25348f8ba1fe1140f184bfe42f63563e5007eae29d03b64f179f85da"
+        "sha256": "bc3d441a28ccff3398f260a1ed6ef7e94ea94e40787ab49021fc9367437a38e8"
       },
       {
         "file": "LST-003.mp3",
@@ -918,7 +918,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "fc174d410e69bffe4f4e1681352964cb01d6c20a013e14f3568f977fba364558"
+        "sha256": "0c8167a695fe85f66ab81e2fa652992800d59e0b864f4e334cd5c5fdb359bb9c"
       },
       {
         "file": "LST-004.mp3",
@@ -929,7 +929,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "a03fed6188317b9325060d73620b23d0515524fd19810cdad5517837c1c2c2c0"
+        "sha256": "d9ecc997f12426e613227820799264ce8605933b99a0305293b921bc4faf329a"
       },
       {
         "file": "LST-005.mp3",
@@ -940,18 +940,18 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "24b9fa2df6caa5e37c0cd7f836ecd1c96c5697130404a56930b228decd9b14ef"
+        "sha256": "cda57f840d03aabe480356b0eb3da538e552ee86b029415703838d455dc7c7c5"
       },
       {
         "file": "LST-006.mp3",
         "contentKey": "LST-006",
-        "bytes": 78048,
-        "frames": 542,
-        "seconds": 13.008,
+        "bytes": 76464,
+        "frames": 531,
+        "seconds": 12.744,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "707ac144f09140638db7763a59d9a14eb89fd936c2cd4902d0ee26136c72be67"
+        "sha256": "19102f095e0c8c562e58a4eecd01770dced13f5c02fead9c12cd4cca2ac37018"
       },
       {
         "file": "LST-007.mp3",
@@ -962,7 +962,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "4d0eccff9429f97ca6a73ecd9c5d58dcea570bfbaf6183ae2352378df5bd1d48"
+        "sha256": "adcc6efbd4df794fdb451fd77b188ffc0d86a4481df94ffcacc236ac3e139d44"
       },
       {
         "file": "LST-008.mp3",
@@ -973,7 +973,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "2fc0c9263ff1b5d6a3dd1156aa87dc732c39e2640875f617a214ec4daad54b78"
+        "sha256": "260da2160aa44ebd1e0e962158e979f426aaab55ef3d53f57b3ee50c9a446724"
       },
       {
         "file": "LST-009.mp3",
@@ -984,7 +984,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "a9ddc52454e718bc15541f061f15419dc2f3b0761ac8b2f7f249555365f9cb4e"
+        "sha256": "1a8afbbfab55933af8546b303528bdec19a7b507e04169fa675555c7048a4dc5"
       },
       {
         "file": "LST-010.mp3",
@@ -995,7 +995,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "16d5521a6ee07c30b7dffa4f11d5baf6a8e57c16df615f6a30ab6a7238e3eeac"
+        "sha256": "634da1ca2d8b3f131db070a99e25c203b1c31ade74dbca82acc2178898c36a70"
       },
       {
         "file": "LST-011.mp3",
@@ -1006,7 +1006,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "089778a0b3ae6da9e061d3724388a49fe960200072430f7ee91d9d56f5057ef2"
+        "sha256": "758a946d3e972a1f24084d033527a69d1855c72d29a399e6e63b949eb7430cd7"
       },
       {
         "file": "LST-012.mp3",
@@ -1017,7 +1017,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "946c44cfafbf646c63deefdccabdb8c4d55f737cc125aa70c55a31da269eda78"
+        "sha256": "5e3de3e0e4ccda2b4045e700f519aace56dcba43bb987d0676eb2a735d3c6cc8"
       },
       {
         "file": "LST-013.mp3",
@@ -1028,7 +1028,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "03a4b08119615990890acca645491f4c67b85f7d2934f060ce901f1b5225dc62"
+        "sha256": "1333f6b0caef9f46e85633093af3125967dfe1deb6892a7eded24938a58f3dd5"
       },
       {
         "file": "LST-014.mp3",
@@ -1039,7 +1039,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "58e25eb2f640c3428e4b221a36dc21690f3863a63b6925ff011c3e4b0c0eb4ea"
+        "sha256": "262227bcfb47fd73aec5e3d723439963dbe7d2f5aca8decab2d3e2cc3fc18a3c"
       },
       {
         "file": "LST-015.mp3",
@@ -1050,7 +1050,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "b83047e36744aae6f62e6403e0f42af4a032f1d199d9a87e3dda69ef7dbfd2cf"
+        "sha256": "43158a173c4bc633b99ff2d6603a901597ace2d2799cb88a094d21f15e2ca90f"
       },
       {
         "file": "LST-016.mp3",
@@ -1061,7 +1061,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "b0cec7d184f3d03d27ae4c5ceaa5ce1d92b7044d8715da766eea9d58357561cf"
+        "sha256": "7b8176488dc6a28989796e2bab785fd582995dd1888927fb7f80825bc297b223"
       },
       {
         "file": "LST-017.mp3",
@@ -1072,7 +1072,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "46ec9ebc5448185ad826606e6b87c28e886a4d31b59f5b46c8639c9985ea049d"
+        "sha256": "c9dc86bc4db5f15ba2b93dc4b82644e6fa0e457813b16c62b99d9565cf84fb4a"
       },
       {
         "file": "LST-018.mp3",
@@ -1083,7 +1083,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "ce89488eb658da6bfb36233f8bf8358ae11f824c48267606aff1d9b595cc9456"
+        "sha256": "59e6a539651eb3cb6716f183e6711860713f25726ac89f24bb8b6f002862ae66"
       },
       {
         "file": "LST-019.mp3",
@@ -1094,18 +1094,18 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "70d6044790e906001bb8d892a573e866b80958f5382a7a92fd8cbf39dce94d05"
+        "sha256": "d2b8c2383670c79a82cd8142a8d833f0d8575ec09a56beb1026c01dcddb82488"
       },
       {
         "file": "LST-020.mp3",
         "contentKey": "LST-020",
-        "bytes": 98208,
-        "frames": 682,
-        "seconds": 16.368,
+        "bytes": 88704,
+        "frames": 616,
+        "seconds": 14.784,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "df9a5a120429779611e18c139e8eae594eef36d6bf10200482a422f10f7a8ee3"
+        "sha256": "394c5038bbb56d8dde855abbfe72a1ab9cb2f631a578840f220c0d584958bf57"
       },
       {
         "file": "LST-021.mp3",
@@ -1116,7 +1116,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "6505f903e5bf474c9d9abfc221502105f1a86be4454488c003b166d2d2d38542"
+        "sha256": "62e7ba0fc193b39d5dbca47f8bf3133c26e27887ca081b266e3477f945905943"
       },
       {
         "file": "LST-022.mp3",
@@ -1127,7 +1127,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "2c1756ea2367eaa6f49729842f5e1984fae20a0df465f7a0bd97fc607f39f654"
+        "sha256": "3f651d748d0c4c39cdf2c4ecaeef149b3a1c236631716b6efc7619a5cc9fa283"
       },
       {
         "file": "LST-023.mp3",
@@ -1138,7 +1138,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "148600231eaf5de2b5ecf6ad48b450cab569adc77dd6f679c5af206402a8f3d3"
+        "sha256": "e8ad13643d1c334c5fb5b18e6875b00dc26d995cfbca29c0de78c9ae03327e62"
       },
       {
         "file": "LST-024.mp3",
@@ -1149,7 +1149,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "2e4cbd2d6e4a3a8abec0289684dfbc3967b9eec0b2a49d2c8981b9ac3463ac5f"
+        "sha256": "750c7351576d043d8eb8a905a36b08d26104894fbd3796d0a2cf865806147c05"
       },
       {
         "file": "LST-025.mp3",
@@ -1160,7 +1160,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "14a42d30df23369a0bb259949bf4e00c47f8e81866caf694d7e41311ca4fceea"
+        "sha256": "84b3712124d0c5ed6f9a8c432f18c10bd787b4e756f54a763964d0849ce40cf3"
       },
       {
         "file": "LST-026.mp3",
@@ -1171,7 +1171,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "b917827ac8eece4ea239e9ddf4d88f82f6454fddffbfbb05d92713c2133e93d5"
+        "sha256": "3e53a1ed0d5b72a8d53479fb459ea1298f434a450ca1a5e1b6ba21a5c95ea4f9"
       },
       {
         "file": "LST-027.mp3",
@@ -1182,128 +1182,128 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "4bec007d65bed4e74eea3e1b98f97a238131469967da7b1b0486555e258db336"
+        "sha256": "61759759ea984019813ced7623036b5524deeed7af46aad827f308b2a7b99137"
       },
       {
         "file": "LST-028.mp3",
         "contentKey": "LST-028",
-        "bytes": 313920,
-        "frames": 2180,
-        "seconds": 52.32,
+        "bytes": 291168,
+        "frames": 2022,
+        "seconds": 48.528,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "ae4512aa2e94624cc70dd83f434fa7a2931562c532cdaeca6346883291984e66"
+        "sha256": "b90050e705d3c26b73e5e578b82c467424921e8ba1d89393915b01380b596ca5"
       },
       {
         "file": "LST-029.mp3",
         "contentKey": "LST-029",
-        "bytes": 282672,
-        "frames": 1963,
-        "seconds": 47.112,
+        "bytes": 277776,
+        "frames": 1929,
+        "seconds": 46.296,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "04ff5a2a75233fe1a74245b8eefd834171afc00f12c8f5279310099380175d17"
+        "sha256": "92d7cff4443a3fc4bdd08b42d26700982242021a21c7f87bcf9d0cfbd0470b75"
       },
       {
         "file": "LST-030.mp3",
         "contentKey": "LST-030",
-        "bytes": 287712,
-        "frames": 1998,
-        "seconds": 47.952,
+        "bytes": 286416,
+        "frames": 1989,
+        "seconds": 47.736,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "7a68407f87dfd831ed8356fd497f8adc2479a4f7c58082a48cc47fa572bdd034"
+        "sha256": "2f22a28fe9da515cc5533d394fa9ff94052449df2292fbb1ffc2acd6a1b52ad5"
       },
       {
         "file": "LST-031.mp3",
         "contentKey": "LST-031",
-        "bytes": 306144,
-        "frames": 2126,
-        "seconds": 51.024,
+        "bytes": 301536,
+        "frames": 2094,
+        "seconds": 50.256,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "81d26953912abf88fcc27271ac4d020b49f1d4a56f59ad3d3f0ca02079323168"
+        "sha256": "002e4363b4c21ff7a60bc7634b09bd44438c249c4c4a01d2f36c962faf2dfb14"
       },
       {
         "file": "LST-032.mp3",
         "contentKey": "LST-032",
-        "bytes": 342288,
-        "frames": 2377,
-        "seconds": 57.048,
+        "bytes": 336528,
+        "frames": 2337,
+        "seconds": 56.088,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "2b5e25befe915828093e7fa5be026be3569dcc029ae295b038f6a841514e75d9"
+        "sha256": "e9ddab9859cc2fe6bf4929bd567e196b3cc8c6b35e2ab438990654c6a96479ab"
       },
       {
         "file": "LST-033.mp3",
         "contentKey": "LST-033",
-        "bytes": 339408,
-        "frames": 2357,
-        "seconds": 56.568,
+        "bytes": 355248,
+        "frames": 2467,
+        "seconds": 59.208,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "97401cb8b49f3640dcfab057163cd5b279da62f603ce51e76fcd272b4ee54fe0"
+        "sha256": "cdaf14765654a9429a25d818116b728b4029ab956bccc365833e82fa358fba93"
       },
       {
         "file": "LST-034.mp3",
         "contentKey": "LST-034",
-        "bytes": 341424,
-        "frames": 2371,
-        "seconds": 56.904,
+        "bytes": 334368,
+        "frames": 2322,
+        "seconds": 55.728,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "b4884f838d8c5a1501771f9facefe1caef0c5c25dd180ed002042516148b69ec"
+        "sha256": "cf1f7e314eb4cc187bcea2304e44c7ea7bf1685c253d9b999348c645e706741b"
       },
       {
         "file": "LST-035.mp3",
         "contentKey": "LST-035",
-        "bytes": 351504,
-        "frames": 2441,
-        "seconds": 58.584,
+        "bytes": 346176,
+        "frames": 2404,
+        "seconds": 57.696,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "f02e63cd3442cd8ee6b60e9a6371006195bf3440029d7f90ce8b5b8e635fcae2"
+        "sha256": "5411e9c668d402b6f12cf0bc53dfda4c9b3955b24ebe17202c1a3b59aa8f5b68"
       },
       {
         "file": "LST-036.mp3",
         "contentKey": "LST-036",
-        "bytes": 335088,
-        "frames": 2327,
-        "seconds": 55.848,
+        "bytes": 303552,
+        "frames": 2108,
+        "seconds": 50.592,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "72f8a0a662be931cdf21f4fad9be457383c7acdafb38ae82676b5d0420bc76fb"
+        "sha256": "b04063a003dfa5602745ae9a8d6c489b6f97e59a5008521d8905552096180da7"
       },
       {
         "file": "LST-037.mp3",
         "contentKey": "LST-037",
-        "bytes": 327024,
-        "frames": 2271,
-        "seconds": 54.504,
+        "bytes": 318240,
+        "frames": 2210,
+        "seconds": 53.04,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "e044eff6a78deceaf933258979e5688daf417b9ca28d1a984f796b4a024a5ac3"
+        "sha256": "c8e26093d349b7bbfce66bcdfe44676a6533f1ce13d9442c93e1054e9a9ce4ed"
       },
       {
         "file": "LST-038.mp3",
         "contentKey": "LST-038",
-        "bytes": 331632,
-        "frames": 2303,
-        "seconds": 55.272,
+        "bytes": 353232,
+        "frames": 2453,
+        "seconds": 58.872,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "391c902365e2be435a7772d8ba4dcf75f6167f89b3405cce47dab627ab6fb3dd"
+        "sha256": "6280a0a5c4871e512a8c899c5ded32c603b64ecdd24ec3b9704ea8ef84c874af"
       },
       {
         "file": "LST-039.mp3",
@@ -1314,7 +1314,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "de227f7604f1b5057ab6ae901f1d0e1577142f3254b2f9e7980ac4dc64a2e0b1"
+        "sha256": "80e02ce9b1a56cf764921009aaf8959b23ff7b9623205fae547ef5854e69ba87"
       },
       {
         "file": "LST-040.mp3",
@@ -1325,117 +1325,117 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "57e26b96d84b555874e900caf051be11c92f7faeb9c4fa7035a593db5b4b444a"
+        "sha256": "7bec6593e1b615b204c86473c74a95ee99f61f2d9672dd5b73eb82d726501131"
       },
       {
         "file": "LST-041.mp3",
         "contentKey": "LST-041",
-        "bytes": 313632,
-        "frames": 2178,
-        "seconds": 52.272,
+        "bytes": 297936,
+        "frames": 2069,
+        "seconds": 49.656,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "05073217cfe999e2bc22cce3ce461e204ba4045ab06400facc6e1996ea05589a"
+        "sha256": "515a4c65e2a09508f066d8009c6e590b5585f48149115427862f55d36f810037"
       },
       {
         "file": "LST-042.mp3",
         "contentKey": "LST-042",
-        "bytes": 312336,
-        "frames": 2169,
-        "seconds": 52.056,
+        "bytes": 291024,
+        "frames": 2021,
+        "seconds": 48.504,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "245b4e971325d728f8d9f88425b2bc5f8d2eff902d5374301d1fd193cffe215a"
+        "sha256": "8589d18bba0d3f4d269e59be45390965436f33298fdba45800bae051e58ec21d"
       },
       {
         "file": "LST-043.mp3",
         "contentKey": "LST-043",
-        "bytes": 272736,
-        "frames": 1894,
-        "seconds": 45.456,
+        "bytes": 285408,
+        "frames": 1982,
+        "seconds": 47.568,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "2152408de227615de3451c2a70c5a2942835400819ed373ed322dffbdcc94853"
+        "sha256": "e78f53072631078beb21fa721fa7bc6cd82dfabfafc90b05599f242f50c183a4"
       },
       {
         "file": "LST-044.mp3",
         "contentKey": "LST-044",
-        "bytes": 299952,
-        "frames": 2083,
-        "seconds": 49.992,
+        "bytes": 282816,
+        "frames": 1964,
+        "seconds": 47.136,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "f19b1a3fdce935ff64f8013932be9b59bc2481a64c70cb3628e350cc678ce6b1"
+        "sha256": "9bb994cb0624a45dafa726e4b8ca0981aaa0423be5f2cda0dfcfee17b3418144"
       },
       {
         "file": "LST-045.mp3",
         "contentKey": "LST-045",
-        "bytes": 308736,
-        "frames": 2144,
-        "seconds": 51.456,
+        "bytes": 294768,
+        "frames": 2047,
+        "seconds": 49.128,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "df0b9e9fa22283191acfc798d868f7873db1197145e48140120ef1836e5a67d8"
+        "sha256": "95b0fda74877c49326c4e7871e56aa9fec9a8c42a31035bdeca89445dbc320d1"
       },
       {
         "file": "LST-046.mp3",
         "contentKey": "LST-046",
-        "bytes": 326016,
-        "frames": 2264,
-        "seconds": 54.336,
+        "bytes": 292032,
+        "frames": 2028,
+        "seconds": 48.672,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "f3f20b9c762f44b7eee9384a1cdc5f42747dcc44324e7532540e21e045d6a262"
+        "sha256": "01cb4e5d9aa20c35a112f6e41f15a5b45b0cf7cdc59735b71863f2a616e28f54"
       },
       {
         "file": "LST-047.mp3",
         "contentKey": "LST-047",
-        "bytes": 330768,
-        "frames": 2297,
-        "seconds": 55.128,
+        "bytes": 330912,
+        "frames": 2298,
+        "seconds": 55.152,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "b57c0850b70c7a89f7c64c2431b4e1c0d4e9511eb74fc0929a1de1d0493dc9da"
+        "sha256": "2abaa8aef24da3f8b4f924d17a53bf458fad5ee4950f60e3ded26ad70fb9a34a"
       },
       {
         "file": "LST-048.mp3",
         "contentKey": "LST-048",
-        "bytes": 337248,
-        "frames": 2342,
-        "seconds": 56.208,
+        "bytes": 324720,
+        "frames": 2255,
+        "seconds": 54.12,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "a8276c1364bae97fb48c3103f682204ce7e63f42bdf5c76e0d5e2520af74d06d"
+        "sha256": "1b0dd9148ad510ca33eabc4bb171b1610164177d21144aab9eef252ddd88e749"
       },
       {
         "file": "LST-049.mp3",
         "contentKey": "LST-049",
-        "bytes": 324144,
-        "frames": 2251,
-        "seconds": 54.024,
+        "bytes": 307152,
+        "frames": 2133,
+        "seconds": 51.192,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "92d2fa0310e5b0edd86b35e91df2684422830042a14a89d81e0254472f1f1dfb"
+        "sha256": "e9d42df5790ce01bf5bbebacd53c82607b5fea049f3d521fdb5200f1bb6ad94f"
       },
       {
         "file": "LST-050.mp3",
         "contentKey": "LST-050",
-        "bytes": 354384,
-        "frames": 2461,
-        "seconds": 59.064,
+        "bytes": 325728,
+        "frames": 2262,
+        "seconds": 54.288,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "3361854e5a8a01c479bbb3ae41e3678407ce07ddcb3aba858b3d1940d416bbaf"
+        "sha256": "b13d63fdfe9a86d71b2a5f736b4e3b30c106f0e7b7643a7692095f0e02754abd"
       },
       {
         "file": "LST-051.mp3",
@@ -1446,7 +1446,7 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "5d9e8aa8459bdd9015ba2ce101fca4a672f77beed0e3f3884734631ad488829c"
+        "sha256": "03272adcd8074fcfd7fd3c21425cfeaadc9e811fddc81893a130dcb3480c1c1c"
       },
       {
         "file": "LST-052.mp3",
@@ -1457,51 +1457,51 @@
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "7f2f1fe63860e9d72fe78610107e5f38765655d2904aadd717e1ca56efa40d0e"
+        "sha256": "f2eb34633ee2449817c6f6507427f32ffc0690527c85602ee9e387885f7d95fb"
       },
       {
         "file": "LST-053.mp3",
         "contentKey": "LST-053",
-        "bytes": 301536,
-        "frames": 2094,
-        "seconds": 50.256,
+        "bytes": 294480,
+        "frames": 2045,
+        "seconds": 49.08,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "39a489f19a3105a330d8358e593e1b1488a94474f10e79f23325c51152a0df9e"
+        "sha256": "423f3d8e6eb34ebd4a20e337dc8f56468041880c7bc374bcaca1ac81041f6072"
       },
       {
         "file": "LST-054.mp3",
         "contentKey": "LST-054",
-        "bytes": 318960,
-        "frames": 2215,
-        "seconds": 53.16,
+        "bytes": 307152,
+        "frames": 2133,
+        "seconds": 51.192,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "d8ea13aaf942de53bff92d9e8c73af360fc051a555b69b0a0897212d5eb3035a"
+        "sha256": "26c0294122cff75dd832bb9e42a3a80f292bcdf054ea28d0d75d4627873d82aa"
       },
       {
         "file": "LST-055.mp3",
         "contentKey": "LST-055",
-        "bytes": 337680,
-        "frames": 2345,
-        "seconds": 56.28,
+        "bytes": 336672,
+        "frames": 2338,
+        "seconds": 56.112,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "a60badd01fbcbc467cd163683d2bfb1e218a0e90d0025744c7da978ef5045c6d"
+        "sha256": "acd00d1ea9259214f3b46b3653334891c4c8409c0adfd54e7852ab3d4c88910a"
       },
       {
         "file": "LST-056.mp3",
         "contentKey": "LST-056",
-        "bytes": 341136,
-        "frames": 2369,
-        "seconds": 56.856,
+        "bytes": 315216,
+        "frames": 2189,
+        "seconds": 52.536,
         "bitrateKbps": 48,
         "sampleRateHz": 24000,
         "mpegVersion": "MPEG-2",
-        "sha256": "0a044f8e843864106be46e109d1df3b50c04961200641d4d44bd81b9874c90f6"
+        "sha256": "b88c2bf1b537bd1925cdd026ed9025b7e89308b4b4af48b43bac4e38e0a734ab"
       }
     ],
     "listeningScriptsWithAudioPath": 56,
@@ -1547,7 +1547,7 @@
         "passageType": "words",
         "jpCharLength": 56,
         "audioFile": "LST-006.mp3",
-        "audioSeconds": 13.008
+        "audioSeconds": 12.744
       },
       {
         "contentKey": "LST-007",
@@ -1643,9 +1643,9 @@
       {
         "contentKey": "LST-020",
         "passageType": "announcement",
-        "jpCharLength": 68,
+        "jpCharLength": 61,
         "audioFile": "LST-020.mp3",
-        "audioSeconds": 16.368
+        "audioSeconds": 14.784
       },
       {
         "contentKey": "LST-021",
@@ -1699,79 +1699,79 @@
       {
         "contentKey": "LST-028",
         "passageType": "announcement",
-        "jpCharLength": 244,
+        "jpCharLength": 229,
         "audioFile": "LST-028.mp3",
-        "audioSeconds": 52.32
+        "audioSeconds": 48.528
       },
       {
         "contentKey": "LST-029",
         "passageType": "announcement",
-        "jpCharLength": 233,
+        "jpCharLength": 221,
         "audioFile": "LST-029.mp3",
-        "audioSeconds": 47.112
+        "audioSeconds": 46.296
       },
       {
         "contentKey": "LST-030",
         "passageType": "announcement",
-        "jpCharLength": 232,
+        "jpCharLength": 231,
         "audioFile": "LST-030.mp3",
-        "audioSeconds": 47.952
+        "audioSeconds": 47.736
       },
       {
         "contentKey": "LST-031",
         "passageType": "announcement",
-        "jpCharLength": 238,
+        "jpCharLength": 227,
         "audioFile": "LST-031.mp3",
-        "audioSeconds": 51.024
+        "audioSeconds": 50.256
       },
       {
         "contentKey": "LST-032",
         "passageType": "dialogue",
-        "jpCharLength": 242,
+        "jpCharLength": 229,
         "audioFile": "LST-032.mp3",
-        "audioSeconds": 57.048
+        "audioSeconds": 56.088
       },
       {
         "contentKey": "LST-033",
         "passageType": "dialogue",
-        "jpCharLength": 238,
+        "jpCharLength": 241,
         "audioFile": "LST-033.mp3",
-        "audioSeconds": 56.568
+        "audioSeconds": 59.208
       },
       {
         "contentKey": "LST-034",
         "passageType": "dialogue",
-        "jpCharLength": 237,
+        "jpCharLength": 235,
         "audioFile": "LST-034.mp3",
-        "audioSeconds": 56.904
+        "audioSeconds": 55.728
       },
       {
         "contentKey": "LST-035",
         "passageType": "dialogue",
-        "jpCharLength": 240,
+        "jpCharLength": 235,
         "audioFile": "LST-035.mp3",
-        "audioSeconds": 58.584
+        "audioSeconds": 57.696
       },
       {
         "contentKey": "LST-036",
         "passageType": "dialogue",
-        "jpCharLength": 237,
+        "jpCharLength": 216,
         "audioFile": "LST-036.mp3",
-        "audioSeconds": 55.848
+        "audioSeconds": 50.592
       },
       {
         "contentKey": "LST-037",
         "passageType": "dialogue",
-        "jpCharLength": 246,
+        "jpCharLength": 236,
         "audioFile": "LST-037.mp3",
-        "audioSeconds": 54.504
+        "audioSeconds": 53.04
       },
       {
         "contentKey": "LST-038",
         "passageType": "dialogue",
-        "jpCharLength": 241,
+        "jpCharLength": 251,
         "audioFile": "LST-038.mp3",
-        "audioSeconds": 55.272
+        "audioSeconds": 58.872
       },
       {
         "contentKey": "LST-039",
@@ -1790,72 +1790,72 @@
       {
         "contentKey": "LST-041",
         "passageType": "announcement",
-        "jpCharLength": 233,
+        "jpCharLength": 217,
         "audioFile": "LST-041.mp3",
-        "audioSeconds": 52.272
+        "audioSeconds": 49.656
       },
       {
         "contentKey": "LST-042",
         "passageType": "announcement",
-        "jpCharLength": 231,
+        "jpCharLength": 213,
         "audioFile": "LST-042.mp3",
-        "audioSeconds": 52.056
+        "audioSeconds": 48.504
       },
       {
         "contentKey": "LST-043",
         "passageType": "announcement",
-        "jpCharLength": 226,
+        "jpCharLength": 232,
         "audioFile": "LST-043.mp3",
-        "audioSeconds": 45.456
+        "audioSeconds": 47.568
       },
       {
         "contentKey": "LST-044",
         "passageType": "announcement",
-        "jpCharLength": 227,
+        "jpCharLength": 215,
         "audioFile": "LST-044.mp3",
-        "audioSeconds": 49.992
+        "audioSeconds": 47.136
       },
       {
         "contentKey": "LST-045",
         "passageType": "dialogue",
-        "jpCharLength": 235,
+        "jpCharLength": 221,
         "audioFile": "LST-045.mp3",
-        "audioSeconds": 51.456
+        "audioSeconds": 49.128
       },
       {
         "contentKey": "LST-046",
         "passageType": "dialogue",
-        "jpCharLength": 238,
+        "jpCharLength": 210,
         "audioFile": "LST-046.mp3",
-        "audioSeconds": 54.336
+        "audioSeconds": 48.672
       },
       {
         "contentKey": "LST-047",
         "passageType": "dialogue",
-        "jpCharLength": 232,
+        "jpCharLength": 228,
         "audioFile": "LST-047.mp3",
-        "audioSeconds": 55.128
+        "audioSeconds": 55.152
       },
       {
         "contentKey": "LST-048",
         "passageType": "dialogue",
-        "jpCharLength": 237,
+        "jpCharLength": 221,
         "audioFile": "LST-048.mp3",
-        "audioSeconds": 56.208
+        "audioSeconds": 54.12
       },
       {
         "contentKey": "LST-049",
         "passageType": "dialogue",
-        "jpCharLength": 239,
+        "jpCharLength": 220,
         "audioFile": "LST-049.mp3",
-        "audioSeconds": 54.024
+        "audioSeconds": 51.192
       },
       {
         "contentKey": "LST-050",
         "passageType": "dialogue",
-        "jpCharLength": 242,
+        "jpCharLength": 224,
         "audioFile": "LST-050.mp3",
-        "audioSeconds": 59.064
+        "audioSeconds": 54.288
       },
       {
         "contentKey": "LST-051",
@@ -1874,30 +1874,30 @@
       {
         "contentKey": "LST-053",
         "passageType": "announcement",
-        "jpCharLength": 232,
+        "jpCharLength": 223,
         "audioFile": "LST-053.mp3",
-        "audioSeconds": 50.256
+        "audioSeconds": 49.08
       },
       {
         "contentKey": "LST-054",
         "passageType": "announcement",
-        "jpCharLength": 246,
+        "jpCharLength": 235,
         "audioFile": "LST-054.mp3",
-        "audioSeconds": 53.16
+        "audioSeconds": 51.192
       },
       {
         "contentKey": "LST-055",
         "passageType": "dialogue",
         "jpCharLength": 237,
         "audioFile": "LST-055.mp3",
-        "audioSeconds": 56.28
+        "audioSeconds": 56.112
       },
       {
         "contentKey": "LST-056",
         "passageType": "dialogue",
-        "jpCharLength": 250,
+        "jpCharLength": 226,
         "audioFile": "LST-056.mp3",
-        "audioSeconds": 56.856
+        "audioSeconds": 52.536
       }
     ]
   },
@@ -2162,7 +2162,7 @@
       {
         "lessonId": "LES-KAN-002",
         "practiceContentKey": "PRAC-LES-KAN-002",
-        "practiceQuestionCount": 9,
+        "practiceQuestionCount": 12,
         "evaluationContentKey": "EVAL-LES-KAN-002",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2182,7 +2182,7 @@
       {
         "lessonId": "LES-KAN-004",
         "practiceContentKey": "PRAC-LES-KAN-004",
-        "practiceQuestionCount": 10,
+        "practiceQuestionCount": 16,
         "evaluationContentKey": "EVAL-LES-KAN-004",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2192,7 +2192,7 @@
       {
         "lessonId": "LES-KAN-005",
         "practiceContentKey": "PRAC-LES-KAN-005",
-        "practiceQuestionCount": 7,
+        "practiceQuestionCount": 10,
         "evaluationContentKey": "EVAL-LES-KAN-005",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2212,7 +2212,7 @@
       {
         "lessonId": "LES-KAN-007",
         "practiceContentKey": "PRAC-LES-KAN-007",
-        "practiceQuestionCount": 10,
+        "practiceQuestionCount": 28,
         "evaluationContentKey": "EVAL-LES-KAN-007",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2222,7 +2222,7 @@
       {
         "lessonId": "LES-KAN-008",
         "practiceContentKey": "PRAC-LES-KAN-008",
-        "practiceQuestionCount": 15,
+        "practiceQuestionCount": 30,
         "evaluationContentKey": "EVAL-LES-KAN-008",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2232,7 +2232,7 @@
       {
         "lessonId": "LES-KAN-009",
         "practiceContentKey": "PRAC-LES-KAN-009",
-        "practiceQuestionCount": 8,
+        "practiceQuestionCount": 11,
         "evaluationContentKey": "EVAL-LES-KAN-009",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2242,7 +2242,7 @@
       {
         "lessonId": "LES-KAN-010",
         "practiceContentKey": "PRAC-LES-KAN-010",
-        "practiceQuestionCount": 7,
+        "practiceQuestionCount": 13,
         "evaluationContentKey": "EVAL-LES-KAN-010",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2252,7 +2252,7 @@
       {
         "lessonId": "LES-KAN-011",
         "practiceContentKey": "PRAC-LES-KAN-011",
-        "practiceQuestionCount": 6,
+        "practiceQuestionCount": 12,
         "evaluationContentKey": "EVAL-LES-KAN-011",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2262,7 +2262,7 @@
       {
         "lessonId": "LES-KAN-012",
         "practiceContentKey": "PRAC-LES-KAN-012",
-        "practiceQuestionCount": 6,
+        "practiceQuestionCount": 15,
         "evaluationContentKey": "EVAL-LES-KAN-012",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2272,7 +2272,7 @@
       {
         "lessonId": "LES-KAN-013",
         "practiceContentKey": "PRAC-LES-KAN-013",
-        "practiceQuestionCount": 10,
+        "practiceQuestionCount": 25,
         "evaluationContentKey": "EVAL-LES-KAN-013",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2282,7 +2282,7 @@
       {
         "lessonId": "LES-KAN-014",
         "practiceContentKey": "PRAC-LES-KAN-014",
-        "practiceQuestionCount": 9,
+        "practiceQuestionCount": 24,
         "evaluationContentKey": "EVAL-LES-KAN-014",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2292,7 +2292,7 @@
       {
         "lessonId": "LES-KAN-015",
         "practiceContentKey": "PRAC-LES-KAN-015",
-        "practiceQuestionCount": 26,
+        "practiceQuestionCount": 32,
         "evaluationContentKey": "EVAL-LES-KAN-015",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2302,7 +2302,7 @@
       {
         "lessonId": "LES-KAN-016",
         "practiceContentKey": "PRAC-LES-KAN-016",
-        "practiceQuestionCount": 16,
+        "practiceQuestionCount": 25,
         "evaluationContentKey": "EVAL-LES-KAN-016",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2312,7 +2312,7 @@
       {
         "lessonId": "LES-KAN-017",
         "practiceContentKey": "PRAC-LES-KAN-017",
-        "practiceQuestionCount": 27,
+        "practiceQuestionCount": 30,
         "evaluationContentKey": "EVAL-LES-KAN-017",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2322,7 +2322,7 @@
       {
         "lessonId": "LES-KAN-018",
         "practiceContentKey": "PRAC-LES-KAN-018",
-        "practiceQuestionCount": 15,
+        "practiceQuestionCount": 21,
         "evaluationContentKey": "EVAL-LES-KAN-018",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -2342,7 +2342,7 @@
       {
         "lessonId": "LES-KAN-020",
         "practiceContentKey": "PRAC-LES-KAN-020",
-        "practiceQuestionCount": 16,
+        "practiceQuestionCount": 25,
         "evaluationContentKey": "EVAL-LES-KAN-020",
         "evaluationQuestionCount": 5,
         "overlapCount": 0,
@@ -3325,8 +3325,8 @@
         "onlyInTailContentKeys": []
       },
       "kanji": {
-        "linkedUniqueTargetCount": 135,
-        "onlyInTailCount": 30,
+        "linkedUniqueTargetCount": 179,
+        "onlyInTailCount": 38,
         "onlyInTailContentKeys": [
           "KAN-017",
           "KAN-018",
@@ -3357,7 +3357,15 @@
           "KAN-118",
           "KAN-123",
           "KAN-133",
-          "KAN-135"
+          "KAN-135",
+          "KAN-142",
+          "KAN-152",
+          "KAN-159",
+          "KAN-160",
+          "KAN-162",
+          "KAN-163",
+          "KAN-170",
+          "KAN-175"
         ]
       },
       "grammar": {
@@ -3369,7 +3377,7 @@
   },
   "vocabularyInScorableQuestionsHeuristic": {
     "method": "TEXTUAL HEURISTIC ONLY (not a target/use judgment): a vocabulary entry counts as \"mentioned\" when its word, kana, or kanjiForm (non-empty fields) appears as a substring in the JSON text of {prompt, options, correctAnswer, explanation} of any scorable question. Substring matching can count incidental distractor/context mentions and short words can match inside longer words; absence here only means no textual occurrence in scorable question text, not proof that the word is never assessed.",
-    "scorableQuestionsSearched": 2923,
+    "scorableQuestionsSearched": 3055,
     "vocabularyTotal": 1001,
     "notMentionedCount": 0,
     "notMentioned": []
@@ -3455,7 +3463,7 @@
             "RDG-050",
             "RDG-051"
           ],
-          "uniquePassageJpChars": 986,
+          "uniquePassageJpChars": 852,
           "audioSecondsUniquePassages": 0
         },
         {
@@ -3482,8 +3490,8 @@
             "LST-031",
             "LST-032"
           ],
-          "uniquePassageJpChars": 1189,
-          "audioSecondsUniquePassages": 255.456
+          "uniquePassageJpChars": 1137,
+          "audioSecondsUniquePassages": 248.904
         }
       ]
     },
@@ -3561,7 +3569,7 @@
             "RDG-056",
             "RDG-057"
           ],
-          "uniquePassageJpChars": 988,
+          "uniquePassageJpChars": 816,
           "audioSecondsUniquePassages": 0
         },
         {
@@ -3588,8 +3596,8 @@
             "LST-036",
             "LST-037"
           ],
-          "uniquePassageJpChars": 1198,
-          "audioSecondsUniquePassages": 282.408
+          "uniquePassageJpChars": 1163,
+          "audioSecondsUniquePassages": 276.264
         }
       ]
     },
@@ -3667,7 +3675,7 @@
             "RDG-062",
             "RDG-063"
           ],
-          "uniquePassageJpChars": 915,
+          "uniquePassageJpChars": 709,
           "audioSecondsUniquePassages": 0
         },
         {
@@ -3694,8 +3702,8 @@
             "LST-053",
             "LST-054"
           ],
-          "uniquePassageJpChars": 1183,
-          "audioSecondsUniquePassages": 263.016
+          "uniquePassageJpChars": 1139,
+          "audioSecondsUniquePassages": 257.304
         }
       ]
     },
@@ -3773,7 +3781,7 @@
             "RDG-068",
             "RDG-069"
           ],
-          "uniquePassageJpChars": 907,
+          "uniquePassageJpChars": 699,
           "audioSecondsUniquePassages": 0
         },
         {
@@ -3800,8 +3808,8 @@
             "LST-046",
             "LST-047"
           ],
-          "uniquePassageJpChars": 1158,
-          "audioSecondsUniquePassages": 256.368
+          "uniquePassageJpChars": 1106,
+          "audioSecondsUniquePassages": 247.656
         }
       ]
     },
@@ -3879,7 +3887,7 @@
             "RDG-074",
             "RDG-075"
           ],
-          "uniquePassageJpChars": 971,
+          "uniquePassageJpChars": 768,
           "audioSecondsUniquePassages": 0
         },
         {
@@ -3906,8 +3914,8 @@
             "LST-055",
             "LST-056"
           ],
-          "uniquePassageJpChars": 1205,
-          "audioSecondsUniquePassages": 282.432
+          "uniquePassageJpChars": 1128,
+          "audioSecondsUniquePassages": 268.248
         }
       ]
     }

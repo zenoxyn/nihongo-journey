@@ -3,7 +3,7 @@
   "unitId": "UNIT-048",
   "area": "kanji",
   "title": "Kanji: Tempat & arah",
-  "description": "Mempelajari 8 kanji kelompok tempat dan arah.",
+  "description": "Mempelajari 12 kanji kelompok tempat dan arah.",
   "sequence": 13,
   "levelCode": "L2",
   "pathPosition": 113,
@@ -146,13 +146,38 @@
             "ま"
           ],
           "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-151",
+          "char": "道",
+          "meaning_id": "jalan",
+          "onyomi": [
+            "ドウ",
+            "トウ"
+          ],
+          "kunyomi": [
+            "みち"
+          ],
+          "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-154",
+          "char": "館",
+          "meaning_id": "gedung / bangunan",
+          "onyomi": [
+            "カン"
+          ],
+          "kunyomi": [
+            "やかた"
+          ],
+          "stroke_count": 16
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Kanji arah mata angin: 北 (kita, utara), 南 (minami, selatan), 西 (nishi, barat), dan 東 (higashi, timur) yang bentuknya sudah dikenal. Kanji posisi relatif: 前 (mae, depan), 後 (ato/ushiro, belakang/sesudah), 左 (hidari, kiri), dan 右 (migi, kanan). 家 (ie/ya, rumah) adalah kata tempat dasar yang muncul dalam 家族 (kazoku, keluarga). Kanji posisi biasanya memakai bacaan kunyomi ketika berdiri sendiri, misalnya 左に駅があります (di sebelah kiri ada stasiun)."
+      "payload": "Kanji arah mata angin: 北 (kita, utara), 南 (minami, selatan), 西 (nishi, barat), dan 東 (higashi, timur) yang bentuknya sudah dikenal. Kanji posisi relatif: 前 (mae, depan), 後 (ato/ushiro, belakang/sesudah), 左 (hidari, kiri), dan 右 (migi, kanan). 家 (ie/ya, rumah) adalah kata tempat dasar yang muncul dalam 家族 (kazoku, keluarga). Kanji posisi biasanya memakai bacaan kunyomi ketika berdiri sendiri, misalnya 左に駅があります (di sebelah kiri ada stasiun). Kanji tempat tambahan: 道 (michi, jalan) dan 館 (kan, gedung)."
     },
     {
       "blockType": "examples",
@@ -239,6 +264,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-134"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-151"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-154"
     }
   ],
   "prerequisites": [],
@@ -246,5 +279,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "cedf31836a5ea8c7e37fee8c3f46e1f9b08241a5862776cb6e7ae08fe94388ce"
+  "contentHash": "ceac772e5e18421e5b7b1e40197c4faf714d4dd3506542cf8a38f7f4415e3322"
 }

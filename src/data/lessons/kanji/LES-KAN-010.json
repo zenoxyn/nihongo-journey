@@ -43,6 +43,28 @@
             "なん"
           ],
           "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-145",
+          "char": "曜",
+          "meaning_id": "hari (dalam seminggu)",
+          "onyomi": [
+            "ヨウ"
+          ],
+          "kunyomi": [],
+          "stroke_count": 18
+        },
+        {
+          "kanji_id": "KAN-179",
+          "char": "昨",
+          "meaning_id": "kemarin",
+          "onyomi": [
+            "サク"
+          ],
+          "kunyomi": [
+            "きのう"
+          ],
+          "stroke_count": 9
         }
       ]
     },
@@ -91,6 +113,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-033"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-145"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-179"
     }
   ],
   "prerequisites": [
@@ -100,5 +130,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "07be76747444da785c42a8c70acab7dbd5d65fabca3ac792ca4137349ac4c62c"
+  "contentHash": "80a55a7dca52815c9b89b205f89f954ef1a7b6e0320b97c49baf06a4bc951f2a"
 }

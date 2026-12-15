@@ -3,7 +3,7 @@
   "unitId": "UNIT-043",
   "area": "kanji",
   "title": "Kanji: Manusia dan keluarga",
-  "description": "Mempelajari 7 kanji kelompok manusia dan keluarga.",
+  "description": "Mempelajari 3 kanji kelompok manusia dan keluarga.",
   "sequence": 5,
   "levelCode": "L1",
   "pathPosition": 76,
@@ -45,13 +45,26 @@
             "こころ"
           ],
           "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-157",
+          "char": "病",
+          "meaning_id": "sakit / penyakit",
+          "onyomi": [
+            "ビョウ",
+            "ヘイ"
+          ],
+          "kunyomi": [
+            "や.む"
+          ],
+          "stroke_count": 10
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 7 kanji kelompok manusia dan keluarga. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 3 kanji kelompok manusia dan keluarga. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -93,6 +106,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-060"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-157"
     }
   ],
   "prerequisites": [
@@ -102,5 +119,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "6521a41ee9d2fca0e8226e113b41d7a80e61bdb33acd0e63d3bb01b310e2e307"
+  "contentHash": "cfc7862375be1e49827ec15e2cfc675689f2c6b87c31faa35e042fdc9acbdd24"
 }

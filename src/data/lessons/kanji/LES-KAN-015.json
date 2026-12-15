@@ -3,7 +3,7 @@
   "unitId": "UNIT-050",
   "area": "kanji",
   "title": "Kanji: Kata sifat dan benda umum (bagian 1)",
-  "description": "Mempelajari 5 kanji kelompok kata sifat dan benda umum.",
+  "description": "Mempelajari 15 kanji kelompok kata sifat dan benda umum.",
   "sequence": 15,
   "levelCode": "L2",
   "pathPosition": 120,
@@ -174,13 +174,38 @@
             "くるま"
           ],
           "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-142",
+          "char": "安",
+          "meaning_id": "aman / tenang / murah",
+          "onyomi": [
+            "アン"
+          ],
+          "kunyomi": [
+            "やす.い"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-162",
+          "char": "物",
+          "meaning_id": "benda / barang",
+          "onyomi": [
+            "ブツ",
+            "モツ"
+          ],
+          "kunyomi": [
+            "もの"
+          ],
+          "stroke_count": 8
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 5 kanji kelompok kata sifat dan benda umum. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 15 kanji kelompok kata sifat dan benda umum. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -266,6 +291,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-099"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-142"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-162"
     }
   ],
   "prerequisites": [
@@ -275,5 +308,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "ebf3929e166d50cb285f26c82f49a4f8c3c3c8a4fb074dd280499213fb4c709d"
+  "contentHash": "3e8996b56073b96bc262e21c422fa99925f2dc05054d17ac1d4389df9bfdce02"
 }

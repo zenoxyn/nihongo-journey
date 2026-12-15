@@ -3,7 +3,7 @@
   "unitId": "UNIT-049",
   "area": "kanji",
   "title": "Kanji: Kata kerja & sekolah",
-  "description": "Mempelajari 10 kanji kelompok kata kerja dan sekolah.",
+  "description": "Mempelajari 17 kanji kelompok kata kerja dan sekolah.",
   "sequence": 15,
   "levelCode": "L2",
   "pathPosition": 119,
@@ -191,13 +191,52 @@
             "あそ.ばす"
           ],
           "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-160",
+          "char": "事",
+          "meaning_id": "hal / perkara",
+          "onyomi": [
+            "ジ",
+            "ズ"
+          ],
+          "kunyomi": [
+            "こと"
+          ],
+          "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-163",
+          "char": "話",
+          "meaning_id": "berbicara / cerita",
+          "onyomi": [
+            "ワ",
+            "ケイ"
+          ],
+          "kunyomi": [
+            "はな.す",
+            "はなし"
+          ],
+          "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-170",
+          "char": "使",
+          "meaning_id": "memakai / menggunakan",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "つか.う"
+          ],
+          "stroke_count": 8
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Kanji kata kerja harian memakai bacaan kunyomi dengan okurigana: 見 (mi.ru, melihat), 言 (i.u, berkata), 買 (ka.u, membeli), 作 (tsuku.ru, membuat), 帰 (kae.ru, pulang), 読 (yo.mu, membaca), dan 書 (ka.ku, menulis). Titik pada kunyomi menandai awal okurigana. Kanji sekolah memakai onyomi dalam kata majemuk: 学 (gaku, ilmu/belajar), 校 (kō, sekolah), dan 語 (go, bahasa) — gabungannya membentuk kata penting seperti 学校 (gakkō), 学生 (gakusei), dan 日本語 (nihongo)."
+      "payload": "Kanji kata kerja harian memakai bacaan kunyomi dengan okurigana: 見 (mi.ru, melihat), 言 (i.u, berkata), 買 (ka.u, membeli), 作 (tsuku.ru, membuat), 帰 (kae.ru, pulang), 読 (yo.mu, membaca), dan 書 (ka.ku, menulis). Titik pada kunyomi menandai awal okurigana. Kanji sekolah memakai onyomi dalam kata majemuk: 学 (gaku, ilmu/belajar), 校 (kō, sekolah), dan 語 (go, bahasa) — gabungannya membentuk kata penting seperti 学校 (gakkō), 学生 (gakusei), dan 日本語 (nihongo). Kanji sekolah tambahan: 事 (ji, hal), 話 (hanasu, berbicara), dan 使 (tsukau, memakai)."
     },
     {
       "blockType": "examples",
@@ -301,6 +340,18 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-078"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-160"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-163"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-170"
     }
   ],
   "prerequisites": [],
@@ -308,5 +359,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "c0fd2e2acad127284e44920f82958bf2b645cf615e96b45f36dbf71f15c63b1d"
+  "contentHash": "658d654a0ff604330bafa73f7fc893815c8a5dc8bf753f7df91ba0435c52afe5"
 }

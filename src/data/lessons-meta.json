@@ -4099,7 +4099,7 @@
     "unitId": "UNIT-041",
     "area": "kanji",
     "title": "Kanji: Angka dan satuan (bagian 1)",
-    "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
+    "description": "Mempelajari 5 kanji kelompok angka dan satuan.",
     "sequence": 1,
     "levelCode": "L1",
     "pathPosition": 57,
@@ -4722,7 +4722,7 @@
     "unitId": "UNIT-041",
     "area": "kanji",
     "title": "Kanji: Angka dan satuan (bagian 2)",
-    "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
+    "description": "Mempelajari 4 kanji kelompok angka dan satuan.",
     "sequence": 2,
     "levelCode": "L1",
     "pathPosition": 63,
@@ -4740,6 +4740,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-023"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-146"
       }
     ],
     "prerequisites": [
@@ -4872,7 +4876,7 @@
     "unitId": "UNIT-042",
     "area": "kanji",
     "title": "Kanji: Hari dan unsur alam (bagian 1)",
-    "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+    "description": "Mempelajari 16 kanji kelompok hari dan unsur alam.",
     "sequence": 3,
     "levelCode": "L1",
     "pathPosition": 67,
@@ -5254,7 +5258,7 @@
     "unitId": "UNIT-042",
     "area": "kanji",
     "title": "Kanji: Hari dan unsur alam (bagian 2)",
-    "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+    "description": "Mempelajari 7 kanji kelompok hari dan unsur alam.",
     "sequence": 4,
     "levelCode": "L1",
     "pathPosition": 72,
@@ -5280,6 +5284,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-044"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-156"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-173"
       }
     ],
     "prerequisites": [
@@ -5608,7 +5620,7 @@
     "unitId": "UNIT-043",
     "area": "kanji",
     "title": "Kanji: Manusia dan keluarga",
-    "description": "Mempelajari 7 kanji kelompok manusia dan keluarga.",
+    "description": "Mempelajari 3 kanji kelompok manusia dan keluarga.",
     "sequence": 5,
     "levelCode": "L1",
     "pathPosition": 76,
@@ -5622,6 +5634,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-060"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-157"
       }
     ],
     "prerequisites": [
@@ -5950,7 +5966,7 @@
     "unitId": "UNIT-044",
     "area": "kanji",
     "title": "Kanji: Bagian tubuh",
-    "description": "Mempelajari 6 kanji kelompok bagian tubuh.",
+    "description": "Mempelajari 1 kanji kelompok bagian tubuh.",
     "sequence": 6,
     "levelCode": "L1",
     "pathPosition": 81,
@@ -5975,7 +5991,7 @@
     "unitId": "UNIT-043",
     "area": "kanji",
     "title": "Kanji: Tubuh & keluarga",
-    "description": "Mempelajari 11 kanji kelompok manusia, keluarga, dan bagian tubuh.",
+    "description": "Mempelajari 20 kanji kelompok manusia, keluarga, dan bagian tubuh.",
     "sequence": 6,
     "levelCode": "L2",
     "pathPosition": 82,
@@ -6355,7 +6371,7 @@
     "unitId": "UNIT-045",
     "area": "kanji",
     "title": "Kanji: Posisi dan ukuran",
-    "description": "Mempelajari 7 kanji kelompok posisi dan ukuran.",
+    "description": "Mempelajari 10 kanji kelompok posisi dan ukuran.",
     "sequence": 7,
     "levelCode": "L1",
     "pathPosition": 86,
@@ -6377,6 +6393,30 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-088"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-137"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-138"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-139"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-140"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-141"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-143"
       }
     ],
     "prerequisites": [
@@ -6717,7 +6757,7 @@
     "unitId": "UNIT-046",
     "area": "kanji",
     "title": "Kanji: Sekolah dan bahasa",
-    "description": "Mempelajari 7 kanji kelompok sekolah dan bahasa.",
+    "description": "Mempelajari 13 kanji kelompok sekolah dan bahasa.",
     "sequence": 8,
     "levelCode": "L1",
     "pathPosition": 91,
@@ -6755,6 +6795,26 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-104"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-136"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-153"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-164"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-177"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-178"
       }
     ],
     "prerequisites": [
@@ -6959,7 +7019,7 @@
     "unitId": "UNIT-047",
     "area": "kanji",
     "title": "Kanji: Waktu (bagian 1)",
-    "description": "Mempelajari 5 kanji kelompok waktu.",
+    "description": "Mempelajari 3 kanji kelompok waktu.",
     "sequence": 9,
     "levelCode": "L1",
     "pathPosition": 95,
@@ -6973,6 +7033,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-032"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-174"
       }
     ],
     "prerequisites": [
@@ -7222,6 +7286,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-033"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-145"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-179"
       }
     ],
     "prerequisites": [
@@ -7237,7 +7309,7 @@
     "unitId": "UNIT-047",
     "area": "kanji",
     "title": "Kanji: Angka & waktu lanjutan",
-    "description": "Mempelajari 10 kanji kelompok angka dan waktu lanjutan.",
+    "description": "Mempelajari 19 kanji kelompok angka dan waktu lanjutan.",
     "sequence": 11,
     "levelCode": "L2",
     "pathPosition": 102,
@@ -7315,6 +7387,10 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-024"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-144"
       }
     ],
     "prerequisites": [],
@@ -7509,7 +7585,7 @@
     "unitId": "UNIT-048",
     "area": "kanji",
     "title": "Kanji: Tempat dan arah (bagian 1)",
-    "description": "Mempelajari 5 kanji kelompok tempat dan arah.",
+    "description": "Mempelajari 3 kanji kelompok tempat dan arah.",
     "sequence": 11,
     "levelCode": "L1",
     "pathPosition": 106,
@@ -7519,6 +7595,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-013"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-147"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-155"
       }
     ],
     "prerequisites": [
@@ -7877,6 +7961,18 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-014"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-148"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-158"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-176"
       }
     ],
     "prerequisites": [
@@ -7892,7 +7988,7 @@
     "unitId": "UNIT-048",
     "area": "kanji",
     "title": "Kanji: Tempat & arah",
-    "description": "Mempelajari 8 kanji kelompok tempat dan arah.",
+    "description": "Mempelajari 12 kanji kelompok tempat dan arah.",
     "sequence": 13,
     "levelCode": "L2",
     "pathPosition": 113,
@@ -7938,6 +8034,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-134"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-151"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-154"
       }
     ],
     "prerequisites": [],
@@ -8031,7 +8135,7 @@
     "unitId": "UNIT-049",
     "area": "kanji",
     "title": "Kanji: Kata kerja (bagian 1)",
-    "description": "Mempelajari 8 kanji kelompok kata kerja.",
+    "description": "Mempelajari 9 kanji kelompok kata kerja.",
     "sequence": 13,
     "levelCode": "L2",
     "pathPosition": 116,
@@ -8053,6 +8157,26 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-079"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-149"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-165"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-167"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-169"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-171"
       }
     ],
     "prerequisites": [
@@ -8088,7 +8212,7 @@
     "unitId": "UNIT-049",
     "area": "kanji",
     "title": "Kanji: Kata kerja (bagian 2)",
-    "description": "Mempelajari 7 kanji kelompok kata kerja.",
+    "description": "Mempelajari 8 kanji kelompok kata kerja.",
     "sequence": 14,
     "levelCode": "L2",
     "pathPosition": 118,
@@ -8106,6 +8230,26 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-075"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-150"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-161"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-166"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-168"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-172"
       }
     ],
     "prerequisites": [
@@ -8121,7 +8265,7 @@
     "unitId": "UNIT-049",
     "area": "kanji",
     "title": "Kanji: Kata kerja & sekolah",
-    "description": "Mempelajari 10 kanji kelompok kata kerja dan sekolah.",
+    "description": "Mempelajari 17 kanji kelompok kata kerja dan sekolah.",
     "sequence": 15,
     "levelCode": "L2",
     "pathPosition": 119,
@@ -8183,6 +8327,18 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-078"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-160"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-163"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-170"
       }
     ],
     "prerequisites": [],
@@ -8196,7 +8352,7 @@
     "unitId": "UNIT-050",
     "area": "kanji",
     "title": "Kanji: Kata sifat dan benda umum (bagian 1)",
-    "description": "Mempelajari 5 kanji kelompok kata sifat dan benda umum.",
+    "description": "Mempelajari 15 kanji kelompok kata sifat dan benda umum.",
     "sequence": 15,
     "levelCode": "L2",
     "pathPosition": 120,
@@ -8254,6 +8410,14 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-099"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-142"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-162"
       }
     ],
     "prerequisites": [
@@ -8289,7 +8453,7 @@
     "unitId": "UNIT-050",
     "area": "kanji",
     "title": "Kanji: Kata sifat dan benda umum (bagian 2)",
-    "description": "Mempelajari 4 kanji kelompok kata sifat dan benda umum.",
+    "description": "Mempelajari 10 kanji kelompok kata sifat dan benda umum.",
     "sequence": 16,
     "levelCode": "L2",
     "pathPosition": 122,
@@ -8323,6 +8487,18 @@
       {
         "targetType": "kanji",
         "targetId": "KAN-100"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-152"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-159"
+      },
+      {
+        "targetType": "kanji",
+        "targetId": "KAN-175"
       }
     ],
     "prerequisites": [

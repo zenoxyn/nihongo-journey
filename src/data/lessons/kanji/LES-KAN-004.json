@@ -3,7 +3,7 @@
   "unitId": "UNIT-042",
   "area": "kanji",
   "title": "Kanji: Hari dan unsur alam (bagian 2)",
-  "description": "Mempelajari 8 kanji kelompok hari dan unsur alam.",
+  "description": "Mempelajari 7 kanji kelompok hari dan unsur alam.",
   "sequence": 4,
   "levelCode": "L1",
   "pathPosition": 72,
@@ -80,13 +80,38 @@
             "そら"
           ],
           "stroke_count": 8
+        },
+        {
+          "kanji_id": "KAN-156",
+          "char": "園",
+          "meaning_id": "taman / kebun",
+          "onyomi": [
+            "エン"
+          ],
+          "kunyomi": [
+            "その"
+          ],
+          "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-173",
+          "char": "天",
+          "meaning_id": "langit",
+          "onyomi": [
+            "テン"
+          ],
+          "kunyomi": [
+            "あめ",
+            "あま"
+          ],
+          "stroke_count": 4
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 8 kanji kelompok hari dan unsur alam. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 7 kanji kelompok hari dan unsur alam. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -140,6 +165,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-044"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-156"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-173"
     }
   ],
   "prerequisites": [
@@ -149,5 +182,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "4fc93912801d3faa078d2fde369c1d2717463411cc292c83c1996a58affee0da"
+  "contentHash": "012e5f06e1b20154a858e74b7e994f57355ccbeb90f3a7b9d0a16e05b5a92d3a"
 }

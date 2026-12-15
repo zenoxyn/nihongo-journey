@@ -135,12 +135,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Struktur kalimat dasar bahasa Jepang\" (Topik は (keterangan) (objek を) Predikat。) adalah...",
+    "prompt": "Pilih kalimat yang menggunakan struktur dasar bahasa Jepang dengan tepat.",
     "options": [
-      "Memahami urutan kata dan peran partikel",
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "弟は毎晩部屋で音楽を聞きです。",
+      "弟は毎晩部屋で音楽に聞きます。",
+      "弟は毎晩部屋で音楽を聞きます。",
+      "弟は毎晩部屋で音楽が聞きます。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -148,11 +148,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Memahami urutan kata dan peran partikel",
+    "correctAnswer": "弟は毎晩部屋で音楽を聞きます。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Dalam bahasa Jepang predikat (kata kerja, kata sifat, atau です) selalu berada di akhir kalimat. Peran setiap kata ditandai oleh partikel yang ditempatkan sesudahnya, bukan oleh posisi kata.",
-    "contentHash": "efb4c59f80ab562388efd9d616f1f62224a34370a241295572b6499a46f57630"
+    "explanation": "Dalam struktur dasar, objek langsung ditandai partikel を dan predikat (kata kerja 聞きます) berada di akhir kalimat. 音楽が聞きます dan 音楽に聞きます salah karena partikelnya tidak sesuai, sedangkan 聞きです tidak sah karena です tidak dapat langsung mengikuti bentuk kata kerja.",
+    "contentHash": "30d001f27fe2c3078155716104dcd6bf3a08da43946ef14f1a6396113dbfd479"
   },
   {
     "contentKey": "QST-GRA-0007",
@@ -287,12 +287,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"N1 は N2 じゃありません (bentuk negatif)\" (N1 は N2 じゃ ありません / では ありません) adalah...",
+    "prompt": "Lengkapi kalimat untuk menyatakan 'Tanaka bukan siswa': 田中さんは学生＿＿。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana",
-      "Menyatakan 'bukan'"
+      "じゃありません",
+      "です",
+      "でした",
+      "じゃありませんでした"
     ],
     "context": null,
     "difficulty": "easy",
@@ -300,11 +300,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan 'bukan'",
+    "correctAnswer": "じゃありません",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "じゃありません adalah bentuk negatif sopan dalam percakapan, sedangkan ではありません lebih formal.",
-    "contentHash": "634c896fd9ab8f6ae6b999245bf97921f5d3af465886524b4cd95662767d8d51"
+    "explanation": "Pola N1 は N2 じゃありません menyatakan 'bukan' dalam bentuk sopan sekarang. です berarti 'adalah', でした menyatakan lampau positif, dan じゃありませんでした menyatakan lampau negatif.",
+    "contentHash": "015335ef3da4f90de124a2a8f6c888d8a917891a19fcae26b6d8eb613bfc7293"
   },
   {
     "contentKey": "QST-GRA-0013",
@@ -439,12 +439,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kata tunjuk benda: これ・それ・あれ・どれ\" (これ / それ / あれ / どれ は N です) adalah...",
+    "prompt": "Sambil menunjuk kamus yang ada di tangan sendiri, kamu berkata: ＿＿は私の辞書です。 Pilih kata tunjuk yang tepat.",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Menunjuk benda berdasarkan jarak",
-      "Mengubah kata benda menjadi katakana"
+      "それ",
+      "あれ",
+      "どれ",
+      "これ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -452,11 +452,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menunjuk benda berdasarkan jarak",
+    "correctAnswer": "これ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "これ dekat pembicara, それ dekat lawan bicara, あれ jauh dari keduanya, どれ untuk bertanya pilihan.",
-    "contentHash": "ac2d4387512af72f54881ab66bd1e3b27c647bc909232e45480664801a364db9"
+    "explanation": "これ menunjuk benda yang dekat dengan pembicara. それ untuk benda dekat lawan bicara, あれ untuk benda jauh dari keduanya, dan どれ dipakai dalam pertanyaan untuk menanyakan pilihan.",
+    "contentHash": "c663a6cc66eea9c03c10e8e5925d7c12ed8e0a4a432281c506d6ce2fadd0fcc1"
   },
   {
     "contentKey": "QST-GRA-0019",
@@ -594,12 +594,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kata tanya dasar (なに・だれ・いつ・どこ)\" (Kata tanya + partikel + Predikat か) adalah...",
+    "prompt": "Lengkapi percakapan berikut. 「＿＿日本へ行きますか。」「来月行きます。」",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menanyakan informasi spesifik",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "なに",
+      "いつ",
+      "どこ",
+      "だれ"
     ],
     "context": null,
     "difficulty": "easy",
@@ -607,11 +607,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menanyakan informasi spesifik",
+    "correctAnswer": "いつ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Letakkan kata tanya langsung di posisi informasi yang ingin ditanyakan lalu akhiri kalimat dengan か.",
-    "contentHash": "367513584d8b5d59957aa27d7ec49b12992e6205f4f59fe87bf0c663a91e83bd"
+    "explanation": "Jawaban 来月 (bulan depan) menunjukkan waktu, sehingga kata tanya yang tepat adalah いつ (kapan). どこ menanyakan tempat, だれ menanyakan orang, dan なに menanyakan benda atau hal.",
+    "contentHash": "72879c2cc5629e592bfac902b2065d7826f8fa69c887f72ac94b483f252f1b39"
   },
   {
     "contentKey": "QST-GRA-0025",
@@ -749,12 +749,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Partikel の, も, dan は/が\" (N1 の N2 / N も / Topik は Subjek が) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan 'Ini tas milik kakak perempuan saya.'",
     "options": [
-      "Kepemilikan, kesamaan, topik vs fokus",
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "これは姉を鞄です。",
+      "これは姉に鞄です。",
+      "これは姉の鞄です。",
+      "これは姉が鞄です。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -762,11 +762,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Kepemilikan, kesamaan, topik vs fokus",
+    "correctAnswer": "これは姉の鞄です。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "の menghubungkan dua kata benda (milik/keterangan), も berarti juga, dan が menyorot subjek baru.",
-    "contentHash": "fd6736ebb5b7bd15f1430b93a8663bd739c36388bcac26f2311e17349986dd56"
+    "explanation": "Partikel の menghubungkan dua kata benda; 姉の鞄 berarti 'tas kakak perempuan'. Partikel が, を, dan に tidak dipakai untuk menyatakan kepemilikan antardua kata benda.",
+    "contentHash": "00dcf00e376501f264c2768eef8bd7b717b6befc4b2588ec563189fd738f40e5"
   },
   {
     "contentKey": "QST-GRA-0031",
@@ -904,12 +904,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kata kerja bentuk ます, ません, ました\" (V-ます / V-ません / V-ました / V-ませんでした) adalah...",
+    "prompt": "Pilih bentuk kata kerja yang tepat untuk 'Kemarin saya tidak menonton film': 昨日映画を＿＿。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana",
-      "Menyatakan aksi sopan (kini, masa depan, lampau)"
+      "見ませんでした",
+      "見ません",
+      "見ました",
+      "見ます"
     ],
     "context": null,
     "difficulty": "easy",
@@ -917,11 +917,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan aksi sopan (kini, masa depan, lampau)",
+    "correctAnswer": "見ませんでした",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Bentuk ます dipakai untuk kebiasaan atau masa depan; ません untuk negatif; ました untuk lampau.",
-    "contentHash": "1b4d21e9d449e0156140ff8c1c60c0fb9c4c0b3130ddf787828dca3f191dcddb"
+    "explanation": "Bentuk lampau negatif sopan dibentuk dari akar ます + ませんでした, sehingga 見ます menjadi 見ませんでした. 見ません adalah negatif sekarang, 見ました lampau positif, dan 見ます bentuk sekarang atau akan datang.",
+    "contentHash": "72767f10b8651a8eed1e0ec376f02aa743eff2c557d723ff62dbc4275eaa9b43"
   },
   {
     "contentKey": "QST-GRA-0037",
@@ -1056,12 +1056,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Partikel を, と, dan や\" (N を V / N1 と N2 / N1 や N2) adalah...",
+    "prompt": "Lengkapi kalimat untuk menyatakan 'Kemarin saya membeli roti, telur, dan lain-lain': 昨日パン＿＿卵などを買いました。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Menandai objek langsung dan daftar kata benda",
-      "Mengubah kata benda menjadi katakana"
+      "と",
+      "を",
+      "に",
+      "や"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1069,11 +1069,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menandai objek langsung dan daftar kata benda",
+    "correctAnswer": "や",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "を menandai objek langsung kata kerja transitif; と mendaftar lengkap atau berarti bersama; や mendaftar contoh tidak lengkap.",
-    "contentHash": "89a633856ba85777cc32be3483ac56ca8836fd9d17e6d7bcd69edd49464fa926"
+    "explanation": "Partikel や mendaftar beberapa contoh benda tanpa menyebutkan semuanya, sering disertai など. と mendaftar secara lengkap, を menandai objek langsung, dan に menandai waktu atau tujuan.",
+    "contentHash": "378e3c52308c2a8db81dc9d9ee73b4090aee40800eba5209d3e06a5e5dc0ced2"
   },
   {
     "contentKey": "QST-GRA-0043",
@@ -1208,12 +1208,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Partikel に, で, dan へ\" (Waktu/Tujuan に / Tempat/Alat で / Arah へ) adalah...",
+    "prompt": "Pilih partikel yang tepat untuk menyatakan waktu: 私は毎朝七時＿＿起きます。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Waktu spesifik, tempat aksi, alat, dan arah tujuan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "へ",
+      "に",
+      "で",
+      "を"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1221,11 +1221,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Waktu spesifik, tempat aksi, alat, dan arah tujuan",
+    "correctAnswer": "に",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "に untuk waktu spesifik dan titik tujuan; で untuk tempat berlangsungnya aksi atau alat transportasi; へ (dibaca e) untuk arah.",
-    "contentHash": "32338c70d7c1b266f520a76a78e6fa3326b13b566f2a02ec20f544b9ebc354aa"
+    "explanation": "Partikel に dipakai setelah waktu yang spesifik, seperti jam, untuk menunjukkan kapan aksi terjadi. で menandai tempat aksi atau alat, を menandai objek, dan へ menandai arah.",
+    "contentHash": "a6a2260f40052f7d93d414d3f6cad9038d0a1809c8173222a71fa5bf6d02cdc6"
   },
   {
     "contentKey": "QST-GRA-0049",
@@ -1363,12 +1363,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Partikel から dan まで\" (Titik awal から Titik akhir まで) adalah...",
+    "prompt": "Lengkapi kalimat 'Kemarin saya bekerja dari pukul sembilan pagi sampai pukul lima sore': 昨日は午前九時＿＿午後五時まで働きました。",
     "options": [
-      "Menyatakan rentang waktu atau tempat (dari ... sampai ...)",
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "から",
+      "まで",
+      "に",
+      "で"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1376,11 +1376,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan rentang waktu atau tempat (dari ... sampai ...)",
+    "correctAnswer": "から",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "から berarti dari (titik awal) dan まで berarti sampai (titik akhir). Keduanya bisa dipakai bersama atau terpisah.",
-    "contentHash": "224476736d76caae0080a43520cda15c4b9cfe0219088e00b41db02503ca5749"
+    "explanation": "から menandai titik awal (dari) dan まで menandai titik akhir (sampai). Karena まで sudah ada setelah 午後五時, partikel yang tepat di depan adalah から.",
+    "contentHash": "9b394406568094f51d9e33f31b49b795d72e35200d848bd5b492163a00a4199e"
   },
   {
     "contentKey": "QST-GRA-0055",
@@ -1518,12 +1518,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"あります・います dan kata lokasi\" (Tempat に Benda が あります / Makhluk hidup が います) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan 'Ada anjing di halaman rumah.'",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana",
-      "Menyatakan keberadaan benda mati dan makhluk hidup"
+      "庭に犬がいます。",
+      "庭に犬があります。",
+      "庭で犬がいます。",
+      "庭に犬がです。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1531,11 +1531,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan keberadaan benda mati dan makhluk hidup",
+    "correctAnswer": "庭に犬がいます。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "あります dipakai untuk benda mati/tumbuhan; います untuk manusia dan hewan.",
-    "contentHash": "a15d383b8d30d8fee037d6806a092d7c52a8d7b05d9264eba2f6b97fd0f2d9dc"
+    "explanation": "Keberadaan makhluk hidup seperti anjing dinyatakan dengan います, bukan あります. Tempat keberadaan ditandai partikel に, bukan で, dan predikat harus berupa kata kerja.",
+    "contentHash": "d730e0516425a23775f0bb84c5e279ea13ffbb3f358b554a8338c0eaed2c0c05"
   },
   {
     "contentKey": "QST-GRA-0061",
@@ -1670,12 +1670,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kata sifat-i dan konjugasinya\" (A-い です / A-くない です / A-かった です) adalah...",
+    "prompt": "Pilih bentuk lampau negatif yang tepat untuk 'Ujian kemarin tidak sulit': 昨日のテストは＿＿。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Menggambarkan sifat dan keadaan benda/situasi",
-      "Mengubah kata benda menjadi katakana"
+      "難しいじゃありませんでした",
+      "難しいでした",
+      "難しくないでした",
+      "難しくなかったです"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1683,11 +1683,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menggambarkan sifat dan keadaan benda/situasi",
+    "correctAnswer": "難しくなかったです",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Kata sifat-i berubah pada akhiran い: negatif menjadi くない, lampau menjadi かった. Pengecualian: いい menjadi よくない / よかった.",
-    "contentHash": "ae8688155c311afd2c2b9b7aa2c49b962fec942b2daff74f883c1d5421b26fbe"
+    "explanation": "Kata sifat-i 難しい berubah menjadi 難しくなかったです pada lampau negatif: akhiran い diganti く, lalu ditambah なかったです. Bentuk 難しいでした dan 難しくないでした tidak gramatikal.",
+    "contentHash": "3dcc8684e86e4cbfe02db987fe48b4f50776ac8487d83872188d6fe32e8faf90"
   },
   {
     "contentKey": "QST-GRA-0067",
@@ -1822,12 +1822,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kata sifat-na dan menerangkan kata benda\" (A-な です / A-な N / A じゃありません) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan 'Di sini adalah taman yang tenang.'",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menggambarkan sifat menggunakan kata sifat-na",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "ここは静かの公園です。",
+      "ここは静かな公園です。",
+      "ここは静か公園です。",
+      "ここは静かい公園です。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1835,11 +1835,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menggambarkan sifat menggunakan kata sifat-na",
+    "correctAnswer": "ここは静かな公園です。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Kata sifat-na membutuhkan な saat diletakkan sebelum kata benda, tetapi tidak memakai な saat sebelum です.",
-    "contentHash": "1f3f97be75f3a10189636723226e7e3fa8ad2c305d0f6d15155bba44ad871b46"
+    "explanation": "Kata sifat-na memerlukan な saat menerangkan kata benda, sehingga menjadi 静かな公園. Tanpa な (静か公園) atau memakai い/の (静かい公園, 静かの公園) salah.",
+    "contentHash": "7e6a47e525e00b058ea76ea479afc1d30c855e782a509ec0cb20326e5508cdab"
   },
   {
     "contentKey": "QST-GRA-0073",
@@ -1974,12 +1974,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Menghubungkan kata sifat & 〜く/〜になります\" (A-くて / A-で / A-く・A-に なります) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan 'Toko ini praktis dan murah.'",
     "options": [
-      "Menggabungkan beberapa sifat atau menyatakan perubahan",
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "この店は便利なで、安いです。",
+      "この店は便利に、安いです。",
+      "この店は便利で、安いです。",
+      "この店は便利くて、安いです。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -1987,11 +1987,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menggabungkan beberapa sifat atau menyatakan perubahan",
+    "correctAnswer": "この店は便利で、安いです。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Kata sifat-i disambung dengan くて (atau く + なります untuk perubahan), kata sifat-na dengan で (atau に + なります).",
-    "contentHash": "3d8eabee88df70fdbc423081eba5ac0b5a92e54db43edd56c3a993973e9145c7"
+    "explanation": "Kata sifat-na disambung dengan で (便利で), sedangkan kata sifat-i memakai くて (mis. 安くて). Bentuk 便利くて dan 便利なで tidak tepat karena くて untuk kata sifat-i dan な tidak dipakai sebelum で.",
+    "contentHash": "ebd8c9a8eb9d8e656cb18e97ba0a1a66a5dde2f2240f39507d5d0fec9e4dc120"
   },
   {
     "contentKey": "QST-GRA-0079",
@@ -2129,12 +2129,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Menyatakan waktu dan durasi/jumlah\" (Durasi / Jumlah + Kata kerja) adalah...",
+    "prompt": "Pilih kata yang tepat untuk menyatakan 'Saya membeli enam telur': 私は卵を＿＿買います。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana",
-      "Menyebut lama waktu atau kuantitas objek"
+      "六つ",
+      "六つに",
+      "六人",
+      "六本"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2142,11 +2142,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyebut lama waktu atau kuantitas objek",
+    "correctAnswer": "六つ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Penanda jumlah atau durasi (mis. 二時間, 三つ) biasanya muncul tanpa partikel に sebelum kata kerja.",
-    "contentHash": "339f8ad3db5f56b262b7097accbbfebb86c5be41c3a7ee0fabe509a7e2d46268"
+    "explanation": "Jumlah benda seperti telur diletakkan langsung sebelum kata kerja tanpa partikel に, dan 六つ adalah pembilang untuk benda umum. 六人 dipakai untuk orang, sedangkan 六本 untuk benda panjang; 六つに menambahkan partikel yang tidak diperlukan.",
+    "contentHash": "2d65269a00ceb635241cd9705a3f1da908d937753557455645ed55524ca25d4f"
   },
   {
     "contentKey": "QST-GRA-0085",
@@ -2281,12 +2281,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Ajakan dan keinginan: 〜ましょう / 〜たいです\" (V-ましょう / V-たいです) adalah...",
+    "prompt": "Pilih bentuk yang tepat untuk ajakan 'Mari minum teh bersama': 一緒にお茶を飲み＿＿。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengajak bersama atau menyatakan keinginan pembicara",
-      "Mengubah kata benda menjadi katakana"
+      "たいです",
+      "ました",
+      "ません",
+      "ましょう"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2294,11 +2294,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Mengajak bersama atau menyatakan keinginan pembicara",
+    "correctAnswer": "ましょう",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Akar ます + ましょう berarti mari; akar ます + たい berarti ingin (untuk keinginan pembicara sendiri).",
-    "contentHash": "4c50d6109351ecf995ce1fdf9b4b282961b73297528498f48677292ed8350555"
+    "explanation": "Akar bentuk ます + ましょう (飲みましょう) menyatakan ajakan 'mari ...'. たいです menyatakan keinginan pembicara, ました menyatakan lampau, dan ません hanya bentuk negatif.",
+    "contentHash": "3e2062745ba12d11c946e541723160fb4ca99d34c30572b55e499e03c32af3f0"
   },
   {
     "contentKey": "QST-GRA-0091",
@@ -2436,12 +2436,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kesukaan dan kemampuan: 好き・上手・わかります\" (N が 好き / 上手 / わかります) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan 'Dia mahir bernyanyi.'",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menyatakan rasa suka, kemahiran, dan pemahaman",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "彼は歌を上手です。",
+      "彼は歌に上手です。",
+      "彼は歌で上手です。",
+      "彼は歌が上手です。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2449,11 +2449,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan rasa suka, kemahiran, dan pemahaman",
+    "correctAnswer": "彼は歌が上手です。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Objek dari 好き, 嫌い, 上手, 下手, dan わかります ditandai dengan partikel が, bukan を.",
-    "contentHash": "bf6267f7675af54e8e36e539ae1c5c067e93ecc6ada55c244d2b3e3d063e2db3"
+    "explanation": "上手 (mahir), seperti 好き dan わかります, memakai partikel が untuk hal yang dibicarakan. Partikel を, に, dan で tidak dipakai bersama 上手 dalam pola ini.",
+    "contentHash": "87b72bba0854540d6ddb5af3684d465fe33515f43e03272933de73d46dcc36ee"
   },
   {
     "contentKey": "QST-GRA-0097",
@@ -2591,12 +2591,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Kata kerja bentuk て\" (V-て (Grup 1, 2, 3)) adalah...",
+    "prompt": "Pilih bentuk て yang tepat untuk menyambung dua aksi: 朝ごはんを＿＿、学校へ行きます。",
     "options": [
-      "Membentuk dasar penghubung kalimat, permintaan, dan progresif",
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "食べって",
+      "食べて",
+      "食べるて",
+      "食べたて"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2604,11 +2604,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Membentuk dasar penghubung kalimat, permintaan, dan progresif",
+    "correctAnswer": "食べて",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Grup 2 cukup ganti ます menjadi て; Grup 1 mengikuti pola akhir kata kerja (い・ち・り→って, み・び・に→んで, き→いて, ぎ→いで, し→して). Pengecualian: 行く→行って.",
-    "contentHash": "196c17126c8a5add20dc47b1e8e8f5c1990475915116d62257c4a29b15b2634e"
+    "explanation": "食べます termasuk kata kerja Grup 2, sehingga bentuk て-nya cukup mengganti ます menjadi て: 食べて. Bentuk ini menyambung aksi 'makan' dengan aksi berikutnya, 学校へ行きます.",
+    "contentHash": "85b4be884ab17faa09dae36e07270ce4ddeb08b7ac7ef4b8a6d770d000423eb7"
   },
   {
     "contentKey": "QST-GRA-0103",
@@ -2746,12 +2746,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Permintaan dan keadaan: 〜てください / 〜ています\" (V-て ください / V-て います) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan 'Kakak perempuan saya sekarang sedang memasak di dapur.'",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana",
-      "Meminta dengan sopan atau menyatakan aksi sedang berlangsung"
+      "姉は今台所で料理をしてください。",
+      "姉は今台所で料理をしました。",
+      "姉は今台所で料理をしています。",
+      "姉は今台所で料理をしてあります。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2759,11 +2759,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Meminta dengan sopan atau menyatakan aksi sedang berlangsung",
+    "correctAnswer": "姉は今台所で料理をしています。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "V-てください berarti tolong lakukan; V-ています menyatakan aktivitas sedang berlangsung atau keadaan yang berlanjut.",
-    "contentHash": "f1c9bfc8376629a05d97222f6f19aa4e71ff79b357dd00753b2bb056dbe990a3"
+    "explanation": "Pola 〜ています menyatakan aksi yang sedang berlangsung. 〜てあります menyatakan keadaan hasil, 〜てください adalah permintaan, dan 〜ました menyatakan aksi yang sudah selesai.",
+    "contentHash": "f4bc5b3bfcb830f33bce8689129d06f54af70ec2e5c8633fab4ba35f6fda1e04"
   },
   {
     "contentKey": "QST-GRA-0109",
@@ -2904,12 +2904,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Izin, larangan, dan bentuk ない\" (V-てもいいです / V-てはいけません / V-ないでください) adalah...",
+    "prompt": "Pilih kalimat yang tepat untuk menyatakan larangan 'Di rumah sakit tidak boleh menggunakan telepon.'",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan",
-      "Mengubah kata benda menjadi katakana"
+      "病院で電話を使ってはいけません。",
+      "病院で電話を使ってもいいです。",
+      "病院で電話を使わないでください。",
+      "病院で電話を使ってください。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -2917,11 +2917,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Meminta/memberi izin, melarang, dan meminta untuk tidak melakukan",
+    "correctAnswer": "病院で電話を使ってはいけません。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "〜てもいいです untuk izin (boleh); 〜てはいけません untuk larangan; 〜ないでください untuk meminta jangan melakukan sesuatu.",
-    "contentHash": "bf8fec175b3ee753d3240a57e790c3d8f6826fc49ddcfe0335eb5699e4806144"
+    "explanation": "Pola 〜てはいけません menyatakan larangan ('tidak boleh'). 〜てもいいです menyatakan izin, 〜ないでください meminta agar tidak melakukan, dan 〜てください meminta untuk melakukan.",
+    "contentHash": "c03325355ee9a1d0d4376a2b25536acc5a912535f9b96d3c842b7da301c49d6e"
   },
   {
     "contentKey": "QST-GRA-0115",
@@ -3059,12 +3059,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Perbandingan: 〜より / どちらが\" (A は B より Adj です / A と B と どちらが Adj ですか) adalah...",
+    "prompt": "Pilih kalimat yang berarti 'Tas ini lebih ringan daripada tas itu.'",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Membandingkan dua hal atau menanyakan pilihan terbaik",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "このかばんはあのかばんほど軽いです。",
+      "あのかばんはこのかばんより軽いです。",
+      "このかばんはあのかばんより軽いじゃないです。",
+      "このかばんはあのかばんより軽いです。"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3072,11 +3072,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Membandingkan dua hal atau menanyakan pilihan terbaik",
+    "correctAnswer": "このかばんはあのかばんより軽いです。",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "〜より berarti daripada 〜; どちらが menanyakan mana di antara dua hal.",
-    "contentHash": "4a5655a292dec22b5ae93d5b496200a34d0f4222607154a07e968a610a3069c7"
+    "explanation": "Pola A は B より + kata sifat berarti 'A lebih ... daripada B'. ほど dipakai pada perbandingan negatif (mis. あのかばんほど軽くない), dan あのかばんはこのかばんより軽いです justru membalik maknanya.",
+    "contentHash": "bcb6a6411756bbe50874f6f2bcea907885afe62403bfacda942491712ba7ce15"
   },
   {
     "contentKey": "QST-GRA-0121",
@@ -3214,12 +3214,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Alasan dan kontras: 〜から / 〜が\" (Alasan から、Hasil / Kalimat1 が、Kalimat2) adalah...",
+    "prompt": "Lengkapi kalimat 'Karena besok ada ujian, saya belajar di rumah': 明日テストがある＿＿、家で勉強します。",
     "options": [
-      "Menyatakan sebab-akibat atau pertentangan halus",
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana"
+      "まで",
+      "より",
+      "から",
+      "が"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3227,11 +3227,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan sebab-akibat atau pertentangan halus",
+    "correctAnswer": "から",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "から diletakkan setelah alasan (karena ...); が di akhir klausa pertama menyatakan kontras (tetapi ...).",
-    "contentHash": "a6d0f2983729adef83121cd5776625a6bd55af3363bdf57e63fd89b1032ff26c"
+    "explanation": "から diletakkan setelah alasan dan berarti 'karena'. が menyatakan kontras ('tetapi'), まで menandai batas akhir, dan より dipakai dalam perbandingan.",
+    "contentHash": "2b9208e77fb7b28c745d84f0cfd5bf194832a699e17d7a6af4599d203f2f8911"
   },
   {
     "contentKey": "QST-GRA-0127",
@@ -3372,12 +3372,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"Partikel akhir ね・よ dan pola sehari-hari\" (Kalimat ね / Kalimat よ) adalah...",
+    "prompt": "Kamu memberi tahu teman informasi baru bahwa besok ada ujian. Pilih partikel akhir yang tepat: 明日テストがあります＿＿。",
     "options": [
-      "Menghubungkan dua angka secara berurutan",
-      "Menunjukkan arah mata angin saja",
-      "Mengubah kata benda menjadi katakana",
-      "Menegaskan persetujuan (ね) atau memberi informasi baru (よ)"
+      "よ",
+      "ね",
+      "か",
+      "が"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3385,11 +3385,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menegaskan persetujuan (ね) atau memberi informasi baru (よ)",
+    "correctAnswer": "よ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "ね dipakai untuk mencari persetujuan pendengar (\"ya kan?\"); よ dipakai untuk menyampaikan informasi baru yang belum diketahui pendengar.",
-    "contentHash": "ddc935039d12d582addb7e24896086f7e0d95e5573d58344d3401fa3ada7e55d"
+    "explanation": "よ dipakai untuk menyampaikan informasi baru yang belum diketahui lawan bicara. ね mencari persetujuan ('ya kan?'), か membentuk pertanyaan, dan が di akhir kalimat menyatakan kontras.",
+    "contentHash": "9bf11348c935a6bb3da14980c56d555c5c1c4ec7929d6e422999eca51d55af84"
   },
   {
     "contentKey": "QST-GRA-0133",
@@ -3447,12 +3447,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"〜しか〜ない: hanya ...\" (N しか + V-ない形 (〜ません) = hanya N / tidak ada selain N) adalah...",
+    "prompt": "Lengkapi kalimat 'Adik laki-laki saya hanya makan sayur': 弟は野菜＿＿食べません。",
     "options": [
-      "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ...",
-      "Menyatakan hanya ... / saja tanpa mengubah bentuk kalimat",
-      "Menyatakan hanya ... dan tidak ada yang lain",
-      "Menyatakan dua aksi yang dilakukan bersamaan: sambil ..."
+      "は",
+      "しか",
+      "だけ",
+      "も"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3460,11 +3460,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan hanya ... dan tidak ada yang lain",
+    "correctAnswer": "しか",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Pola 〜しか〜ない berarti hanya hal yang disebutkan dan tidak ada yang lain. Kata しか diletakkan setelah orang, benda, atau hal yang dibatasi, lalu diikuti kata kerja bentuk negatif seperti 〜ません.",
-    "contentHash": "56376ced1ac669df838dbb9b0d63cdc02984660324f39bee1a6edec2811cfc41"
+    "explanation": "Pola 〜しか〜ない membatasi pada satu hal dan menuntut predikat negatif, sehingga 野菜しか食べません berarti 'hanya makan sayur'. だけ memerlukan predikat positif, sedangkan も dan は tidak membentuk pola pembatasan ini.",
+    "contentHash": "31f91832cf80abb25b24483b6f63f366f85f3b17a077739d289051bd9c0d9d83"
   },
   {
     "contentKey": "QST-GRA-0136",
@@ -3597,12 +3597,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"〜だけ: hanya / saja\" (N だけ + V-ます = hanya N yang ...) adalah...",
+    "prompt": "Lengkapi kalimat 'Saya hanya makan roti': 私はパン＿＿食べます。",
     "options": [
-      "Menyatakan hanya ... / saja tanpa mengubah bentuk kalimat",
-      "Menyatakan hanya ... dan tidak ada yang lain",
-      "Menyatakan kedua hal sama-sama berlaku: ... dan juga ...",
-      "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ..."
+      "も",
+      "に",
+      "だけ",
+      "しか"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3610,11 +3610,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan hanya ... / saja tanpa mengubah bentuk kalimat",
+    "correctAnswer": "だけ",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Pola 〜だけ berarti hanya atau saja dan membatasi sesuatu pada satu hal saja. Kata だけ diletakkan setelah kata benda atau keterangan yang dibatasi, lalu diikuti kata kerja bentuk positif. Berbeda dengan 〜しか〜ない, pola ini tidak memerlukan bentuk negatif.",
-    "contentHash": "2c23a359b8b82855bc0a511c27c6250169ea8b82d03b038df3a7f2af1830598d"
+    "explanation": "Pola 〜だけ + kata kerja positif (パンだけ食べます) berarti 'hanya makan roti'. しか harus diikuti bentuk negatif, sedangkan も menambahkan ('juga') dan に menandai waktu atau tujuan.",
+    "contentHash": "37842c4e05f493b0e8ed72cdbdc4898908db809fd507d3f9c057d4359b5c4a1c"
   },
   {
     "contentKey": "QST-GRA-0142",
@@ -3747,12 +3747,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"〜くらい・ぐらい: kira-kira ...\" (Jumlah・waktu・jarak + くらい／ぐらい + Predikat = kira-kira ...) adalah...",
+    "prompt": "Lengkapi kalimat 'Saya menonton televisi kira-kira satu jam setiap malam': 私は毎晩一時間＿＿テレビを見ます。",
     "options": [
-      "Menyatakan dua aksi yang dilakukan bersamaan: sambil ...",
-      "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ...",
-      "Menyatakan kedua hal sama-sama berlaku: ... dan juga ...",
-      "Menyatakan hanya ... dan tidak ada yang lain"
+      "くらい",
+      "まで",
+      "から",
+      "より"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3760,11 +3760,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ...",
+    "correctAnswer": "くらい",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Pola 〜くらい dan 〜ぐらい berarti kira-kira atau sekitar dan dipakai setelah jumlah, waktu, jarak, atau harga untuk menunjukkan perkiraan. Pola ini menunjukkan angka perkiraan, bukan angka yang pasti.",
-    "contentHash": "ae989863950c825ff852d377f90a70263fe3f3cd445d3f49e29b78e16f3b9133"
+    "explanation": "くらい (atau ぐらい) diletakkan setelah jumlah, waktu, atau jarak untuk menyatakan perkiraan, seperti 一時間くらい 'kira-kira satu jam'. まで, から, dan より tidak menyatakan perkiraan.",
+    "contentHash": "1040f8f8e20920d575c40a90128878631220e23b96f132d6135bcdd4052948c0"
   },
   {
     "contentKey": "QST-GRA-0148",
@@ -3897,12 +3897,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"〜も〜も: ... dan juga ...\" (N1 も N2 も + Predikat = baik N1 maupun N2 / N1 dan N2 sama-sama ...) adalah...",
+    "prompt": "Lengkapi kalimat 'Roti dan kue di toko ini enak': この店はパン＿＿ケーキもおいしいです。",
     "options": [
-      "Menyatakan hanya ... / saja tanpa mengubah bentuk kalimat",
-      "Menyatakan dua aksi yang dilakukan bersamaan: sambil ...",
-      "Menyatakan kedua hal sama-sama berlaku: ... dan juga ...",
-      "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ..."
+      "と",
+      "や",
+      "は",
+      "も"
     ],
     "context": null,
     "difficulty": "easy",
@@ -3910,11 +3910,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan kedua hal sama-sama berlaku: ... dan juga ...",
+    "correctAnswer": "も",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Pola 〜も〜も berarti baik satu hal maupun hal lain, untuk menyatakan dua hal sama-sama benar. Partikel も diletakkan setelah masing-masing nama yang disebutkan, dan pola ini dipakai untuk dua hal yang setara.",
-    "contentHash": "c98619b32a3983c7a06271ee6950c191d049376bfcfd66bd086822e75753ca58"
+    "explanation": "Pola 〜も〜も memakai も setelah masing-masing hal untuk menyatakan keduanya sama-sama berlaku. Karena ケーキも sudah memakai も, bagian rumpang harus diisi も.",
+    "contentHash": "0e31e33621770c5600dcc5c1d389c3fff0bd8e1ca61e9a6dc30a63fc9450a3ab"
   },
   {
     "contentKey": "QST-GRA-0154",
@@ -4047,12 +4047,12 @@
     "assessmentSectionId": null,
     "passageId": null,
     "questionType": "multiple_choice",
-    "prompt": "Fungsi utama pola \"〜ながら: sambil ...\" (V-ます形 tanpa ます + ながら、V2-ます = sambil melakukan V1, melakukan V2) adalah...",
+    "prompt": "Lengkapi kalimat 'Saya membaca buku sambil minum kopi': 私はコーヒーを飲み＿＿本を読みます。",
     "options": [
-      "Menyatakan hanya ... dan tidak ada yang lain",
-      "Menyatakan perkiraan jumlah, waktu, atau jarak: kira-kira ...",
-      "Menyatakan dua aksi yang dilakukan bersamaan: sambil ...",
-      "Menyatakan kedua hal sama-sama berlaku: ... dan juga ..."
+      "ながらに",
+      "ながら",
+      "てから",
+      "まえに"
     ],
     "context": null,
     "difficulty": "easy",
@@ -4060,11 +4060,11 @@
     "isScorable": true,
     "romajiIsContent": false,
     "status": "published",
-    "correctAnswer": "Menyatakan dua aksi yang dilakukan bersamaan: sambil ...",
+    "correctAnswer": "ながら",
     "acceptedAnswers": null,
     "acceptedOrders": null,
-    "explanation": "Pola 〜ながら berarti sambil dan menghubungkan dua aksi yang dilakukan pada waktu yang sama. Sebelum ながら dipakai batang kata kerja bentuk ます, yaitu bentuk ます tanpa akhiran ます, misalnya 聞きながら dari 聞きます.",
-    "contentHash": "674a11501f34661fad9fb73f45b1b577de0491c34bcf946ca667f9f5e874b26e"
+    "explanation": "Pola V-ます tanpa ます + ながら menyatakan dua aksi yang berlangsung bersamaan, sehingga 飲みながら berarti 'sambil minum'. てから menyatakan urutan ('setelah minum'), dan まえに memerlukan bentuk kamus (飲む前に).",
+    "contentHash": "212b5ff7c76655cc5f9201366e12e9f77bd5a72c1d5787b4c305504216f5001a"
   },
   {
     "contentKey": "QST-GRA-0160",

@@ -3,7 +3,7 @@
   "unitId": "UNIT-041",
   "area": "kanji",
   "title": "Kanji: Angka dan satuan (bagian 2)",
-  "description": "Mempelajari 7 kanji kelompok angka dan satuan.",
+  "description": "Mempelajari 4 kanji kelompok angka dan satuan.",
   "sequence": 2,
   "levelCode": "L1",
   "pathPosition": 63,
@@ -56,13 +56,25 @@
             "やっ.つ"
           ],
           "stroke_count": 2
+        },
+        {
+          "kanji_id": "KAN-146",
+          "char": "半",
+          "meaning_id": "setengah",
+          "onyomi": [
+            "ハン"
+          ],
+          "kunyomi": [
+            "なか.ば"
+          ],
+          "stroke_count": 5
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 7 kanji kelompok angka dan satuan. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 4 kanji kelompok angka dan satuan. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -108,6 +120,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-023"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-146"
     }
   ],
   "prerequisites": [
@@ -117,5 +133,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "bad2e7e3f6484ae427c2b0e07e05da7eebae138834e03faffe9f7908c858a82d"
+  "contentHash": "af14586d2f7d2ec0ec347bf7961ad18b0eca058c1138e36ed1447f26082c1b69"
 }

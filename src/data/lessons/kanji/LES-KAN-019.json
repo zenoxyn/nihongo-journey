@@ -3,7 +3,7 @@
   "unitId": "UNIT-043",
   "area": "kanji",
   "title": "Kanji: Tubuh & keluarga",
-  "description": "Mempelajari 11 kanji kelompok manusia, keluarga, dan bagian tubuh.",
+  "description": "Mempelajari 20 kanji kelompok manusia, keluarga, dan bagian tubuh.",
   "sequence": 6,
   "levelCode": "L2",
   "pathPosition": 82,
@@ -409,5 +409,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "751c50af757163b9426c0f8c800ba0cc9b1b5e8b285dc6814ee1313a88dfb699"
+  "contentHash": "67a4ab5d8152d8ce4d38c1a8dcec0b721273a2db659e0f9ae30c09a2bbdb3b93"
 }

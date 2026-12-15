@@ -3423,9 +3423,12 @@
       "QST-KAN-0012",
       "QST-KAN-0168",
       "QST-KAN-0171",
-      "QST-KAN-0266"
+      "QST-KAN-0266",
+      "QST-KAN-0425",
+      "QST-KAN-0426",
+      "QST-KAN-0427"
     ],
-    "contentHash": "96741e6651c4700f5695929208daa2ce841922e3161cb16c59333498482566c0"
+    "contentHash": "a83643dd9c15457c0e084a4e0f7ae90c391e9a64ddfc78859dc0d05da45c7cb7"
   },
   {
     "contentKey": "EVAL-LES-KAN-002",
@@ -3986,9 +3989,15 @@
       "QST-KAN-0184",
       "QST-KAN-0186",
       "QST-KAN-0188",
-      "QST-KAN-0190"
+      "QST-KAN-0190",
+      "QST-KAN-0465",
+      "QST-KAN-0466",
+      "QST-KAN-0467",
+      "QST-KAN-0533",
+      "QST-KAN-0534",
+      "QST-KAN-0535"
     ],
-    "contentHash": "c97047e4668afa445135bc39d1546107d0b68c97218ea7e4259417e93b1fdd09"
+    "contentHash": "98abd9a01af38ffb3a8f5e177a5727e4a2ef935274ed021cff7fe3789014134f"
   },
   {
     "contentKey": "EVAL-LES-KAN-004",
@@ -4255,9 +4264,12 @@
       "QST-KAN-0028",
       "QST-KAN-0029",
       "QST-KAN-0030",
-      "QST-KAN-0205"
+      "QST-KAN-0205",
+      "QST-KAN-0469",
+      "QST-KAN-0470",
+      "QST-KAN-0471"
     ],
-    "contentHash": "6f429c0c48ec27c79976fb70aa610469905d2ab4103d4652253da98da34a4d4e"
+    "contentHash": "b6d272a14fc220841a79b9d80c86a768d0b5e133f335acea94795f1684de4cd3"
   },
   {
     "contentKey": "EVAL-LES-KAN-005",
@@ -4891,9 +4903,27 @@
       "QST-KAN-0229",
       "QST-KAN-0230",
       "QST-KAN-0231",
-      "QST-KAN-0261"
+      "QST-KAN-0261",
+      "QST-KAN-0389",
+      "QST-KAN-0390",
+      "QST-KAN-0391",
+      "QST-KAN-0393",
+      "QST-KAN-0394",
+      "QST-KAN-0395",
+      "QST-KAN-0397",
+      "QST-KAN-0398",
+      "QST-KAN-0399",
+      "QST-KAN-0401",
+      "QST-KAN-0402",
+      "QST-KAN-0403",
+      "QST-KAN-0405",
+      "QST-KAN-0406",
+      "QST-KAN-0407",
+      "QST-KAN-0413",
+      "QST-KAN-0414",
+      "QST-KAN-0415"
     ],
-    "contentHash": "8575c6b8239a31898242acd731d19ad7d98e5c4ea5a8969ebdf317bb54efffab"
+    "contentHash": "dcaad5951eea551e603b897be063d0512a134c5523b2bf3f96fc5936387dc798"
   },
   {
     "contentKey": "EVAL-LES-KAN-007",
@@ -5255,9 +5285,24 @@
       "QST-KAN-0259",
       "QST-KAN-0260",
       "QST-KAN-0278",
-      "QST-KAN-0279"
+      "QST-KAN-0279",
+      "QST-KAN-0385",
+      "QST-KAN-0386",
+      "QST-KAN-0387",
+      "QST-KAN-0453",
+      "QST-KAN-0454",
+      "QST-KAN-0455",
+      "QST-KAN-0497",
+      "QST-KAN-0498",
+      "QST-KAN-0499",
+      "QST-KAN-0549",
+      "QST-KAN-0550",
+      "QST-KAN-0551",
+      "QST-KAN-0553",
+      "QST-KAN-0554",
+      "QST-KAN-0555"
     ],
-    "contentHash": "9569f431fa36530d61decec14e7f99bc38887c4a86867e702dced5b0230378a8"
+    "contentHash": "021292c7e2efd6760a4bd59dcacfbf90090fa25da972089da722151557a831ff"
   },
   {
     "contentKey": "EVAL-LES-KAN-008",
@@ -5503,9 +5548,12 @@
       "QST-KAN-0053",
       "QST-KAN-0054",
       "QST-KAN-0179",
-      "QST-KAN-0268"
+      "QST-KAN-0268",
+      "QST-KAN-0537",
+      "QST-KAN-0538",
+      "QST-KAN-0539"
     ],
-    "contentHash": "91ed739c5b5e84c625ab049f4f26353fab81688f077d959393abd016a6fa0a1b"
+    "contentHash": "45f7d66459ab149691a4b11ed5e94980c1a5542699cef27a5e8e4d06b9a47800"
   },
   {
     "contentKey": "EVAL-LES-KAN-009",
@@ -5783,9 +5831,15 @@
       "QST-KAN-0058",
       "QST-KAN-0059",
       "QST-KAN-0060",
-      "QST-KAN-0180"
+      "QST-KAN-0180",
+      "QST-KAN-0421",
+      "QST-KAN-0422",
+      "QST-KAN-0423",
+      "QST-KAN-0557",
+      "QST-KAN-0558",
+      "QST-KAN-0559"
     ],
-    "contentHash": "05f1b950b86713ca1ef83b07dfa909a0b7389ba233f680f2bf5115fd82f8c1b8"
+    "contentHash": "9373f662ee0e536ae4e4c43e784c90863f77b3de2164df80d84fce70357d23eb"
   },
   {
     "contentKey": "EVAL-LES-KAN-010",
@@ -6028,9 +6082,15 @@
       "QST-KAN-0063",
       "QST-KAN-0064",
       "QST-KAN-0065",
-      "QST-KAN-0066"
+      "QST-KAN-0066",
+      "QST-KAN-0429",
+      "QST-KAN-0430",
+      "QST-KAN-0431",
+      "QST-KAN-0461",
+      "QST-KAN-0462",
+      "QST-KAN-0463"
     ],
-    "contentHash": "295419c669d48f47d78a8af47eb23df90c725964a41dc59fc66fd4fcc5794ea1"
+    "contentHash": "addf305c3902485b114bab2f1faba44890abe9f57b86b7e60a2ece4fe8928259"
   },
   {
     "contentKey": "EVAL-LES-KAN-011",
@@ -6335,9 +6395,18 @@
       "QST-KAN-0069",
       "QST-KAN-0070",
       "QST-KAN-0071",
-      "QST-KAN-0072"
+      "QST-KAN-0072",
+      "QST-KAN-0433",
+      "QST-KAN-0434",
+      "QST-KAN-0435",
+      "QST-KAN-0473",
+      "QST-KAN-0474",
+      "QST-KAN-0475",
+      "QST-KAN-0545",
+      "QST-KAN-0546",
+      "QST-KAN-0547"
     ],
-    "contentHash": "73442c4fe09eac6eadbc9eccd653324fc0c4365a305b962b21d1a8d0447b7560"
+    "contentHash": "31d328d218ef5861022c8dacbf261b45ff46dbbffe35e01ca7667f0fde453821"
   },
   {
     "contentKey": "EVAL-LES-KAN-012",
@@ -6434,9 +6503,24 @@
       "QST-KAN-0218",
       "QST-KAN-0223",
       "QST-KAN-0257",
-      "QST-KAN-0275"
+      "QST-KAN-0275",
+      "QST-KAN-0437",
+      "QST-KAN-0438",
+      "QST-KAN-0439",
+      "QST-KAN-0501",
+      "QST-KAN-0502",
+      "QST-KAN-0503",
+      "QST-KAN-0509",
+      "QST-KAN-0510",
+      "QST-KAN-0511",
+      "QST-KAN-0517",
+      "QST-KAN-0518",
+      "QST-KAN-0519",
+      "QST-KAN-0525",
+      "QST-KAN-0526",
+      "QST-KAN-0527"
     ],
-    "contentHash": "04322f251f67029aae35f42156b66c508be20169df7b8ba7d2573900eb04fd69"
+    "contentHash": "2ddb02b159f8f5b3ae0576603d3713a7fca61a34f42c96958315d2da7e770d1d"
   },
   {
     "contentKey": "EVAL-LES-KAN-013",
@@ -6561,9 +6645,24 @@
       "QST-KAN-0084",
       "QST-KAN-0215",
       "QST-KAN-0219",
-      "QST-KAN-0258"
+      "QST-KAN-0258",
+      "QST-KAN-0441",
+      "QST-KAN-0442",
+      "QST-KAN-0443",
+      "QST-KAN-0485",
+      "QST-KAN-0486",
+      "QST-KAN-0487",
+      "QST-KAN-0505",
+      "QST-KAN-0506",
+      "QST-KAN-0507",
+      "QST-KAN-0513",
+      "QST-KAN-0514",
+      "QST-KAN-0515",
+      "QST-KAN-0529",
+      "QST-KAN-0530",
+      "QST-KAN-0531"
     ],
-    "contentHash": "35d978bdc01b75db41a29518210b9cca958c6bf01d20a331bbd9502771929628"
+    "contentHash": "aad6602014fa5cc9711c57165cbde20c2003f933354bba8436e79a45f5865924"
   },
   {
     "contentKey": "EVAL-LES-KAN-014",
@@ -6628,9 +6727,15 @@
       "QST-KAN-0240",
       "QST-KAN-0242",
       "QST-KAN-0281",
-      "QST-KAN-0282"
+      "QST-KAN-0282",
+      "QST-KAN-0409",
+      "QST-KAN-0410",
+      "QST-KAN-0411",
+      "QST-KAN-0489",
+      "QST-KAN-0490",
+      "QST-KAN-0491"
     ],
-    "contentHash": "04f8538265254be83fddbb0147927d7aa1c25e91de5b169f3e65ef08956622fe"
+    "contentHash": "28f3a3a19878537d5319d5c27213aae116fb7f96cafb0e93097ea6924757988a"
   },
   {
     "contentKey": "EVAL-LES-KAN-015",
@@ -6745,9 +6850,18 @@
       "QST-KAN-0262",
       "QST-KAN-0263",
       "QST-KAN-0280",
-      "QST-KAN-0283"
+      "QST-KAN-0283",
+      "QST-KAN-0449",
+      "QST-KAN-0450",
+      "QST-KAN-0451",
+      "QST-KAN-0477",
+      "QST-KAN-0478",
+      "QST-KAN-0479",
+      "QST-KAN-0541",
+      "QST-KAN-0542",
+      "QST-KAN-0543"
     ],
-    "contentHash": "c3d2158324c2ecf95ec9be0109a8fedccb61206ed508519b30171f684088a803"
+    "contentHash": "aed4e8dbadf36fc87bd096ba14c03f7f40bba6b674502b297e32db5745498d41"
   },
   {
     "contentKey": "EVAL-LES-KAN-016",
@@ -7456,9 +7570,12 @@
       "QST-KAN-0248",
       "QST-KAN-0249",
       "QST-KAN-0267",
-      "QST-KAN-0269"
+      "QST-KAN-0269",
+      "QST-KAN-0417",
+      "QST-KAN-0418",
+      "QST-KAN-0419"
     ],
-    "contentHash": "1e308dd75d1659e7f4b4692c08c8e08f5f4bfd86d40a16d656801087554c2382"
+    "contentHash": "a718ae9bf6d926a691a125557827f6680be2a680382ecb83dc5fcb41a857cbf2"
   },
   {
     "contentKey": "PRAC-LES-KAN-019",
@@ -7541,9 +7658,18 @@
       "QST-KAN-0222",
       "QST-KAN-0256",
       "QST-KAN-0276",
-      "QST-KAN-0277"
+      "QST-KAN-0277",
+      "QST-KAN-0481",
+      "QST-KAN-0482",
+      "QST-KAN-0483",
+      "QST-KAN-0493",
+      "QST-KAN-0494",
+      "QST-KAN-0495",
+      "QST-KAN-0521",
+      "QST-KAN-0522",
+      "QST-KAN-0523"
     ],
-    "contentHash": "f28b47a448bce22ba65a12f9ba4d4a03d536539583f084d52fd80ee0b7ee8e31"
+    "contentHash": "ea619e9aea30eda3d336f20a381f06094336bb38d4a517780224f92c11f9fdd6"
   },
   {
     "contentKey": "PRAC-LES-KAN-018",
@@ -7574,9 +7700,15 @@
       "QST-KAN-0252",
       "QST-KAN-0253",
       "QST-KAN-0271",
-      "QST-KAN-0272"
+      "QST-KAN-0272",
+      "QST-KAN-0445",
+      "QST-KAN-0446",
+      "QST-KAN-0447",
+      "QST-KAN-0457",
+      "QST-KAN-0458",
+      "QST-KAN-0459"
     ],
-    "contentHash": "af608b8e26a8312ed9f18e1a203c52297bea7a65532b3dcf38d5f85a01437751"
+    "contentHash": "9c7eb5740ff814c9121765c215bece71030b9a69c6c1d412c40134816f926b23"
   },
   {
     "contentKey": "PRAC-LES-GRA-023",

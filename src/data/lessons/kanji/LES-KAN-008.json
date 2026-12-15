@@ -3,7 +3,7 @@
   "unitId": "UNIT-046",
   "area": "kanji",
   "title": "Kanji: Sekolah dan bahasa",
-  "description": "Mempelajari 7 kanji kelompok sekolah dan bahasa.",
+  "description": "Mempelajari 13 kanji kelompok sekolah dan bahasa.",
   "sequence": 8,
   "levelCode": "L1",
   "pathPosition": 91,
@@ -118,13 +118,76 @@
             "な"
           ],
           "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-136",
+          "char": "字",
+          "meaning_id": "huruf / aksara",
+          "onyomi": [
+            "ジ"
+          ],
+          "kunyomi": [
+            "あざ",
+            "あざな"
+          ],
+          "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-153",
+          "char": "図",
+          "meaning_id": "gambar / peta",
+          "onyomi": [
+            "ズ",
+            "ト"
+          ],
+          "kunyomi": [
+            "はか.る"
+          ],
+          "stroke_count": 7
+        },
+        {
+          "kanji_id": "KAN-164",
+          "char": "教",
+          "meaning_id": "mengajar",
+          "onyomi": [
+            "キョウ"
+          ],
+          "kunyomi": [
+            "おし.える",
+            "おそ.わる"
+          ],
+          "stroke_count": 11
+        },
+        {
+          "kanji_id": "KAN-177",
+          "char": "室",
+          "meaning_id": "ruangan",
+          "onyomi": [
+            "シツ"
+          ],
+          "kunyomi": [
+            "むろ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-178",
+          "char": "紙",
+          "meaning_id": "kertas",
+          "onyomi": [
+            "シ"
+          ],
+          "kunyomi": [
+            "かみ"
+          ],
+          "stroke_count": 10
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 7 kanji kelompok sekolah dan bahasa. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 13 kanji kelompok sekolah dan bahasa. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -190,6 +253,26 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-104"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-136"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-153"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-164"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-177"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-178"
     }
   ],
   "prerequisites": [
@@ -199,5 +282,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "66727a60b3b91617e8da599c855c24988cca361b32f0e00f62f36fab5fb74b59"
+  "contentHash": "695ed47aabbe69b663d6fca4fe4e28375da05fce1b3f15e7df964bb667540ab5"
 }

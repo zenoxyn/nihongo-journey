@@ -3,7 +3,7 @@
   "unitId": "UNIT-049",
   "area": "kanji",
   "title": "Kanji: Kata kerja (bagian 2)",
-  "description": "Mempelajari 7 kanji kelompok kata kerja.",
+  "description": "Mempelajari 8 kanji kelompok kata kerja.",
   "sequence": 14,
   "levelCode": "L2",
   "pathPosition": 118,
@@ -56,13 +56,77 @@
             "はたら.く"
           ],
           "stroke_count": 13
+        },
+        {
+          "kanji_id": "KAN-150",
+          "char": "入",
+          "meaning_id": "masuk",
+          "onyomi": [
+            "ニュウ"
+          ],
+          "kunyomi": [
+            "い.る",
+            "はい.る",
+            "い.れる"
+          ],
+          "stroke_count": 2
+        },
+        {
+          "kanji_id": "KAN-161",
+          "char": "飲",
+          "meaning_id": "minum",
+          "onyomi": [
+            "イン"
+          ],
+          "kunyomi": [
+            "の.む"
+          ],
+          "stroke_count": 12
+        },
+        {
+          "kanji_id": "KAN-166",
+          "char": "立",
+          "meaning_id": "berdiri",
+          "onyomi": [
+            "リツ",
+            "リュウ"
+          ],
+          "kunyomi": [
+            "た.つ",
+            "たてる"
+          ],
+          "stroke_count": 5
+        },
+        {
+          "kanji_id": "KAN-168",
+          "char": "待",
+          "meaning_id": "menunggu",
+          "onyomi": [
+            "タイ"
+          ],
+          "kunyomi": [
+            "ま.つ"
+          ],
+          "stroke_count": 9
+        },
+        {
+          "kanji_id": "KAN-172",
+          "char": "知",
+          "meaning_id": "tahu",
+          "onyomi": [
+            "チ"
+          ],
+          "kunyomi": [
+            "し.る"
+          ],
+          "stroke_count": 8
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 7 kanji kelompok kata kerja. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 8 kanji kelompok kata kerja. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -108,6 +172,26 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-075"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-150"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-161"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-166"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-168"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-172"
     }
   ],
   "prerequisites": [
@@ -117,5 +201,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "ab52e64335bf701bcf96912b48db19604d48b99378fe7b626b6b71237789dfe2"
+  "contentHash": "abbbe13d4ee0402f4fd2be72ddd30c4c103f82da6fa5153bdec7a04418cc2692"
 }

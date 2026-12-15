@@ -3,7 +3,7 @@
   "unitId": "UNIT-047",
   "area": "kanji",
   "title": "Kanji: Waktu (bagian 1)",
-  "description": "Mempelajari 5 kanji kelompok waktu.",
+  "description": "Mempelajari 3 kanji kelompok waktu.",
   "sequence": 9,
   "levelCode": "L1",
   "pathPosition": 95,
@@ -44,13 +44,23 @@
             "ごと"
           ],
           "stroke_count": 6
+        },
+        {
+          "kanji_id": "KAN-174",
+          "char": "午",
+          "meaning_id": "tengah hari",
+          "onyomi": [
+            "ゴ"
+          ],
+          "kunyomi": [],
+          "stroke_count": 4
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 5 kanji kelompok waktu. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 3 kanji kelompok waktu. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -92,6 +102,10 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-032"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-174"
     }
   ],
   "prerequisites": [
@@ -101,5 +115,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "9cbaa77c1f2b35343eda4bcd57ea9a6eb355fc2f8768e058555b324fb5d635e7"
+  "contentHash": "401b36babaf8234868c0d442f652971cc26345cc3b2a403c01c0e147007b142f"
 }

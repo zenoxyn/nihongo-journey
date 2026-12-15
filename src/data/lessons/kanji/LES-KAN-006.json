@@ -3,7 +3,7 @@
   "unitId": "UNIT-044",
   "area": "kanji",
   "title": "Kanji: Bagian tubuh",
-  "description": "Mempelajari 6 kanji kelompok bagian tubuh.",
+  "description": "Mempelajari 1 kanji kelompok bagian tubuh.",
   "sequence": 6,
   "levelCode": "L1",
   "pathPosition": 81,
@@ -38,7 +38,7 @@
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 6 kanji kelompok bagian tubuh. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 1 kanji kelompok bagian tubuh. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -85,5 +85,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "7cba8864f361778556f8e9cb27e433aa62380ff1c90998ac574f8414e7e13d41"
+  "contentHash": "c5e8c5801186958abe975e97ea4340d7641c2df4b0c9ff13750fb72d33c95c4b"
 }

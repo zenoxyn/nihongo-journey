@@ -3,7 +3,7 @@
   "unitId": "UNIT-048",
   "area": "kanji",
   "title": "Kanji: Tempat dan arah (bagian 1)",
-  "description": "Mempelajari 5 kanji kelompok tempat dan arah.",
+  "description": "Mempelajari 3 kanji kelompok tempat dan arah.",
   "sequence": 11,
   "levelCode": "L1",
   "pathPosition": 106,
@@ -30,13 +30,39 @@
           ],
           "kunyomi": [],
           "stroke_count": 14
+        },
+        {
+          "kanji_id": "KAN-147",
+          "char": "内",
+          "meaning_id": "dalam / bagian dalam",
+          "onyomi": [
+            "ナイ",
+            "ダイ"
+          ],
+          "kunyomi": [
+            "うち"
+          ],
+          "stroke_count": 4
+        },
+        {
+          "kanji_id": "KAN-155",
+          "char": "公",
+          "meaning_id": "umum / resmi",
+          "onyomi": [
+            "コウ",
+            "ク"
+          ],
+          "kunyomi": [
+            "おおやけ"
+          ],
+          "stroke_count": 4
         }
       ]
     },
     {
       "blockType": "explanation",
       "title": "Penjelasan",
-      "payload": "Mempelajari 5 kanji kelompok tempat dan arah. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
+      "payload": "Mempelajari 3 kanji kelompok tempat dan arah. Pelajari bacaan onyomi (gabungan kata) dan kunyomi (kata berdiri sendiri). Ikuti diagram urutan goresan bernomor pada tiap kartu kanji."
     },
     {
       "blockType": "examples",
@@ -74,6 +100,14 @@
     {
       "targetType": "kanji",
       "targetId": "KAN-013"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-147"
+    },
+    {
+      "targetType": "kanji",
+      "targetId": "KAN-155"
     }
   ],
   "prerequisites": [
@@ -83,5 +117,5 @@
     "SRC-004",
     "SRC-005"
   ],
-  "contentHash": "c39c494eb2415df8b245be549f37c6add0567bab17584d73d27f80a70f893b87"
+  "contentHash": "d01d3d84d8fa85ebaaddf0e54a7a334552eaf7789a91fa65c6441b1ef5da41f7"
 }

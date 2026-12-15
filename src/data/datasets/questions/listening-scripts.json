@@ -561,10 +561,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、少々お待ちください。",
-        "reading": "はい、しょうしょう おまち ください。",
-        "romaji": "Hai, shōshō omachi kudasai.",
-        "translationId": "Baik, mohon tunggu sebentar."
+        "japanese": "はい、少し待ってください。",
+        "reading": "はい、すこし まって ください。",
+        "romaji": "Hai, sukoshi matte kudasai.",
+        "translationId": "Baik, tunggu sebentar ya."
       }
     ],
     "vocabulary": [],
@@ -585,11 +585,11 @@
       },
       {
         "speaker": "B",
-        "text": "はい、少々お待ちください。"
+        "text": "はい、少し待ってください。"
       }
     ],
     "status": "published",
-    "contentHash": "1affa295a91877b4d98267c974fa3420225e5ad1549193ac6efeed89a25c823e"
+    "contentHash": "78459cc3739ffbfb1acef330b0566a03b4766e14620bf44ad4c686413680caaa"
   },
   {
     "contentKey": "LST-007",
@@ -1538,17 +1538,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "次の電車は午前九時十分に三番線から出発します。",
-        "reading": "つぎ の でんしゃ は ごぜん くじじゅっぷん に さんばんせん から しゅっぱつ します。",
-        "romaji": "Tsugi no densha wa gozen kujijuppun ni sanbansen kara shuppatsu shimasu.",
-        "translationId": "Kereta berikutnya berangkat pukul sembilan lewat sepuluh pagi dari peron tiga."
+        "japanese": "電車は午前九時十分に出発します。",
+        "reading": "でんしゃ は ごぜん くじ じゅっぷん に しゅっぱつ します。",
+        "romaji": "Densha wa gozen kuji juppun ni shuppatsu shimasu.",
+        "translationId": "Kereta berangkat pukul sembilan lewat sepuluh pagi."
       },
       {
         "speaker": "A",
-        "japanese": "乗る方は、三番線のホームで静かにお待ちください。",
-        "reading": "のる かた は、さんばんせん の ほーむ で しずか に おまち ください。",
-        "romaji": "Noru kata wa, sanbansen no hōmu de shizuka ni omachi kudasai.",
-        "translationId": "Bagi yang naik, silakan menunggu dengan tenang di peron tiga."
+        "japanese": "乗る方は、三番線のホームで静かに待ってください。",
+        "reading": "のる かた は、さんばんせん の ホーム で しずか に まって ください。",
+        "romaji": "Noru kata wa, sanbansen no hōmu de shizuka ni matte kudasai.",
+        "translationId": "Yang akan naik, tolong tunggu dengan tenang di peron tiga."
       }
     ],
     "vocabulary": [],
@@ -1561,15 +1561,15 @@
       },
       {
         "speaker": "A",
-        "text": "次の電車は午前九時十分に三番線から出発します。"
+        "text": "電車は午前九時十分に出発します。"
       },
       {
         "speaker": "A",
-        "text": "乗る方は、三番線のホームで静かにお待ちください。"
+        "text": "乗る方は、三番線のホームで静かに待ってください。"
       }
     ],
     "status": "published",
-    "contentHash": "2d7562db6ae8ef4298f43f9d3d0089aeeadaeb739a194fd1734390771603277b"
+    "contentHash": "6b8feefc8d90a6a5bbb6f66ed9eaa30a4c699fa24399cc75e6b529162b456c61"
   },
   {
     "contentKey": "LST-021",
@@ -1596,10 +1596,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "乗客の方は、ホームでお待ちください。",
-        "reading": "じょうきゃく の かた は、ほーむ で おまち ください。",
-        "romaji": "Jōkyaku no kata wa, hōmu de omachi kudasai.",
-        "translationId": "Para penumpang, silakan menunggu di peron."
+        "japanese": "乗客の方は、ホームで待ってください。",
+        "reading": "じょうきゃく の かた は、ホーム で まって ください。",
+        "romaji": "Jōkyaku no kata wa, hōmu de matte kudasai.",
+        "translationId": "Penumpang, tolong tunggu di peron."
       }
     ],
     "vocabulary": [
@@ -1632,11 +1632,11 @@
       },
       {
         "speaker": "A",
-        "text": "乗客の方は、ホームでお待ちください。"
+        "text": "乗客の方は、ホームで待ってください。"
       }
     ],
     "status": "published",
-    "contentHash": "b8a185148b493b5506b8f01cf014aca9d8dd62d7fecae0ecdc243e70ad04b789"
+    "contentHash": "3c089278053294b8fd2940f87926693590ab89edac08fcddf96145b52ac225e3"
   },
   {
     "contentKey": "LST-022",
@@ -2100,17 +2100,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "渋谷行きの電車をお待ちの皆様は、二番ホームでお待ちください。",
-        "reading": "しぶや いき の でんしゃ を おまち の みなさま は、にばん ほーむ で おまち ください。",
-        "romaji": "Shibuya iki no densha o omachi no minasama wa, nibanhōmu de omachi kudasai.",
-        "translationId": "Bagi semua yang menunggu kereta tujuan Shibuya, silakan menunggu di peron dua."
+        "japanese": "渋谷行きの電車を待っている方は、二番ホームで待ってください。",
+        "reading": "しぶや いき の でんしゃ を まっている かた は、にばん ホーム で まって ください。",
+        "romaji": "Shibuya iki no densha o matte iru kata wa, niban hōmu de matte kudasai.",
+        "translationId": "Yang menunggu kereta tujuan Shibuya, tolong tunggu di peron dua."
       },
       {
         "speaker": "A",
-        "japanese": "電車は午後二時十分ごろに到着する予定ですので、皆様にご迷惑をおかけして申し訳ありません。",
-        "reading": "でんしゃ は ごご にじじゅっぷん ごろ に とうちゃく する よてい です ので、みなさま に ごめいわく を おかけて もうしわけ ありません。",
-        "romaji": "Densha wa gogo nijijuppun goro ni tōchaku suru yotei desu node, minasama ni gomeiwaku o okakeshite mōshiwake arimasen.",
-        "translationId": "Kereta dijadwalkan tiba sekitar pukul dua lewat sepuluh siang, jadi mohon maaf telah merepotkan semuanya."
+        "japanese": "電車は午後二時十分ごろに到着する予定です。",
+        "reading": "でんしゃ は ごご にじ じゅっぷん ごろ に とうちゃく する よてい です。",
+        "romaji": "Densha wa gogo niji juppun goro ni tōchaku suru yotei desu.",
+        "translationId": "Kereta dijadwalkan tiba sekitar pukul dua lewat sepuluh siang."
       },
       {
         "speaker": "A",
@@ -2128,17 +2128,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "皆様のご協力に感謝いたします。電車は二番ホームに入ります。",
-        "reading": "みなさま の ごきょうりょく に かんしゃ いたします。でんしゃ は にばん ほーむ に はいります。",
-        "romaji": "Minasama no gokyōryoku ni kansha itashimasu. Densha wa nibanhōmu ni hairimasu.",
-        "translationId": "Terima kasih atas kerja samanya. Kereta akan masuk peron dua."
+        "japanese": "ありがとうございます。電車はまもなく来ます。",
+        "reading": "ありがとう ございます。でんしゃ は まもなく きます。",
+        "romaji": "Arigatō gozaimasu. Densha wa mamonaku kimasu.",
+        "translationId": "Terima kasih. Kereta akan segera datang."
       },
       {
         "speaker": "A",
-        "japanese": "電車はまもなく二番ホームに入ります。安全に気をつけてお待ちください。",
-        "reading": "でんしゃ は まもなく にばん ほーむ に はいります。あんぜん に きを つけて おまち ください。",
-        "romaji": "Densha wa mamonaku nibanhōmu ni hairimasu. Anzen ni ki o tsukete omachi kudasai.",
-        "translationId": "Kereta segera akan masuk peron dua. Demi keselamatan, mohon menunggu dengan hati-hati."
+        "japanese": "二番ホームの黄色い線の後ろで、安全に待ってください。電車がホームに入ったら、すぐに乗ってください。",
+        "reading": "にばん ホーム の きいろい せん の うしろ で、あんぜん に まって ください。でんしゃ が ホーム に はいったら、すぐに のって ください。",
+        "romaji": "Niban hōmu no kiiroi sen no ushiro de, anzen ni matte kudasai. Densha ga hōmu ni haittara, sugu ni notte kudasai.",
+        "translationId": "Tolong tunggu dengan aman di belakang garis kuning peron dua. Naiklah segera setelah kereta masuk ke peron."
       }
     ],
     "vocabulary": [
@@ -2180,11 +2180,11 @@
       },
       {
         "speaker": "A",
-        "text": "渋谷行きの電車をお待ちの皆様は、二番ホームでお待ちください。"
+        "text": "渋谷行きの電車を待っている方は、二番ホームで待ってください。"
       },
       {
         "speaker": "A",
-        "text": "電車は午後二時十分ごろに到着する予定ですので、皆様にご迷惑をおかけして申し訳ありません。"
+        "text": "電車は午後二時十分ごろに到着する予定です。"
       },
       {
         "speaker": "A",
@@ -2196,15 +2196,15 @@
       },
       {
         "speaker": "A",
-        "text": "皆様のご協力に感謝いたします。電車は二番ホームに入ります。"
+        "text": "ありがとうございます。電車はまもなく来ます。"
       },
       {
         "speaker": "A",
-        "text": "電車はまもなく二番ホームに入ります。安全に気をつけてお待ちください。"
+        "text": "二番ホームの黄色い線の後ろで、安全に待ってください。電車がホームに入ったら、すぐに乗ってください。"
       }
     ],
     "status": "published",
-    "contentHash": "fc168599193d55210280004f2b8e67d422ba2290bb9c5360ac53fc089ca2ce47"
+    "contentHash": "ed5bce2cf4e1c585fe3ce7ee97f2333a4255b9bb12d67c3f6b257dc838d5f3cf"
   },
   {
     "contentKey": "LST-029",
@@ -2259,24 +2259,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "閉まる前に、借りたい本をカウンターで手続きしてください。",
-        "reading": "しまる まえ に、かりたい ほん を カウンター で てつづき して ください。",
-        "romaji": "Shimaru mae ni, karitai hon o Kauntā de tetsuzuki shite kudasai.",
-        "translationId": "Sebelum tutup, silakan mengurus buku yang ingin dipinjam di konter."
+        "japanese": "二階の部屋は午後五時半まで静かに本が読めます。",
+        "reading": "にかい の へや は ごご ごじ はん まで しずか に ほん が よめます。",
+        "romaji": "Nikai no heya wa gogo goji han made shizuka ni hon ga yomemasu.",
+        "translationId": "Ruangan di lantai dua dapat digunakan untuk membaca buku dengan tenang sampai pukul lima lewat tiga puluh sore."
       },
       {
         "speaker": "A",
-        "japanese": "明日の午前九時から、また皆様をお待ちしています。",
-        "reading": "あした の ごぜん くじ から、また みなさま を おまち して います。",
-        "romaji": "Ashita no gozen kuji kara, mata minasama o omachi shite imasu.",
-        "translationId": "Mulai besok pukul sembilan pagi, kami menunggu semuanya lagi."
+        "japanese": "明日は日曜日ですから、静かに本を読めます。",
+        "reading": "あした は にちようび ですから、しずか に ほん を よめます。",
+        "romaji": "Ashita wa nichiyōbi desu kara, shizuka ni hon o yomemasu.",
+        "translationId": "Karena besok hari Minggu, buku dapat dibaca dengan tenang."
       },
       {
         "speaker": "A",
-        "japanese": "明日も午前九時から図書館が開きますので、本を借りにぜひまた来てください。",
-        "reading": "あした も ごぜん くじ から としょかん が あきます ので、ほん を かりに ぜひ また きて ください。",
-        "romaji": "Ashita mo gozen kuji kara toshokan ga akimasu node, hon o kari ni zehi mata kite kudasai.",
-        "translationId": "Besok perpustakaan juga buka mulai pukul sembilan pagi, jadi silakan datang lagi untuk meminjam buku."
+        "japanese": "明日も本を借りに、ぜひ来てください。静かな部屋で読んでください。",
+        "reading": "あした も ほん を かりに、ぜひ きて ください。しずかな へや で よんで ください。",
+        "romaji": "Ashita mo hon o kari ni, zehi kite kudasai. Shizuka na heya de yonde kudasai.",
+        "translationId": "Besok juga, silakan datang untuk meminjam buku. Silakan dibaca di ruangan yang tenang."
       }
     ],
     "vocabulary": [
@@ -2330,19 +2330,19 @@
       },
       {
         "speaker": "A",
-        "text": "閉まる前に、借りたい本をカウンターで手続きしてください。"
+        "text": "二階の部屋は午後五時半まで静かに本が読めます。"
       },
       {
         "speaker": "A",
-        "text": "明日の午前九時から、また皆様をお待ちしています。"
+        "text": "明日は日曜日ですから、静かに本を読めます。"
       },
       {
         "speaker": "A",
-        "text": "明日も午前九時から図書館が開きますので、本を借りにぜひまた来てください。"
+        "text": "明日も本を借りに、ぜひ来てください。静かな部屋で読んでください。"
       }
     ],
     "status": "published",
-    "contentHash": "5218018c0814250963845cb9dfd15fdf053890e65b26333a72369e963666c1ab"
+    "contentHash": "816177665a12a3419d7039a1fe69e9626f3ab90225812620b497b475afc6817c"
   },
   {
     "contentKey": "LST-030",
@@ -2376,10 +2376,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "テストの時間は午前九時から始まりますので、遅れないでください。",
-        "reading": "テスト の じかん は ごぜん くじ から はじまります ので、おくれないで ください。",
-        "romaji": "Tesuto no jikan wa gozen kuji kara hajimarimasu node, okurenaide kudasai.",
-        "translationId": "Tes dimulai pukul sembilan pagi, mohon tidak terlambat."
+        "japanese": "遅れないように、八時五十分までに教室へ来てください。",
+        "reading": "おくれない ように、はちじ ごじゅっぷん までに きょうしつ へ きて ください。",
+        "romaji": "Okurenai yō ni, hachiji gojuppun made ni kyōshitsu e kite kudasai.",
+        "translationId": "Agar tidak terlambat, tolong datang ke ruang kelas sebelum pukul delapan lewat lima puluh."
       },
       {
         "speaker": "A",
@@ -2390,10 +2390,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "鉛筆と消しゴムも、忘れずに持って来てください。",
-        "reading": "えんぴつ と けしゴム も、わすれずに もって きて ください。",
-        "romaji": "Enpitsu to keshigomu mo, wasurezuni motte kite kudasai.",
-        "translationId": "Pensil dan penghapus juga, jangan lupa dibawa."
+        "japanese": "鉛筆と消しゴムも持って来てください。",
+        "reading": "えんぴつ と けしゴム も もって きて ください。",
+        "romaji": "Enpitsu to keshigomu mo motte kite kudasai.",
+        "translationId": "Pensil dan penghapus juga tolong dibawa."
       },
       {
         "speaker": "A",
@@ -2411,10 +2411,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "明日のテスト、頑張ってください。準備をして、落ち着いて受けてくださいね。",
-        "reading": "あした の テスト、がんばって ください。じゅんび を して、おちついて うけて ください ね。",
-        "romaji": "Ashita no tesuto, ganbatte kudasai. Junbi o shite, ochitsuite ukete kudasai ne.",
-        "translationId": "Tes besok, semangat ya. Bersiaplah dan kerjakan dengan tenang ya."
+        "japanese": "明日はいいテストになりますように、頑張ってください。朝ごはんを食べて、元気に来てください。",
+        "reading": "あした は いい テスト に なります ように、がんばって ください。あさごはん を たべて、げんき に きて ください。",
+        "romaji": "Ashita wa ii tesuto ni narimasu yō ni, ganbatte kudasai. Asagohan o tabete, genki ni kite kudasai.",
+        "translationId": "Semoga besok tesnya berjalan baik, semangat ya. Makan sarapan dulu dan datanglah dengan semangat."
       }
     ],
     "vocabulary": [
@@ -2456,7 +2456,7 @@
       },
       {
         "speaker": "A",
-        "text": "テストの時間は午前九時から始まりますので、遅れないでください。"
+        "text": "遅れないように、八時五十分までに教室へ来てください。"
       },
       {
         "speaker": "A",
@@ -2464,7 +2464,7 @@
       },
       {
         "speaker": "A",
-        "text": "鉛筆と消しゴムも、忘れずに持って来てください。"
+        "text": "鉛筆と消しゴムも持って来てください。"
       },
       {
         "speaker": "A",
@@ -2476,11 +2476,11 @@
       },
       {
         "speaker": "A",
-        "text": "明日のテスト、頑張ってください。準備をして、落ち着いて受けてくださいね。"
+        "text": "明日はいいテストになりますように、頑張ってください。朝ごはんを食べて、元気に来てください。"
       }
     ],
     "status": "published",
-    "contentHash": "d7eb46bccf4c003975ec6b1071dbe2a91222b59680bd34d8a3ad492b189cf7c2"
+    "contentHash": "71b4e264fc5c306a0c7c89aa33e1972edf5d6f9479d890431325b8658503899a"
   },
   {
     "contentKey": "LST-031",
@@ -2507,24 +2507,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "しばらくお待ちください。",
-        "reading": "しばらく おまち ください。",
-        "romaji": "Shibaraku omachi kudasai.",
+        "japanese": "しばらく待ってください。",
+        "reading": "しばらく まって ください。",
+        "romaji": "Shibaraku matte kudasai.",
         "translationId": "Mohon tunggu sebentar."
       },
       {
         "speaker": "A",
-        "japanese": "乗客の方は、バスが来るまで雨の当たらない軒の下で静かにお待ちください。",
-        "reading": "じょうきゃく の かた は、バス が くる まで あめ の あたらない のき の した で しずか に おまち ください。",
-        "romaji": "Jōkyaku no kata wa, basu ga kuru made ame no ataranai noki no shita de shizuka ni omachi kudasai.",
+        "japanese": "乗客の方は、バスが来るまで雨の当たらない軒の下で静かに待ってください。",
+        "reading": "じょうきゃく の かた は、バス が くる まで あめ の あたらない のき の した で しずか に まって ください。",
+        "romaji": "Jōkyaku no kata wa, basu ga kuru made ame no ataranai noki no shita de shizuka ni matte kudasai.",
         "translationId": "Para penumpang, silakan menunggu dengan tenang di bawah atap yang tidak terkena hujan sampai bus datang."
       },
       {
         "speaker": "A",
-        "japanese": "バスは午前八時四十分ごろに着く予定ですので、皆様しばらくお待ちください。",
-        "reading": "バス は ごぜん はちじ よんじゅっぷん ごろ に つく よてい です ので、みなさま しばらく おまち ください。",
-        "romaji": "Basu wa gozen hachiji yonjuppun goro ni tsuku yotei desu node, minasama shibaraku omachi kudasai.",
-        "translationId": "Bus dijadwalkan tiba sekitar pukul delapan lewat empat puluh menit pagi, jadi semuanya mohon tunggu sebentar."
+        "japanese": "二台のバスが来ます。先のバスは新しいです。後ろのバスもすぐ来ます。",
+        "reading": "にだい の バス が きます。さき の バス は あたらしい です。うしろ の バス も すぐ きます。",
+        "romaji": "Nidai no basu ga kimasu. Saki no basu wa atarashii desu. Ushiro no basu mo sugu kimasu.",
+        "translationId": "Datang dua bus. Bus pertama baru. Bus berikutnya juga segera datang."
       },
       {
         "speaker": "A",
@@ -2542,17 +2542,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "皆様のご協力をありがとうございます。もう少しお待ちください。",
-        "reading": "みなさま の ごきょうりょく を ありがとう ございます。もう すこし おまち ください。",
-        "romaji": "Minasama no gokyōryoku o arigatō gozaimasu. Mō sukoshi omachi kudasai.",
-        "translationId": "Terima kasih atas kerja samanya. Mohon tunggu sebentar lagi."
+        "japanese": "ありがとうございます。もう少し待ってください。",
+        "reading": "ありがとう ございます。もうすこし まって ください。",
+        "romaji": "Arigatō gozaimasu. Mō sukoshi matte kudasai.",
+        "translationId": "Terima kasih. Tolong tunggu sedikit lagi."
       },
       {
         "speaker": "A",
-        "japanese": "バスは午前八時四十分ごろに着きます。安全に気をつけて待ってください。",
-        "reading": "バス は ごぜん はちじ よんじゅっぷん ごろ に つきます。あんぜん に きを つけて まって ください。",
-        "romaji": "Basu wa gozen hachiji yonjuppun goro ni tsukimasu. Anzen ni ki o tsukete matte kudasai.",
-        "translationId": "Bus tiba sekitar pukul delapan lewat empat puluh menit pagi. Mohon menunggu dengan hati-hati demi keselamatan."
+        "japanese": "安全に気をつけて、静かに待ってください。バスは駅の前に止まります。",
+        "reading": "あんぜん に き を つけて、しずか に まって ください。バス は えき の まえ に とまります。",
+        "romaji": "Anzen ni ki o tsukete, shizuka ni matte kudasai. Basu wa eki no mae ni tomarimasu.",
+        "translationId": "Tolong tunggu dengan tenang sambil berhati-hati. Bus berhenti di depan stasiun."
       }
     ],
     "vocabulary": [
@@ -2585,15 +2585,15 @@
       },
       {
         "speaker": "A",
-        "text": "しばらくお待ちください。"
+        "text": "しばらく待ってください。"
       },
       {
         "speaker": "A",
-        "text": "乗客の方は、バスが来るまで雨の当たらない軒の下で静かにお待ちください。"
+        "text": "乗客の方は、バスが来るまで雨の当たらない軒の下で静かに待ってください。"
       },
       {
         "speaker": "A",
-        "text": "バスは午前八時四十分ごろに着く予定ですので、皆様しばらくお待ちください。"
+        "text": "二台のバスが来ます。先のバスは新しいです。後ろのバスもすぐ来ます。"
       },
       {
         "speaker": "A",
@@ -2605,15 +2605,15 @@
       },
       {
         "speaker": "A",
-        "text": "皆様のご協力をありがとうございます。もう少しお待ちください。"
+        "text": "ありがとうございます。もう少し待ってください。"
       },
       {
         "speaker": "A",
-        "text": "バスは午前八時四十分ごろに着きます。安全に気をつけて待ってください。"
+        "text": "安全に気をつけて、静かに待ってください。バスは駅の前に止まります。"
       }
     ],
     "status": "published",
-    "contentHash": "c6da371b3caefdfbac1da6d48ed2d4b0720862d1ff7e46e1af0bea0e872910ad"
+    "contentHash": "ab823ba3502b30516d128cf8855a7951f475e37d2ac9391d0bfb9102a2020877"
   },
   {
     "contentKey": "LST-032",
@@ -2668,10 +2668,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "本当にありがとうございます。午後から田中さんに電話します。",
-        "reading": "ほんとう に ありがとう ございます。ごご から たなかさん に でんわ します。",
-        "romaji": "Hontō ni arigatō gozaimasu. Gogo kara Tanaka-san ni denwa shimasu.",
-        "translationId": "Terima kasih banyak. Sore hari nanti saya akan menelepon Tanaka-san."
+        "japanese": "紙に番号を書きました。家に帰ってから電話します。",
+        "reading": "かみ に ばんごう を かきました。いえ に かえってから でんわ を します。",
+        "romaji": "Kami ni bangō o kakimashita. Ie ni kaette kara denwa o shimasu.",
+        "translationId": "Saya menulis nomornya di kertas. Setelah pulang ke rumah saya menelepon."
       },
       {
         "speaker": "B",
@@ -2682,17 +2682,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "分かりました。午後三時ごろに電話をかけます。ありがとうございます。",
-        "reading": "わかりました。ごご さんじ ごろ に でんわ を かけます。ありがとう ございます。",
-        "romaji": "Wakarimashita. Gogo sanji goro ni denwa o kakemasu. Arigatō gozaimasu.",
-        "translationId": "Baiklah. Sekitar pukul tiga sore saya akan menelepon. Terima kasih."
+        "japanese": "はい、分かりました。メモを見ながら電話しますね。",
+        "reading": "はい、わかりました。メモ を みながら でんわ を します ね。",
+        "romaji": "Hai, wakarimashita. Memo o minagara denwa o shimasu ne.",
+        "translationId": "Ya, saya paham. Saya menelepon sambil melihat catatan ya."
       },
       {
         "speaker": "B",
-        "japanese": "はい、午後三時ごろお待ちしています。気をつけて電話してくださいね。",
-        "reading": "はい、ごご さんじ ごろ おまち しています。きを つけて でんわ して ください ね。",
-        "romaji": "Hai, gogo sanji goro omachi shite imasu. Ki o tsukete denwa shite kudasai ne.",
-        "translationId": "Baik, sekitar pukul tiga sore kami menunggu. Hati-hati menelepon ya."
+        "japanese": "はい、どうぞ。午後三時ごろ、待っていますね。電話は家からかけますね。",
+        "reading": "はい、どうぞ。ごご さんじ ごろ、まっています ね。でんわ は いえ から かけます ね。",
+        "romaji": "Hai, dōzo. Gogo sanji goro, matte imasu ne. Denwa wa ie kara kakemasu ne.",
+        "translationId": "Ya, silakan. Sekitar pukul tiga sore, saya menunggu ya. Saya menelepon dari rumah ya."
       }
     ],
     "vocabulary": [
@@ -2736,7 +2736,7 @@
       },
       {
         "speaker": "A",
-        "text": "本当にありがとうございます。午後から田中さんに電話します。"
+        "text": "紙に番号を書きました。家に帰ってから電話します。"
       },
       {
         "speaker": "B",
@@ -2744,15 +2744,15 @@
       },
       {
         "speaker": "A",
-        "text": "分かりました。午後三時ごろに電話をかけます。ありがとうございます。"
+        "text": "はい、分かりました。メモを見ながら電話しますね。"
       },
       {
         "speaker": "B",
-        "text": "はい、午後三時ごろお待ちしています。気をつけて電話してくださいね。"
+        "text": "はい、どうぞ。午後三時ごろ、待っていますね。電話は家からかけますね。"
       }
     ],
     "status": "published",
-    "contentHash": "9b8d6d91b67510262122d725fb1759d61e4cd50180ede29b6f083f6d7b0c03e0"
+    "contentHash": "53f0885ca17390884910986eee56dca6c0597e55af190bf73fbe124130d10561"
   },
   {
     "contentKey": "LST-033",
@@ -2786,52 +2786,52 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、ありがとうございます。お待ちしています。",
-        "reading": "はい、ありがとう ございます。おまち しています。",
-        "romaji": "Hai, arigatō gozaimasu. Omachi shite imasu.",
-        "translationId": "Baik, terima kasih. Kami tunggu kedatangannya."
+        "japanese": "はい、ありがとうございます。明日十時ですね。店で待っています。",
+        "reading": "はい、ありがとう ございます。あした じゅうじ ですね。みせ で まっています。",
+        "romaji": "Hai, arigatō gozaimasu. Ashita jūji desu ne. Mise de matte imasu.",
+        "translationId": "Baik, terima kasih. Besok pukul sepuluh ya. Saya menunggu di toko."
       },
       {
         "speaker": "A",
-        "japanese": "明日十時に取りに来ます。お願いします。",
-        "reading": "あした じゅうじ に とりに きます。おねがい します。",
-        "romaji": "Ashita jūji ni tori ni kimasu. Onegaishimasu.",
-        "translationId": "Besok pukul sepuluh saya datang mengambilnya. Mohon kerjasamanya."
+        "japanese": "はい、明日友達と一緒に来ます。青い時計も見たいです。",
+        "reading": "はい、あした ともだち と いっしょ に きます。あおい とけい も みたい です。",
+        "romaji": "Hai, ashita tomodachi to issho ni kimasu. Aoi tokei mo mitai desu.",
+        "translationId": "Ya, besok saya datang bersama teman. Saya juga ingin melihat jam biru."
       },
       {
         "speaker": "B",
-        "japanese": "はい、ありがとうございます。またどうぞ。",
-        "reading": "はい、ありがとう ございます。また どうぞ。",
-        "romaji": "Hai, arigatō gozaimasu. Mata dōzo.",
-        "translationId": "Baik, terima kasih. Silakan datang lagi."
+        "japanese": "青い時計は店の奥にあります。明日お見せしますね。",
+        "reading": "あおい とけい は みせ の おく に あります。あした おみせ します ね。",
+        "romaji": "Aoi tokei wa mise no oku ni arimasu. Ashita omise shimasu ne.",
+        "translationId": "Jam biru ada di bagian dalam toko. Besok saya perlihatkan ya."
       },
       {
         "speaker": "A",
-        "japanese": "明日は時計を二つ受け取ります。青い時計も見たいです。",
-        "reading": "あした は とけい を ふたつ うけとります。あおい とけい も みたい です。",
-        "romaji": "Ashita wa tokei o futatsu uketorimasu. Aoi tokei mo mitai desu.",
-        "translationId": "Besok saya menerima dua jam. Saya juga ingin melihat jam biru."
+        "japanese": "そうですか。友達も青い時計がほしいと言いました。",
+        "reading": "そうですか。ともだち も あおい とけい が ほしい と いいました。",
+        "romaji": "Sō desu ka. Tomodachi mo aoi tokei ga hoshii to iimashita.",
+        "translationId": "Begitu ya. Teman saya juga bilang ingin jam biru."
       },
       {
         "speaker": "B",
-        "japanese": "青い時計は店にあります。明日、一緒にお見せしますね。",
-        "reading": "あおい とけい は みせ に あります。あした、いっしょ に おみせ します ね。",
-        "romaji": "Aoi tokei wa mise ni arimasu. Ashita, issho ni omise shimasu ne.",
-        "translationId": "Jam birunya ada di toko. Besok, saya tunjukkan bersama ya."
+        "japanese": "そうですか。明日はゆっくり見てください。店は朝九時から開きます。",
+        "reading": "そうですか。あした は ゆっくり みて ください。みせ は あさ くじ から あきます。",
+        "romaji": "Sō desu ka. Ashita wa yukkuri mite kudasai. Mise wa asa kuji kara akimasu.",
+        "translationId": "Begitu ya. Besok silakan lihat dengan santai. Toko buka mulai pukul sembilan pagi."
       },
       {
         "speaker": "A",
-        "japanese": "ありがとうございます。明日十時にまた来ますね。お願いします。",
-        "reading": "ありがとう ございます。あした じゅうじ に また きます ね。おねがい します。",
-        "romaji": "Arigatō gozaimasu. Ashita jūji ni mata kimasu ne. Onegaishimasu.",
-        "translationId": "Terima kasih. Besok pukul sepuluh saya datang lagi ya. Mohon kerjasamanya."
+        "japanese": "はい、明日十時に来ます。よろしくお願いします。",
+        "reading": "はい、あした じゅうじ に きます。よろしく おねがい します。",
+        "romaji": "Hai, ashita jūji ni kimasu. Yoroshiku onegaishimasu.",
+        "translationId": "Ya, besok saya datang pukul sepuluh. Mohon bantuannya."
       },
       {
         "speaker": "B",
-        "japanese": "はい、明日午前十時に青い時計もお見せしますね。楽しみに来てください。",
-        "reading": "はい、あした ごぜん じゅうじ に あおい とけい も おみせ します ね。たのしみ に きて ください。",
-        "romaji": "Hai, ashita gozen jūji ni aoi tokei mo omise shimasu ne. Tanoshimi ni kite kudasai.",
-        "translationId": "Baik, besok pukul sepuluh pagi jam biru juga akan saya tunjukkan ya. Silakan datang dengan senang hati."
+        "japanese": "はい、楽しみにしています。また明日どうぞ。",
+        "reading": "はい、たのしみ に しています。また あした どうぞ。",
+        "romaji": "Hai, tanoshimi ni shite imasu. Mata ashita dōzo.",
+        "translationId": "Baik, saya menantikannya. Sampai besok lagi."
       }
     ],
     "vocabulary": [
@@ -2868,35 +2868,35 @@
       },
       {
         "speaker": "B",
-        "text": "はい、ありがとうございます。お待ちしています。"
+        "text": "はい、ありがとうございます。明日十時ですね。店で待っています。"
       },
       {
         "speaker": "A",
-        "text": "明日十時に取りに来ます。お願いします。"
+        "text": "はい、明日友達と一緒に来ます。青い時計も見たいです。"
       },
       {
         "speaker": "B",
-        "text": "はい、ありがとうございます。またどうぞ。"
+        "text": "青い時計は店の奥にあります。明日お見せしますね。"
       },
       {
         "speaker": "A",
-        "text": "明日は時計を二つ受け取ります。青い時計も見たいです。"
+        "text": "そうですか。友達も青い時計がほしいと言いました。"
       },
       {
         "speaker": "B",
-        "text": "青い時計は店にあります。明日、一緒にお見せしますね。"
+        "text": "そうですか。明日はゆっくり見てください。店は朝九時から開きます。"
       },
       {
         "speaker": "A",
-        "text": "ありがとうございます。明日十時にまた来ますね。お願いします。"
+        "text": "はい、明日十時に来ます。よろしくお願いします。"
       },
       {
         "speaker": "B",
-        "text": "はい、明日午前十時に青い時計もお見せしますね。楽しみに来てください。"
+        "text": "はい、楽しみにしています。また明日どうぞ。"
       }
     ],
     "status": "published",
-    "contentHash": "152c240bf087b1359e216984e2e0b1db0b93a41f8ecc309704c73ea1775ff0cf"
+    "contentHash": "92141433c19cbc6bbfede04e678921dd86e2d07613d4ce88222a818ca1f84f7e"
   },
   {
     "contentKey": "LST-034",
@@ -2937,31 +2937,31 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、分かりました。六月十五日の午後一時ですね。",
-        "reading": "はい、わかりました。ろくがつ じゅうごにち の ごご いちじ ですね。",
-        "romaji": "Hai, wakarimashita. Rokugatsu jūgonichi no gogo ichiji desu ne.",
-        "translationId": "Baik, saya mengerti. Tanggal lima belas Juni pukul satu siang, ya."
+        "japanese": "はい、分かりました。会議の前に資料をもらいます。",
+        "reading": "はい、わかりました。かいぎ の まえ に しりょう を もらいます。",
+        "romaji": "Hai, wakarimashita. Kaigi no mae ni shiryō o moraimasu.",
+        "translationId": "Ya, saya paham. Sebelum rapat saya mengambil materinya."
       },
       {
         "speaker": "B",
-        "japanese": "はい、よろしくお願いします。十五日にお会いしましょう。",
-        "reading": "はい、よろしく おねがい します。じゅうごにち に おあい しましょう。",
-        "romaji": "Hai, yoroshiku onegaishimasu. Jūgonichi ni oai shimashō.",
-        "translationId": "Ya, mohon kerjasamanya. Kita bertemu tanggal lima belas ya."
+        "japanese": "資料は三階の事務所にあります。十五日の前に見てください。",
+        "reading": "しりょう は さんがい の じむしょ に あります。じゅうごにち の まえ に みて ください。",
+        "romaji": "Shiryō wa sangai no jimusho ni arimasu. Jūgonichi no mae ni mite kudasai.",
+        "translationId": "Materi ada di kantor lantai tiga. Tolong lihat sebelum tanggal lima belas."
       },
       {
         "speaker": "A",
-        "japanese": "会議の資料も読んでおきます。十五日の前に準備しておきます。",
-        "reading": "かいぎ の しりょう も よんで おきます。じゅうごにち の まえ に じゅんび して おきます。",
-        "romaji": "Kaigi no shiryō mo yonde okimasu. Jūgonichi no mae ni junbi shite okimasu.",
-        "translationId": "Bahan rapat juga akan saya baca. Sebelum tanggal lima belas saya siapkan."
+        "japanese": "ありがとうございます。事務所で資料を読んでから会議へ行きます。",
+        "reading": "ありがとう ございます。じむしょ で しりょう を よんでから かいぎ へ いきます。",
+        "romaji": "Arigatō gozaimasu. Jimusho de shiryō o yonde kara kaigi e ikimasu.",
+        "translationId": "Terima kasih. Setelah membaca materi di kantor, saya pergi ke rapat."
       },
       {
         "speaker": "B",
-        "japanese": "資料は三階の事務所にあります。会議の前に見てください。",
-        "reading": "しりょう は さんがい の じむしょ に あります。かいぎ の まえ に みて ください。",
-        "romaji": "Shiryō wa sangai no jimusho ni arimasu. Kaigi no mae ni mite kudasai.",
-        "translationId": "Bahan rapat ada di kantor lantai tiga. Sebelum rapat, silakan melihatnya."
+        "japanese": "はい、十五日の午後、楽しみにしています。会議室は二階です。",
+        "reading": "はい、じゅうごにち の ごご、たのしみ に しています。かいぎしつ は にかい です。",
+        "romaji": "Hai, jūgonichi no gogo, tanoshimi ni shite imasu. Kaigishitsu wa nikai desu.",
+        "translationId": "Baik, pada sore tanggal lima belas, saya menantikannya. Ruang rapat di lantai dua."
       },
       {
         "speaker": "A",
@@ -2972,10 +2972,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "会議の資料は三階の事務所にあります。十五日の午後、楽しみにしています。",
-        "reading": "かいぎ の しりょう は さんがい の じむしょ に あります。じゅうごにち の ごご、たのしみ に しています。",
-        "romaji": "Kaigi no shiryō wa sangai no jimusho ni arimasu. Jūgonichi no gogo, tanoshimi ni shite imasu.",
-        "translationId": "Bahan rapat ada di kantor lantai tiga. Sore tanggal lima belas, saya menantikannya."
+        "japanese": "はい、気をつけて来てください。十五日にお会いしましょう。",
+        "reading": "はい、き を つけて きて ください。じゅうごにち に おあい しましょう。",
+        "romaji": "Hai, ki o tsukete kite kudasai. Jūgonichi ni oai shimashō.",
+        "translationId": "Baik, tolong datang dengan hati-hati. Sampai jumpa tanggal lima belas."
       }
     ],
     "vocabulary": [
@@ -3011,19 +3011,19 @@
       },
       {
         "speaker": "A",
-        "text": "はい、分かりました。六月十五日の午後一時ですね。"
+        "text": "はい、分かりました。会議の前に資料をもらいます。"
       },
       {
         "speaker": "B",
-        "text": "はい、よろしくお願いします。十五日にお会いしましょう。"
+        "text": "資料は三階の事務所にあります。十五日の前に見てください。"
       },
       {
         "speaker": "A",
-        "text": "会議の資料も読んでおきます。十五日の前に準備しておきます。"
+        "text": "ありがとうございます。事務所で資料を読んでから会議へ行きます。"
       },
       {
         "speaker": "B",
-        "text": "資料は三階の事務所にあります。会議の前に見てください。"
+        "text": "はい、十五日の午後、楽しみにしています。会議室は二階です。"
       },
       {
         "speaker": "A",
@@ -3031,11 +3031,11 @@
       },
       {
         "speaker": "B",
-        "text": "会議の資料は三階の事務所にあります。十五日の午後、楽しみにしています。"
+        "text": "はい、気をつけて来てください。十五日にお会いしましょう。"
       }
     ],
     "status": "published",
-    "contentHash": "76c9c85ecfcce88c736225ac6f5ccf480b6c81ecafc1779f472495373010acd1"
+    "contentHash": "15e55396856fb0b07d52227f71a6a8869f711c272eeb8fba84b4cbf58a1b0bb2"
   },
   {
     "contentKey": "LST-035",
@@ -3076,10 +3076,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、承知しました。明日、二人で行きます。お願いします。",
-        "reading": "はい、しょうち しました。あした、ふたり で いきます。おねがい します。",
-        "romaji": "Hai, shōchi shimashita. Ashita, futari de ikimasu. Onegaishimasu.",
-        "translationId": "Baik, dimengerti. Besok kami berdua pergi. Mohon kerjasamanya."
+        "japanese": "はい、分かりました。明日、二人で行きます。お願いします。",
+        "reading": "はい、わかりました。あした、ふたりで いきます。おねがい します。",
+        "romaji": "Hai, wakarimashita. Ashita, futari de ikimasu. Onegaishimasu.",
+        "translationId": "Ya, saya paham. Besok kami pergi berdua. Tolong bantuannya."
       },
       {
         "speaker": "B",
@@ -3097,17 +3097,17 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、お待ちしています。気をつけてお越しください。",
-        "reading": "はい、おまち して います。きを つけて おこし ください。",
-        "romaji": "Hai, omachi shite imasu. Ki o tsukete okoshi kudasai.",
-        "translationId": "Baik, kami tunggu kedatangannya. Hati-hati di jalan ya."
+        "japanese": "はい、明日待っています。気をつけて来てください。",
+        "reading": "はい、あした まっています。き を つけて きて ください。",
+        "romaji": "Hai, ashita matte imasu. Ki o tsukete kite kudasai.",
+        "translationId": "Baik, besok saya menunggu. Tolong datang dengan hati-hati."
       },
       {
         "speaker": "A",
-        "japanese": "ありがとうございます。明日午後七時に友達と二人で行きます。楽しみにしています。",
-        "reading": "ありがとう ございます。あした ごご しちじ に ともだち と ふたり で いきます。たのしみ に しています。",
-        "romaji": "Arigatō gozaimasu. Ashita gogo shichiji ni tomodachi to futari de ikimasu. Tanoshimi ni shite imasu.",
-        "translationId": "Terima kasih. Besok pukul tujuh malam saya pergi berdua bersama teman. Saya menantikannya."
+        "japanese": "ありがとうございます。明日は七時前に店へ着きます。楽しみにしています。",
+        "reading": "ありがとう ございます。あした は しちじ まえ に みせ へ つきます。たのしみ に しています。",
+        "romaji": "Arigatō gozaimasu. Ashita wa shichiji mae ni mise e tsukimasu. Tanoshimi ni shite imasu.",
+        "translationId": "Terima kasih. Besok saya tiba di toko sebelum pukul tujuh. Saya menantikannya."
       }
     ],
     "vocabulary": [
@@ -3143,7 +3143,7 @@
       },
       {
         "speaker": "A",
-        "text": "はい、承知しました。明日、二人で行きます。お願いします。"
+        "text": "はい、分かりました。明日、二人で行きます。お願いします。"
       },
       {
         "speaker": "B",
@@ -3155,15 +3155,15 @@
       },
       {
         "speaker": "B",
-        "text": "はい、お待ちしています。気をつけてお越しください。"
+        "text": "はい、明日待っています。気をつけて来てください。"
       },
       {
         "speaker": "A",
-        "text": "ありがとうございます。明日午後七時に友達と二人で行きます。楽しみにしています。"
+        "text": "ありがとうございます。明日は七時前に店へ着きます。楽しみにしています。"
       }
     ],
     "status": "published",
-    "contentHash": "08c4d4fbd68ffa984607508434d2188c254683985bd2539a8ca5434f2cab7f98"
+    "contentHash": "ae6022b43179ac1a6706d3a2e02c6feb9b2d4bf0f1ad8e51fe327d9e7443aab6"
   },
   {
     "contentKey": "LST-036",
@@ -3204,10 +3204,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、承知しました。土曜日の朝、駅で会いましょう。",
-        "reading": "はい、しょうち しました。どようび の あさ、えき で あいましょう。",
-        "romaji": "Hai, shōchi shimashita. Doyōbi no asa, eki de aimashō.",
-        "translationId": "Baik, dimengerti. Sabtu pagi, kita bertemu di stasiun ya."
+        "japanese": "はい、分かりました。土曜日の朝、駅で会いましょう。",
+        "reading": "はい、わかりました。どようび の あさ、えき で あいましょう。",
+        "romaji": "Hai, wakarimashita. Doyōbi no asa, eki de aimashō.",
+        "translationId": "Ya, saya paham. Hari Sabtu pagi, mari bertemu di stasiun."
       },
       {
         "speaker": "B",
@@ -3225,24 +3225,24 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、駅の前の広場ですね。土曜日の朝、楽しみにしています。",
-        "reading": "はい、えき の まえ の ひろば ですね。どようび の あさ、たのしみ に して います。",
-        "romaji": "Hai, eki no mae no hiroba desu ne. Doyōbi no asa, tanoshimi ni shite imasu.",
-        "translationId": "Ya, lapangan depan stasiun ya. Sabtu pagi, saya menantikannya."
+        "japanese": "はい、広場ですね。当日は晴れるといいですね。",
+        "reading": "はい、ひろば ですね。とうじつ は はれる と いい ですね。",
+        "romaji": "Hai, hiroba desu ne. Tōjitsu wa hareru to ii desu ne.",
+        "translationId": "Baik, di alun-alun ya. Semoga pada hari H cerah ya."
       },
       {
         "speaker": "A",
-        "japanese": "土曜日の朝、駅の前で田中さんと一緒に待ちましょう。",
-        "reading": "どようび の あさ、えき の まえ で たなかさん と いっしょ に まちましょう。",
-        "romaji": "Doyōbi no asa, eki no mae de Tanaka-san to issho ni machimashō.",
-        "translationId": "Sabtu pagi, kita menunggu bersama Tanaka-san di depan stasiun, ya."
+        "japanese": "田中さんにも、朝ごはんを買って行きます。",
+        "reading": "たなかさん にも、あさごはん を かって いきます。",
+        "romaji": "Tanaka-san ni mo, asagohan o katte ikimasu.",
+        "translationId": "Untuk Tanaka-san juga, saya membelikan sarapan."
       },
       {
         "speaker": "B",
-        "japanese": "はい、土曜日の朝、駅の前の広場で待っていますね。楽しみです。",
-        "reading": "はい、どようび の あさ、えき の まえ の ひろば で まって います ね。たのしみ です。",
-        "romaji": "Hai, doyōbi no asa, eki no mae no hiroba de matte imasu ne. Tanoshimi desu.",
-        "translationId": "Ya, Sabtu pagi saya tunggu di lapangan depan stasiun ya. Saya menantikannya."
+        "japanese": "はい、楽しみですね。広場で待っていますね。",
+        "reading": "はい、たのしみ ですね。ひろば で まっています ね。",
+        "romaji": "Hai, tanoshimi desu ne. Hiroba de matte imasu ne.",
+        "translationId": "Baik, ditunggu ya. Saya menunggu di alun-alun."
       }
     ],
     "vocabulary": [
@@ -3283,7 +3283,7 @@
       },
       {
         "speaker": "A",
-        "text": "はい、承知しました。土曜日の朝、駅で会いましょう。"
+        "text": "はい、分かりました。土曜日の朝、駅で会いましょう。"
       },
       {
         "speaker": "B",
@@ -3295,19 +3295,19 @@
       },
       {
         "speaker": "B",
-        "text": "はい、駅の前の広場ですね。土曜日の朝、楽しみにしています。"
+        "text": "はい、広場ですね。当日は晴れるといいですね。"
       },
       {
         "speaker": "A",
-        "text": "土曜日の朝、駅の前で田中さんと一緒に待ちましょう。"
+        "text": "田中さんにも、朝ごはんを買って行きます。"
       },
       {
         "speaker": "B",
-        "text": "はい、土曜日の朝、駅の前の広場で待っていますね。楽しみです。"
+        "text": "はい、楽しみですね。広場で待っていますね。"
       }
     ],
     "status": "published",
-    "contentHash": "3deb9e06c3e73eb803a3aba3b2092a1aec15e77152c1abac02662fd8c0cd0e62"
+    "contentHash": "8a0d671e0f79613743adbfe55efa4e83dd1b0e07a4a46860b8dd1d32e19dcbc4"
   },
   {
     "contentKey": "LST-037",
@@ -3348,10 +3348,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、明日午後三時ごろに学校の前へ行きます。",
-        "reading": "はい、あした ごご さんじ ごろ に がっこう の まえ へ いきます。",
-        "romaji": "Hai, ashita gogo sanji goro ni gakkō no mae e ikimasu.",
-        "translationId": "Ya, besok sekitar pukul tiga sore saya pergi ke depan sekolah."
+        "japanese": "はい、明日学校の前へ行きます。本も持って行きます。",
+        "reading": "はい、あした がっこう の まえ へ いきます。ほん も もって いきます。",
+        "romaji": "Hai, ashita gakkō no mae e ikimasu. Hon mo motte ikimasu.",
+        "translationId": "Ya, besok saya pergi ke depan sekolah. Saya juga membawa bukunya."
       },
       {
         "speaker": "B",
@@ -3369,24 +3369,24 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、では明日学校の前で会いましょう。一緒に図書館へ行きましょう。",
-        "reading": "はい、では あした がっこう の まえ で あいましょう。いっしょ に としょかん へ いきましょう。",
-        "romaji": "Hai, dewa ashita gakkō no mae de aimashō. Issho ni toshokan e ikimashō.",
-        "translationId": "Baik, kalau begitu besok kita bertemu di depan sekolah ya. Bersama pergi ke perpustakaan, yuk."
+        "japanese": "はい、では明日一緒に行きましょう。帰りに公園にも寄りましょう。",
+        "reading": "はい、では あした いっしょ に いきましょう。かえりに こうえん にも よりましょう。",
+        "romaji": "Hai, dewa ashita issho ni ikimashō. Kaeri ni kōen ni mo yorimashō.",
+        "translationId": "Baik, kalau begitu besok pergi bersama ya. Dalam perjalanan pulang mari mampir ke taman juga."
       },
       {
         "speaker": "A",
-        "japanese": "ありがとうございます。明日三時ごろ、学校の前で待ちます。",
-        "reading": "ありがとう ございます。あした さんじ ごろ、がっこう の まえ で まちます。",
-        "romaji": "Arigatō gozaimasu. Ashita sanji goro, gakkō no mae de machimasu.",
-        "translationId": "Terima kasih. Besok sekitar pukul tiga saya menunggu di depan sekolah."
+        "japanese": "ありがとうございます。本は鞄の中に入れておきます。",
+        "reading": "ありがとう ございます。ほん は かばん の なか に いれて おきます。",
+        "romaji": "Arigatō gozaimasu. Hon wa kaban no naka ni irete okimasu.",
+        "translationId": "Terima kasih. Buku saya masukkan ke dalam tas."
       },
       {
         "speaker": "B",
-        "japanese": "はい、明日午後三時ごろ学校の前で会いましょう。一緒に図書館へ行きましょう。",
-        "reading": "はい、あした ごご さんじ ごろ がっこう の まえ で あいましょう。いっしょ に としょかん へ いきましょう。",
-        "romaji": "Hai, ashita gogo sanji goro gakkō no mae de aimashō. Issho ni toshokan e ikimashō.",
-        "translationId": "Ya, besok sekitar pukul tiga sore kita bertemu di depan sekolah ya. Mari pergi ke perpustakaan bersama."
+        "japanese": "はい、明日午後三時ごろ、会いましょう。楽しみにしています。",
+        "reading": "はい、あした ごご さんじ ごろ、あいましょう。たのしみ に しています。",
+        "romaji": "Hai, ashita gogo sanji goro, aimashō. Tanoshimi ni shite imasu.",
+        "translationId": "Baik, besok sekitar pukul tiga sore, bertemu ya. Saya menantikannya."
       }
     ],
     "vocabulary": [
@@ -3427,7 +3427,7 @@
       },
       {
         "speaker": "A",
-        "text": "はい、明日午後三時ごろに学校の前へ行きます。"
+        "text": "はい、明日学校の前へ行きます。本も持って行きます。"
       },
       {
         "speaker": "B",
@@ -3439,19 +3439,19 @@
       },
       {
         "speaker": "B",
-        "text": "はい、では明日学校の前で会いましょう。一緒に図書館へ行きましょう。"
+        "text": "はい、では明日一緒に行きましょう。帰りに公園にも寄りましょう。"
       },
       {
         "speaker": "A",
-        "text": "ありがとうございます。明日三時ごろ、学校の前で待ちます。"
+        "text": "ありがとうございます。本は鞄の中に入れておきます。"
       },
       {
         "speaker": "B",
-        "text": "はい、明日午後三時ごろ学校の前で会いましょう。一緒に図書館へ行きましょう。"
+        "text": "はい、明日午後三時ごろ、会いましょう。楽しみにしています。"
       }
     ],
     "status": "published",
-    "contentHash": "19437d6cf8d65fc3d7148bce5e37afd5cdd5375750cb15e89221593e10183a8b"
+    "contentHash": "9b46f494f9eebd6ecd64add8ece6fcea9372119ad0a99d848acb81da396c9640"
   },
   {
     "contentKey": "LST-038",
@@ -3513,10 +3513,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "温かいお茶を飲んで、ゆっくり休んでくださいね。",
-        "reading": "あつい おちゃ を のんで、ゆっくり やすんで ください ね。",
-        "romaji": "Atsui ocha o nonde, yukkuri yasunde kudasai ne.",
-        "translationId": "Minum teh hangat dan istirahat dengan santai ya."
+        "japanese": "はい、部屋でゆっくり休んでください。テレビは見ないでください。",
+        "reading": "はい、へや で ゆっくり やすんで ください。テレビ は みないで ください。",
+        "romaji": "Hai, heya de yukkuri yasunde kudasai. Terebi wa minaide kudasai.",
+        "translationId": "Baik, tolong istirahat dengan santai di kamar. Tolong jangan menonton televisi."
       },
       {
         "speaker": "A",
@@ -3527,10 +3527,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "ゆっくり休んで、温かいお茶を飲んでください。明日は元気に学校へ行ってください。",
-        "reading": "ゆっくり やすんで、あたたかい おちゃ を のんで ください。あした は げんき に がっこう へ いって ください。",
-        "romaji": "Yukkuri yasunde, atatakai ocha o nonde kudasai. Ashita wa genki ni gakkō e itte kudasai.",
-        "translationId": "Istirahatlah dengan santai dan minumlah teh hangat ya. Besok pergilah ke sekolah dengan semangat ya."
+        "japanese": "はい、明日元気に会いましょう。おやすみなさい。明日はテストです。頑張ってください。",
+        "reading": "はい、あした げんき に あいましょう。おやすみなさい。あした は テスト です。がんばって ください。",
+        "romaji": "Hai, ashita genki ni aimashō. Oyasuminasai. Ashita wa tesuto desu. Ganbatte kudasai.",
+        "translationId": "Baik, besok bertemu dalam keadaan sehat ya. Selamat malam. Besok tes ya. Semangat."
       }
     ],
     "vocabulary": [
@@ -3583,7 +3583,7 @@
       },
       {
         "speaker": "B",
-        "text": "温かいお茶を飲んで、ゆっくり休んでくださいね。"
+        "text": "はい、部屋でゆっくり休んでください。テレビは見ないでください。"
       },
       {
         "speaker": "A",
@@ -3591,11 +3591,11 @@
       },
       {
         "speaker": "B",
-        "text": "ゆっくり休んで、温かいお茶を飲んでください。明日は元気に学校へ行ってください。"
+        "text": "はい、明日元気に会いましょう。おやすみなさい。明日はテストです。頑張ってください。"
       }
     ],
     "status": "published",
-    "contentHash": "58bd0a3b6cbf3d7e59721f4f6948500c5bc4e65a559fa8be19acf0c341dbc122"
+    "contentHash": "4ab1cc7d708f6bfaddecb55228df547a5fee515d99b50a73f7d90bd5aff89ae5"
   },
   {
     "contentKey": "LST-039",
@@ -3841,17 +3841,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "大阪行きの電車に乗る方は、一番ホームでお待ちください。",
-        "reading": "おおさか いき の でんしゃ に のる かた は、いちばん ほーむ で おまち ください。",
-        "romaji": "Ōsaka iki no densha ni noru kata wa, ichibanhōmu de omachi kudasai.",
-        "translationId": "Bagi yang naik kereta tujuan Osaka, silakan menunggu di peron satu."
+        "japanese": "大阪行きの電車に乗る方は、一番ホームで待ってください。",
+        "reading": "おおさか いき の でんしゃ に のる かた は、いちばん ホーム で まって ください。",
+        "romaji": "Ōsaka iki no densha ni noru kata wa, ichiban hōmu de matte kudasai.",
+        "translationId": "Yang naik kereta tujuan Osaka, tolong tunggu di peron satu."
       },
       {
         "speaker": "A",
-        "japanese": "電車は午前八時三十分に一番ホームから出ますので、遅れないでください。",
-        "reading": "でんしゃ は ごぜん はちじ さんじゅっぷん に いちばん ほーむ から でます ので、おくれないで ください。",
-        "romaji": "Densha wa gozen hachiji sanjuppun ni ichibanhōmu kara demasu node, okurenaide kudasai.",
-        "translationId": "Kereta berangkat pukul delapan lewat tiga puluh menit pagi dari peron satu, mohon tidak terlambat."
+        "japanese": "八時三十分ごろ出ます。遅れないで来てください。",
+        "reading": "はちじ さんじゅっぷん ごろ でます。おくれないで きて ください。",
+        "romaji": "Hachiji sanjuppun goro demasu. Okurenaide kite kudasai.",
+        "translationId": "Berangkat sekitar pukul delapan lewat tiga puluh. Tolong datang jangan terlambat."
       },
       {
         "speaker": "A",
@@ -3862,24 +3862,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "荷物は足元に置いて、静かにお待ちください。",
-        "reading": "にもつ は あしもと に おいて、しずか に おまち ください。",
-        "romaji": "Nimotsu wa ashimo to ni oite, shizuka ni omachi kudasai.",
-        "translationId": "Taruh bagasi di kaki, silakan menunggu dengan tenang."
+        "japanese": "荷物は足元に置いて、静かに待ってください。",
+        "reading": "にもつ は あしもと に おいて、しずか に まって ください。",
+        "romaji": "Nimotsu wa ashimoto ni oite, shizuka ni matte kudasai.",
+        "translationId": "Tolong letakkan barang bawaan di kaki dan tunggu dengan tenang."
       },
       {
         "speaker": "A",
-        "japanese": "電車は八時三十分に一番ホームから出発する予定です。",
-        "reading": "でんしゃ は はちじ さんじゅっぷん に いちばん ほーむ から しゅっぱつ する よてい です。",
-        "romaji": "Densha wa hachiji sanjuppun ni ichibanhōmu kara shuppatsu suru yotei desu.",
-        "translationId": "Kereta dijadwalkan berangkat pukul delapan lewat tiga puluh menit dari peron satu."
+        "japanese": "一番ホームは駅の北側にあります。",
+        "reading": "いちばん ホーム は えき の ほくがわ に あります。",
+        "romaji": "Ichiban hōmu wa eki no hokugawa ni arimasu.",
+        "translationId": "Peron satu ada di sisi utara stasiun."
       },
       {
         "speaker": "A",
-        "japanese": "電車は午前八時三十分に一番ホームから出ます。お乗り遅れにご注意ください。",
-        "reading": "でんしゃ は ごぜん はちじ さんじゅっぷん に いちばん ほーむ から でます。おのりおくれ に ごちゅうい ください。",
-        "romaji": "Densha wa gozen hachiji sanjuppun ni ichibanhōmu kara demasu. Onoriokure ni gochūi kudasai.",
-        "translationId": "Kereta berangkat pukul delapan lewat tiga puluh menit pagi dari peron satu. Mohon berhati-hati agar tidak tertinggal."
+        "japanese": "お乗り遅れにご注意ください。良い旅行になりますように。切符は駅の窓口で買えます。",
+        "reading": "おのりおくれ に ごちゅうい ください。よい りょこう に なります ように。きっぷ は えき の まどぐち で かえます。",
+        "romaji": "Onoriokure ni gochūi kudasai. Yoi ryokō ni narimasu yō ni. Kippu wa eki no madoguchi de kaemasu.",
+        "translationId": "Hati-hati jangan sampai tertinggal kereta. Semoga perjalanan Anda menyenangkan. Tiket dapat dibeli di loket stasiun."
       }
     ],
     "vocabulary": [
@@ -3921,11 +3921,11 @@
       },
       {
         "speaker": "A",
-        "text": "大阪行きの電車に乗る方は、一番ホームでお待ちください。"
+        "text": "大阪行きの電車に乗る方は、一番ホームで待ってください。"
       },
       {
         "speaker": "A",
-        "text": "電車は午前八時三十分に一番ホームから出ますので、遅れないでください。"
+        "text": "八時三十分ごろ出ます。遅れないで来てください。"
       },
       {
         "speaker": "A",
@@ -3933,19 +3933,19 @@
       },
       {
         "speaker": "A",
-        "text": "荷物は足元に置いて、静かにお待ちください。"
+        "text": "荷物は足元に置いて、静かに待ってください。"
       },
       {
         "speaker": "A",
-        "text": "電車は八時三十分に一番ホームから出発する予定です。"
+        "text": "一番ホームは駅の北側にあります。"
       },
       {
         "speaker": "A",
-        "text": "電車は午前八時三十分に一番ホームから出ます。お乗り遅れにご注意ください。"
+        "text": "お乗り遅れにご注意ください。良い旅行になりますように。切符は駅の窓口で買えます。"
       }
     ],
     "status": "published",
-    "contentHash": "4a86d5ed83b283fa1e1b085b4010d41fccda5245cf425e37ea8d3f2f38d4bc4d"
+    "contentHash": "d3ab3340f05ed0b01e9ac3074e9b85b4820e4d67ddee749af8c69cb236027aaa"
   },
   {
     "contentKey": "LST-042",
@@ -3979,10 +3979,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "皆さんは、月曜日の朝九時までに学校へ早く来てください。",
-        "reading": "みなさん は、げつようび の あさ くじ までに がっこう へ はやく きて ください。",
-        "romaji": "Minasan wa, getsuyōbi no asa kuji made ni gakkō e hayaku kite kudasai.",
-        "translationId": "Semuanya, silakan datang ke sekolah lebih awal sebelum pukul sembilan pada Senin pagi."
+        "japanese": "朝は寒いですから、温かい服を着て来てください。",
+        "reading": "あさ は さむい ですから、あたたかい ふく を きて きて ください。",
+        "romaji": "Asa wa samui desu kara, atatakai fuku o kite kite kudasai.",
+        "translationId": "Karena pagi hari dingin, tolong pakai pakaian hangat."
       },
       {
         "speaker": "A",
@@ -4007,17 +4007,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "月曜日の朝九時までに、皆さんで静かに集まってください。",
-        "reading": "げつようび の あさ くじ まで に、みなさん で しずか に あつまって ください。",
-        "romaji": "Getsuyōbi no asa kuji made ni, minasan de shizuka ni atsumatte kudasai.",
-        "translationId": "Sebelum pukul sembilan pagi Senin, semuanya silakan berkumpul dengan tenang."
+        "japanese": "静かに並んで、先生の話を聞いてください。",
+        "reading": "しずか に ならんで、せんせい の はなし を きいて ください。",
+        "romaji": "Shizuka ni narande, sensei no hanashi o kiite kudasai.",
+        "translationId": "Tolong berbaris dengan tenang dan dengarkan penjelasan guru."
       },
       {
         "speaker": "A",
-        "japanese": "月曜日の朝九時までに、校庭に集まってくださいね。準備をして来てください。",
-        "reading": "げつようび の あさ くじ まで に、こうてい に あつまって ください ね。じゅんび を して きて ください。",
-        "romaji": "Getsuyōbi no asa kuji made ni, kōtei ni atsumatte kudasai ne. Junbi o shite kite kudasai.",
-        "translationId": "Sebelum Senin pukul sembilan pagi, silakan berkumpul di halaman sekolah ya. Datanglah setelah bersiap ya."
+        "japanese": "準備をして、元気に来てください。校庭は学校の南にあります。",
+        "reading": "じゅんび を して、げんき に きて ください。こうてい は がっこう の みなみ に あります。",
+        "romaji": "Junbi o shite, genki ni kite kudasai. Kōtei wa gakkō no minami ni arimasu.",
+        "translationId": "Tolong siapkan diri dan datang dengan semangat. Halaman sekolah ada di selatan sekolah."
       }
     ],
     "vocabulary": [
@@ -4059,7 +4059,7 @@
       },
       {
         "speaker": "A",
-        "text": "皆さんは、月曜日の朝九時までに学校へ早く来てください。"
+        "text": "朝は寒いですから、温かい服を着て来てください。"
       },
       {
         "speaker": "A",
@@ -4075,15 +4075,15 @@
       },
       {
         "speaker": "A",
-        "text": "月曜日の朝九時までに、皆さんで静かに集まってください。"
+        "text": "静かに並んで、先生の話を聞いてください。"
       },
       {
         "speaker": "A",
-        "text": "月曜日の朝九時までに、校庭に集まってくださいね。準備をして来てください。"
+        "text": "準備をして、元気に来てください。校庭は学校の南にあります。"
       }
     ],
     "status": "published",
-    "contentHash": "495f4f9823cf015c108fa882ff7af5884014bed57e7ee8ca05d4e1a714b99b3a"
+    "contentHash": "b0a45f12313efb0a03b2f31ab9a00cede73a4fde01c90c8d5a08764f659ddab6"
   },
   {
     "contentKey": "LST-043",
@@ -4152,10 +4152,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "新しい本は二階の棚に並んでいますので、ぜひ見に来てくださいね。",
-        "reading": "あたらしい ほん は にかい の たな に ならんで います ので、ぜひ みに きて ください ね。",
-        "romaji": "Atarashii hon wa nikai no tana ni narande imasu node, zehi mini kite kudasai ne.",
-        "translationId": "Buku-buku baru berjejer di rak lantai dua, jadi silakan datang melihatnya ya."
+        "japanese": "本を読んだら、静かに棚に戻してください。カウンターは入口の近くにあります。",
+        "reading": "ほん を よんだら、しずか に たな に もどして ください。カウンター は いりぐち の ちかく に あります。",
+        "romaji": "Hon o yondara, shizuka ni tana ni modoshite kudasai. Kauntā wa iriguchi no chikaku ni arimasu.",
+        "translationId": "Setelah membaca buku, tolong kembalikan dengan tenang ke rak. Konter ada di dekat pintu masuk."
       }
     ],
     "vocabulary": [
@@ -4217,11 +4217,11 @@
       },
       {
         "speaker": "A",
-        "text": "新しい本は二階の棚に並んでいますので、ぜひ見に来てくださいね。"
+        "text": "本を読んだら、静かに棚に戻してください。カウンターは入口の近くにあります。"
       }
     ],
     "status": "published",
-    "contentHash": "6489b5f637e2940d722bba07499b2a13f0ee23b061d49cbc972094d0ae15e91b"
+    "contentHash": "45892711de1f54f35454e4f634950690bb7c0ba08e438d622a2a92cb105b6de4"
   },
   {
     "contentKey": "LST-044",
@@ -4269,10 +4269,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "庭のベンチの近くに、写真を撮れる場所があります。",
-        "reading": "にわ の ベンチ の ちかく に、しゃしん を とれる ばしょ が あります。",
-        "romaji": "Niwa no benchi no chikaku ni, shashin o toreru basho ga arimasu.",
-        "translationId": "Dekat bangku halaman, ada tempat untuk berfoto."
+        "japanese": "ベンチは庭の木の下に五つあります。",
+        "reading": "ベンチ は にわ の き の した に いつつ あります。",
+        "romaji": "Benchi wa niwa no ki no shita ni itsutsu arimasu.",
+        "translationId": "Bangku ada lima di bawah pohon di taman."
       },
       {
         "speaker": "A",
@@ -4283,17 +4283,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "帰る時は南側の玄関から出て、気をつけてお帰りください。",
-        "reading": "かえる とき は みなみがわ の げんかん から でて、きを つけて おかえり ください。",
-        "romaji": "Kaeru toki wa minamigawa no genkan kara dete, ki o tsukete okaeri kudasai.",
-        "translationId": "Saat pulang, silakan keluar dari pintu masuk sisi selatan dan hati-hati pulang."
+        "japanese": "帰る時は、気をつけてお帰りください。",
+        "reading": "かえるとき は、き を つけて おかえり ください。",
+        "romaji": "Kaeru toki wa, ki o tsukete okaeri kudasai.",
+        "translationId": "Saat pulang, tolong pulang dengan hati-hati."
       },
       {
         "speaker": "A",
-        "japanese": "出口は南側の玄関のそばにあります。帰る時は気をつけて帰ってください。",
-        "reading": "でぐち は みなみがわ の げんかん の そば に あります。かえる とき は きを つけて かえって ください。",
-        "romaji": "Deguchi wa minamigawa no genkan no soba ni arimasu. Kaeru toki wa ki o tsukete kaette kudasai.",
-        "translationId": "Pintu keluar ada di dekat pintu masuk sisi selatan. Saat pulang, pulanglah dengan hati-hati ya."
+        "japanese": "ありがとうございます。良い一日になりますように。庭も静かで気持ちがいいです。",
+        "reading": "ありがとう ございます。よい いちにち に なります ように。にわ も しずか で きもち が いい です。",
+        "romaji": "Arigatō gozaimasu. Yoi ichinichi ni narimasu yō ni. Niwa mo shizuka de kimochi ga ii desu.",
+        "translationId": "Terima kasih. Semoga menjadi hari yang baik. Taman juga tenang dan nyaman."
       }
     ],
     "vocabulary": [
@@ -4343,7 +4343,7 @@
       },
       {
         "speaker": "A",
-        "text": "庭のベンチの近くに、写真を撮れる場所があります。"
+        "text": "ベンチは庭の木の下に五つあります。"
       },
       {
         "speaker": "A",
@@ -4351,15 +4351,15 @@
       },
       {
         "speaker": "A",
-        "text": "帰る時は南側の玄関から出て、気をつけてお帰りください。"
+        "text": "帰る時は、気をつけてお帰りください。"
       },
       {
         "speaker": "A",
-        "text": "出口は南側の玄関のそばにあります。帰る時は気をつけて帰ってください。"
+        "text": "ありがとうございます。良い一日になりますように。庭も静かで気持ちがいいです。"
       }
     ],
     "status": "published",
-    "contentHash": "c03048b8509336aa9797a1ea325bbfd1768a691a0357d479a5fb5c7aa1a5d6ef"
+    "contentHash": "4b9cce53d81ae7b344e7675e4b9db95c7675ac4948957525d47271547073531e"
   },
   {
     "contentKey": "LST-045",
@@ -4407,10 +4407,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、少々お待ちください。コーヒーとケーキをすぐ持って来ます。",
-        "reading": "はい、しょうしょう おまち ください。コーヒー と ケーキ を すぐ もって きます。",
-        "romaji": "Hai, shōshō omachi kudasai. Kōhī to kēki o sugu motte kimasu.",
-        "translationId": "Baik, mohon tunggu sebentar. Kopi dan kuenya segera saya bawakan."
+        "japanese": "はい、少し待ってください。コーヒーとケーキをすぐ持って来ます。",
+        "reading": "はい、すこし まって ください。コーヒー と ケーキ を すぐ もって きます。",
+        "romaji": "Hai, sukoshi matte kudasai. Kōhī to kēki o sugu motte kimasu.",
+        "translationId": "Baik, tunggu sebentar ya. Kopi dan kue segera saya bawakan."
       },
       {
         "speaker": "A",
@@ -4421,24 +4421,24 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、窓の近くの席ですね。コーヒーとケーキを持って来ます。",
-        "reading": "はい、まど の ちかく の せき ですね。コーヒー と ケーキ を もって きます。",
-        "romaji": "Hai, mado no chikaku no seki desu ne. Kōhī to kēki o motte kimasu.",
-        "translationId": "Baik, kursi dekat jendela ya. Kopi dan kuenya saya bawakan."
+        "japanese": "はい、窓の近くの席ですね。すぐ持って行きます。",
+        "reading": "はい、まど の ちかく の せき ですね。すぐ もって いきます。",
+        "romaji": "Hai, mado no chikaku no seki desu ne. Sugu motte ikimasu.",
+        "translationId": "Baik, kursi dekat jendela ya. Segera saya bawakan."
       },
       {
         "speaker": "A",
-        "japanese": "ありがとうございます。ゆっくりいただきます。",
-        "reading": "ありがとう ございます。ゆっくり いただきます。",
-        "romaji": "Arigatō gozaimasu. Yukkuri itadakimasu.",
-        "translationId": "Terima kasih. Saya nikmati dengan santai."
+        "japanese": "ありがとうございます。ゆっくり食べます。",
+        "reading": "ありがとう ございます。ゆっくり たべます。",
+        "romaji": "Arigatō gozaimasu. Yukkuri tabemasu.",
+        "translationId": "Terima kasih. Saya makan dengan santai."
       },
       {
         "speaker": "B",
-        "japanese": "はい、窓の近くの席にコーヒーとケーキを持って行きますね。少々お待ちください。",
-        "reading": "はい、まど の ちかく の せき に コーヒー と ケーキ を もって いきます ね。しょうしょう おまち ください。",
-        "romaji": "Hai, mado no chikaku no seki ni kōhī to kēki o motte ikimasu ne. Shōshō omachi kudasai.",
-        "translationId": "Baik, kopi dan kuenya saya bawakan ke kursi dekat jendela ya. Mohon tunggu sebentar."
+        "japanese": "はい、どうぞお楽しみください。窓の席は明るくて気持ちがいいです。",
+        "reading": "はい、どうぞ おたのしみ ください。まど の せき は あかるくて きもち が いい です。",
+        "romaji": "Hai, dōzo otanoshimi kudasai. Mado no seki wa akarukute kimochi ga ii desu.",
+        "translationId": "Baik, silakan dinikmati. Kursi jendela terang dan nyaman."
       }
     ],
     "vocabulary": [
@@ -4483,7 +4483,7 @@
       },
       {
         "speaker": "B",
-        "text": "はい、少々お待ちください。コーヒーとケーキをすぐ持って来ます。"
+        "text": "はい、少し待ってください。コーヒーとケーキをすぐ持って来ます。"
       },
       {
         "speaker": "A",
@@ -4491,19 +4491,19 @@
       },
       {
         "speaker": "B",
-        "text": "はい、窓の近くの席ですね。コーヒーとケーキを持って来ます。"
+        "text": "はい、窓の近くの席ですね。すぐ持って行きます。"
       },
       {
         "speaker": "A",
-        "text": "ありがとうございます。ゆっくりいただきます。"
+        "text": "ありがとうございます。ゆっくり食べます。"
       },
       {
         "speaker": "B",
-        "text": "はい、窓の近くの席にコーヒーとケーキを持って行きますね。少々お待ちください。"
+        "text": "はい、どうぞお楽しみください。窓の席は明るくて気持ちがいいです。"
       }
     ],
     "status": "published",
-    "contentHash": "d92b6efbd68831bd30fdc23d11bafa3f961e3cc0e1611a07762e20f2146435f0"
+    "contentHash": "9cf20bdd61762823c085d36f4852a64212fa0ff9ab2f0d22fda33323cb97edbf"
   },
   {
     "contentKey": "LST-046",
@@ -4544,10 +4544,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、分かりました。明日、九時前に教室へ行きます。宿題も忘れずに持って行きます。",
-        "reading": "はい、わかりました。あした、くじまえ に きょうしつ へ いきます。しゅくだい も わすれずに もって いきます。",
-        "romaji": "Hai, wakarimashita. Ashita, kujimae ni kyōshitsu e ikimasu. Shukudai mo wasurezuni motte ikimasu.",
-        "translationId": "Baik, saya mengerti. Besok saya pergi ke ruang kelas sebelum pukul sembilan. PR juga tidak lupa saya bawa."
+        "japanese": "はい、分かりました。ノートも持って行きます。",
+        "reading": "はい、わかりました。ノート も もって いきます。",
+        "romaji": "Hai, wakarimashita. Nōto mo motte ikimasu.",
+        "translationId": "Ya, saya paham. Saya juga membawa buku catatan."
       },
       {
         "speaker": "B",
@@ -4558,24 +4558,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、宿題とノートを持って、九時前に教室へ行きます。",
-        "reading": "はい、しゅくだい と ノート を もって、くじまえ に きょうしつ へ いきます。",
-        "romaji": "Hai, shukudai to nōto o motte, kujimae ni kyōshitsu e ikimasu.",
-        "translationId": "Ya, saya membawa PR dan catatan, sebelum pukul sembilan pergi ke ruang kelas."
+        "japanese": "はい、教室は二階の奥ですね。気を付けて行きます。",
+        "reading": "はい、きょうしつ は にかい の おく ですね。き を つけて いきます。",
+        "romaji": "Hai, kyōshitsu wa nikai no oku desu ne. Ki o tsukete ikimasu.",
+        "translationId": "Ya, ruang kelas di belakang lantai dua ya. Saya pergi dengan hati-hati."
       },
       {
         "speaker": "B",
-        "japanese": "よろしくお願いします。明日、教室でお会いしましょう。",
-        "reading": "よろしく おねがい します。あした、きょうしつ で おあい しましょう。",
-        "romaji": "Yoroshiku onegaishimasu. Ashita, kyōshitsu de oai shimashō.",
-        "translationId": "Mohon kerjasamanya. Besok, kita bertemu di ruang kelas ya."
+        "japanese": "はい、明日教室でお会いしましょう。",
+        "reading": "はい、あした きょうしつ で おあい しましょう。",
+        "romaji": "Hai, ashita kyōshitsu de oai shimashō.",
+        "translationId": "Baik, besok bertemu di ruang kelas ya."
       },
       {
         "speaker": "A",
-        "japanese": "はい、明日午前九時前に宿題とノートを持って教室へ行きます。楽しみにしています。",
-        "reading": "はい、あした ごぜん くじまえ に しゅくだい と ノート を もって きょうしつ へ いきます。たのしみ に しています。",
-        "romaji": "Hai, ashita gozen kujimae ni shukudai to nōto o motte kyōshitsu e ikimasu. Tanoshimi ni shite imasu.",
-        "translationId": "Ya, besok sebelum pukul sembilan pagi saya pergi ke ruang kelas membawa PR dan catatan. Saya menantikannya."
+        "japanese": "はい、楽しみにしています。明日よろしくお願いします。朝ごはんを食べてから来ます。",
+        "reading": "はい、たのしみ に しています。あした よろしく おねがい します。あさごはん を たべてから きます。",
+        "romaji": "Hai, tanoshimi ni shite imasu. Ashita yoroshiku onegaishimasu. Asagohan o tabete kara kimasu.",
+        "translationId": "Baik, saya menantikannya. Besok mohon bantuannya. Setelah sarapan saya datang."
       }
     ],
     "vocabulary": [
@@ -4621,7 +4621,7 @@
       },
       {
         "speaker": "A",
-        "text": "はい、分かりました。明日、九時前に教室へ行きます。宿題も忘れずに持って行きます。"
+        "text": "はい、分かりました。ノートも持って行きます。"
       },
       {
         "speaker": "B",
@@ -4629,19 +4629,19 @@
       },
       {
         "speaker": "A",
-        "text": "はい、宿題とノートを持って、九時前に教室へ行きます。"
+        "text": "はい、教室は二階の奥ですね。気を付けて行きます。"
       },
       {
         "speaker": "B",
-        "text": "よろしくお願いします。明日、教室でお会いしましょう。"
+        "text": "はい、明日教室でお会いしましょう。"
       },
       {
         "speaker": "A",
-        "text": "はい、明日午前九時前に宿題とノートを持って教室へ行きます。楽しみにしています。"
+        "text": "はい、楽しみにしています。明日よろしくお願いします。朝ごはんを食べてから来ます。"
       }
     ],
     "status": "published",
-    "contentHash": "1372611dc60aad4ceb15c74c95f2a2f0b86b5fc51ed3c06dfdb071b2fb3122ba"
+    "contentHash": "780592dfde850a20446fb3896a4061d829862af34baf11fca0286d7b5b772799"
   },
   {
     "contentKey": "LST-047",
@@ -4682,24 +4682,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "よくできました。明日も一緒に漢字を勉強しましょう。",
-        "reading": "よく できました。あした も いっしょ に かんじ を べんきょう しましょう。",
-        "romaji": "Yoku dekimashita. Ashita mo issho ni kanji o benkyō shimashō.",
-        "translationId": "Bagus sekali. Besok kita belajar kanji bersama lagi ya."
+        "japanese": "明日も漢字を少し練習しましょう。",
+        "reading": "あした も かんじ を すこし れんしゅう しましょう。",
+        "romaji": "Ashita mo kanji o sukoshi renshū shimashō.",
+        "translationId": "Besok mari berlatih kanji sedikit lagi."
       },
       {
         "speaker": "B",
-        "japanese": "はい、ありがとうございます。",
-        "reading": "はい、ありがとう ございます。",
-        "romaji": "Hai, arigatō gozaimasu.",
-        "translationId": "Ya, terima kasih."
+        "japanese": "はい、分かりました。明日も頑張ります。",
+        "reading": "はい、わかりました。あした も がんばります。",
+        "romaji": "Hai, wakarimashita. Ashita mo ganbarimasu.",
+        "translationId": "Ya, saya paham. Besok saya juga akan berusaha."
       },
       {
         "speaker": "A",
-        "japanese": "今日の漢字はよく書けました。明日も少しずつ練習しましょう。",
-        "reading": "きょう の かんじ は よく かけました。あした も すこしずつ れんしゅう しましょう。",
-        "romaji": "Kyō no kanji wa yoku kakemashita. Ashita mo sukoshizutsu renshū shimashō.",
-        "translationId": "Kanji hari ini ditulis dengan baik. Besok juga berlatih sedikit demi sedikit, ya."
+        "japanese": "今日の漢字はよく書けました。字もきれいになりました。",
+        "reading": "きょう の かんじ は よく かきました。じ も きれい に なりました。",
+        "romaji": "Kyō no kanji wa yoku kakimashita. Ji mo kirei ni narimashita.",
+        "translationId": "Kanji hari ini ditulis dengan baik. Hurufnya juga menjadi rapi."
       },
       {
         "speaker": "B",
@@ -4710,17 +4710,17 @@
       },
       {
         "speaker": "A",
-        "japanese": "よくできました。明日、教室で待っています。",
-        "reading": "よく できました。あした、きょうしつ で まって います。",
-        "romaji": "Yoku dekimashita. Ashita, kyōshitsu de matte imasu.",
-        "translationId": "Bagus sekali. Besok saya tunggu di ruang kelas."
+        "japanese": "分かりました。明日、教室で待っています。",
+        "reading": "わかりました。あした、きょうしつ で まっています。",
+        "romaji": "Wakarimashita. Ashita, kyōshitsu de matte imasu.",
+        "translationId": "Saya paham. Besok, saya menunggu di ruang kelas."
       },
       {
         "speaker": "B",
-        "japanese": "はい、明日も漢字を練習して、元気に教室へ来ます。楽しみにしています。",
-        "reading": "はい、あした も かんじ を れんしゅう して、げんき に きょうしつ へ きます。たのしみ に しています。",
-        "romaji": "Hai, ashita mo kanji o renshū shite, genki ni kyōshitsu e kimasu. Tanoshimi ni shite imasu.",
-        "translationId": "Ya, besok saya juga berlatih kanji dan datang ke ruang kelas dengan semangat. Saya menantikannya."
+        "japanese": "はい、明日も元気に教室へ来ます。楽しみにしています。先生の話もよく聞きます。",
+        "reading": "はい、あした も げんき に きょうしつ へ きます。たのしみ に しています。せんせい の はなし も よく きます。",
+        "romaji": "Hai, ashita mo genki ni kyōshitsu e kimasu. Tanoshimi ni shite imasu. Sensei no hanashi mo yoku kikimasu.",
+        "translationId": "Ya, besok saya juga datang ke ruang kelas dengan semangat. Saya menantikannya. Penjelasan sensei juga saya dengarkan dengan baik."
       }
     ],
     "vocabulary": [
@@ -4766,15 +4766,15 @@
       },
       {
         "speaker": "A",
-        "text": "よくできました。明日も一緒に漢字を勉強しましょう。"
+        "text": "明日も漢字を少し練習しましょう。"
       },
       {
         "speaker": "B",
-        "text": "はい、ありがとうございます。"
+        "text": "はい、分かりました。明日も頑張ります。"
       },
       {
         "speaker": "A",
-        "text": "今日の漢字はよく書けました。明日も少しずつ練習しましょう。"
+        "text": "今日の漢字はよく書けました。字もきれいになりました。"
       },
       {
         "speaker": "B",
@@ -4782,15 +4782,15 @@
       },
       {
         "speaker": "A",
-        "text": "よくできました。明日、教室で待っています。"
+        "text": "分かりました。明日、教室で待っています。"
       },
       {
         "speaker": "B",
-        "text": "はい、明日も漢字を練習して、元気に教室へ来ます。楽しみにしています。"
+        "text": "はい、明日も元気に教室へ来ます。楽しみにしています。先生の話もよく聞きます。"
       }
     ],
     "status": "published",
-    "contentHash": "6f71281783ffb83675bf05509a2a556e580772edbf8a5e784b381d823861225a"
+    "contentHash": "2d1fb95c38f3a6ef16ae6cab202308c8a692cbf564f8781e30a1a886ce65711e"
   },
   {
     "contentKey": "LST-048",
@@ -4838,24 +4838,24 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、楽しみですね。日曜日の朝、駅で会いましょう。",
-        "reading": "はい、たのしみ ですね。にちようび の あさ、えき で あいましょう。",
-        "romaji": "Hai, tanoshimi desu ne. Nichiyōbi no asa, eki de aimashō.",
-        "translationId": "Ya, menantikan sekali ya. Minggu pagi, kita bertemu di stasiun."
+        "japanese": "はい、楽しみですね。天気を調べておきます。",
+        "reading": "はい、たのしみ ですね。てんき を しらべて おきます。",
+        "romaji": "Hai, tanoshimi desu ne. Tenki o shirabete okimasu.",
+        "translationId": "Baik, ditunggu ya. Saya memeriksa cuacanya."
       },
       {
         "speaker": "A",
-        "japanese": "山では水とお弁当を一緒に食べましょう。天気も調べます。",
-        "reading": "やま で は みず と おべんとう を いっしょ に たべましょう。てんき も しらべます。",
-        "romaji": "Yama de wa mizu to obentō o issho ni tabemashō. Tenki mo shirabemasu.",
-        "translationId": "Di gunung, mari makan air dan bekal bersama. Cuaca juga saya cek."
+        "japanese": "山では水とお弁当を一緒に食べましょう。頂上で写真を撮りましょう。",
+        "reading": "やま では みず と おべんとう を いっしょ に たべましょう。ちょうじょう で しゃしん を とりましょう。",
+        "romaji": "Yama de wa mizu to obentō o issho ni tabemashō. Chōjō de shashin o torimashō.",
+        "translationId": "Di gunung mari makan air dan bekal bersama. Mari berfoto di puncak."
       },
       {
         "speaker": "B",
-        "japanese": "はい、日曜日の朝七時に駅で会いましょう。楽しみです。",
-        "reading": "はい、にちようび の あさ しちじ に えき で あいましょう。たのしみ です。",
-        "romaji": "Hai, Nichiyōbi no asa shichiji ni eki de aimashō. Tanoshimi desu.",
-        "translationId": "Ya, Minggu pagi pukul tujuh kita bertemu di stasiun ya. Senang sekali."
+        "japanese": "はい、私は新しい靴を買います。朝七時に来ます。",
+        "reading": "はい、わたし は あたらしい くつ を かいます。あさ しちじ に きます。",
+        "romaji": "Hai, watashi wa atarashii kutsu o kaimasu. Asa shichiji ni kimasu.",
+        "translationId": "Baik, saya membeli sepatu baru. Saya datang pukul tujuh pagi."
       },
       {
         "speaker": "A",
@@ -4866,10 +4866,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "日曜日の朝七時に駅で会うのを楽しみにしています。気をつけて来てください。",
-        "reading": "にちようび の あさ しちじ に えき で あう の を たのしみ に しています。きを つけて きて ください。",
-        "romaji": "Nichiyōbi no asa shichiji ni eki de au no o tanoshimi ni shite imasu. Ki o tsukete kite kudasai.",
-        "translationId": "Saya menantikan bertemu di stasiun Minggu pagi pukul tujuh. Hati-hati datangnya ya."
+        "japanese": "はい、日曜日が楽しみです。朝早く起きますね。",
+        "reading": "はい、にちようび が たのしみ です。あさ はやく おきます ね。",
+        "romaji": "Hai, nichiyōbi ga tanoshimi desu. Asa hayaku okimasu ne.",
+        "translationId": "Baik, hari Minggu saya nantikan. Saya bangun pagi ya."
       }
     ],
     "vocabulary": [
@@ -4914,15 +4914,15 @@
       },
       {
         "speaker": "B",
-        "text": "はい、楽しみですね。日曜日の朝、駅で会いましょう。"
+        "text": "はい、楽しみですね。天気を調べておきます。"
       },
       {
         "speaker": "A",
-        "text": "山では水とお弁当を一緒に食べましょう。天気も調べます。"
+        "text": "山では水とお弁当を一緒に食べましょう。頂上で写真を撮りましょう。"
       },
       {
         "speaker": "B",
-        "text": "はい、日曜日の朝七時に駅で会いましょう。楽しみです。"
+        "text": "はい、私は新しい靴を買います。朝七時に来ます。"
       },
       {
         "speaker": "A",
@@ -4930,11 +4930,11 @@
       },
       {
         "speaker": "B",
-        "text": "日曜日の朝七時に駅で会うのを楽しみにしています。気をつけて来てください。"
+        "text": "はい、日曜日が楽しみです。朝早く起きますね。"
       }
     ],
     "status": "published",
-    "contentHash": "5363a6b1ebeb24872dc3f26c158a535ce190dfc4bbe34419c9ec0476c9339445"
+    "contentHash": "c4e3cdc86728a38bc2043c384a875f70d9193bced6f876e7a06d68c414429cd5"
   },
   {
     "contentKey": "LST-049",
@@ -4968,45 +4968,45 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、かしこまりました。午後三時までにお願いします。",
-        "reading": "はい、かしこまりました。ごご さんじ までに おねがい します。",
-        "romaji": "Hai, kashikomarimashita. Gogo sanji made ni onegaishimasu.",
-        "translationId": "Baik, dimengerti. Mohon sampai pukul tiga sore."
+        "japanese": "はい、分かりました。午後三時までにお願いします。",
+        "reading": "はい、わかりました。ごご さんじ までに おねがい します。",
+        "romaji": "Hai, wakarimashita. Gogo sanji made ni onegaishimasu.",
+        "translationId": "Baik, saya paham. Tolong sebelum pukul tiga sore ya."
       },
       {
         "speaker": "A",
-        "japanese": "はい、承知しました。今日の午後、電話をかけます。",
-        "reading": "はい、しょうち しました。きょう の ごご、でんわ を かけます。",
-        "romaji": "Hai, shōchi shimashita. Kyō no gogo, denwa o kakemasu.",
-        "translationId": "Baik, dimengerti. Sore hari ini saya akan menelepon."
+        "japanese": "はい、そうします。午後、電話をかけます。",
+        "reading": "はい、そう します。ごご、でんわ を かけます。",
+        "romaji": "Hai, sō shimasu. Gogo, denwa o kakemasu.",
+        "translationId": "Baik, saya lakukan begitu. Sore hari saya menelepon."
       },
       {
         "speaker": "B",
-        "japanese": "午後三時までに、事務所へ電話してください。よろしくお願いします。",
-        "reading": "ごご さんじ まで に、じむしょ へ でんわ して ください。よろしく おねがい します。",
-        "romaji": "Gogo sanji made ni, jimusho e denwa shite kudasai. Yoroshiku onegaishimasu.",
-        "translationId": "Sebelum pukul tiga sore, silakan menelepon kantor ya. Mohon kerjasamanya."
+        "japanese": "午後三時までに、事務所へ電話してください。お願いします。",
+        "reading": "ごご さんじ までに、じむしょ へ でんわ して ください。おねがい します。",
+        "romaji": "Gogo sanji made ni, jimusho e denwa shite kudasai. Onegaishimasu.",
+        "translationId": "Sebelum pukul tiga sore, silakan menelepon kantor ya. Tolong ya."
       },
       {
         "speaker": "A",
-        "japanese": "はい、今日の午後三時までに電話します。ありがとうございます。",
-        "reading": "はい、きょう の ごご さんじ まで に でんわ します。ありがとう ございます。",
-        "romaji": "Hai, kyō no gogo sanji made ni denwa shimasu. Arigatō gozaimasu.",
+        "japanese": "はい、今日の午後三時までに電話します。ありがとうございました。",
+        "reading": "はい、きょう の ごご さんじ までに でんわ します。ありがとう ございました。",
+        "romaji": "Hai, kyō no gogo sanji made ni denwa shimasu. Arigatō gozaimashita.",
         "translationId": "Ya, sebelum pukul tiga sore ini saya menelepon. Terima kasih."
       },
       {
         "speaker": "B",
-        "japanese": "いいえ、どういたしまして。午後にお待ちしています。",
-        "reading": "いいえ、どう いたしまして。ごご に おまち して います。",
-        "romaji": "Īe, dō itashimashite. Gogo ni omachi shite imasu.",
-        "translationId": "Sama-sama. Sore hari kami menunggu teleponnya."
+        "japanese": "いいえ、どういたしまして。午後、待っています。",
+        "reading": "いいえ、どう いたしまして。ごご、まっています。",
+        "romaji": "Īe, dō itashimashite. Gogo, matte imasu.",
+        "translationId": "Sama-sama. Sore hari, saya menunggu."
       },
       {
         "speaker": "A",
-        "japanese": "はい、今日の午後三時までに事務所へ電話します。ありがとうございます。",
-        "reading": "はい、きょう の ごご さんじ まで に じむしょ へ でんわ します。ありがとう ございます。",
-        "romaji": "Hai, kyō no gogo sanji made ni jimusho e denwa shimasu. Arigatō gozaimasu.",
-        "translationId": "Ya, sebelum pukul tiga sore hari ini saya menelepon kantor. Terima kasih."
+        "japanese": "はい、午後三時までにかけます。よろしくお願いします。",
+        "reading": "はい、ごご さんじ までに かけます。よろしく おねがい します。",
+        "romaji": "Hai, gogo sanji made ni kakemasu. Yoroshiku onegaishimasu.",
+        "translationId": "Baik, saya menelepon sebelum pukul tiga sore. Mohon bantuannya."
       }
     ],
     "vocabulary": [
@@ -5043,31 +5043,31 @@
       },
       {
         "speaker": "B",
-        "text": "はい、かしこまりました。午後三時までにお願いします。"
+        "text": "はい、分かりました。午後三時までにお願いします。"
       },
       {
         "speaker": "A",
-        "text": "はい、承知しました。今日の午後、電話をかけます。"
+        "text": "はい、そうします。午後、電話をかけます。"
       },
       {
         "speaker": "B",
-        "text": "午後三時までに、事務所へ電話してください。よろしくお願いします。"
+        "text": "午後三時までに、事務所へ電話してください。お願いします。"
       },
       {
         "speaker": "A",
-        "text": "はい、今日の午後三時までに電話します。ありがとうございます。"
+        "text": "はい、今日の午後三時までに電話します。ありがとうございました。"
       },
       {
         "speaker": "B",
-        "text": "いいえ、どういたしまして。午後にお待ちしています。"
+        "text": "いいえ、どういたしまして。午後、待っています。"
       },
       {
         "speaker": "A",
-        "text": "はい、今日の午後三時までに事務所へ電話します。ありがとうございます。"
+        "text": "はい、午後三時までにかけます。よろしくお願いします。"
       }
     ],
     "status": "published",
-    "contentHash": "f78843c78a84f155911bad3ca80c73a4f06be85e1c23a3267e2418bc54ff06a4"
+    "contentHash": "b1263d3c195be782740fb92f97d704f4ec0e275a1ea679e52258f481b9b6a139"
   },
   {
     "contentKey": "LST-050",
@@ -5101,10 +5101,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、ありがとうございます。空港でお待ちしています。",
-        "reading": "はい、ありがとう ございます。くうこう で おまち しています。",
-        "romaji": "Hai, arigatō gozaimasu. Kūkō de omachi shite imasu.",
-        "translationId": "Baik, terima kasih. Kami tunggu di bandara."
+        "japanese": "はい、ありがとうございます。空港で待っています。",
+        "reading": "はい、ありがとう ございます。くうこう で まっています。",
+        "romaji": "Hai, arigatō gozaimasu. Kūkō de matte imasu.",
+        "translationId": "Baik, terima kasih. Saya menunggu di bandara."
       },
       {
         "speaker": "A",
@@ -5122,24 +5122,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "はい、明日の朝八時に空港へ着きます。お願いします。",
-        "reading": "はい、あした の あさ はちじ に くうこう へ つきます。おねがい します。",
-        "romaji": "Hai, ashita no asa hachiji ni kūkō e tsukimasu. Onegaishimasu.",
-        "translationId": "Ya, besok pagi pukul delapan saya tiba di bandara. Mohon kerjasamanya."
+        "japanese": "はい、明日の朝八時に空港へ着きます。よろしくお願いします。",
+        "reading": "はい、あした の あさ はちじ に くうこう へ つきます。よろしく おねがい します。",
+        "romaji": "Hai, ashita no asa hachiji ni kūkō e tsukimasu. Yoroshiku onegaishimasu.",
+        "translationId": "Baik, besok pagi pukul delapan saya tiba di bandara. Mohon bantuannya."
       },
       {
         "speaker": "B",
-        "japanese": "ありがとうございます。空港でお待ちしています。また明日。",
-        "reading": "ありがとう ございます。くうこう で おまち して います。また あした。",
-        "romaji": "Arigatō gozaimasu. Kūkō de omachi shite imasu. Mata ashita.",
-        "translationId": "Terima kasih. Kami menunggu di bandara. Sampai besok lagi."
+        "japanese": "ありがとうございます。また明日、空港で会いましょう。",
+        "reading": "ありがとう ございます。また あした、くうこう で あいましょう。",
+        "romaji": "Arigatō gozaimasu. Mata ashita, kūkō de aimashō.",
+        "translationId": "Terima kasih. Sampai besok lagi, bertemu di bandara ya."
       },
       {
         "speaker": "A",
-        "japanese": "はい、明日の朝八時に空港へ着きます。よろしくお願いします。また明日ですね。",
-        "reading": "はい、あした の あさ はちじ に くうこう へ つきます。よろしく おねがい します。また あした です ね。",
-        "romaji": "Hai, ashita no asa hachiji ni kūkō e tsukimasu. Yoroshiku onegaishimasu. Mata ashita desu ne.",
-        "translationId": "Ya, besok pagi pukul delapan saya tiba di bandara. Mohon kerjasamanya. Sampai besok lagi ya."
+        "japanese": "はい、八時に着きます。また明日ですね。",
+        "reading": "はい、はちじ に つきます。また あした ですね。",
+        "romaji": "Hai, hachiji ni tsukimasu. Mata ashita desu ne.",
+        "translationId": "Baik, saya tiba pukul delapan. Sampai besok lagi ya."
       }
     ],
     "vocabulary": [
@@ -5181,7 +5181,7 @@
       },
       {
         "speaker": "B",
-        "text": "はい、ありがとうございます。空港でお待ちしています。"
+        "text": "はい、ありがとうございます。空港で待っています。"
       },
       {
         "speaker": "A",
@@ -5193,19 +5193,19 @@
       },
       {
         "speaker": "A",
-        "text": "はい、明日の朝八時に空港へ着きます。お願いします。"
+        "text": "はい、明日の朝八時に空港へ着きます。よろしくお願いします。"
       },
       {
         "speaker": "B",
-        "text": "ありがとうございます。空港でお待ちしています。また明日。"
+        "text": "ありがとうございます。また明日、空港で会いましょう。"
       },
       {
         "speaker": "A",
-        "text": "はい、明日の朝八時に空港へ着きます。よろしくお願いします。また明日ですね。"
+        "text": "はい、八時に着きます。また明日ですね。"
       }
     ],
     "status": "published",
-    "contentHash": "6169de9f53c2b59239180303e7a6f8e734e9626c8a971ae7817ff11f79cb642c"
+    "contentHash": "a38ef87e982a2c21c25a1e27179bcb8ccd8bf619a71c9b9af9093bfee7132a4f"
   },
   {
     "contentKey": "LST-051",
@@ -5430,10 +5430,10 @@
     "lines": [
       {
         "speaker": "A",
-        "japanese": "お知らせです。二番ホームに、黒い傘と茶色の帽子が忘れられています。",
-        "reading": "おしらせ です。にばん ほーむ に、くろい かさ と ちゃいろ の ぼうし が わすれられて います。",
-        "romaji": "Oshirase desu. Nibanhōmu ni, kuroi kasa to chairo no bōshi ga wasurerarete imasu.",
-        "translationId": "Pengumuman. Di peron dua, ada payung hitam dan topi cokelat yang tertinggal."
+        "japanese": "お知らせです。二番ホームに黒い傘と茶色の帽子があります。",
+        "reading": "おしらせ です。にばん ホーム に くろい かさ と ちゃいろ の ぼうし が あります。",
+        "romaji": "Oshirase desu. Niban hōmu ni kuroi kasa to chairo no bōshi ga arimasu.",
+        "translationId": "Pengumuman. Di peron dua ada payung hitam dan topi cokelat."
       },
       {
         "speaker": "A",
@@ -5458,24 +5458,24 @@
       },
       {
         "speaker": "A",
-        "japanese": "金曜日の午後六時までに取りに来てください。駅員がお渡しします。",
-        "reading": "きんようび の ごご ろくじ まで に とりに きて ください。えきいん が おわたし します。",
-        "romaji": "Kin'yōbi no gogo rokuji made ni tori ni kite kudasai. Ekiin ga owatashi shimasu.",
-        "translationId": "Silakan ambil sebelum Jumat pukul enam sore. Petugas stasiun akan menyerahkannya."
+        "japanese": "金曜日の午後六時までに取りに来てください。駅員が渡します。",
+        "reading": "きんようび の ごご ろくじ までに とりに きて ください。えきいん が わたします。",
+        "romaji": "Kin’yōbi no gogo rokuji made ni tori ni kite kudasai. Ekiin ga watashimasu.",
+        "translationId": "Tolong ambil sebelum pukul enam sore hari Jumat. Petugas stasiun yang menyerahkannya."
       },
       {
         "speaker": "A",
-        "japanese": "よろしくお願いいたします。ありがとうございます。気をつけて帰ってください。",
-        "reading": "よろしく おねがい いたします。ありがとう ございます。きを つけて かえって ください。",
-        "romaji": "Yoroshiku onegai itashimasu. Arigatō gozaimasu. Ki o tsukete kaette kudasai.",
-        "translationId": "Mohon kerjasamanya. Terima kasih. Hati-hati pulang, ya."
+        "japanese": "よろしくお願いします。ありがとうございます。気をつけて帰ってください。",
+        "reading": "よろしく おねがい します。ありがとう ございます。き を つけて かえって ください。",
+        "romaji": "Yoroshiku onegaishimasu. Arigatō gozaimasu. Ki o tsukete kaette kudasai.",
+        "translationId": "Mohon bantuannya. Terima kasih. Tolong pulang dengan hati-hati."
       },
       {
         "speaker": "A",
-        "japanese": "事務所は一階の切符売り場の横にあります。金曜日まで取りに来てください。",
-        "reading": "じむしょ は いっかい の きっぷうりば の よこ に あります。きんようび まで とりに きて ください。",
-        "romaji": "Jimusho wa ikkai no kippuuriba no yoko ni arimasu. Kin'yōbi made tori ni kite kudasai.",
-        "translationId": "Kantor berada di samping loket tiket lantai satu. Silakan ambil sampai hari Jumat ya."
+        "japanese": "持ち主の方は、事務所で名前を教えてください。金曜日まで預かっています。",
+        "reading": "もちぬし の かた は、じむしょ で なまえ を おしえて ください。きんようび まで あずかって います。",
+        "romaji": "Mochinushi no kata wa, jimusho de namae o oshiete kudasai. Kin’yōbi made azukatte imasu.",
+        "translationId": "Pemiliknya, tolong beri tahu nama di kantor. Kami menyimpannya sampai hari Jumat."
       }
     ],
     "vocabulary": [
@@ -5500,7 +5500,7 @@
     "ttsScript": [
       {
         "speaker": "A",
-        "text": "お知らせです。二番ホームに、黒い傘と茶色の帽子が忘れられています。"
+        "text": "お知らせです。二番ホームに黒い傘と茶色の帽子があります。"
       },
       {
         "speaker": "A",
@@ -5516,19 +5516,19 @@
       },
       {
         "speaker": "A",
-        "text": "金曜日の午後六時までに取りに来てください。駅員がお渡しします。"
+        "text": "金曜日の午後六時までに取りに来てください。駅員が渡します。"
       },
       {
         "speaker": "A",
-        "text": "よろしくお願いいたします。ありがとうございます。気をつけて帰ってください。"
+        "text": "よろしくお願いします。ありがとうございます。気をつけて帰ってください。"
       },
       {
         "speaker": "A",
-        "text": "事務所は一階の切符売り場の横にあります。金曜日まで取りに来てください。"
+        "text": "持ち主の方は、事務所で名前を教えてください。金曜日まで預かっています。"
       }
     ],
     "status": "published",
-    "contentHash": "50bbed19eefc71e7b1b44707d1edda202eb95ccc0748035a0f6e79a92030e240"
+    "contentHash": "92fc984b1ea245319e42d918cccc45b0f51cc18a78ffa1d566ecdee5ef95db1c"
   },
   {
     "contentKey": "LST-054",
@@ -5583,10 +5583,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "土曜日の朝九時までに運動靴と帽子を持って学校へ来てください。元気に来てくださいね。",
-        "reading": "どようび の あさ くじ まで に うんどうぐつ と ぼうし を もって がっこう へ きて ください。げんき に きて ください ね。",
-        "romaji": "Doyōbi no asa kuji made ni undōgutsu to bōshi o motte gakkō e kite kudasai. Genki ni kite kudasai ne.",
-        "translationId": "Sebelum Sabtu pukul sembilan pagi, datanglah ke sekolah membawa sepatu olahraga dan topi ya. Datanglah dengan semangat ya."
+        "japanese": "午後は教室で休憩します。お弁当を忘れずに持って来てください。",
+        "reading": "ごご は きょうしつ で きゅうけい します。おべんとう を わすれずに もって きて ください。",
+        "romaji": "Gogo wa kyōshitsu de kyūkei shimasu. Obentō o wasurezuni motte kite kudasai.",
+        "translationId": "Sore hari beristirahat di ruang kelas. Tolong jangan lupa membawa bekal."
       }
     ],
     "vocabulary": [
@@ -5635,11 +5635,11 @@
       },
       {
         "speaker": "A",
-        "text": "土曜日の朝九時までに運動靴と帽子を持って学校へ来てください。元気に来てくださいね。"
+        "text": "午後は教室で休憩します。お弁当を忘れずに持って来てください。"
       }
     ],
     "status": "published",
-    "contentHash": "d245c0da8b149f8476289725101cace0be85abffdae8e3bd567749087a24599d"
+    "contentHash": "b64770c56abcd5f207ee558cead471c281bb1936258d37bc863fd1bc21258c0e"
   },
   {
     "contentKey": "LST-055",
@@ -5687,10 +5687,10 @@
       },
       {
         "speaker": "B",
-        "japanese": "はい、赤い花束を包みます。少々お待ちください。母へのカードも一緒に入れますね。",
-        "reading": "はい、あかい はなたば を つつみます。しょうしょう おまち ください。はは への カード も いっしょ に いれます ね。",
-        "romaji": "Hai, akai hanataba o tsutsumimasu. Shōshō omachi kudasai. Haha e no kādo mo issho ni iremasu ne.",
-        "translationId": "Baik, buket bunga merahnya saya bungkus. Mohon tunggu sebentar. Kartu untuk ibu juga saya sertakan ya."
+        "japanese": "はい、赤い花束を包みます。少し待ってください。母へのカードも一緒に入れますね。",
+        "reading": "はい、あかい はなたば を つつみます。すこし まって ください。はは への カード も いっしょ に いれます ね。",
+        "romaji": "Hai, akai hanataba o tsutsumimasu. Sukoshi matte kudasai. Haha e no kādo mo issho ni iremasu ne.",
+        "translationId": "Baik, saya bungkus buket bunga merahnya. Tunggu sebentar ya. Kartu untuk ibu juga saya masukkan bersama."
       },
       {
         "speaker": "A",
@@ -5742,7 +5742,7 @@
       },
       {
         "speaker": "B",
-        "text": "はい、赤い花束を包みます。少々お待ちください。母へのカードも一緒に入れますね。"
+        "text": "はい、赤い花束を包みます。少し待ってください。母へのカードも一緒に入れますね。"
       },
       {
         "speaker": "A",
@@ -5750,7 +5750,7 @@
       }
     ],
     "status": "published",
-    "contentHash": "f7be2e7ff97c705d715b1cbac90d6bdc50bd40869fa8fe11199d1f7c8054ae19"
+    "contentHash": "dc19e9686fa0915543b19e25fd3873b41704d101a459beb5c1354dc00c520efa"
   },
   {
     "contentKey": "LST-056",
@@ -5784,9 +5784,9 @@
       },
       {
         "speaker": "B",
-        "japanese": "十五分ぐらいかかります。午前十時ごろ着きます。バスは駅の前から出ます。",
-        "reading": "じゅうごふん ぐらい かかります。ごぜん じゅうじ ごろ つきます。バス は えき の まえ から でます。",
-        "romaji": "Jūgofun gurai kakarimasu. Gozen jūji goro tsukimasu. Basu wa eki no mae kara demasu.",
+        "japanese": "十五分ぐらいです。午前十時ごろ着きます。バスは駅の前から出ます。",
+        "reading": "じゅうごふん ぐらい です。ごぜん じゅうじ ごろ つきます。バス は えき の まえ から でます。",
+        "romaji": "Jūgofun gurai desu. Gozen jūji goro tsukimasu. Basu wa eki no mae kara demasu.",
         "translationId": "Sekitar lima belas menit. Tiba sekitar pukul sepuluh pagi. Bus berangkat dari depan stasiun."
       },
       {
@@ -5805,10 +5805,10 @@
       },
       {
         "speaker": "A",
-        "japanese": "ありがとうございます。十五分ぐらいで図書館に着くのですね。広い図書館が楽しみです。",
-        "reading": "ありがとう ございます。じゅうごふん ぐらい で としょかん に つく の です ね。ひろい としょかん が たのしみ です。",
-        "romaji": "Arigatō gozaimasu. Jūgofun gurai de toshokan ni tsuku no desu ne. Hiroi toshokan ga tanoshimi desu.",
-        "translationId": "Terima kasih. Sekitar lima belas menit tiba di perpustakaan ya. Perpustakaan yang luas menantikan sekali."
+        "japanese": "そうですか。図書館で新しい本を借ります。",
+        "reading": "そうですか。としょかん で あたらしい ほん を かります。",
+        "romaji": "Sō desu ka. Toshokan de atarashii hon o karimasu.",
+        "translationId": "Begitu ya. Saya meminjam buku baru di perpustakaan."
       }
     ],
     "vocabulary": [
@@ -5845,7 +5845,7 @@
       },
       {
         "speaker": "B",
-        "text": "十五分ぐらいかかります。午前十時ごろ着きます。バスは駅の前から出ます。"
+        "text": "十五分ぐらいです。午前十時ごろ着きます。バスは駅の前から出ます。"
       },
       {
         "speaker": "A",
@@ -5857,10 +5857,10 @@
       },
       {
         "speaker": "A",
-        "text": "ありがとうございます。十五分ぐらいで図書館に着くのですね。広い図書館が楽しみです。"
+        "text": "そうですか。図書館で新しい本を借ります。"
       }
     ],
     "status": "published",
-    "contentHash": "3338f682a80f4ab9c9648f75aee8c3ccd79fceec96672576659e852a0db2f0e9"
+    "contentHash": "38e5feeb4ccfc3d23327e325c2b2441f02ac157e0fce4143704a172ec43b5a71"
   }
 ]

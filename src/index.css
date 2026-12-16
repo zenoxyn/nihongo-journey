@@ -38,6 +38,8 @@
     --color-sidebar-active-text: #FFFFFF;
     --color-header-bg: rgba(255, 254, 249, 0.94);
     --color-progress-track: #E9E0CC;
+    --scrollbar-thumb: rgba(110, 102, 83, 0.30);
+    --scrollbar-thumb-hover: rgba(53, 57, 143, 0.55);
     --radius-card: 0.75rem;
     --radius-control: 0.5rem;
     --shadow-card: 0 1px 2px rgba(60, 45, 20, 0.06);
@@ -80,6 +82,8 @@
     --color-sidebar-active-text: #171410;
     --color-header-bg: rgba(23, 20, 16, 0.94);
     --color-progress-track: #383126;
+    --scrollbar-thumb: rgba(168, 156, 133, 0.30);
+    --scrollbar-thumb-hover: rgba(165, 172, 238, 0.55);
     --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.45);
     --bg-pattern: radial-gradient(circle at 85% 10%, rgba(240, 131, 107, 0.08), transparent 45%),
       radial-gradient(circle at 15% 90%, rgba(165, 172, 238, 0.07), transparent 45%);
@@ -121,6 +125,8 @@
     --color-sidebar-active-text: #F1E8D5;
     --color-header-bg: rgba(245, 238, 219, 0.95);
     --color-progress-track: #DFD2B2;
+    --scrollbar-thumb: rgba(184, 147, 74, 0.45);
+    --scrollbar-thumb-hover: rgba(140, 94, 20, 0.65);
     --radius-card: 0.625rem;
     --radius-control: 0.5rem;
     --shadow-card: 0 3px 10px rgba(32, 45, 66, 0.08);
@@ -163,6 +169,8 @@
     --color-sidebar-active-text: #151D2D;
     --color-header-bg: rgba(24, 34, 52, 0.95);
     --color-progress-track: #131B29;
+    --scrollbar-thumb: rgba(217, 172, 85, 0.32);
+    --scrollbar-thumb-hover: rgba(217, 172, 85, 0.65);
     --shadow-card: 0 8px 20px rgba(8, 12, 22, 0.42);
     --bg-pattern: radial-gradient(circle at 85% 10%, rgba(217, 172, 85, 0.07), transparent 45%),
       radial-gradient(circle at 12% 88%, rgba(38, 61, 50, 0.22), transparent 50%);
@@ -204,6 +212,8 @@
     --color-sidebar-active-text: #FAF7F0;
     --color-header-bg: rgba(243, 239, 228, 0.95);
     --color-progress-track: #DFD5BF;
+    --scrollbar-thumb: rgba(82, 102, 90, 0.30);
+    --scrollbar-thumb-hover: rgba(38, 61, 50, 0.55);
     --radius-card: 0.5rem;
     --radius-control: 0.375rem;
     --shadow-card: 0 2px 10px rgba(38, 61, 50, 0.06);
@@ -246,6 +256,8 @@
     --color-sidebar-active-text: #101A14;
     --color-header-bg: rgba(20, 26, 23, 0.95);
     --color-progress-track: #26312C;
+    --scrollbar-thumb: rgba(154, 168, 159, 0.30);
+    --scrollbar-thumb-hover: rgba(111, 179, 141, 0.55);
     --shadow-card: 0 8px 20px rgba(6, 10, 8, 0.44);
     --bg-pattern: radial-gradient(circle at 18% 12%, rgba(111, 179, 141, 0.08), transparent 52%),
       radial-gradient(circle at 86% 85%, rgba(224, 107, 83, 0.08), transparent 45%);
@@ -258,6 +270,41 @@
     background-attachment: fixed;
     color: var(--color-text);
     transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Minimalist scrollbar: a slim rounded pill on a transparent track.
+     The thumb colors come from --scrollbar-thumb[-hover], defined per
+     theme/mode above, so it follows every theme in light and dark.
+     Applies to the page and all inner scroll areas (sidebar, drawer,
+     passages, kana aside, ...). */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-clip: padding-box;
+  }
+
+  *::-webkit-scrollbar-thumb:hover,
+  *::-webkit-scrollbar-thumb:active {
+    background-color: var(--scrollbar-thumb-hover);
+  }
+
+  *::-webkit-scrollbar-corner {
+    background: transparent;
   }
 
   [lang="ja"] {

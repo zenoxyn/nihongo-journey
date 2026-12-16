@@ -1,4 +1,4 @@
-import { ArrowLeft, Headphones, Mic, Square } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Headphones, Mic, Search, Square } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { SpeechButton } from '@/src/components/SpeechPlayer';
 import { lessons, listeningScripts, loadPassages } from '@/src/content/contentRegistry';
@@ -19,6 +19,15 @@ const UNSUPPORTED_RECORDING_MESSAGE =
 const PERMISSION_RECORDING_MESSAGE =
   'Izin mikrofon ditolak atau mikrofon tidak tersedia. Izinkan akses mikrofon untuk merekam suara, atau lanjutkan latihan tanpa meniru pengucapan.';
 
+function lessonTitleFor(lessonId: string): string {
+  return lessons.find((lesson) => lesson.contentKey === lessonId)?.title ?? 'Materi listening';
+}
+
+// Jenis naskah = materi listening tempatnya berada, tanpa prefix "Listening: ".
+function scriptTypeLabel(lessonId: string): string {
+  return lessonTitleFor(lessonId).replace(/^Listening:\s*/i, '');
+}
+
 function formatElapsed(totalSeconds: number): string {
   const minutes = Math.floor(totalSeconds / 60);
   const seconds = totalSeconds % 60;
@@ -31,6 +40,8 @@ export default function DictationPage() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [loadAttempt, setLoadAttempt] = useState(0);
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [scriptQuery, setScriptQuery] = useState('');
+  const [scriptType, setScriptType] = useState('all');
   const [inputs, setInputs] = useState<string[]>([]);
   const [sessionResult, setSessionResult] = useState<DictationSessionResult | null>(null);
 
@@ -291,6 +302,31 @@ export default function DictationPage() {
 
   const selected = scripts.find((s) => s.contentKey === selectedId) ?? null;
 
+  const trimmedQuery = scriptQuery.trim().toLowerCase();
+
+  // Tipe yang benar-benar ada di daftar, urut kemunculan pertama, plus hitungannya.
+  const scriptTypes: Array<{ lessonId: string; label: string; count: number }> = [];
+  for (const script of scripts) {
+    const existing = scriptTypes.find((type) => type.lessonId === script.lessonId);
+    if (existing) {
+      existing.count += 1;
+    } else {
+      scriptTypes.push({
+        lessonId: script.lessonId,
+        label: scriptTypeLabel(script.lessonId),
+        count: 1,
+      });
+    }
+  }
+
+  const filteredScripts = scripts.filter(
+    (script) =>
+      (scriptType === 'all' || script.lessonId === scriptType) &&
+      (trimmedQuery === '' ||
+        script.title.toLowerCase().includes(trimmedQuery) ||
+        lessonTitleFor(script.lessonId).toLowerCase().includes(trimmedQuery))
+  );
+
   const handleInputChange = (index: number, value: string) => {
     setInputs((prev) => prev.map((current, i) => (i === index ? value : current)));
     // Editing after checking invalidates the old grade (and hides the key).
@@ -308,13 +344,17 @@ export default function DictationPage() {
       <header className="space-y-1">
         <h1 className="text-lg sm:text-2xl font-bold tracking-tight text-[var(--color-text)] theme-display flex items-center gap-2">
           <Headphones className="w-6 h-6 text-[var(--color-primary)] shrink-0" aria-hidden="true" />
-          Latihan Dengar
+          Latihan Mendengar
         </h1>
-        <p className="text-sm text-[var(--color-text-secondary)]">
-          Latihan mendengar dan menulis: dengarkan setiap kalimat, tuliskan yang kamu dengar, lalu
-          periksa. Kamu juga bisa merekam suaramu untuk meniru pengucapan dan membandingkannya
-          dengan audio contoh.
-        </p>
+        {/* Deskripsi hanya di daftar/loading: di tampilan latihan judul naskah +
+            satu baris instruksi sudah cukup, teks panjang di atas latihan bikin
+            latihan tenggelam di bawah lipatan layar. */}
+        {selected === null && (
+          <p className="text-sm text-[var(--color-text-secondary)]">
+            Dengarkan setiap kalimat, tuliskan yang kamu dengar, lalu periksa — atau rekam
+            suaramu untuk meniru pengucapan.
+          </p>
+        )}
       </header>
 
       {loading ? (
@@ -344,55 +384,189 @@ export default function DictationPage() {
               Belum ada naskah listening yang tersedia.
             </p>
           ) : (
-            <ul className="space-y-3">
-              {scripts.map((script) => (
-                <li key={script.contentKey} className="theme-card p-4 space-y-2">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="text-sm sm:text-base font-semibold text-[var(--color-text)]">
-                      {script.title}
-                    </h3>
-                    <span className="text-[11px] sm:text-xs text-[var(--color-muted)]">
-                      {lessons.find((l) => l.contentKey === script.lessonId)?.title ?? 'Materi listening'} ·{' '}
-                      {script.lines.length} kalimat
-                    </span>
+            <>
+              <div className="space-y-3">
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="dictation-script-search"
+                    className="block text-xs font-medium text-[var(--color-text-secondary)]"
+                  >
+                    Cari naskah
+                  </label>
+                  <div className="relative max-w-md">
+                    <Search
+                      className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--color-muted)]"
+                      aria-hidden="true"
+                    />
+                    <input
+                      id="dictation-script-search"
+                      type="search"
+                      value={scriptQuery}
+                      onChange={(event) => setScriptQuery(event.target.value)}
+                      placeholder="Cari judul atau materi, misalnya “keluarga”…"
+                      className="theme-input w-full py-2.5 pl-9 pr-3 text-sm"
+                    />
                   </div>
+                </div>
+
+                {scriptTypes.length > 1 && (
+                  <div className="space-y-1.5">
+                    {/* Mobile: dropdown ringkas (chip memenuhi layar ke bawah) */}
+                    <div className="space-y-1.5 sm:hidden">
+                      <label
+                        htmlFor="dictation-script-type-select"
+                        className="block text-xs font-medium text-[var(--color-text-secondary)]"
+                      >
+                        Filter tipe
+                      </label>
+                      <select
+                        id="dictation-script-type-select"
+                        value={scriptType}
+                        onChange={(event) => setScriptType(event.target.value)}
+                        className="theme-input w-full px-3 py-2.5 text-sm"
+                      >
+                        <option value="all">Semua ({scripts.length})</option>
+                        {scriptTypes.map((type) => (
+                          <option key={type.lessonId} value={type.lessonId}>
+                            {type.label} ({type.count})
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    {/* Desktop/tablet: chip */}
+                    <div className="hidden space-y-1.5 sm:block">
+                      <span
+                        id="dictation-script-type-label"
+                        className="block text-xs font-medium text-[var(--color-text-secondary)]"
+                      >
+                        Filter tipe
+                      </span>
+                      <div
+                        role="group"
+                        aria-labelledby="dictation-script-type-label"
+                        className="flex flex-wrap gap-1.5"
+                      >
+                        <button
+                          type="button"
+                          aria-pressed={scriptType === 'all'}
+                          onClick={() => setScriptType('all')}
+                          className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium ${
+                            scriptType === 'all' ? 'theme-btn-primary' : 'theme-btn-secondary'
+                          }`}
+                        >
+                          Semua
+                          <span className="tabular-nums opacity-75">{scripts.length}</span>
+                        </button>
+                        {scriptTypes.map((type) => (
+                          <button
+                            key={type.lessonId}
+                            type="button"
+                            aria-pressed={scriptType === type.lessonId}
+                            onClick={() => setScriptType(type.lessonId)}
+                            className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium ${
+                              scriptType === type.lessonId
+                                ? 'theme-btn-primary'
+                                : 'theme-btn-secondary'
+                            }`}
+                          >
+                            {type.label}
+                            <span className="tabular-nums opacity-75">{type.count}</span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                {(trimmedQuery !== '' || scriptType !== 'all') && (
+                  <p role="status" className="text-xs text-[var(--color-muted)]">
+                    Menampilkan {filteredScripts.length} dari {scripts.length} naskah
+                  </p>
+                )}
+              </div>
+
+              {filteredScripts.length === 0 ? (
+                <div className="theme-card p-6 space-y-3 text-center">
+                  <p className="text-sm text-[var(--color-muted)]">
+                    Tidak ada naskah yang cocok dengan “{scriptQuery.trim()}”.
+                  </p>
                   <button
                     type="button"
-                    onClick={() => selectScript(script)}
-                    className="inline-flex items-center gap-1.5 px-4 py-2.5 theme-btn-primary text-sm font-medium"
+                    onClick={() => {
+                      setScriptQuery('');
+                      setScriptType('all');
+                    }}
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 theme-btn-secondary text-sm font-medium"
                   >
-                    Pilih {script.title}
+                    Hapus pencarian dan filter
                   </button>
-                </li>
-              ))}
-            </ul>
+                </div>
+              ) : (
+                <ul className="space-y-3">
+                  {filteredScripts.map((script) => (
+                    <li
+                      key={script.contentKey}
+                      className="theme-card-interactive group relative p-4"
+                    >
+                      <div className="space-y-1.5">
+                        <h3 className="text-sm sm:text-base font-semibold text-[var(--color-text)]">
+                          {script.title}
+                        </h3>
+                        <p className="text-xs text-[var(--color-muted)]">
+                          {lessonTitleFor(script.lessonId)} · {script.lines.length} kalimat
+                        </p>
+                        <span
+                          aria-hidden="true"
+                          className="theme-btn-primary inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium"
+                        >
+                          Mulai latihan
+                          <ArrowRight
+                            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </span>
+                      </div>
+                      {/* Stretched button: the whole card is the click target (one
+                          tab stop per script); the visible chip is decorative, so
+                          the accessible name stays “Pilih <judul>”. */}
+                      <button
+                        type="button"
+                        onClick={() => selectScript(script)}
+                        aria-label={`Pilih ${script.title}`}
+                        className="absolute inset-0 cursor-pointer rounded-[inherit]"
+                      />
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </>
           )}
         </section>
       ) : (
-        <section aria-label="Latihan mendengar dan menulis" className="space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="space-y-0.5">
+        <section aria-label="Latihan mendengar" className="space-y-3">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0 space-y-0.5">
               <h2 className="text-base sm:text-lg font-semibold text-[var(--color-text)]">
                 {selected.title}
               </h2>
               <p className="text-xs text-[var(--color-muted)]">
-                {lessons.find((l) => l.contentKey === selected.lessonId)?.title ?? 'Materi listening'} ·{' '}
-                {selected.lines.length} kalimat
+                {lessonTitleFor(selected.lessonId)} · {selected.lines.length} kalimat
               </p>
             </div>
             <button
               type="button"
               onClick={backToList}
-              className="inline-flex items-center gap-1.5 px-3 py-2 theme-btn-secondary text-sm font-medium"
+              aria-label="Kembali ke daftar naskah"
+              className="inline-flex shrink-0 items-center gap-1.5 px-3 py-2 theme-btn-secondary text-sm font-medium"
             >
               <ArrowLeft className="w-4 h-4" aria-hidden="true" />
-              Kembali ke daftar naskah
+              Kembali
             </button>
           </div>
 
           <p className="text-sm text-[var(--color-text-secondary)]">
-            Dengarkan setiap kalimat, tuliskan yang kamu dengar, lalu tekan Periksa. Jawaban
-            benar baru ditampilkan setelah Periksa.
+            Dengarkan, tuliskan yang kamu dengar, lalu tekan Periksa.
           </p>
 
           {selected.lines.length === 0 ? (

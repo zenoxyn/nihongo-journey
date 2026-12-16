@@ -57,6 +57,7 @@ export default function DictationPage() {
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const discardRecordingRef = useRef(false);
   const recordingIndexRef = useRef<number | null>(null);
+  const recordingStartedAtRef = useRef<number | null>(null);
 
   // Passages are lazy-loaded: await the registry loader first, then snapshot
   // the live `listeningScripts` array it mutated in place.
@@ -207,6 +208,7 @@ export default function DictationPage() {
         streamRef.current = null;
         clearRecordingTimer();
         recordingIndexRef.current = null;
+        recordingStartedAtRef.current = null;
         setRecordingIndex(null);
         setRecordingElapsed(0);
       }
@@ -230,7 +232,22 @@ export default function DictationPage() {
         setRecordingIndex(null);
         setRecordingElapsed(0);
       }
+      const startedAtMs = recordingStartedAtRef.current;
+      recordingStartedAtRef.current = null;
       if (discardRecordingRef.current || !isCurrent) return;
+
+      // Ketukan berhenti yang tidak sengaja (<0,4 detik) menghasilkan klip
+      // yang di player tampil 0:00 dan terasa rusak. Buang dengan pesan jelas
+      // alih-alih menampilkan player yang seolah gagal.
+      if (startedAtMs !== null && Date.now() - startedAtMs < 400) {
+        chunksRef.current = [];
+        setShadowingError({
+          index,
+          message:
+            'Rekaman terlalu pendek. Tekan “Rekam suaramu”, tunggu hingga mulai merekam, ucapkan kalimatnya, lalu tekan Berhenti.',
+        });
+        return;
+      }
 
       const blob = new Blob(chunksRef.current, { type: recorder.mimeType || '' });
       chunksRef.current = [];
@@ -262,6 +279,7 @@ export default function DictationPage() {
     setRecordingIndex(index);
     setRecordingElapsed(0);
     const startedAt = Date.now();
+    recordingStartedAtRef.current = startedAt;
     clearRecordingTimer();
     timerRef.current = setInterval(() => {
       if (recorderRef.current === recorder) {
@@ -667,6 +685,23 @@ export default function DictationPage() {
                             src={recordings[index]}
                             preload="metadata"
                             aria-label={`Hasil rekaman kalimat ${index + 1}`}
+                            onError={() => {
+                              const url = recordingsRef.current.get(index);
+                              if (url) {
+                                URL.revokeObjectURL(url);
+                                recordingsRef.current.delete(index);
+                              }
+                              setRecordings((prev) => {
+                                const next = { ...prev };
+                                delete next[index];
+                                return next;
+                              });
+                              setShadowingError({
+                                index,
+                                message:
+                                  'Hasil rekaman tidak bisa diputar di browser ini. Coba rekam ulang.',
+                              });
+                            }}
                             className="w-full max-w-md"
                           />
                         </div>

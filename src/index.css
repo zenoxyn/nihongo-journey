@@ -487,6 +487,25 @@
   backdrop-filter: blur(8px);
 }
 
+/* PWA standalone: ruang aman untuk notch & home indicator. */
+.pwa-safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pwa-safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pwa-main-bottom-padding {
+  padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 1024px) {
+  .pwa-main-bottom-padding {
+    padding-bottom: 2.5rem;
+  }
+}
+
 /* Travel Journal perforated ticket edge */
 :root[data-theme="travel"] .travel-ticket-divider {
   border-top: 1px dashed var(--color-border-strong);

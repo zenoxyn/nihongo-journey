@@ -141,3 +141,53 @@ test('d. manifest memuat ikon PNG asli 192 & 512 & maskable dengan dimensi IHDR 
     expect(ihdrHeight, `tinggi IHDR ${src}`).toBe(height);
   }
 });
+
+test('e. manifest memuat id, display_override, dan categories baru', async ({ request }) => {
+  const response = await request.get('/manifest.webmanifest');
+  expect(response.status()).toBe(200);
+
+  const manifest = JSON.parse(await response.text()) as {
+    id?: unknown;
+    display_override?: unknown;
+    categories?: unknown;
+  };
+
+  expect(manifest.id).toBe('/');
+  expect(Array.isArray(manifest.display_override)).toBe(true);
+  expect(manifest.display_override as unknown[]).toContain('standalone');
+  expect(Array.isArray(manifest.categories)).toBe(true);
+  expect(manifest.categories as unknown[]).toContain('education');
+});
+
+test('f. shell HTML memuat meta iOS dan viewport-fit=cover', async ({ request }) => {
+  const response = await request.get('/');
+  expect(response.status()).toBe(200);
+
+  const body = await response.text();
+  expect(body).toContain('apple-mobile-web-app-capable');
+  expect(body).toContain('viewport-fit=cover');
+});
+
+test('g. banner install muncul, dismissal bertahan setelah reload', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('h1').first()).toBeVisible();
+
+  await page.evaluate(() => {
+    const event = new Event('beforeinstallprompt', { cancelable: true });
+    Object.assign(event, {
+      prompt: async () => {},
+      userChoice: Promise.resolve({ outcome: 'dismissed', platform: 'web' }),
+    });
+    window.dispatchEvent(event);
+  });
+
+  const banner = page.getByTestId('pwa-install-banner');
+  await expect(banner).toBeVisible({ timeout: 10_000 });
+
+  await page.getByTestId('pwa-install-dismiss').click();
+  await expect(banner).toBeHidden();
+
+  await page.reload();
+  await expect(page.locator('h1').first()).toBeVisible();
+  await expect(page.getByTestId('pwa-install-banner')).toBeHidden();
+});

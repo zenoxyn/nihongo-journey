@@ -1,6 +1,7 @@
 import { AlertTriangle, ArrowRight, Download, Shield, TrainFront } from 'lucide-react';
 import { Link } from 'react-router';
 import { levelLabel } from '@/src/components/displayLabels';
+import { PwaInstallBanner } from '@/src/components/PwaInstallBanner';
 import { LessonStatusText } from '@/src/components/StatusText';
 import { ThemeDashboardAccent } from '@/src/components/ThemeVisuals';
 import { useApp } from '@/src/context/AppContext';
@@ -184,6 +185,8 @@ export default function DashboardPage() {
           )}
         </div>
       </section>
+
+      <PwaInstallBanner />
 
       {/* Tes penempatan untuk pembelajar baru (F3) */}
       {modeBaru && (

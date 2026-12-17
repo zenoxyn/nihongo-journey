@@ -1,4 +1,5 @@
 {
+  "id": "/",
   "name": "Nihongo Journey",
   "short_name": "Nihongo",
   "description": "Belajar bahasa Jepang dari nol hingga persiapan JLPT N5 dalam bahasa Indonesia.",
@@ -6,6 +7,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
+  "display_override": ["standalone"],
+  "categories": ["education"],
   "background_color": "#F8FAFC",
   "theme_color": "#2563EB",
   "icons": [

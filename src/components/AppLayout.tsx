@@ -467,7 +467,7 @@ export function AppLayout() {
       </aside>
 
       {/* Mobile Top Header */}
-      <header className="no-print lg:hidden sticky top-0 z-30 theme-mobile-bar border-b px-3.5 h-12 flex items-center justify-between gap-2">
+      <header className="no-print lg:hidden sticky top-0 z-30 theme-mobile-bar border-b px-3.5 min-h-12 pwa-safe-top flex items-center justify-between gap-2">
         <Link
           to="/"
           className="flex items-center gap-1.5 sm:gap-2 min-w-0 flex-1 leading-snug"
@@ -653,7 +653,7 @@ export function AppLayout() {
       )}
 
       {/* Main Content Area */}
-      <main id="konten-utama" tabIndex={-1} className="flex-1 min-w-0 pb-20 lg:pb-10">
+      <main id="konten-utama" tabIndex={-1} className="flex-1 min-w-0 pwa-main-bottom-padding">
         <div className="max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-6">
           <Outlet />
         </div>
@@ -662,7 +662,7 @@ export function AppLayout() {
       {/* Mobile Bottom Navigation */}
       <nav
         aria-label="Navigasi bawah"
-        className="no-print lg:hidden fixed bottom-0 inset-x-0 z-30 theme-sidebar border-t grid grid-cols-5 h-14"
+        className="no-print lg:hidden fixed bottom-0 inset-x-0 z-30 theme-sidebar border-t grid grid-cols-5 min-h-14 pwa-safe-bottom"
       >
         {mobilePrimaryNav.map((item) => {
           const Icon = item.icon;

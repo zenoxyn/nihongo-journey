@@ -10,6 +10,7 @@ import {
   loadVocabulary,
 } from '@/src/content/contentRegistry';
 import { useApp } from '@/src/context/AppContext';
+import { usePwaInstall } from '@/src/hooks/usePwaInstall';
 import { isValidTimezone } from '@/src/schemas/user';
 import {
   buildAnkiRows,
@@ -54,6 +55,7 @@ export default function SettingsPage() {
   const { settings, updateSettings, resetSettings, services, bumpRevision, showToast, storage, revision } =
     useApp();
   const { themeId, themeMode, setTheme, setThemeMode } = useTheme();
+  const { isStandalone, canPrompt, isIosSafari, promptInstall } = usePwaInstall();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [thresholdInput, setThresholdInput] = useState(String(settings.masteryThresholdPercent));
@@ -233,6 +235,16 @@ export default function SettingsPage() {
     setConfirmReset(false);
     bumpRevision();
     showToast('Seluruh data belajar lokal telah diatur ulang.', 'info');
+  };
+
+  const handleInstallPwa = async () => {
+    const outcome = await promptInstall();
+    if (outcome === 'dismissed') {
+      showToast('Pemasangan dibatalkan.', 'info');
+    } else if (outcome === 'unavailable') {
+      showToast('Pemasangan aplikasi belum tersedia di browser ini.', 'error');
+    }
+    // 'accepted': state standalone berubah lewat event appinstalled.
   };
 
   return (
@@ -488,6 +500,62 @@ export default function SettingsPage() {
             </>
           );
         })()}
+      </section>
+
+      {/* PWA install status / prompt */}
+      <section className="theme-card p-4 sm:p-6 space-y-3 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-text)] theme-display">
+          Aplikasi di HP (PWA)
+        </h2>
+        {isStandalone ? (
+          <p
+            data-testid="pwa-settings-installed"
+            className="text-xs text-[var(--color-text-secondary)]"
+          >
+            Aplikasi sudah terpasang dan berjalan dalam mode standalone di perangkat ini.
+          </p>
+        ) : (
+          <>
+            {canPrompt ? (
+              <>
+                <p className="text-xs text-[var(--color-text-secondary)]">
+                  Pasang Nihongo Journey di perangkat ini agar bisa dibuka seperti aplikasi biasa
+                  dan tetap berfungsi offline.
+                </p>
+                <button
+                  type="button"
+                  data-testid="pwa-settings-install-button"
+                  onClick={handleInstallPwa}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 sm:py-2 theme-btn-primary text-xs font-medium"
+                >
+                  <Download className="w-4 h-4" aria-hidden="true" />
+                  Pasang Aplikasi
+                </button>
+              </>
+            ) : isIosSafari ? (
+              <p
+                data-testid="pwa-settings-ios-hint"
+                className="text-xs text-[var(--color-text-secondary)]"
+              >
+                Di iPhone/iPad: ketuk ikon Bagikan, lalu pilih Tambah ke Layar Utama untuk
+                memasang aplikasi.
+              </p>
+            ) : (
+              <p
+                data-testid="pwa-settings-other-hint"
+                className="text-xs text-[var(--color-text-secondary)]"
+              >
+                Buka halaman ini di Chrome (Android/desktop) atau Safari (iOS), lalu gunakan Pasang
+                Aplikasi / Tambah ke Layar Utama. Setelah terpasang, aplikasi dapat dibuka tanpa
+                browser dan tetap berfungsi offline.
+              </p>
+            )}
+            <p className="text-xs text-[var(--color-muted)]">
+              Progres tetap tersimpan lokal di perangkat ini — ekspor cadangan JSON secara berkala
+              dari bagian bawah halaman ini.
+            </p>
+          </>
+        )}
       </section>
 
       {/* Mastery Threshold & Timezone */}

@@ -26,7 +26,13 @@ export interface ToastMessage {
   id: string;
   message: string;
   variant: 'info' | 'success' | 'error';
+  /** Toasts sharing a key replace each other instead of stacking (e.g. theme changes). */
+  coalesceKey?: string;
 }
+
+const TOAST_AUTO_DISMISS_MS = 4200;
+/** Hard cap: spamming actions must never fill the screen with toasts. */
+const MAX_VISIBLE_TOASTS = 3;
 
 interface AppContextValue {
   storage: LocalStorageAdapter;
@@ -52,7 +58,11 @@ interface AppContextValue {
     writing: WritingProgressService;
   };
   toasts: ToastMessage[];
-  showToast: (message: string, variant?: ToastMessage['variant']) => void;
+  showToast: (
+    message: string,
+    variant?: ToastMessage['variant'],
+    options?: { coalesceKey?: string }
+  ) => void;
   dismissToast: (id: string) => void;
 }
 
@@ -85,6 +95,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const [systemPrefersDark, setSystemPrefersDark] = useState<boolean>(() => getSystemPrefersDark());
   const [revision, setRevision] = useState(0);
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
+  // Ref mirror of `toasts` so showToast can dedupe/cap synchronously without
+  // reading stale state from the empty-deps callbacks below.
+  const toastsRef = useRef<ToastMessage[]>([]);
+  const toastTimersRef = useRef(new Map<string, ReturnType<typeof setTimeout>>());
   const [showOtherTabWarning, setShowOtherTabWarning] = useState(false);
   const otherTabDismissedAtRef = useRef(0);
   const [showUpdateBanner, setShowUpdateBanner] = useState(false);
@@ -108,20 +122,82 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setRevision((r) => r + 1);
   }, []);
 
-  const showToast = useCallback(
-    (message: string, variant: ToastMessage['variant'] = 'info') => {
-      const id = `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
-      setToasts((prev) => [...prev, { id, message, variant }]);
-      setTimeout(() => {
-        setToasts((prev) => prev.filter((t) => t.id !== id));
-      }, 4200);
+  const clearToastTimer = useCallback((id: string) => {
+    const timer = toastTimersRef.current.get(id);
+    if (timer) {
+      clearTimeout(timer);
+      toastTimersRef.current.delete(id);
+    }
+  }, []);
+
+  const scheduleToastDismiss = useCallback(
+    (id: string) => {
+      clearToastTimer(id);
+      const timer = setTimeout(() => {
+        toastTimersRef.current.delete(id);
+        const next = toastsRef.current.filter((t) => t.id !== id);
+        toastsRef.current = next;
+        setToasts(next);
+      }, TOAST_AUTO_DISMISS_MS);
+      toastTimersRef.current.set(id, timer);
+    },
+    [clearToastTimer]
+  );
+
+  useEffect(
+    () => () => {
+      toastTimersRef.current.forEach((timer) => clearTimeout(timer));
+      toastTimersRef.current.clear();
     },
     []
   );
 
-  const dismissToast = useCallback((id: string) => {
-    setToasts((prev) => prev.filter((t) => t.id !== id));
-  }, []);
+  const showToast = useCallback(
+    (
+      message: string,
+      variant: ToastMessage['variant'] = 'info',
+      options?: { coalesceKey?: string }
+    ) => {
+      const coalesceKey = options?.coalesceKey;
+      const existing = toastsRef.current.find((t) =>
+        coalesceKey
+          ? t.coalesceKey === coalesceKey
+          : t.message === message && t.variant === variant
+      );
+      if (existing) {
+        // Refresh instead of stacking a duplicate: keep the id (and DOM node),
+        // move it to the newest position, and restart its auto-dismiss timer.
+        // With a coalesceKey the text itself is replaced by the latest one.
+        const refreshed = coalesceKey ? { ...existing, message, variant } : existing;
+        const next = [...toastsRef.current.filter((t) => t.id !== existing.id), refreshed];
+        toastsRef.current = next;
+        setToasts(next);
+        scheduleToastDismiss(existing.id);
+        return;
+      }
+
+      const id = `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+      const next = [...toastsRef.current, { id, message, variant, coalesceKey }];
+      while (next.length > MAX_VISIBLE_TOASTS) {
+        const dropped = next.shift();
+        if (dropped) clearToastTimer(dropped.id);
+      }
+      toastsRef.current = next;
+      setToasts(next);
+      scheduleToastDismiss(id);
+    },
+    [clearToastTimer, scheduleToastDismiss]
+  );
+
+  const dismissToast = useCallback(
+    (id: string) => {
+      clearToastTimer(id);
+      const next = toastsRef.current.filter((t) => t.id !== id);
+      toastsRef.current = next;
+      setToasts(next);
+    },
+    [clearToastTimer]
+  );
 
   const storageIsPersistent = storage.isPersistent;
 
@@ -222,7 +298,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     if (result.theme === nextTheme) {
       showToast(
         nextTheme === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.',
-        'info'
+        'info',
+        { coalesceKey: 'theme' }
       );
     }
   }, [resolvedTheme, updateSettings, showToast]);

@@ -68,14 +68,15 @@ export default function SettingsPage() {
   const handleSelectTheme = (nextTheme: AppThemeId) => {
     const applied = setTheme(nextTheme);
     const label = THEME_LIST.find((t) => t.id === applied)?.name ?? applied;
-    showToast(`Tema tampilan diubah ke ${label}.`, 'success');
+    showToast(`Tema tampilan diubah ke ${label}.`, 'success', { coalesceKey: 'theme' });
   };
 
   const handleSelectMode = (nextMode: ThemeMode) => {
     const applied = setThemeMode(nextMode);
     showToast(
       applied === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.',
-      'info'
+      'info',
+      { coalesceKey: 'theme' }
     );
   };
 

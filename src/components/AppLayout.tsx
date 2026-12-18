@@ -287,12 +287,14 @@ export function AppLayout() {
     const applied = setTheme(next);
     setQuickThemeOpen(false);
     const name = THEME_LIST.find((t) => t.id === applied)?.name ?? applied;
-    showToast(`Tema diubah ke ${name}.`, 'info');
+    showToast(`Tema diubah ke ${name}.`, 'info', { coalesceKey: 'theme' });
   };
 
   const handleQuickToggleMode = () => {
     const next = toggleThemeMode();
-    showToast(next === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.', 'info');
+    showToast(next === 'dark' ? 'Mode gelap diaktifkan.' : 'Mode terang diaktifkan.', 'info', {
+      coalesceKey: 'theme',
+    });
   };
 
   return (
@@ -701,14 +703,18 @@ export function AppLayout() {
         </button>
       </nav>
 
-      {/* Toast Stack */}
+      {/* Toast Stack. Di layar kecil hanya 2 toast terbaru yang ditampilkan
+          agar tidak menutupi layar; sisanya tetap ada di state (maks. 3)
+          dan terlihat di sm+. */}
       {toasts.length > 0 && (
         <div className="no-print fixed bottom-20 left-3.5 right-3.5 sm:left-auto sm:right-4 lg:bottom-6 z-50 flex flex-col gap-2 sm:max-w-sm">
-          {toasts.map((t) => (
+          {toasts.map((t, index) => (
             <div
               key={t.id}
               role="status"
-              className={`px-4 py-3 rounded-lg border text-sm shadow-sm flex items-center justify-between gap-3 ${
+              className={`px-4 py-3 rounded-lg border text-sm shadow-sm items-center justify-between gap-3 ${
+                index < toasts.length - 2 ? 'hidden sm:flex' : 'flex'
+              } ${
                 t.variant === 'error'
                   ? 'theme-banner-danger'
                   : t.variant === 'success'

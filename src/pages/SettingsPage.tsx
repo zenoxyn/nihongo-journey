@@ -1,4 +1,4 @@
-import { AlertTriangle, Download, Moon, Palette, RotateCcw, Sun, Upload } from 'lucide-react';
+import { AlertTriangle, Download, Info, Moon, Palette, RotateCcw, Sun, Upload } from 'lucide-react';
 import { useRef, useState } from 'react';
 import { ThemePreviewCard } from '@/src/components/ThemePreviewCard';
 import {
@@ -769,6 +769,38 @@ export default function SettingsPage() {
             </label>
           </div>
         </div>
+      </section>
+
+      {/* Tentang / credit pembuat */}
+      <section className="theme-card p-4 sm:p-6 space-y-3 max-w-2xl">
+        <h2 className="text-base font-semibold text-[var(--color-text)] flex items-center gap-2 theme-display">
+          <Info className="w-4 h-4" aria-hidden="true" />
+          Tentang
+        </h2>
+        <p className="text-sm text-[var(--color-text-secondary)]">
+          Nihongo Journey dibuat oleh{' '}
+          <a
+            href="https://github.com/zenoxyn"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-[var(--color-primary)] hover:underline"
+          >
+            Novanda Ega Arenta (@zenoxyn)
+          </a>
+          , mahasiswa Teknik Informatika Universitas Negeri Surabaya (UNESA).
+        </p>
+        <p className="text-xs text-[var(--color-text-secondary)]">
+          Sumber terbuka di{' '}
+          <a
+            href="https://github.com/zenoxyn/nihongo-journey"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[var(--color-primary)] hover:underline"
+          >
+            github.com/zenoxyn/nihongo-journey
+          </a>
+          .
+        </p>
       </section>
 
       {/* Danger Zone */}

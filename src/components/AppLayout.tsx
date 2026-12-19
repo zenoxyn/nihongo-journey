@@ -659,20 +659,6 @@ export function AppLayout() {
         <div className="max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-6">
           <Outlet />
         </div>
-        {/* Credit pembuat: tampil di bawah setiap halaman, semua ukuran layar. */}
-        <footer className="max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 pb-5 pt-3 border-t theme-divider">
-          <p className="text-center text-xs text-[var(--color-muted)]">
-            Dibuat oleh{' '}
-            <a
-              href="https://github.com/zenoxyn"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-[var(--color-primary)] hover:underline"
-            >
-              Novanda Ega Arenta (@zenoxyn)
-            </a>
-          </p>
-        </footer>
       </main>
 
       {/* Mobile Bottom Navigation */}

@@ -37,10 +37,12 @@ I built this because I wanted to learn Japanese myself, and most good learning m
 - **Mistake notebook** that collects wrong answers and drills them back to correct
 - **Progressive writing practice** (guided tracing that fades to writing from memory) for kana and kanji
 - **Grammar SRS and verb/adjective conjugation trainer**, plus **dictation and shadowing** listening practice
+- **Placement test** that can skip whole modules you already know, a **weakness drill / mastery map** that targets your mistakes, and a **study planner** that paces lessons toward a target exam date
+- **Strict single-section timer mode** (opt-in) for JLPT N5 simulations, plus playback-speed and hide-transcript controls in listening practice
 - **Installable PWA** with offline shell, plus a printable grammar cheat sheet
 - **Gamification**: XP, streaks, and achievements to stay motivated
 - **Visual themes**: `default`, `rpg`, and `travel`, each with light and dark modes
-- **Local-first progress**: study data stored in IndexedDB (`idb`) with a LocalStorage fallback, plus data export and import
+- **Local-first progress**: study data stays on-device via a hybrid LocalStorage + IndexedDB (`idb`) backend — LocalStorage is the synchronous source of truth and IndexedDB mirrors it / takes per-key overflow on quota — plus data export and import (including Anki-friendly CSV)
 
 ## Tech Stack
 
@@ -51,7 +53,7 @@ I built this because I wanted to learn Japanese myself, and most good learning m
 | Styling | Tailwind CSS v4 |
 | Routing | React Router v8 (single-page app) |
 | Validation | Zod (content schema validation) |
-| Persistence | IndexedDB (`idb`), LocalStorage |
+| Persistence | LocalStorage + IndexedDB (`idb`) hybrid backend |
 | Icons and motion | lucide-react, motion |
 | Deployment | Vercel |
 
@@ -66,13 +68,13 @@ All content is stored as structured JSON in `src/data/`.
 | Lessons | 128 |
 | Kana characters | 220 |
 | Vocabulary entries | 1001 |
-| Kanji entries | 135 |
+| Kanji entries | 179 |
 | Grammar patterns | 74 |
-| Grammar examples | 296 |
-| Questions | 3273 |
-| Assessment questions | 280 |
-| Reading texts | 75 |
-| Listening scripts | 52 |
+| Grammar examples | 444 |
+| Questions | 4200 |
+| Assessments | 292 |
+| Reading passages | 75 |
+| Listening scripts | 56 |
 
 Content is validated automatically on `prebuild` and in the CI workflow (`.github/workflows/ci.yml`). Expected counts are stored in `audit/build-expectations.json`.
 
@@ -81,8 +83,8 @@ Content is validated automatically on `prebuild` and in the CI workflow (`.githu
 **Prerequisite:** Node.js 22+
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/zenoxyn/nihongo-journey.git
+cd nihongo-journey
 npm install
 npm run dev
 ```
@@ -95,10 +97,14 @@ The app runs at `http://localhost:3000`.
 | ------ | ----------- |
 | `npm run dev` | Start the Vite dev server on port 3000 |
 | `npm run content:validate` | Validate schemas, reference integrity, and data counts in `src/data/` |
+| `npm run content:manifest` | Regenerate `src/data/manifest.json` (file list + hashes) after editing content JSON |
+| `npm run typecheck` | Type check with `tsc --noEmit` |
+| `npm run lint` | Lint with ESLint (`src/`, `e2e/`, `scripts/validate-content.ts`) |
+| `npm test` | Run unit tests (`node:test` via `tsx`) in `src/services/__tests__/` and `src/theme/__tests__/` |
+| `npm run test:component` | Run jsdom component tests in `src/components/__tests__/` |
 | `npm run build` | Production build to `dist/` (runs `content:validate` first via `prebuild`) |
+| `npm run bundle:check` | Fail if the main entry chunk exceeds the 200 KB gzip budget |
 | `npm run preview` | Preview the production build |
-| `npm run lint` | Type check with `tsc --noEmit` |
-| `npm test` | Run unit tests in `src/services/__tests__/` |
 | `npm run clean` | Remove `dist/` and `server.js` |
 
 ## Project Structure
@@ -111,24 +117,30 @@ src/
 ├── context/        # React context (app state)
 ├── data/           # Learning content (JSON)
 │   ├── curriculum/ # Modules, units, and learning path order
-│   ├── datasets/   # Kana, vocabulary, kanji, grammar, readings, questions
+│   ├── datasets/   # Kana, vocabulary, kanji, grammar, questions, examinations, verbs
 │   ├── lessons/    # Lessons per area/module
 │   └── references/ # Source catalog
+├── hooks/          # React hooks (e.g. PWA install)
 ├── pages/          # App pages (dashboard, dictionary, kana, practice, etc.)
-├── persistence/    # IndexedDB and LocalStorage adapters + migrations
+├── persistence/    # LocalStorage/IndexedDB hybrid backend + migrations
 ├── schemas/        # Zod schemas for content validation
 ├── services/       # Business logic (grading, progress, review, XP, export/import)
-└── theme/          # Theme system and tests
+├── theme/          # Theme system and tests
+└── types/          # Shared TypeScript types
 ```
+
+Outside `src/`: `e2e/` (Playwright specs), `public/` (PWA manifest, service worker, audio), `scripts/` (content validation, manifest/bundle checks, audio & stroke-order generators), and `audit/build-expectations.json` (exact content counts enforced by the validator).
 
 ## Testing and CI
 
-- Unit tests live in `src/services/__tests__/` and `src/theme/__tests__/`.
-- The CI workflow runs `content:validate`, `lint`, `test`, and `build` on every push and pull request to `main`.
+- Unit tests (`node:test` via `tsx`, no Jest/Vitest) live in `src/services/__tests__/` and `src/theme/__tests__/`; jsdom component tests live in `src/components/__tests__/` and run separately via `npm run test:component`.
+- E2E tests are Playwright specs in `e2e/` (all projects reuse Chromium). First run: `npx playwright install chromium`, then e.g. `npx playwright test e2e/persistence.spec.ts`.
+- The main CI job runs, in order: `content:validate` → `typecheck` → `lint` → `test` → `test:component` → `build` → `bundle:check`, on every push and pull request to `main`.
+- A separate CI `e2e` job runs the smoke-critical subset (device-smoke, reading-gloss, persistence, pwa) on pull requests, and the full suite on pushes to `main`.
 
 ## Deployment
 
-Deployed on **Vercel**. `vercel.json` provides an SPA rewrite to `index.html` and security headers (CSP, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`).
+Deployed on **Vercel**. `vercel.json` provides an SPA rewrite to `index.html`, security headers (CSP, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`), immutable caching for `/assets/*`, and no-cache headers for `sw.js` / `manifest.webmanifest`.
 
 ## License
 
@@ -138,5 +150,5 @@ Note: the stroke-order dataset (`src/data/datasets/writing-system/stroke-order.j
 
 ## Author
 
-**Novanda Ega Arenta**
+**Novanda Ega Arenta** ([@zenoxyn](https://github.com/zenoxyn))
 Informatics Engineering student, Universitas Negeri Surabaya (UNESA)

@@ -787,7 +787,7 @@ export default function SettingsPage() {
           >
             Novanda Ega Arenta (@zenoxyn)
           </a>
-          , mahasiswa Teknik Informatika Universitas Negeri Surabaya (UNESA).
+          .
         </p>
         <p className="text-xs text-[var(--color-text-secondary)]">
           Sumber terbuka di{' '}
